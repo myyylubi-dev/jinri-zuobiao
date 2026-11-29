@@ -2,9 +2,9 @@
  "meta": {
   "date": "2026-11-29",
   "weekday": "周日",
-  "generatedAt": "2026-11-29T03:39:54.688Z",
+  "generatedAt": "2026-11-29T12:23:00.717Z",
   "mode": "ci",
-  "totalItems": 423,
+  "totalItems": 420,
   "cnSources": 9,
   "cnSourceTotal": 9,
   "intlSources": 9,
@@ -12,24 +12,36 @@
   "schema": 1
  },
  "day": {
-  "type": "正常一天",
+  "type": "前瞻性一天",
   "dist": {
-   "normal": 52,
-   "possibility": 28,
-   "foresight": 20
+   "normal": 35,
+   "possibility": 17,
+   "foresight": 48
   },
   "score": {
-   "sF": 18,
-   "sP": 24,
-   "sN": 45
+   "sF": 50,
+   "sP": 18,
+   "sN": 36
   },
-  "oneLine": "今天没有新的国务院文件，科技面是产业与产品消息，内外共识落在既有议题上。对普通人来说，是照常过的一天。",
+  "oneLine": "今天的关键词是「倒计时」：有明确的未来时间点，现在就把日程往前排更划算。",
   "signals": [
    {
     "bucket": "possibility",
-    "w": 12,
-    "text": "市场异动 2 条：美国今年“黑色星期五”线上消费额增长 11%，…",
+    "w": 9,
+    "text": "市场异动 1 条：AI股大涨大跌，华尔街在恐慌什么？",
     "tag": "market"
+   },
+   {
+    "bucket": "foresight",
+    "w": 8,
+    "text": "技术节点：机器人也有“三折叠”了！明年量产进家庭",
+    "tag": "tech-anchor"
+   },
+   {
+    "bucket": "foresight",
+    "w": 8,
+    "text": "技术节点：首次担任领跑员，荣耀“闪电”机器人亮相 2026 高百接力赛总…",
+    "tag": "tech-anchor"
    },
    {
     "bucket": "foresight",
@@ -89,29 +101,29 @@
   },
   {
    "label": "合作",
-   "text": "是时候与俄罗斯达成和解了，美国应做出哪些让步（观察者）"
+   "text": "台积电产能吃紧，消息称三星欲凭 2nm 工艺抢夺谷歌亚马逊服务器芯片订单（IT之家）"
   },
   {
    "label": "产业",
-   "text": "现代汽车高管：力争三年内尽可能缩小与中国车企的成本差距（IT之家）"
+   "text": "长安汽车：金钟罩固态电池整车端开发工作稳步推进，能量密度≥350Wh/kg（IT之家）"
   }
  ],
  "impact": [
   {
    "title": "基金会管理条例",
    "url": "https://www.gov.cn/zhengce/content/202611/content_7085661.htm",
-   "short": "国务院文件",
+   "short": "最新政策",
    "affects": "行业",
    "horizon": "3 个月内",
    "text": "1月1日 起施行，主要约束机构与企业，个人短期影响有限。"
   },
   {
-   "title": "是时候与俄罗斯达成和解了，美国应做出哪些让步",
-   "url": "https://www.guancha.cn/MICHAELDESCH/2026_11_29_909884.shtml",
-   "short": "观察者",
+   "title": "台积电产能吃紧，消息称三星欲凭 2nm 工艺抢夺谷歌亚马逊服务器芯片订单",
+   "url": "https://www.ithome.com/1/034/195.htm",
+   "short": "IT之家",
    "affects": "行业",
    "horizon": "1-3 个月",
-   "text": "合作框架先动，价格和供给要过一段才传到终端。"
+   "text": "订单与出货先动，价格和供给要过一段才传到终端。"
   },
   {
    "title": "HBM、SSD、GPU、MLCC产能告急",
@@ -140,11 +152,11 @@
   "pro": [
    {
     "label": "产业面",
-    "text": "现代汽车高管：力争三年内尽可能缩小与中国车企的成本差距（IT之家）"
+    "text": "长安汽车：金钟罩固态电池整车端开发工作稳步推进，能量密度≥35…（IT之家）"
    },
    {
     "label": "对外",
-    "text": "是时候与俄罗斯达成和解了，美国应做出哪些让步｜合作类 · 美国、俄罗斯"
+    "text": "台积电产能吃紧，消息称三星欲凭 2nm 工艺抢夺谷歌亚马逊服务…｜贸易类 · 三星、谷歌、亚马逊"
    },
    {
     "label": "技术面",
@@ -153,23 +165,23 @@
   ]
  },
  "gov": {
-  "headline": "今天国务院层面无新增文件；最近一次文件是 19 天前（11月10日）",
+  "headline": "今天国务院层面无新增文件，政府网要闻 2 条；最近一次文件是 19 天前（11月10日）",
   "todayCount": 0,
-  "newsCount": 0,
+  "newsCount": 2,
   "weekCount": 0,
   "items": [
    {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7085661.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7085661.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "基金会管理条例",
     "url": "https://www.gov.cn/zhengce/content/202611/content_7085661.htm",
     "date": "2026-11-10",
-    "summary": "基金会管理条例",
+    "summary": "",
     "categories": [],
     "docNumber": "国令第848号",
     "effectiveAt": "2027-01-01",
@@ -177,17 +189,17 @@
     "org": "国务院令"
    },
    {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7085591.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7085591.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "中医药传统知识保护条例",
     "url": "https://www.gov.cn/zhengce/content/202611/content_7085591.htm",
     "date": "2026-11-09",
-    "summary": "中医药传统知识保护条例",
+    "summary": "",
     "categories": [],
     "docNumber": "国令第850号",
     "effectiveAt": "2027-01-01",
@@ -213,54 +225,72 @@
     "org": "国家层面"
    },
    {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7085109.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7085109.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "国务院关于辽宁等9省区国家级自然保护区和国家级风景名胜区整合优化方案的批复",
     "url": "https://www.gov.cn/zhengce/content/202611/content_7085109.htm",
     "date": "2026-11-05",
-    "summary": "国务院关于辽宁等9省区国家级自然保护区和国家级风景名胜区整合优化方案的批复",
+    "summary": "",
     "categories": [],
     "docNumber": "​国函〔2026〕113号",
     "effectiveAt": "",
     "excerpt": "《自然资源部、生态环境部关于报请批准辽宁等9省区国家级自然保护区和国家级风景名胜区整合优化方案的请示》（自然资发〔2026〕137号）收悉。",
-    "org": "国务院文件"
+    "org": "国务院"
+   },
+   {
+    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202611/content_7087548.htm",
+    "sourceId": "gov-yaowen",
+    "sourceName": "中国政府网 · 要闻",
+    "short": "要闻",
+    "region": "cn",
+    "kind": "official",
+    "weight": 90,
+    "title": "让法治精神春风化雨深入人心——贯彻习近平法治思想推动新时代法治宣传教育开创新局面",
+    "url": "https://www.gov.cn/yaowen/liebiao/202611/content_7087548.htm",
+    "date": "2026-11-29",
+    "summary": "",
+    "categories": [],
+    "docNumber": "",
+    "effectiveAt": "",
+    "excerpt": "春风化雨，法润人心。党的十八大以来，在习近平法治思想科学指引下，法治宣传教育锚定新定位、新要求、新使命，坚持守正创新、提质增效，有力推动全社会法治观念明显增强、全民法治素养明显提升、社会治理法治化水平明显提高，为中国式现代化提供更加坚实的法治保障。",
+    "org": "要闻"
    }
   ],
   "recent": [
    {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7085661.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7085661.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "基金会管理条例",
     "url": "https://www.gov.cn/zhengce/content/202611/content_7085661.htm",
     "date": "2026-11-10",
-    "summary": "基金会管理条例",
+    "summary": "",
     "categories": [],
     "docNumber": "国令第848号",
     "effectiveAt": "2027-01-01",
     "excerpt": "国务院第96次常务会议修订通过，现予公布，自2027年1月1日起施行。"
    },
    {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7085591.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7085591.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "中医药传统知识保护条例",
     "url": "https://www.gov.cn/zhengce/content/202611/content_7085591.htm",
     "date": "2026-11-09",
-    "summary": "中医药传统知识保护条例",
+    "summary": "",
     "categories": [],
     "docNumber": "国令第850号",
     "effectiveAt": "2027-01-01",
@@ -284,48 +314,48 @@
     "excerpt": "为了规范国家统计局的职能配置、内设机构和人员编制，推进机构、职能、权限、程序、责任法定化，根据《中国共产党机构编制工作条例》和党中央对统计工作的有关要求，制定本规定。"
    },
    {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7085109.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7085109.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "国务院关于辽宁等9省区国家级自然保护区和国家级风景名胜区整合优化方案的批复",
     "url": "https://www.gov.cn/zhengce/content/202611/content_7085109.htm",
     "date": "2026-11-05",
-    "summary": "国务院关于辽宁等9省区国家级自然保护区和国家级风景名胜区整合优化方案的批复",
+    "summary": "",
     "categories": [],
     "docNumber": "​国函〔2026〕113号",
     "effectiveAt": "",
     "excerpt": "《自然资源部、生态环境部关于报请批准辽宁等9省区国家级自然保护区和国家级风景名胜区整合优化方案的请示》（自然资发〔2026〕137号）收悉。"
    },
    {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7085098.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
-    "region": "cn",
-    "kind": "official",
-    "weight": 100,
-    "title": "国务院关于修改和废止部分行政法规的决定",
-    "url": "https://www.gov.cn/zhengce/content/202611/content_7085098.htm",
-    "date": "2026-11-05",
-    "summary": "国务院关于修改和废止部分行政法规的决定",
-    "categories": []
-   },
-   {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7085101.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7085101.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "国务院办公厅关于2027年部分节假日安排的通知",
     "url": "https://www.gov.cn/zhengce/content/202611/content_7085101.htm",
     "date": "2026-11-05",
-    "summary": "国务院办公厅关于2027年部分节假日安排的通知",
+    "summary": "",
+    "categories": []
+   },
+   {
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7085098.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "国务院关于修改和废止部分行政法规的决定",
+    "url": "https://www.gov.cn/zhengce/content/202611/content_7085098.htm",
+    "date": "2026-11-05",
+    "summary": "",
     "categories": []
    }
   ],
@@ -369,21 +399,45 @@
     "score": 128.94
    },
    {
-    "key": "bbc-tech:https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
-    "sourceId": "bbc-tech",
-    "sourceName": "BBC Technology",
-    "short": "BBC Tech",
-    "region": "intl",
+    "key": "qbitai:https://www.qbitai.com/2026/11/513721.html",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "short": "量子位",
+    "region": "cn",
     "kind": "tech",
-    "weight": 78,
-    "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
-    "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-11-28",
-    "summary": "With an official PC version potentially still months away, fans are getting impatient.",
-    "categories": [],
+    "weight": 72,
+    "title": "腾讯AI赛马：WorkBuddy已立",
+    "url": "https://www.qbitai.com/2026/11/513721.html",
+    "date": "2026-11-29",
+    "summary": "",
+    "categories": [
+     "资讯",
+     "Agent"
+    ],
     "tag": "AI",
-    "raw": 89.9,
-    "score": 125.86
+    "raw": 91.6,
+    "score": 128.23999999999998
+   },
+   {
+    "key": "qbitai:https://www.qbitai.com/2026/11/513654.html",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "short": "量子位",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 72,
+    "title": "机器人也有“三折叠”了！明年量产进家庭",
+    "url": "https://www.qbitai.com/2026/11/513654.html",
+    "date": "2026-11-29",
+    "summary": "",
+    "categories": [
+     "资讯",
+     "具身智能",
+     "机器人"
+    ],
+    "tag": "前沿",
+    "raw": 91.6,
+    "score": 105.33999999999999
    },
    {
     "key": "dramx:https://www.dramx.com/News/AI/20261127-41524.html",
@@ -403,71 +457,92 @@
     "score": 101.545
    },
    {
-    "key": "ithome:https://www.ithome.com/1/034/056.htm",
+    "key": "ithome:https://www.ithome.com/1/034/205.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "三星自研人形机器人将于 CES 2027 首秀，主打“进厂打工”能力",
-    "url": "https://www.ithome.com/1/034/056.htm",
+    "title": "开发者将《CS 1.6》游戏移植到 AutoCAD，支持 Dust 2、机器人对战",
+    "url": "https://www.ithome.com/1/034/205.htm",
     "date": "2026-11-29",
-    "summary": "IT之家 11 月 29 日消息，韩媒《电子新闻》今天（29 日）上午报道称，三星电子将于明年 1 月在美国拉斯维加斯举行的 CES 2027 上首次展示自主研发的人形机器人，这也是今年 7 月成立的 CEO 直属机器人体验（RX）业务推进室交出的首份成果。 三星不打算以炫目的机器人动作作为卖点，而是希望凭借机器人 在工厂执行实际作业的能力 ，迈出商业化的第一步。 26 日，三星电子董事会赴位于首尔牛眠洞的首尔研发园区，观看 RX 业…",
+    "summary": "IT之家 11 月 29 日消息，GitHub 开发者 mihonder 近日发布 AutoCAD-CS 项目， 让《反恐精英 1.6》游戏成功在 AutoCAD 内运行 。 IT之家注意到，该项目使用矢量图形重现了 CS 系列游戏标志性的 Dust 2 地图，支持 5v5 机器人对战，具备基本的射击游戏机制。玩家可以在游戏中调整机器人难度、购买和丢弃武器，以及在比赛过程中拾取武器。 同时，该项目于 11 月 26 日发布 1.1.0…",
     "categories": [],
     "tag": "前沿",
     "raw": 87.9,
     "score": 101.085
    },
    {
-    "key": "ithome:https://www.ithome.com/1/034/034.htm",
+    "key": "ithome:https://www.ithome.com/1/034/200.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "特斯拉拟收购德国机床制造商 Emag，加强 Optimus 人形机器人供应链掌控",
-    "url": "https://www.ithome.com/1/034/034.htm",
-    "date": "2026-11-28",
-    "summary": "IT之家 11 月 29 日消息，特斯拉正打算收购一家生产人形机器人相关设备的德国企业。据德国《商报》（Handelsblatt）报道，特斯拉已要求德国联邦卡特尔局批准其收购 Emag，后者是一家位于斯图加特附近萨拉赫（Salach）的机床制造商。反垄断机构在周五列出了这笔交易，但没有提供更多细节。 Emag 生产的是用于批量制造金属零部件的机床和生产系统，其中就包括人形机器人所用的驱动系统。 特斯拉近期新设立了一家公司，名为 Tes…",
+    "title": "首次担任领跑员，荣耀“闪电”机器人亮相 2026 高百接力赛总决赛",
+    "url": "https://www.ithome.com/1/034/200.htm",
+    "date": "2026-11-29",
+    "summary": "IT之家 11 月 29 日消息，据新浪科技今天报道，2026 高百接力赛总决赛在上海开跑 ，赛事首次引入人形机器人担任领跑员 。荣耀人形机器人“闪电”在决胜组带领全国 80 余所高校千余名学子完成竞速；通用机器人元气仔也在现场与选手互动，并参与颁奖环节。 IT之家了解到，荣耀“闪电”机器人身高 169cm，有效腿长 0.95 米，搭载荣耀自研一体化关节模组，峰值扭矩可达 400 牛米，并配备了自研液冷散热系统。在 8 月 22 日开…",
     "categories": [],
     "tag": "前沿",
-    "raw": 78.9,
-    "score": 90.735
-   },
-   {
-    "key": "qbitai:https://www.qbitai.com/2026/11/513352.html",
-    "sourceId": "qbitai",
-    "sourceName": "量子位",
-    "short": "量子位",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 72,
-    "title": "人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了",
-    "url": "https://www.qbitai.com/2026/11/513352.html",
-    "date": "2026-11-27",
-    "summary": "一支团队在真机上验证的成果，可以成为下一支团队继续开发的起点。",
-    "categories": [
-     "资讯",
-     "众擎机器人",
-     "具身生态",
-     "算法"
-    ],
-    "tag": "前沿",
-    "raw": 73.6,
-    "score": 84.63999999999999
+    "raw": 87.9,
+    "score": 101.085
    }
   ],
   "counts": {
-   "total": 178,
-   "today": 51,
-   "semiconductor": 16,
-   "ai": 58
+   "total": 176,
+   "today": 76,
+   "semiconductor": 15,
+   "ai": 55
   }
  },
  "coop": {
   "items": [
+   {
+    "key": "ithome:https://www.ithome.com/1/034/195.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "贸易",
+    "weight": 58,
+    "title": "台积电产能吃紧，消息称三星欲凭 2nm 工艺抢夺谷歌亚马逊服务器芯片订单",
+    "url": "https://www.ithome.com/1/034/195.htm",
+    "date": "2026-11-29",
+    "summary": "IT之家 11 月 29 日消息，据科技媒体 Wccftech 今天报道，随着台积电因芯片订单激增不堪重负，三星正成为亚马逊和谷歌下一代 ARM 服务器 CPU 的潜在供应商。 据报道，三星、谷歌都在为自家服务器定制处理器寻求供应链多元化。三星希望凭借自家的 2nm 工艺，争取 Graviton 6 和 Axion 3 两款芯片的代工订单。这两款处理器预计将在 2027 年下半年推出，三星正在加快 2nm 工艺的优化工作，尤其是针对高…",
+    "categories": [],
+    "where": [],
+    "firms": [
+     "三星",
+     "谷歌",
+     "亚马逊",
+     "台积电"
+    ],
+    "score": 69
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/034/151.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "贸易",
+    "weight": 58,
+    "title": "中国汽车出口量明年预计达 1500 万辆，现代物流子公司格罗唯视加快扩充船队",
+    "url": "https://www.ithome.com/1/034/151.htm",
+    "date": "2026-11-29",
+    "summary": "IT之家 11 月 29 日消息，据韩联社报道，随着中国汽车出口量预计明年将达到 1500 万辆，韩国现代汽车集团物流子公司 —— 现代格罗唯视（现代物流有限公司）正加快大型汽车运输船扩充步伐， 船队规模增长速度远快于原定中长期计划 。 现代格罗唯视预计，中国汽车出口量将从 2021 年的约 200 万辆增至今年的最多 1200 万辆， 明年有望达到 1500 万辆 。相比之下，汽车运输船从中国运出的汽车量预计今年为 608 万辆，明…",
+    "categories": [],
+    "where": [
+     "韩国"
+    ],
+    "firms": [
+     "现代"
+    ],
+    "score": 47
+   },
    {
     "key": "guancha:https://www.guancha.cn/MICHAELDESCH/2026_11_29_909884.shtml",
     "sourceId": "guancha",
@@ -525,59 +600,40 @@
      "英伟达"
     ],
     "score": 43
-   },
-   {
-    "key": "ithome:https://www.ithome.com/1/034/045.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "合作",
-    "weight": 58,
-    "title": "上万站点落地：华为真 5G 微波回传方案获 2026 年非洲科技节“年度最佳联接解决方案”奖",
-    "url": "https://www.ithome.com/1/034/045.htm",
-    "date": "2026-11-29",
-    "summary": "IT之家 11 月 29 日消息，据华为无线网络公众号分享，在 2026 年非洲科技节（Africa Tech Festival）期间，华为与合作伙伴凭借“真 5G 微波回传”解决方案， 获得了“年度最佳联接解决方案（Connectivity Solution of the Year）”大奖 。 华为官方表示，长期以来，复杂地理环境、高昂部署成本及频谱资源紧缺等挑战，制约着非洲广大区域实现高效、经济的 5G 网络覆盖。为破解这一难题，…",
-    "categories": [],
-    "where": [
-     "非洲"
-    ],
-    "firms": [],
-    "score": 37
    }
   ],
-  "total": 4,
+  "total": 5,
   "note": ""
  },
  "industry": {
   "items": [
    {
-    "key": "ithome:https://www.ithome.com/1/034/066.htm",
+    "key": "ithome:https://www.ithome.com/1/034/177.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "现代汽车高管：力争三年内尽可能缩小与中国车企的成本差距",
-    "url": "https://www.ithome.com/1/034/066.htm",
+    "title": "长安汽车：金钟罩固态电池整车端开发工作稳步推进，能量密度≥350Wh/kg",
+    "url": "https://www.ithome.com/1/034/177.htm",
     "date": "2026-11-29",
-    "summary": "IT之家 11 月 29 日消息，据韩媒《电子新闻》报道，现代汽车集团副会长张在勋提出，要在 3 年内 尽可能缩小与中国车企的成本差距 。 张在勋 27 日在 2026 广州国际车展上说：“据我们估算，与中国车企的 成本差距在 30% 左右 。未来 3 年内，我们必须尽可能缩小差距。从配置到标准， 不全面改变就无法取胜 ，我们一直抱着这样的决心开展工作。” 在本届广州车展上，现代汽车发布了面向中国市场开发的小型 SUV“艾尼氪水星”概…",
+    "summary": "IT之家 11 月 29 日消息，11 月 27 日，2026 广州国际汽车展览会开幕。长安汽车现场展出自研 金钟罩固态电池 ，以及搭载该电池的智能机器人。 据介绍，在技术体系上， 金钟罩固态电池搭载自研高克容材料体系 ，采用共晶外延三元正极、石榴颗粒硅负极，匹配快传输、不可燃固态电解质，并依托高压实一体化复合电极设计构建高稳定、低副反应界面，搭建起完整的固态电池核心技术底座。 现阶段，长安汽车已经完成固态电池全新材料体系开发，攻克电…",
     "categories": [],
     "score": 59
    },
    {
-    "key": "ithome:https://www.ithome.com/1/034/047.htm",
+    "key": "ithome:https://www.ithome.com/1/034/159.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "欧盟将插混汽车排放评定规则调整推迟至 2030 年，车企获政策缓冲期",
-    "url": "https://www.ithome.com/1/034/047.htm",
+    "title": "水滴筹捐个款却被买 4 份保险，多位消费者遭遇诱导投保、不知情扣费",
+    "url": "https://www.ithome.com/1/034/159.htm",
     "date": "2026-11-29",
-    "summary": "IT之家 11 月 29 日消息，据路透社报道，当地时间 28 日，欧盟委员会宣布，原定实施的部分插电式混合动力汽车排放评定规则调整将推迟至 2030 年 1 月 1 日，预计此举将受到欧盟车企的欢迎。 IT之家注：该系数代表官方设定的 车辆纯电行驶里程占比 。 由于插混汽车在实际使用中的纯电行驶里程占比低于官方设定值，欧盟委员会原本希望通过调整系数， 使排放评定结果更贴近实际情况 。造成实际排放量与官方数据存在差距的主要原因之一，是…",
+    "summary": "IT之家 11 月 29 日消息，据中央广播电视总台中国之声 11 月 29 日报道，有消费者通过水滴筹捐款后被开通多份保险并遭扣费。 据报道，吉林省吉林市的宋女士今年 9 月通过水滴筹为患病儿童捐款，捐款后页面频繁弹出窗口，其中出现“0 元投保”类提示。她误点后收到微信企业号发来的资料完善提醒， 次日水滴保从其银行卡扣走 195.7 元 。 宋女士查询后得知，名下共有 4 份保险，包括两份免费保单、一份一元保单，以及一份每期扣费 1…",
     "categories": [],
     "score": 59
    },
@@ -612,22 +668,22 @@
     "score": 57
    },
    {
-    "key": "huanqiu:https://world.huanqiu.com/article/4UDezVF5HMI",
+    "key": "huanqiu:https://world.huanqiu.com/article/4UDmgZ1ZbAt",
     "sourceId": "huanqiu",
     "sourceName": "环球网",
     "short": "环球",
     "region": "cn",
     "kind": "media",
     "weight": 56,
-    "title": "联合国报告：厄尔尼诺现象影响全球多个地区粮食安全",
-    "url": "https://world.huanqiu.com/article/4UDezVF5HMI",
+    "title": "澳大利亚昆士兰州一辆汽车撞上变电站，造成4人死亡",
+    "url": "https://world.huanqiu.com/article/4UDmgZ1ZbAt",
     "date": "2026-11-29",
     "summary": "",
     "categories": [],
     "score": 52
    }
   ],
-  "total": 12,
+  "total": 10,
   "note": ""
  },
  "consensus": {
@@ -646,7 +702,7 @@
    "kind": "tech",
    "ok": true,
    "count": 15,
-   "ms": 4455
+   "ms": 2226
   },
   {
    "id": "gov-gwy",
@@ -655,7 +711,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 589
+   "ms": 876
   },
   {
    "id": "gov-yaowen",
@@ -664,7 +720,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 671
+   "ms": 719
   },
   {
    "id": "gov-zuixin",
@@ -673,7 +729,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 796
+   "ms": 838
   },
   {
    "id": "guancha",
@@ -682,7 +738,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 1234
+   "ms": 1182
   },
   {
    "id": "huanqiu",
@@ -691,7 +747,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 400
+   "ms": 783
   },
   {
    "id": "ithome",
@@ -700,7 +756,7 @@
    "kind": "tech",
    "ok": true,
    "count": 40,
-   "ms": 963
+   "ms": 904
   },
   {
    "id": "qbitai",
@@ -709,7 +765,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 1299
+   "ms": 2800
   },
   {
    "id": "sspai",
@@ -718,7 +774,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 1088
+   "ms": 4501
   },
   {
    "id": "arxiv",
@@ -727,7 +783,7 @@
    "kind": "academic",
    "ok": true,
    "count": 15,
-   "ms": 88
+   "ms": 95
   },
   {
    "id": "bbc",
@@ -735,8 +791,8 @@
    "region": "intl",
    "kind": "media",
    "ok": true,
-   "count": 22,
-   "ms": 161
+   "count": 21,
+   "ms": 128
   },
   {
    "id": "bbc-tech",
@@ -745,7 +801,7 @@
    "kind": "tech",
    "ok": true,
    "count": 21,
-   "ms": 82
+   "ms": 193
   },
   {
    "id": "eetimes",
@@ -754,7 +810,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 158
+   "ms": 216
   },
   {
    "id": "hn",
@@ -763,7 +819,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 572
+   "ms": 421
   },
   {
    "id": "reuters",
@@ -772,7 +828,7 @@
    "kind": "media",
    "ok": false,
    "count": 0,
-   "ms": 2832,
+   "ms": 2709,
    "error": "HTTP 404"
   },
   {
@@ -782,7 +838,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 76
+   "ms": 42
   },
   {
    "id": "theverge",
@@ -791,7 +847,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 61
+   "ms": 71
   },
   {
    "id": "un-news",
@@ -800,7 +856,7 @@
    "kind": "official",
    "ok": true,
    "count": 30,
-   "ms": 112
+   "ms": 137
   },
   {
    "id": "zaobao",
@@ -808,8 +864,8 @@
    "region": "intl",
    "kind": "media",
    "ok": true,
-   "count": 20,
-   "ms": 182
+   "count": 18,
+   "ms": 158
   }
  ]
 }
