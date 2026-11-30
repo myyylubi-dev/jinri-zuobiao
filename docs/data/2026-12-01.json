@@ -1,0 +1,838 @@
+{
+ "meta": {
+  "date": "2026-12-01",
+  "weekday": "周二",
+  "generatedAt": "2026-11-30T23:29:38.834Z",
+  "mode": "ci",
+  "totalItems": 429,
+  "cnSources": 9,
+  "cnSourceTotal": 9,
+  "intlSources": 9,
+  "intlSourceTotal": 10,
+  "schema": 1
+ },
+ "day": {
+  "type": "正常一天",
+  "dist": {
+   "normal": 45,
+   "possibility": 19,
+   "foresight": 36
+  },
+  "score": {
+   "sF": 34,
+   "sP": 18,
+   "sN": 42
+  },
+  "oneLine": "今天没有新的国务院文件，科技面是产业与产品消息，内外共识落在既有议题上。对普通人来说，是照常过的一天。",
+  "signals": [
+   {
+    "bucket": "possibility",
+    "w": 9,
+    "text": "市场异动 1 条：AI股大涨大跌，华尔街在恐慌什么？",
+    "tag": "market"
+   },
+   {
+    "bucket": "foresight",
+    "w": 8,
+    "text": "1月1日（31 天后）起施行：跨境赌博防治条例",
+    "tag": "policy-effective"
+   },
+   {
+    "bucket": "foresight",
+    "w": 4.4,
+    "text": "1月1日（31 天后）起施行：基金会管理条例",
+    "tag": "policy-effective"
+   },
+   {
+    "bucket": "foresight",
+    "w": 4.4,
+    "text": "1月1日（31 天后）起施行：中医药传统知识保护条例",
+    "tag": "policy-effective"
+   }
+  ],
+  "takeaways": [
+   {
+    "label": "政策",
+    "text": "今天没有新增，最近一次是 昨天的《跨境赌博防治条例》，最近一个施行节点在 1月1日。"
+   },
+   {
+    "label": "科技",
+    "text": "值得记一笔：Three questions facing Nvidia's J…（BBC）。"
+   },
+   {
+    "label": "内外",
+    "text": "今天没有一个议题被两侧同时提及，属于信息上比较「各说各话」的一天。"
+   }
+  ],
+  "actions": [
+   "科技面值得跟进：Three questions facing Nvid…。"
+  ],
+  "upcoming": [
+   {
+    "date": "2027-01-01",
+    "title": "跨境赌博防治条例",
+    "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+    "days": 31,
+    "docNumber": "国令第852号"
+   },
+   {
+    "date": "2027-01-01",
+    "title": "基金会管理条例",
+    "url": "https://www.gov.cn/zhengce/content/202611/content_7085661.htm",
+    "days": 31,
+    "docNumber": "国令第848号"
+   },
+   {
+    "date": "2027-01-01",
+    "title": "中医药传统知识保护条例",
+    "url": "https://www.gov.cn/zhengce/content/202611/content_7085591.htm",
+    "days": 31,
+    "docNumber": "国令第850号"
+   }
+  ]
+ },
+ "overview": [
+  {
+   "label": "政策",
+   "text": "今天没有新增，最近一次是 昨天的《跨境赌博防治条例》，最近一个施行节点在 1月1日。"
+  },
+  {
+   "label": "科技",
+   "text": "Three questions facing Nvidia's Jense…（BBC）"
+  },
+  {
+   "label": "合作",
+   "text": "苹果与美联社、BBC、CNN 等媒体达成合作，将新闻内容引入 Siri A…（IT之家）"
+  },
+  {
+   "label": "产业",
+   "text": "HBM、SSD、GPU、MLCC产能告急（集邦）"
+  }
+ ],
+ "impact": [
+  {
+   "title": "跨境赌博防治条例",
+   "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+   "short": "最新政策",
+   "affects": "行业",
+   "horizon": "3 个月内",
+   "text": "1月1日 起施行，主要约束机构与企业，个人短期影响有限。"
+  },
+  {
+   "title": "苹果与美联社、BBC、CNN 等媒体达成合作，将新闻内容引入 Siri AI 回答",
+   "url": "https://www.ithome.com/1/034/726.htm",
+   "short": "IT之家",
+   "affects": "行业",
+   "horizon": "1-3 个月",
+   "text": "规则与机制先动，价格和供给要过一段才传到终端。"
+  },
+  {
+   "title": "HBM、SSD、GPU、MLCC产能告急",
+   "url": "https://www.dramx.com/News/server/20261106-41404.html",
+   "short": "集邦",
+   "affects": "两者",
+   "horizon": "1-3 个月",
+   "text": "价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
+  }
+ ],
+ "summary": {
+  "people": [
+   {
+    "label": "要不要动",
+    "text": "今天没有必须立刻处理的事，可以把注意力留给长期的事。"
+   },
+   {
+    "label": "与你最近",
+    "text": "HBM、SSD、GPU、MLCC产能告急——价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
+   },
+   {
+    "label": "下一个节点",
+    "text": "1月1日（31 天后）起《跨境赌博防治条例》施行。"
+   }
+  ],
+  "pro": [
+   {
+    "label": "产业面",
+    "text": "HBM、SSD、GPU、MLCC产能告急（集邦）"
+   },
+   {
+    "label": "对外",
+    "text": "苹果与美联社、BBC、CNN 等媒体达成合作，将新闻内容引入 …｜机制类 · 澳大利亚、新西兰、苹果"
+   },
+   {
+    "label": "技术面",
+    "text": "Three questions facing Nvidia's…（AI）"
+   }
+  ]
+ },
+ "gov": {
+  "headline": "今天国务院层面无新增文件；最近一次文件是 昨天（11月30日）",
+  "todayCount": 0,
+  "newsCount": 0,
+  "weekCount": 1,
+  "items": [
+   {
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "跨境赌博防治条例",
+    "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+    "date": "2026-11-30",
+    "summary": "",
+    "categories": [],
+    "docNumber": "国令第852号",
+    "effectiveAt": "2027-01-01",
+    "excerpt": "国务院第100次常务会议通过，现予公布，自2027年1月1日起施行。",
+    "org": "国务院令"
+   },
+   {
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7085661.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "基金会管理条例",
+    "url": "https://www.gov.cn/zhengce/content/202611/content_7085661.htm",
+    "date": "2026-11-10",
+    "summary": "",
+    "categories": [],
+    "docNumber": "国令第848号",
+    "effectiveAt": "2027-01-01",
+    "excerpt": "国务院第96次常务会议修订通过，现予公布，自2027年1月1日起施行。",
+    "org": "国务院令"
+   },
+   {
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7085591.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "中医药传统知识保护条例",
+    "url": "https://www.gov.cn/zhengce/content/202611/content_7085591.htm",
+    "date": "2026-11-09",
+    "summary": "",
+    "categories": [],
+    "docNumber": "国令第850号",
+    "effectiveAt": "2027-01-01",
+    "excerpt": "国务院第97次常务会议通过，现予公布，自2027年1月1日起施行。",
+    "org": "国务院令"
+   },
+   {
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/202611/content_7085350.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "国家统计局职能配置、内设机构和人员编制规定",
+    "url": "https://www.gov.cn/zhengce/202611/content_7085350.htm",
+    "date": "2026-11-06",
+    "summary": "",
+    "categories": [],
+    "docNumber": "",
+    "effectiveAt": "2026-10-28",
+    "excerpt": "为了规范国家统计局的职能配置、内设机构和人员编制，推进机构、职能、权限、程序、责任法定化，根据《中国共产党机构编制工作条例》和党中央对统计工作的有关要求，制定本规定。",
+    "org": "国家层面"
+   }
+  ],
+  "recent": [
+   {
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "跨境赌博防治条例",
+    "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+    "date": "2026-11-30",
+    "summary": "",
+    "categories": [],
+    "docNumber": "国令第852号",
+    "effectiveAt": "2027-01-01",
+    "excerpt": "国务院第100次常务会议通过，现予公布，自2027年1月1日起施行。"
+   },
+   {
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7085661.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "基金会管理条例",
+    "url": "https://www.gov.cn/zhengce/content/202611/content_7085661.htm",
+    "date": "2026-11-10",
+    "summary": "",
+    "categories": [],
+    "docNumber": "国令第848号",
+    "effectiveAt": "2027-01-01",
+    "excerpt": "国务院第96次常务会议修订通过，现予公布，自2027年1月1日起施行。"
+   },
+   {
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7085591.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "中医药传统知识保护条例",
+    "url": "https://www.gov.cn/zhengce/content/202611/content_7085591.htm",
+    "date": "2026-11-09",
+    "summary": "",
+    "categories": [],
+    "docNumber": "国令第850号",
+    "effectiveAt": "2027-01-01",
+    "excerpt": "国务院第97次常务会议通过，现予公布，自2027年1月1日起施行。"
+   },
+   {
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/202611/content_7085350.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "国家统计局职能配置、内设机构和人员编制规定",
+    "url": "https://www.gov.cn/zhengce/202611/content_7085350.htm",
+    "date": "2026-11-06",
+    "summary": "",
+    "categories": [],
+    "docNumber": "",
+    "effectiveAt": "2026-10-28",
+    "excerpt": "为了规范国家统计局的职能配置、内设机构和人员编制，推进机构、职能、权限、程序、责任法定化，根据《中国共产党机构编制工作条例》和党中央对统计工作的有关要求，制定本规定。"
+   },
+   {
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7085109.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "国务院关于辽宁等9省区国家级自然保护区和国家级风景名胜区整合优化方案的批复",
+    "url": "https://www.gov.cn/zhengce/content/202611/content_7085109.htm",
+    "date": "2026-11-05",
+    "summary": "",
+    "categories": []
+   },
+   {
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7085101.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "国务院办公厅关于2027年部分节假日安排的通知",
+    "url": "https://www.gov.cn/zhengce/content/202611/content_7085101.htm",
+    "date": "2026-11-05",
+    "summary": "",
+    "categories": []
+   },
+   {
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7085098.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "国务院关于修改和废止部分行政法规的决定",
+    "url": "https://www.gov.cn/zhengce/content/202611/content_7085098.htm",
+    "date": "2026-11-05",
+    "summary": "",
+    "categories": []
+   }
+  ],
+  "latestDate": "2026-11-30",
+  "latestTitle": "跨境赌博防治条例"
+ },
+ "tech": {
+  "items": [
+   {
+    "key": "bbc:https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+    "sourceId": "bbc",
+    "sourceName": "BBC World",
+    "short": "BBC",
+    "region": "intl",
+    "kind": "media",
+    "weight": 82,
+    "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+    "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-11-30",
+    "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+    "categories": [],
+    "tag": "AI",
+    "raw": 92.1,
+    "score": 128.94
+   },
+   {
+    "key": "bbc-tech:https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
+    "sourceId": "bbc-tech",
+    "sourceName": "BBC Technology",
+    "short": "BBC Tech",
+    "region": "intl",
+    "kind": "tech",
+    "weight": 78,
+    "title": "DWP cyber attack likely carried out using AI, says Burnham",
+    "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-11-30",
+    "summary": "Online pensions and benefits systems are still offline following an attack which began on Thursday.",
+    "categories": [],
+    "tag": "AI",
+    "raw": 89.9,
+    "score": 125.86
+   },
+   {
+    "key": "eetimes:https://www.eetimes.com/scaling-physical-ai-requires-more-memory-bandwidth/",
+    "sourceId": "eetimes",
+    "sourceName": "EE Times",
+    "short": "EE Times",
+    "region": "intl",
+    "kind": "tech",
+    "weight": 74,
+    "title": "Scaling Physical AI Requires More Memory Bandwidth",
+    "url": "https://www.eetimes.com/scaling-physical-ai-requires-more-memory-bandwidth/",
+    "date": "2026-11-30",
+    "summary": "Physical AI is memory-bound: Why AVs and robots need LPDDR6 and 1–2 TB/s. The post Scaling Physical AI Requires More Memory Bandwidth appeared first on EE Times .",
+    "categories": [
+     "Blog",
+     "Opinion",
+     "AI and Big Data",
+     "autonomous systems",
+     "autonomous vehicles",
+     "EDA",
+     "Humanoid Robotics",
+     "Memory",
+     "Physical AI"
+    ],
+    "tag": "AI",
+    "raw": 87.7,
+    "score": 122.78
+   },
+   {
+    "key": "dramx:https://www.dramx.com/News/AI/20261127-41524.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 66,
+    "title": "欧盟正式提出《量子法案》草案，布局量子产业与后量子密码转型",
+    "url": "https://www.dramx.com/News/AI/20261127-41524.html",
+    "date": "2026-12-01",
+    "summary": "",
+    "categories": [],
+    "tag": "前沿",
+    "raw": 88.30000000000001,
+    "score": 101.545
+   },
+   {
+    "key": "qbitai:https://www.qbitai.com/2026/11/513789.html",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "short": "量子位",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 72,
+    "title": "3年20倍，自动驾驶卡车开始收「复利」",
+    "url": "https://www.qbitai.com/2026/11/513789.html",
+    "date": "2026-11-30",
+    "summary": "原生货运物理AI",
+    "categories": [
+     "资讯",
+     "嬴彻科技"
+    ],
+    "tag": "前沿",
+    "raw": 82.6,
+    "score": 94.98999999999998
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/034/714.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "商务部、海关总署对部分腿式机器人相关物项实施出口管制，12 月 29 日起实施",
+    "url": "https://www.ithome.com/1/034/714.htm",
+    "date": "2026-11-30",
+    "summary": "IT之家 11 月 30 日消息，商务部、海关总署今日发布公告，对部分腿式机器人相关物项实施出口管制，12 月 29 日起正式实施。 商务部新闻发言人对此表示， 此次措施涉及物项可用于侦察、排爆等军事领域 ，军民两用属性明显，中方依法依规对其实施出口管制，符合国际通行做法，目的是维护国家安全和利益，履行防扩散等国际义务。与此同时，中方致力于维护全球产业链供应链安全稳定，依法依规对相关出口许可申请进行审查，对符合规定的申请，中方将予以批…",
+    "categories": [],
+    "tag": "前沿",
+    "raw": 78.9,
+    "score": 90.735
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/034/712.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "我国发布伦理指引规范智能机器人研发，明确以人为本等 5 项基本原则",
+    "url": "https://www.ithome.com/1/034/712.htm",
+    "date": "2026-11-30",
+    "summary": "IT之家 11 月 30 日消息，科技部今日发布《智能机器人研发伦理指引》，旨在促进和保障智能机器人研发领域的负责任创新和健康有序发展，防范智能机器人在研发过程中的科技伦理风险。 《指引》将智能机器人界定为具备集成感知、决策、规划与控制能力等具身智能特征，在非结构化或动态环境中自主感知、智能决策并灵活执行任务的机器人。文件明确，智能机器人的自主程度因系统设计而异，应作为风险分级和人类监督强度的重要依据。 具身智能是指人工智能与物理实体…",
+    "categories": [],
+    "tag": "前沿",
+    "raw": 78.9,
+    "score": 90.735
+   }
+  ],
+  "counts": {
+   "total": 174,
+   "today": 16,
+   "semiconductor": 18,
+   "ai": 59
+  }
+ },
+ "coop": {
+  "items": [
+   {
+    "key": "ithome:https://www.ithome.com/1/034/726.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "机制",
+    "weight": 58,
+    "title": "苹果与美联社、BBC、CNN 等媒体达成合作，将新闻内容引入 Siri AI 回答",
+    "url": "https://www.ithome.com/1/034/726.htm",
+    "date": "2026-11-30",
+    "summary": "IT之家 11 月 30 日消息，苹果今天宣布与多家新闻出版机构达成商业合作，将新闻内容引入 Siri AI 回答， 此次合作将增强 Siri AI 检索互联网资料时的准确程度 。 苹果表示，首批参与合作的媒体包括美联社、《大西洋月刊》、澳大利亚广播公司、Axios、BBC、CNN、康泰纳仕集团、《环球邮报》、《卫报》、赫斯特集团、《洛杉矶时报》、Newsmax、People Inc.、Postmedia、新西兰电台、体育画报、《每日…",
+    "categories": [],
+    "where": [
+     "澳大利亚",
+     "新西兰"
+    ],
+    "firms": [
+     "苹果"
+    ],
+    "score": 55
+   },
+   {
+    "key": "guancha:https://www.guancha.cn/MICHAELDESCH/2026_11_29_909884.shtml",
+    "sourceId": "guancha",
+    "sourceName": "观察者网",
+    "short": "观察者",
+    "region": "cn",
+    "kind": "合作",
+    "weight": 60,
+    "title": "是时候与俄罗斯达成和解了，美国应做出哪些让步",
+    "url": "https://www.guancha.cn/MICHAELDESCH/2026_11_29_909884.shtml",
+    "date": "2026-11-29",
+    "summary": "",
+    "categories": [],
+    "where": [
+     "美国",
+     "俄罗斯"
+    ],
+    "firms": [],
+    "score": 46
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/034/722.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "贸易",
+    "weight": 58,
+    "title": "宝马新世代 BMW i3 明年 1 月开启交付，30L 及 50L 车型 4 月交付",
+    "url": "https://www.ithome.com/1/034/722.htm",
+    "date": "2026-11-30",
+    "summary": "IT之家 11 月 30 日消息，宝马中国今日发布 新世代 BMW i3 答网友问，回应了部分问题。 据其介绍，新世代 BMWi3 搭载第六代电驱系统与大圆柱电池 CLTC 续航里程高达 1,028 公里，依托全域 800V 高压平台，10 分钟补能最高可达 469 公里。此外，新世代 BMWi3 30L、40L、50L 均采用后驱布局。 官方透露，新世代 BMW i3 的 30L、40L 及 50L 车型已同步开启订购。其中， 40…",
+    "categories": [],
+    "where": [],
+    "firms": [
+     "宝马"
+    ],
+    "score": 39
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/034/718.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "机制",
+    "weight": 58,
+    "title": "海盗船与英伟达合作，推出企业级 XR 与 AI 加速计算服务器 Corsair PRO FlexGrid VisionStream",
+    "url": "https://www.ithome.com/1/034/718.htm",
+    "date": "2026-11-30",
+    "summary": "IT之家 11 月 30 日消息，海盗船今日宣布与英伟达展开合作， 为企业级 XR 与 AI 部署提供加速计算硬件 。此次合作意味着，海盗船旗下 FlexGrid VisionStream 服务器平台通过英伟达 TX PRO 生态系统验证。 IT之家了解到，海盗船在此次合作中推出了 Corsair PRO FlexGrid VisionStream 服务器。这一款经过英伟达 RTX PRO Server XR 参考架构验证的 4U 服…",
+    "categories": [],
+    "where": [],
+    "firms": [
+     "英伟达"
+    ],
+    "score": 39
+   }
+  ],
+  "total": 4,
+  "note": ""
+ },
+ "industry": {
+  "items": [
+   {
+    "key": "dramx:https://www.dramx.com/News/server/20261106-41404.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 66,
+    "title": "HBM、SSD、GPU、MLCC产能告急",
+    "url": "https://www.dramx.com/News/server/20261106-41404.html",
+    "date": "2026-12-01",
+    "summary": "",
+    "categories": [],
+    "score": 57
+   },
+   {
+    "key": "dramx:https://www.dramx.com/News/made-sealing/20260514-40422.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 66,
+    "title": "CoWoS产能告急，英特尔EMIB搅动风",
+    "url": "https://www.dramx.com/News/made-sealing/20260514-40422.html",
+    "date": "2026-12-01",
+    "summary": "",
+    "categories": [],
+    "score": 57
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/034/767.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "IT早报 1201：2026 中国企业 500 强榜单出炉；英伟达扩大出口管制合规计划；韩国“满分状元”作弊全过程曝光；曝苹果 iPhone Duo 折叠屏手机遭遇小幅减产...",
+    "url": "https://www.ithome.com/1/034/767.htm",
+    "date": "2026-11-30",
+    "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 1 日星期二，今天的重要科技资讯有： 1. 中国企联发布 2026 中国企业 500 强：国家电网蝉联榜首，京东为前十唯一民营企业 中国企业联合会、中国企业家协会 11 月 30 日发布“2026 中国企业 500 强”榜单。>> 查看详情 2. 英伟达宣布扩大国家安全及出口管制合规计划，新设首席合规官 英伟达 11 月 30 日发布公告，宣布扩大其国家安全和出口管制合规项目，…",
+    "categories": [],
+    "score": 51
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/034/723.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "英伟达宣布扩大国家安全及出口管制合规计划，新设首席合规官",
+    "url": "https://www.ithome.com/1/034/723.htm",
+    "date": "2026-11-30",
+    "summary": "IT之家 11 月 30 日消息，英伟达今日发布公告，宣布扩大其国家安全和出口管制合规项目，以加强对其技术在全球范围内销售、部署和获取方式的监管。 这些新项目将强化英伟达的端到端合规计划、培训和运营，实现与客户、合作伙伴以及销售、运营和财务团队全球职能的深度整合。 英伟达 CEO 黄仁勋表示：“保护美国国家安全并提升美国技术领先地位是英伟达的核心优先事项，我们正在扩展合规项目和保障措施，同时与国会和政府合作，保护美国技术，维持美国的竞…",
+    "categories": [],
+    "score": 51
+   }
+  ],
+  "total": 8,
+  "note": ""
+ },
+ "consensus": {
+  "available": true,
+  "intlSourcesUp": 8,
+  "cnSourcesUp": 9,
+  "topics": [],
+  "note": "境外 8 个源、境内 9 个源同时覆盖；配对规则 = 同一议题 + 共享实体，语气按标题情绪词估算。",
+  "cnOnly": []
+ },
+ "health": [
+  {
+   "id": "dramx",
+   "name": "TrendForce 集邦咨询",
+   "region": "cn",
+   "kind": "tech",
+   "ok": true,
+   "count": 14,
+   "ms": 2408
+  },
+  {
+   "id": "gov-gwy",
+   "name": "中国政府网 · 国务院文件",
+   "region": "cn",
+   "kind": "official",
+   "ok": true,
+   "count": 40,
+   "ms": 1743
+  },
+  {
+   "id": "gov-yaowen",
+   "name": "中国政府网 · 要闻",
+   "region": "cn",
+   "kind": "official",
+   "ok": true,
+   "count": 40,
+   "ms": 1575
+  },
+  {
+   "id": "gov-zuixin",
+   "name": "中国政府网 · 最新政策",
+   "region": "cn",
+   "kind": "official",
+   "ok": true,
+   "count": 40,
+   "ms": 1698
+  },
+  {
+   "id": "guancha",
+   "name": "观察者网",
+   "region": "cn",
+   "kind": "media",
+   "ok": true,
+   "count": 30,
+   "ms": 1295
+  },
+  {
+   "id": "huanqiu",
+   "name": "环球网",
+   "region": "cn",
+   "kind": "media",
+   "ok": true,
+   "count": 30,
+   "ms": 847
+  },
+  {
+   "id": "ithome",
+   "name": "IT之家",
+   "region": "cn",
+   "kind": "tech",
+   "ok": true,
+   "count": 40,
+   "ms": 1776
+  },
+  {
+   "id": "qbitai",
+   "name": "量子位",
+   "region": "cn",
+   "kind": "tech",
+   "ok": true,
+   "count": 10,
+   "ms": 2726
+  },
+  {
+   "id": "sspai",
+   "name": "少数派",
+   "region": "cn",
+   "kind": "tech",
+   "ok": true,
+   "count": 10,
+   "ms": 1133
+  },
+  {
+   "id": "arxiv",
+   "name": "arXiv cs.AI",
+   "region": "intl",
+   "kind": "academic",
+   "ok": true,
+   "count": 15,
+   "ms": 97
+  },
+  {
+   "id": "bbc",
+   "name": "BBC World",
+   "region": "intl",
+   "kind": "media",
+   "ok": true,
+   "count": 31,
+   "ms": 245
+  },
+  {
+   "id": "bbc-tech",
+   "name": "BBC Technology",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 21,
+   "ms": 186
+  },
+  {
+   "id": "eetimes",
+   "name": "EE Times",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 10,
+   "ms": 201
+  },
+  {
+   "id": "hn",
+   "name": "Hacker News",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 20,
+   "ms": 1432
+  },
+  {
+   "id": "reuters",
+   "name": "Reuters",
+   "region": "intl",
+   "kind": "media",
+   "ok": false,
+   "count": 0,
+   "ms": 2911,
+   "error": "HTTP 404"
+  },
+  {
+   "id": "techcrunch",
+   "name": "TechCrunch",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 20,
+   "ms": 100
+  },
+  {
+   "id": "theverge",
+   "name": "The Verge",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 10,
+   "ms": 79
+  },
+  {
+   "id": "un-news",
+   "name": "联合国新闻（中文）",
+   "region": "intl",
+   "kind": "official",
+   "ok": true,
+   "count": 30,
+   "ms": 119
+  },
+  {
+   "id": "zaobao",
+   "name": "联合早报",
+   "region": "intl",
+   "kind": "media",
+   "ok": true,
+   "count": 18,
+   "ms": 159
+  }
+ ]
+}
