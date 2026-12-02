@@ -2,26 +2,26 @@
  "meta": {
   "date": "2026-12-02",
   "weekday": "周三",
-  "generatedAt": "2026-12-01T21:49:43.971Z",
+  "generatedAt": "2026-12-02T08:08:01.264Z",
   "mode": "ci",
-  "totalItems": 424,
+  "totalItems": 411,
   "cnSources": 9,
   "cnSourceTotal": 9,
-  "intlSources": 9,
+  "intlSources": 8,
   "intlSourceTotal": 10,
   "schema": 1
  },
  "day": {
   "type": "前瞻性一天",
   "dist": {
-   "normal": 33,
-   "possibility": 17,
-   "foresight": 50
+   "normal": 34,
+   "possibility": 0,
+   "foresight": 66
   },
   "score": {
-   "sF": 54,
-   "sP": 18,
-   "sN": 35
+   "sF": 70,
+   "sP": 0,
+   "sN": 36
   },
   "oneLine": "今天的关键词是「倒计时」：有明确的未来时间点，现在就把日程往前排更划算。",
   "signals": [
@@ -32,10 +32,10 @@
     "tag": "policy-effective"
    },
    {
-    "bucket": "possibility",
-    "w": 9,
-    "text": "市场异动 1 条：AI股大涨大跌，华尔街在恐慌什么？",
-    "tag": "market"
+    "bucket": "foresight",
+    "w": 8,
+    "text": "技术节点：刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek…",
+    "tag": "tech-anchor"
    },
    {
     "bucket": "foresight",
@@ -57,15 +57,15 @@
    },
    {
     "label": "科技",
-    "text": "值得记一笔：Canada warns some public websites…（BBC Tech）。"
+    "text": "值得记一笔：Institute unsure AI-assisted math…（BBC Tech）。"
    },
    {
     "label": "内外",
-    "text": "同一件事两边都在说：地缘冲突。境内 1 条、境外 3 条，语气基本同向。"
+    "text": "同一件事两边都在说：地缘冲突。境内 1 条、境外 4 条，语气基本同向。"
    }
   ],
   "actions": [
-   "科技面值得跟进：Canada warns some public we…。"
+   "科技面值得跟进：Institute unsure AI-assiste…。"
   ],
   "upcoming": [
    {
@@ -98,19 +98,19 @@
   },
   {
    "label": "科技",
-   "text": "Canada warns some public websites may…（BBC Tech）"
+   "text": "Institute unsure AI-assisted mathemat…（BBC Tech）"
   },
   {
    "label": "合作",
-   "text": "梅赛德斯-奔驰与 Meta 达成战略合作，将 AI 眼镜融入汽车数字化体验（IT之家）"
+   "text": "是时候与俄罗斯达成和解了，美国应做出哪些让步（观察者）"
   },
   {
    "label": "产业",
-   "text": "HBM、SSD、GPU、MLCC产能告急（集邦）"
+   "text": "蔚来李斌：目标在 2028 年将全部电池包切换为大圆柱方案（IT之家）"
   },
   {
    "label": "内外",
-   "text": "地缘冲突：境内 1 条 / 境外 3 条，语气同向"
+   "text": "地缘冲突：境内 1 条 / 境外 4 条，语气同向"
   }
  ],
  "impact": [
@@ -123,12 +123,12 @@
    "text": "1月1日 起施行，主要约束机构与企业，个人短期影响有限。"
   },
   {
-   "title": "梅赛德斯-奔驰与 Meta 达成战略合作，将 AI 眼镜融入汽车数字化体验",
-   "url": "https://www.ithome.com/1/035/348.htm",
-   "short": "IT之家",
+   "title": "是时候与俄罗斯达成和解了，美国应做出哪些让步",
+   "url": "https://www.guancha.cn/MICHAELDESCH/2026_11_29_909884.shtml",
+   "short": "观察者",
    "affects": "行业",
    "horizon": "1-3 个月",
-   "text": "规则与机制先动，价格和供给要过一段才传到终端。"
+   "text": "合作框架先动，价格和供给要过一段才传到终端。"
   },
   {
    "title": "HBM、SSD、GPU、MLCC产能告急",
@@ -157,22 +157,22 @@
   "pro": [
    {
     "label": "产业面",
-    "text": "HBM、SSD、GPU、MLCC产能告急（集邦）"
+    "text": "蔚来李斌：目标在 2028 年将全部电池包切换为大圆柱方案（IT之家）"
    },
    {
     "label": "对外",
-    "text": "梅赛德斯-奔驰与 Meta 达成战略合作，将 AI 眼镜融入汽…｜机制类 · 奔驰、Meta"
+    "text": "是时候与俄罗斯达成和解了，美国应做出哪些让步｜合作类 · 美国、俄罗斯"
    },
    {
     "label": "技术面",
-    "text": "Canada warns some public websit…（AI）"
+    "text": "Institute unsure AI-assisted ma…（AI）"
    }
   ]
  },
  "gov": {
-  "headline": "今天国务院层面无新增文件；最近一次文件是 2 天前（11月30日）",
+  "headline": "今天国务院层面无新增文件，政府网要闻 8 条；最近一次文件是 2 天前（11月30日）",
   "todayCount": 0,
-  "newsCount": 0,
+  "newsCount": 8,
   "weekCount": 1,
   "items": [
    {
@@ -246,6 +246,24 @@
     "effectiveAt": "2026-10-28",
     "excerpt": "为了规范国家统计局的职能配置、内设机构和人员编制，推进机构、职能、权限、程序、责任法定化，根据《中国共产党机构编制工作条例》和党中央对统计工作的有关要求，制定本规定。",
     "org": "国家层面"
+   },
+   {
+    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7087827.htm",
+    "sourceId": "gov-yaowen",
+    "sourceName": "中国政府网 · 要闻",
+    "short": "要闻",
+    "region": "cn",
+    "kind": "official",
+    "weight": 90,
+    "title": "丁薛祥将出席2026年郑州—卢森堡“空中丝绸之路”国际合作论坛",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7087827.htm",
+    "date": "2026-12-02",
+    "summary": "",
+    "categories": [],
+    "docNumber": "",
+    "effectiveAt": "",
+    "excerpt": "国务院副总理丁薛祥将于12月5日出席在河南郑州举行的2026年郑州—卢森堡“空中丝绸之路”国际合作论坛开幕式并致辞。",
+    "org": "要闻"
    }
   ],
   "recent": [
@@ -366,103 +384,110 @@
  "tech": {
   "items": [
    {
-    "key": "bbc-tech:https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
+    "key": "bbc-tech:https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss",
     "sourceId": "bbc-tech",
     "sourceName": "BBC Technology",
     "short": "BBC Tech",
     "region": "intl",
     "kind": "tech",
     "weight": 78,
-    "title": "Canada warns some public websites may go offline after AI cyber threats",
-    "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-01",
-    "summary": "Ottawa says unauthorised activity was detected on one of its web-based systems last week, prompting fresh precautions.",
-    "categories": [],
-    "tag": "AI",
-    "raw": 89.9,
-    "score": 125.86
-   },
-   {
-    "key": "bbc-tech:https://www.bbc.co.uk/sounds/play/live:bbc_world_service_west_africa?at_medium=RSS&at_campaign=rss",
-    "sourceId": "bbc-tech",
-    "sourceName": "BBC Technology",
-    "short": "BBC Tech",
-    "region": "intl",
-    "kind": "tech",
-    "weight": 78,
-    "title": "Tech Life",
-    "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_west_africa?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-01",
-    "summary": "How the Nvidia story could impact women in tech. Plus Reddit’s COO on AI and anonymity.",
-    "categories": [],
-    "tag": "AI",
-    "raw": 89.9,
-    "score": 125.86
-   },
-   {
-    "key": "dramx:https://www.dramx.com/News/made-sealing/20261201-41539.html",
-    "sourceId": "dramx",
-    "sourceName": "TrendForce 集邦咨询",
-    "short": "集邦",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 66,
-    "title": "CITE 同期启新，互连聚力登场 ——AIDC 连接器与高效互连技术展 2027 亮相深圳",
-    "url": "https://www.dramx.com/News/made-sealing/20261201-41539.html",
+    "title": "Institute unsure AI-assisted mathematician can claim $1m prize",
+    "url": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-02",
-    "summary": "",
+    "summary": "Levent Alpöge cracked one of maths' oldest problems, the Riemann hypothesis - but only with the help of Anthropic's Claude.",
     "categories": [],
     "tag": "AI",
-    "raw": 88.30000000000001,
-    "score": 123.62
+    "raw": 98.9,
+    "score": 138.46
    },
    {
-    "key": "qbitai:https://www.qbitai.com/2026/12/514115.html",
+    "key": "qbitai:https://www.qbitai.com/2026/12/514404.html",
     "sourceId": "qbitai",
     "sourceName": "量子位",
     "short": "量子位",
     "region": "cn",
     "kind": "tech",
     "weight": 72,
-    "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
-    "url": "https://www.qbitai.com/2026/12/514115.html",
-    "date": "2026-12-01",
-    "summary": "直接瞄准“后量子密码”，并非传闻中的RSA/ECC问题",
+    "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+    "url": "https://www.qbitai.com/2026/12/514404.html",
+    "date": "2026-12-02",
+    "summary": "万亿参数，2200 Token/s",
     "categories": [
      "资讯",
-     "Claude"
+     "首页轮播",
+     "AWS",
+     "re:Invent 2026",
+     "云计算",
+     "亚马逊云科技"
     ],
-    "tag": "前沿",
-    "raw": 82.6,
-    "score": 94.98999999999998
+    "tag": "AI",
+    "raw": 91.6,
+    "score": 128.23999999999998
    },
    {
-    "key": "ithome:https://www.ithome.com/1/035/352.htm",
+    "key": "qbitai:https://www.qbitai.com/2026/12/514400.html",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "short": "量子位",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 72,
+    "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+    "url": "https://www.qbitai.com/2026/12/514400.html",
+    "date": "2026-12-02",
+    "summary": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
+    "categories": [
+     "资讯",
+     "OmAI联汇"
+    ],
+    "tag": "AI",
+    "raw": 91.6,
+    "score": 128.23999999999998
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/035/661.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "上下水版 2999 → 799 元：科沃斯全能基站扫拖机器人“地宝 mini2”直降",
-    "url": "https://www.ithome.com/1/035/352.htm",
-    "date": "2026-12-01",
-    "summary": "科沃斯 2025 年 4 月发布了科沃斯地宝 mini 2，水箱版定价 2199 元，上下水版定价 2999 元。 今日上下水版按下方步骤下单，仅需 799 元入手好价。 先领 9 折券： 点此领券 点击下方卡片加购物车 1 件 进入 “京东购物”微信小程序 购物车实付 899 元 小红书晒单返 100 元津贴后，低至 799 元： 京东 科沃斯 mini 2 扫地机器人 上下水版 加购物车 1 件 直达链接 跟正常尺寸扫拖机器人相比…",
+    "title": "消息称小鹏机器人 IRON 不使用激光雷达，采取纯视觉方案",
+    "url": "https://www.ithome.com/1/035/661.htm",
+    "date": "2026-12-02",
+    "summary": "IT之家 12 月 2 日消息，据 21 汽车 · 一见 Auto 从多位知情人士处获悉，小鹏机器人 IRON 不使用激光雷达，与小鹏自动驾驶一样使用纯视觉方案。 一位知情人士透露，小鹏机器人起初利用深度相机代替激光雷达进行越障，但从下半年开始，就已经卸掉深度相机， 彻底转向纯视觉方案 。他表示，小鹏机器人之所以卸掉激光雷达甚至深度相机，原因之一是普通摄像机的成本更低。 据IT之家此前报道，在 11 月 25 日的「Origin 原点…",
     "categories": [],
     "tag": "前沿",
-    "raw": 78.9,
-    "score": 90.735
+    "raw": 87.9,
+    "score": 101.085
    },
    {
-    "key": "dramx:https://www.dramx.com/News/made-sealing/20261201-41538.html",
+    "key": "ithome:https://www.ithome.com/1/035/656.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "比亚迪获时速 120 公里 L3 测试牌照，L3 自动驾驶车辆批量上路实测",
+    "url": "https://www.ithome.com/1/035/656.htm",
+    "date": "2026-12-02",
+    "summary": "IT之家 12 月 2 日消息，今天（2 日）下午，比亚迪宣布获得 时速 120 公里的 L3 自动驾驶测试牌照 ，120km/h L3 自动驾驶车辆现已批量投入实测。 官方海报显示，投入测试的车辆为 腾势 N9 ，搭载比亚迪天神之眼 L3 级自动驾驶系统。根据介绍，比亚迪集团早在 2023 年 7 月 就已获得全国首张高快速路有条件自动驾驶（即 L3 级）测试牌照，目前已实现 芯片、算法、整车架构的全栈自研 。 而在今年 10 月下…",
+    "categories": [],
+    "tag": "前沿",
+    "raw": 87.9,
+    "score": 101.085
+   },
+   {
+    "key": "dramx:https://www.dramx.com/News/AI/20261202-41553.html",
     "sourceId": "dramx",
     "sourceName": "TrendForce 集邦咨询",
     "short": "集邦",
     "region": "cn",
     "kind": "tech",
     "weight": 66,
-    "title": "源杰科技子公司拟投12亿元布局高速光芯片产线",
-    "url": "https://www.dramx.com/News/made-sealing/20261201-41538.html",
+    "title": "扩产/跨界，英伟达携台积电等伙伴推进5000亿美元AI基建与太空计算布局",
+    "url": "https://www.dramx.com/News/AI/20261202-41553.html",
     "date": "2026-12-02",
     "summary": "",
     "categories": [],
@@ -471,55 +496,32 @@
     "score": 83.885
    },
    {
-    "key": "eetimes:https://www.eetimes.com/metasilicon-at-electronica-2026-cto-on-automotive-cis-ai-vision-global-shutter-roadmap/",
-    "sourceId": "eetimes",
-    "sourceName": "EE Times",
-    "short": "EE Times",
-    "region": "intl",
+    "key": "dramx:https://www.dramx.com/News/Memory/20261202-41552.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
     "kind": "tech",
-    "weight": 74,
-    "title": "MetaSilicon at electronica 2026: CTO on Automotive CIS, AI Vision, Global-Shutter Roadmap",
-    "url": "https://www.eetimes.com/metasilicon-at-electronica-2026-cto-on-automotive-cis-ai-vision-global-shutter-roadmap/",
-    "date": "2026-12-01",
-    "summary": "MetaSilicon debuts at electronica 2026 with automotive CIS, edge-AI vision and global-shutter plans—watch CTO Zheng Jianhua outline the roadmap. The post MetaSilicon at electronica 2026: CTO on Automotive CIS, AI Vision…",
-    "categories": [
-     "Sponsored content",
-     "Automotive (EV/AV)"
-    ],
+    "weight": 66,
+    "title": "从智能终端到数据中心，康盈半导体携新品矩阵亮相MTS2027",
+    "url": "https://www.dramx.com/News/Memory/20261202-41552.html",
+    "date": "2026-12-02",
+    "summary": "",
+    "categories": [],
     "tag": "半导体",
-    "raw": 87.7,
-    "score": 83.315
+    "raw": 88.30000000000001,
+    "score": 83.885
    }
   ],
   "counts": {
-   "total": 175,
-   "today": 17,
-   "semiconductor": 18,
-   "ai": 58
+   "total": 161,
+   "today": 79,
+   "semiconductor": 23,
+   "ai": 51
   }
  },
  "coop": {
   "items": [
-   {
-    "key": "ithome:https://www.ithome.com/1/035/348.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "机制",
-    "weight": 58,
-    "title": "梅赛德斯-奔驰与 Meta 达成战略合作，将 AI 眼镜融入汽车数字化体验",
-    "url": "https://www.ithome.com/1/035/348.htm",
-    "date": "2026-12-01",
-    "summary": "IT之家 12 月 1 日消息，梅赛德斯-奔驰今日宣布与 Meta 达成战略合作，将 AI 眼镜体验整合至奔驰汽车。 IT之家了解到，奔驰和 Meta 将实现奔驰汽车与 Meta AI 眼镜之间的音频内容无缝传输， 使导航提示和电话通话可直接通过眼镜播放 ， 而媒体内容仍通过车内音响播放 。 奔驰表示，公司将成为首家将 Meta AI 眼镜直接整合至汽车数字化体验的汽车制造商。此次合作将依托奔驰 MB.OS 操作系统推进。 此外，奔驰…",
-    "categories": [],
-    "where": [],
-    "firms": [
-     "奔驰",
-     "Meta"
-    ],
-    "score": 49
-   },
    {
     "key": "guancha:https://www.guancha.cn/MICHAELDESCH/2026_11_29_909884.shtml",
     "sourceId": "guancha",
@@ -541,23 +543,42 @@
     "score": 46
    },
    {
-    "key": "dramx:https://www.dramx.com/News/cailiao-shebei/20261201-41543.html",
-    "sourceId": "dramx",
-    "sourceName": "TrendForce 集邦咨询",
-    "short": "集邦",
+    "key": "ithome:https://www.ithome.com/1/035/652.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
     "region": "cn",
     "kind": "贸易",
-    "weight": 66,
-    "title": "三星电子，光掩模采购价涨超10%",
-    "url": "https://www.dramx.com/News/cailiao-shebei/20261201-41543.html",
+    "weight": 58,
+    "title": "大众安徽 11 月全球交付 5528 台，国内销量 2642 台同比增长 58%",
+    "url": "https://www.ithome.com/1/035/652.htm",
     "date": "2026-12-02",
-    "summary": "",
+    "summary": "IT之家 12 月 2 日消息，大众安徽宣布，大众安徽 11 月全球交付 5528 台。 IT之家获悉， 大众安徽国内销量 2642 台，同比增长 58%，环比增长 65% ；与众 06 兄弟车型 CUPRA Tavascan 出口销量 2886 台。 在 2026 广州车展上，大众安徽 CEO 刘展术透露， 明年 1 月与众 06、07 四驱高性能版将上市 。此外，年后与众 09 将推出特殊版型和颜色，并对软件做较大升级。 相关阅读…",
     "categories": [],
     "where": [],
     "firms": [
-     "三星"
+     "大众"
     ],
-    "score": 43
+    "score": 39
+   },
+   {
+    "key": "huanqiu:https://world.huanqiu.com/article/4UGBeNwRfhs",
+    "sourceId": "huanqiu",
+    "sourceName": "环球网",
+    "short": "环球",
+    "region": "cn",
+    "kind": "往来",
+    "weight": 56,
+    "title": "巴西延长中国公民赴巴短期免签政策至2028年底",
+    "url": "https://world.huanqiu.com/article/4UGBeNwRfhs",
+    "date": "2026-12-02",
+    "summary": "",
+    "categories": [],
+    "where": [
+     "巴西"
+    ],
+    "firms": [],
+    "score": 36
    }
   ],
   "total": 3,
@@ -565,6 +586,36 @@
  },
  "industry": {
   "items": [
+   {
+    "key": "ithome:https://www.ithome.com/1/035/713.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "蔚来李斌：目标在 2028 年将全部电池包切换为大圆柱方案",
+    "url": "https://www.ithome.com/1/035/713.htm",
+    "date": "2026-12-02",
+    "summary": "IT之家 12 月 2 日消息，据财联社报道，蔚来创始人、董事长、CEO 李斌在 2026 年三季度财报电话会上表示，从长期电池战略来看，蔚来将使用外采、自研加代工并行的模式。 李斌表示，蔚来正与核心电池合作伙伴宁德时代紧密协作，推进大圆柱电芯产品尽快量产， 该系列产品预计自明年四季度起陆续投产，目标在 2028 年将全部电池包切换为大圆柱方案 。 在 2023 年 12 月底的 NIO Day 上，蔚来曾公布大圆柱电池的信息。蔚来官…",
+    "categories": [],
+    "score": 59
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/035/666.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "AIDA64 v8.50 新增机械硬盘寿命估算，初步支持英特尔 Coral Rapids、Razor Lake",
+    "url": "https://www.ithome.com/1/035/666.htm",
+    "date": "2026-12-02",
+    "summary": "IT之家 12 月 2 日消息，FinalWire 昨日推出了最新的 AIDA64 v8.50 稳定版。 v8.50 重新设计了系统稳定性测试（System Stability Test），新增预设测试配置文件，并采用更深的蓝色主题。此外，新版本加入了硬盘健康状况评估功能，可估算机械硬盘的剩余使用寿命。 硬件支持方面，新版本改进了对英特尔 Nova Lake 处理器及 LGA1954 主板的支持，并初步支持 Intel Coral R…",
+    "categories": [],
+    "score": 59
+   },
    {
     "key": "dramx:https://www.dramx.com/News/server/20261106-41404.html",
     "sourceId": "dramx",
@@ -596,64 +647,34 @@
     "score": 57
    },
    {
-    "key": "huanqiu:https://finance.huanqiu.com/article/4UFPNfhqIwo",
-    "sourceId": "huanqiu",
-    "sourceName": "环球网",
-    "short": "环球",
-    "region": "cn",
+    "key": "zaobao:https://www.zaobao.com.sg/news/singapore/story20261202-10090933?ref=today-news-section-card-2",
+    "sourceId": "zaobao",
+    "sourceName": "联合早报",
+    "short": "早报",
+    "region": "intl",
     "kind": "media",
-    "weight": 56,
-    "title": "四部门联合印发《生物制造产业发展“十五五”规划》",
-    "url": "https://finance.huanqiu.com/article/4UFPNfhqIwo",
+    "weight": 64,
+    "title": "黄循财总理将访越南 出席越新工业园30周年活动",
+    "url": "https://www.zaobao.com.sg/news/singapore/story20261202-10090933?ref=today-news-section-card-2",
     "date": "2026-12-02",
     "summary": "",
     "categories": [],
-    "score": 52
-   },
-   {
-    "key": "ithome:https://www.ithome.com/1/035/372.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 58,
-    "title": "日本最大电力企业 JERA 遭黑客攻击，400 余项数据被窃取",
-    "url": "https://www.ithome.com/1/035/372.htm",
-    "date": "2026-12-01",
-    "summary": "IT之家 12 月 1 日消息，日本最大电力生产企业 JERA 上周末发布声明，称公司遭遇数据泄露，黑客成功入侵其内部系统并窃取数据。 JERA 表示，黑客在此次攻击中窃取了 400 多项数据，被盗数据包括商业合作伙伴信息以及部分尚未具体披露的电子邮箱地址， 不涉及财务信息 。 JERA 强调，此次事故并没有影响其发电设施及电力供应业务。 IT之家注：JERA 成立于 2015 年 4 月，是中部电力和东京电力共同设立的合资企业，由两…",
-    "categories": [],
-    "score": 51
-   },
-   {
-    "key": "ithome:https://www.ithome.com/1/035/353.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 58,
-    "title": "2026 年 11 月汽车销量 / 交付榜出炉：比亚迪重回 50 万辆稳居榜首，小米月销继续保持 5 万辆",
-    "url": "https://www.ithome.com/1/035/353.htm",
-    "date": "2026-12-01",
-    "summary": "IT之家 12 月 1 日消息，2026 年 11 月汽车销量 / 交付数据现已陆续公布。比亚迪单月销量重回 50 万辆， 以 500,170 辆的成绩继续稳坐头把交椅 ；上汽集团凭 439,097 辆的销量位居亚军；吉利汽车控股则以 312,237 辆拿下第三。 值得一提的是，零跑汽车实现了 连续 5 个月月销超 10 万辆 （11 月销量为 111,823 辆）的战果。小米汽车交付量延续上月势头， 继续保持超 50,000 辆的水…",
-    "categories": [],
-    "score": 51
+    "score": 56
    }
   ],
-  "total": 11,
+  "total": 15,
   "note": ""
  },
  "consensus": {
   "available": true,
-  "intlSourcesUp": 9,
+  "intlSourcesUp": 8,
   "cnSourcesUp": 9,
   "topics": [
    {
     "id": "geopol",
     "label": "地缘冲突",
     "zhCount": 1,
-    "enCount": 3,
+    "enCount": 4,
     "zh": {
      "key": "guancha:https://www.guancha.cn/AntonNeeleman/2026_11_30_910429.shtml",
      "sourceId": "guancha",
@@ -669,75 +690,29 @@
      "categories": []
     },
     "intl": {
-     "key": "un-news:https://news.un.org/feed/view/zh/story/2026/11/1143282",
-     "sourceId": "un-news",
-     "sourceName": "联合国新闻（中文）",
-     "short": "联合国",
+     "key": "zaobao:https://www.zaobao.com.sg/news/world/story20261202-10093583",
+     "sourceId": "zaobao",
+     "sourceName": "联合早报",
+     "short": "早报",
      "region": "intl",
-     "kind": "official",
-     "weight": 80,
-     "title": "联合国：被占领土上超过5.64万户乌克兰家庭面临房产被俄罗斯没收的风险",
-     "url": "https://news.un.org/feed/view/zh/story/2026/11/1143282",
-     "date": "2026-11-30",
-     "summary": "联合国乌克兰人权监测团周一表示，成千上万逃离被占领土的乌克兰人，如今面临其为躲避战事、占领或俄罗斯实施的其他胁迫措施而遗留的房屋及其他住宅房产被没收的风险。",
+     "kind": "media",
+     "weight": 64,
+     "title": "俄罗斯称击落852架乌克兰无人机",
+     "url": "https://www.zaobao.com.sg/news/world/story20261202-10093583",
+     "date": "2026-12-02",
+     "summary": "",
      "categories": []
     },
     "shared": [
      "乌克兰"
     ],
     "zt": 0,
-    "et": -1,
-    "agree": true,
-    "strength": 76
-   },
-   {
-    "id": "ai",
-    "label": "人工智能",
-    "zhCount": 2,
-    "enCount": 1,
-    "zh": {
-     "key": "qbitai:https://www.qbitai.com/2026/12/514071.html",
-     "sourceId": "qbitai",
-     "sourceName": "量子位",
-     "short": "量子位",
-     "region": "cn",
-     "kind": "tech",
-     "weight": 72,
-     "title": "让物理AI走进车间，亿脑万象工业大模型在联合国全球首发",
-     "url": "https://www.qbitai.com/2026/12/514071.html",
-     "date": "2026-12-01",
-     "summary": "当大模型开始理解材料、结构与工艺，制造业下一幕正在开场",
-     "categories": [
-      "资讯",
-      "亿脑万象",
-      "工业大模型",
-      "物理AI"
-     ]
-    },
-    "intl": {
-     "key": "un-news:https://news.un.org/feed/view/zh/story/2026/11/1143279",
-     "sourceId": "un-news",
-     "sourceName": "联合国新闻（中文）",
-     "short": "联合国",
-     "region": "intl",
-     "kind": "official",
-     "weight": 80,
-     "title": "联合国报告：科技正在改变人口贩运方式 以诈骗活动为目的的人口贩运日益加剧",
-     "url": "https://news.un.org/feed/view/zh/story/2026/11/1143279",
-     "date": "2026-11-30",
-     "summary": "联合国毒品和犯罪问题办公室周一发布的《2026年全球人口贩运问题报告》指出，包括人工智能在内的技术正在推动人口贩运方式发生深刻变化，改变人口贩运者招募、控制和剥削受害者并从中牟利的方式。以运营诈骗活动为目的的人口贩运在全球范围内日益加剧。",
-     "categories": []
-    },
-    "shared": [
-     "联合国"
-    ],
-    "zt": 0,
     "et": 0,
     "agree": true,
-    "strength": 70
+    "strength": 76
    }
   ],
-  "note": "境外 9 个源、境内 9 个源同时覆盖；配对规则 = 同一议题 + 共享实体，语气按标题情绪词估算。",
+  "note": "境外 8 个源、境内 9 个源同时覆盖；配对规则 = 同一议题 + 共享实体，语气按标题情绪词估算。",
   "cnOnly": []
  },
  "health": [
@@ -747,8 +722,8 @@
    "region": "cn",
    "kind": "tech",
    "ok": true,
-   "count": 15,
-   "ms": 3232
+   "count": 16,
+   "ms": 2460
   },
   {
    "id": "gov-gwy",
@@ -757,7 +732,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1399
+   "ms": 559
   },
   {
    "id": "gov-yaowen",
@@ -766,7 +741,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1395
+   "ms": 752
   },
   {
    "id": "gov-zuixin",
@@ -775,7 +750,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1490
+   "ms": 914
   },
   {
    "id": "guancha",
@@ -784,7 +759,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 1849
+   "ms": 2799
   },
   {
    "id": "huanqiu",
@@ -793,7 +768,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 514
+   "ms": 2802
   },
   {
    "id": "ithome",
@@ -802,7 +777,7 @@
    "kind": "tech",
    "ok": true,
    "count": 40,
-   "ms": 2073
+   "ms": 530
   },
   {
    "id": "qbitai",
@@ -811,7 +786,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 3087
+   "ms": 3106
   },
   {
    "id": "sspai",
@@ -820,16 +795,17 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 1829
+   "ms": 1046
   },
   {
    "id": "arxiv",
    "name": "arXiv cs.AI",
    "region": "intl",
    "kind": "academic",
-   "ok": true,
-   "count": 15,
-   "ms": 56
+   "ok": false,
+   "count": 0,
+   "ms": 2580,
+   "error": "HTTP 406"
   },
   {
    "id": "bbc",
@@ -837,8 +813,8 @@
    "region": "intl",
    "kind": "media",
    "ok": true,
-   "count": 24,
-   "ms": 43
+   "count": 26,
+   "ms": 66
   },
   {
    "id": "bbc-tech",
@@ -847,7 +823,7 @@
    "kind": "tech",
    "ok": true,
    "count": 21,
-   "ms": 12
+   "ms": 184
   },
   {
    "id": "eetimes",
@@ -856,7 +832,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 879
+   "ms": 156
   },
   {
    "id": "hn",
@@ -865,7 +841,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 67
+   "ms": 516
   },
   {
    "id": "reuters",
@@ -874,7 +850,7 @@
    "kind": "media",
    "ok": false,
    "count": 0,
-   "ms": 2391,
+   "ms": 2379,
    "error": "HTTP 404"
   },
   {
@@ -884,7 +860,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 30
+   "ms": 78
   },
   {
    "id": "theverge",
@@ -893,7 +869,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 37
+   "ms": 100
   },
   {
    "id": "un-news",
@@ -902,7 +878,7 @@
    "kind": "official",
    "ok": true,
    "count": 30,
-   "ms": 410
+   "ms": 127
   },
   {
    "id": "zaobao",
@@ -910,8 +886,8 @@
    "region": "intl",
    "kind": "media",
    "ok": true,
-   "count": 19,
-   "ms": 95
+   "count": 18,
+   "ms": 761
   }
  ]
 }
