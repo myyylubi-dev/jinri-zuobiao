@@ -2,9 +2,9 @@
  "meta": {
   "date": "2026-12-03",
   "weekday": "周四",
-  "generatedAt": "2026-12-03T02:55:54.411Z",
+  "generatedAt": "2026-12-03T12:45:10.996Z",
   "mode": "ci",
-  "totalItems": 432,
+  "totalItems": 434,
   "cnSources": 9,
   "cnSourceTotal": 9,
   "intlSources": 9,
@@ -14,14 +14,14 @@
  "day": {
   "type": "前瞻性一天",
   "dist": {
-   "normal": 28,
-   "possibility": 0,
-   "foresight": 72
+   "normal": 35,
+   "possibility": 17,
+   "foresight": 47
   },
   "score": {
-   "sF": 81,
-   "sP": 0,
-   "sN": 32
+   "sF": 49,
+   "sP": 18,
+   "sN": 37
   },
   "oneLine": "今天的关键词是「倒计时」：有明确的未来时间点，现在就把日程往前排更划算。",
   "signals": [
@@ -32,16 +32,10 @@
     "tag": "policy-effective"
    },
    {
-    "bucket": "foresight",
-    "w": 8,
-    "text": "技术节点：Rapidus 2纳米芯片或将分2阶段量产",
-    "tag": "tech-anchor"
-   },
-   {
-    "bucket": "foresight",
-    "w": 8,
-    "text": "技术节点：消息称 Rapidus 高性能版本 2nm PDK 延后，相应…",
-    "tag": "tech-anchor"
+    "bucket": "possibility",
+    "w": 9,
+    "text": "市场异动 1 条：比特币大跌！今日已有 13 个分别内含 50 …",
+    "tag": "market"
    },
    {
     "bucket": "foresight",
@@ -63,7 +57,7 @@
    },
    {
     "label": "科技",
-    "text": "值得记一笔：OpenAI reverses Cursor cutoff aft…（TC）。"
+    "text": "值得记一笔：Tech companies issue urgent call …（BBC）。"
    },
    {
     "label": "内外",
@@ -71,7 +65,7 @@
    }
   ],
   "actions": [
-   "科技面值得跟进：OpenAI reverses Cursor cuto…。"
+   "科技面值得跟进：Tech companies issue urgent…。"
   ],
   "upcoming": [
    {
@@ -104,15 +98,15 @@
   },
   {
    "label": "科技",
-   "text": "OpenAI reverses Cursor cutoff after n…（TC）"
+   "text": "Tech companies issue urgent call for …（BBC）"
   },
   {
    "label": "合作",
-   "text": "包括日本“老家”，本田首款印度制造纯电车 Alpha 将出口亚洲、欧洲（IT之家）"
+   "text": "谷歌宣布投资 170 亿美元建佐治亚数据中心（集邦）"
   },
   {
    "label": "产业",
-   "text": "宝马阿尔宾纳官宣 2027 年汽车阵容：BMW ALPINA B7 和 X…（IT之家）"
+   "text": "魏牌三车齐发！首款纯电旗舰开启预订，混合固液电池5分钟补能260km（量子位）"
   }
  ],
  "impact": [
@@ -125,16 +119,16 @@
    "text": "1月1日 起施行，主要约束机构与企业，个人短期影响有限。"
   },
   {
-   "title": "包括日本“老家”，本田首款印度制造纯电车 Alpha 将出口亚洲、欧洲",
-   "url": "https://www.ithome.com/1/036/096.htm",
-   "short": "IT之家",
+   "title": "谷歌宣布投资 170 亿美元建佐治亚数据中心",
+   "url": "https://www.dramx.com/News/server/20261203-41565.html",
+   "short": "集邦",
    "affects": "行业",
    "horizon": "1-3 个月",
-   "text": "订单与出货先动，价格和供给要过一段才传到终端。"
+   "text": "产能与就业先动，价格和供给要过一段才传到终端。"
   },
   {
-   "title": "比亚迪匈牙利塞格德电动汽车工厂计划明年投产，目标 30 万辆年产能",
-   "url": "https://www.ithome.com/1/036/117.htm",
+   "title": "英特尔 CFO：AI 智能体推动 CPU 需求增长、2027 下半年增长更明显，计划将 Granite Rapids 产能翻倍",
+   "url": "https://www.ithome.com/1/036/510.htm",
    "short": "IT之家",
    "affects": "两者",
    "horizon": "1-3 个月",
@@ -149,7 +143,7 @@
    },
    {
     "label": "与你最近",
-    "text": "比亚迪匈牙利塞格德电动汽车工厂计划明年投产，目标 30 万…——价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
+    "text": "英特尔 CFO：AI 智能体推动 CPU 需求增长、202…——价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
    },
    {
     "label": "下一个节点",
@@ -159,22 +153,22 @@
   "pro": [
    {
     "label": "产业面",
-    "text": "宝马阿尔宾纳官宣 2027 年汽车阵容：BMW ALPINA …（IT之家）"
+    "text": "魏牌三车齐发！首款纯电旗舰开启预订，混合固液电池5分钟补能26…（量子位）"
    },
    {
     "label": "对外",
-    "text": "包括日本“老家”，本田首款印度制造纯电车 Alpha 将出口亚…｜贸易类 · 美国、欧洲、日本"
+    "text": "谷歌宣布投资 170 亿美元建佐治亚数据中心｜投资类 · 谷歌"
    },
    {
     "label": "技术面",
-    "text": "OpenAI reverses Cursor cutoff a…（AI）"
+    "text": "Tech companies issue urgent cal…（AI）"
    }
   ]
  },
  "gov": {
-  "headline": "今天国务院层面无新增文件，政府网要闻 2 条；最近一次文件是 昨天（12月2日）",
+  "headline": "今天国务院层面无新增文件，政府网要闻 6 条；最近一次文件是 昨天（12月2日）",
   "todayCount": 0,
-  "newsCount": 2,
+  "newsCount": 6,
   "weekCount": 2,
   "items": [
    {
@@ -250,21 +244,21 @@
     "org": "国务院令"
    },
    {
-    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7087910.htm",
+    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7087937.htm",
     "sourceId": "gov-yaowen",
     "sourceName": "中国政府网 · 要闻",
     "short": "要闻",
     "region": "cn",
     "kind": "official",
     "weight": 90,
-    "title": "促进残疾人权益 保障残疾人权利",
-    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7087910.htm",
+    "title": "联合国《残疾人权利公约》通过20周年纪念大会在北京举行 谌贻琴出席并讲话",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7087937.htm",
     "date": "2026-12-03",
     "summary": "",
     "categories": [],
     "docNumber": "",
     "effectiveAt": "",
-    "excerpt": "国务院新闻办公室发布《〈残疾人权利公约〉通过20年来中国残疾人权利保障的行动与成就》白皮书，同时举行新闻发布会，介绍和解读白皮书的主要内容。",
+    "excerpt": "国际残疾人日当天，联合国《残疾人权利公约》通过20周年纪念大会在北京举行，国务委员、国务院残疾人工作委员会主任谌贻琴出席大会并讲话。",
     "org": "要闻"
    }
   ],
@@ -400,6 +394,23 @@
  "tech": {
   "items": [
    {
+    "key": "bbc:https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+    "sourceId": "bbc",
+    "sourceName": "BBC World",
+    "short": "BBC",
+    "region": "intl",
+    "kind": "media",
+    "weight": 82,
+    "title": "Tech companies issue urgent call for advanced security over AI threat",
+    "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-03",
+    "summary": "Firms such as OpenAI and Anthropic are calling for upgrades to encryption following a warning by the NSA.",
+    "categories": [],
+    "tag": "AI",
+    "raw": 101.1,
+    "score": 141.54
+   },
+   {
     "key": "techcrunch:https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
     "sourceId": "techcrunch",
     "sourceName": "TechCrunch",
@@ -442,49 +453,32 @@
     "score": 130.76
    },
    {
-    "key": "gov-yaowen:https://www.gov.cn/zhengce/jiedu/tujie/202612/content_7087892.htm",
-    "sourceId": "gov-yaowen",
-    "sourceName": "中国政府网 · 要闻",
-    "short": "要闻",
-    "region": "cn",
-    "kind": "official",
-    "weight": 90,
-    "title": "图表：拟服务超2万家 人工智能赋能中小企业全国行启动",
-    "url": "https://www.gov.cn/zhengce/jiedu/tujie/202612/content_7087892.htm",
-    "date": "2026-12-02",
-    "summary": "",
-    "categories": [],
-    "tag": "AI",
-    "raw": 92.5,
-    "score": 129.5
-   },
-   {
-    "key": "ithome:https://www.ithome.com/1/036/116.htm",
+    "key": "ithome:https://www.ithome.com/1/036/596.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "机器人也会转笔：银河通用发布 RoboPSer 技术，宣称攻克世界级难题",
-    "url": "https://www.ithome.com/1/036/116.htm",
+    "title": "Omdia：2031 年人形机器人出货量将超 112 万台，灵巧手与触觉感知是商用核心瓶颈",
+    "url": "https://www.ithome.com/1/036/596.htm",
     "date": "2026-12-03",
-    "summary": "IT之家 12 月 3 日消息，银河通用机器人今日发布最新灵巧操作技术 RoboPSer， 让机器人不仅学会了转笔，还能在多种转笔动作之间切换 ，以高动态、连续流畅的方式完成操作。 在 RoboPSer 加持下，机器人已经实现了十项不同的转笔任务，涵盖多种经典转笔风格及其变体。在六项动态转笔任务中，笔轴角速度达到 266°/s - 558°/s，较此前相关研究公开视频估算的转速快了接近 3 倍。 十项任务分别进行了 50 次真实机器人…",
+    "summary": "IT之家 12 月 3 日消息，人形机器人代表着一个快速增长的新兴市场，当前部署主要集中在低风险、容错率较高的企业级岗位。现阶段人形机器人的运动控制与环境感知技术已取得显著进展，但具备触觉反馈的灵巧操作手仍是制约其大规模落地的关键瓶颈。Omdia 指出，当前人形机器人就如同学步期的幼儿，需要经过大量训练才能具备更高水平的自主能力；传感技术尤其是触觉传感与边缘 AI 的协同突破，将是人形机器人实现更广范围商用的核心驱动力。 市场处于早期…",
     "categories": [],
     "tag": "前沿",
     "raw": 87.9,
     "score": 101.085
    },
    {
-    "key": "dramx:https://www.dramx.com/News/made-sealing/20261203-41557.html",
+    "key": "dramx:https://www.dramx.com/News/Memory/20261203-41566.html",
     "sourceId": "dramx",
     "sourceName": "TrendForce 集邦咨询",
     "short": "集邦",
     "region": "cn",
     "kind": "tech",
     "weight": 66,
-    "title": "Rapidus 2纳米芯片或将分2阶段量产",
-    "url": "https://www.dramx.com/News/made-sealing/20261203-41557.html",
+    "title": "供需博弈下的端侧AI新解法：当SSD开始“分担”显存",
+    "url": "https://www.dramx.com/News/Memory/20261203-41566.html",
     "date": "2026-12-03",
     "summary": "",
     "categories": [],
@@ -493,15 +487,15 @@
     "score": 83.885
    },
    {
-    "key": "dramx:https://www.dramx.com/News/AI/20261203-41555.html",
+    "key": "dramx:https://www.dramx.com/News/made-sealing/20261203-41564.html",
     "sourceId": "dramx",
     "sourceName": "TrendForce 集邦咨询",
     "short": "集邦",
     "region": "cn",
     "kind": "tech",
     "weight": 66,
-    "title": "苹果前芯片大将创办Nuvacore募资逾2亿美元、估值飙破22亿美元",
-    "url": "https://www.dramx.com/News/AI/20261203-41555.html",
+    "title": "富士胶片宣布180亿日元，加码ArF光刻胶研发",
+    "url": "https://www.dramx.com/News/made-sealing/20261203-41564.html",
     "date": "2026-12-03",
     "summary": "",
     "categories": [],
@@ -510,75 +504,54 @@
     "score": 83.885
    },
    {
-    "key": "ithome:https://www.ithome.com/1/036/110.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
+    "key": "eetimes:https://www.eetimes.com/unikey-electronics-simplifying-online-electronic-component-purchasing/",
+    "sourceId": "eetimes",
+    "sourceName": "EE Times",
+    "short": "EE Times",
+    "region": "intl",
     "kind": "tech",
-    "weight": 58,
-    "title": "消息称 Rapidus 高性能版本 2nm PDK 延后，相应芯片无法第一时间全面量产",
-    "url": "https://www.ithome.com/1/036/110.htm",
-    "date": "2026-12-03",
-    "summary": "IT之家 12 月 3 日消息，《日经亚洲》今日报道称，Rapidus 已将其 2nm 先进制程的高性能版本 PDK（工艺设计套件）的推出时间延后至 2028 年左右，这意味着 高性能芯片无法在第一时间全面量 产。 IT之家了解到，Rapidus 在其 2nm 节点上为标准和高性能芯片分别准备了一种 PDK。该企业 此前计划于 2027 财年下半期实现两种芯片的全面量产 。为达成这一目标，两种 PDK 的正式版本都需要在 2026 财…",
-    "categories": [],
+    "weight": 74,
+    "title": "Unikey Electronics: Simplifying Online Electronic Component Purchasing",
+    "url": "https://www.eetimes.com/unikey-electronics-simplifying-online-electronic-component-purchasing/",
+    "date": "2026-12-02",
+    "summary": "Explore how Unikey streamlines component buying with BOM tools, API ordering, technical alternatives, EDA links, and AI agents. The post Unikey Electronics: Simplifying Online Electronic Component Purchasing appeared fi…",
+    "categories": [
+     "Sponsored content",
+     "electronic component sourcing",
+     "electronic components"
+    ],
     "tag": "半导体",
-    "raw": 87.9,
-    "score": 83.505
+    "raw": 87.7,
+    "score": 83.315
    }
   ],
   "counts": {
-   "total": 180,
-   "today": 69,
-   "semiconductor": 25,
-   "ai": 51
+   "total": 179,
+   "today": 89,
+   "semiconductor": 16,
+   "ai": 48
   }
  },
  "coop": {
   "items": [
    {
-    "key": "ithome:https://www.ithome.com/1/036/096.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
+    "key": "dramx:https://www.dramx.com/News/server/20261203-41565.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
     "region": "cn",
-    "kind": "贸易",
-    "weight": 58,
-    "title": "包括日本“老家”，本田首款印度制造纯电车 Alpha 将出口亚洲、欧洲",
-    "url": "https://www.ithome.com/1/036/096.htm",
+    "kind": "投资",
+    "weight": 66,
+    "title": "谷歌宣布投资 170 亿美元建佐治亚数据中心",
+    "url": "https://www.dramx.com/News/server/20261203-41565.html",
     "date": "2026-12-03",
-    "summary": "IT之家 12 月 3 日消息，据路透社今天（3 日）凌晨报道，本田计划将首款印度制造的纯电汽车 出口至亚洲（含日本）和欧洲 。 当地时间 12 月 2 日，本田在新德里发布了 Alpha 纯电 SUV。几个月前，本田取消了美国纯电汽车项目，并为此蒙受 157 亿美元 （IT之家注：现汇率约合 1,047.97 亿元人民币） 损失，公司也因此出现 70 年来首次年度亏损 。 与其他汽车制造商一样，本田既要守住传统业务，也要加大投入来应…",
-    "categories": [],
-    "where": [
-     "美国",
-     "欧洲",
-     "日本",
-     "印度"
-    ],
-    "firms": [
-     "本田"
-    ],
-    "score": 71
-   },
-   {
-    "key": "ithome:https://www.ithome.com/1/036/106.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "机制",
-    "weight": 58,
-    "title": "Ayar Labs 与联发科技合作，在台积电 COUPE 平台完成多款光学引擎定案",
-    "url": "https://www.ithome.com/1/036/106.htm",
-    "date": "2026-12-03",
-    "summary": "IT之家 12 月 3 日消息，据 Ayar Labs 与联发科技昨日共同公告，两家企业合作在台积电 COUPE（紧凑型通用光学引擎）平台上 成功完成多个光学引擎项目的定案 ，达成迈向首批芯片送样客户评估的关键里程碑。 此次设计定案的产品可满足 NPO（近封装光学）、CPO（共封装光学）等不同 Scale-Up（纵向扩展）需求和芯片集成策略，具体来看包括： 符合第一代 OCI-MSA 规范的光学引擎：支持针对功耗与交换器基数（swit…",
+    "summary": "",
     "categories": [],
     "where": [],
     "firms": [
-     "台积电",
-     "联发科"
+     "谷歌"
     ],
-    "score": 49
+    "score": 43
    },
    {
     "key": "dramx:https://www.dramx.com/News/made-sealing/20261203-41559.html",
@@ -600,23 +573,23 @@
     "score": 41
    },
    {
-    "key": "huanqiu:https://world.huanqiu.com/article/4UG6JM82uei",
-    "sourceId": "huanqiu",
-    "sourceName": "环球网",
-    "short": "环球",
-    "region": "cn",
-    "kind": "机制",
-    "weight": 56,
-    "title": "特朗普：美国已无意与伊朗达成协议以结束冲突",
-    "url": "https://world.huanqiu.com/article/4UG6JM82uei",
+    "key": "zaobao:https://www.zaobao.com.sg/news/singapore/story20261203-10101082?ref=today-news-section-card-2",
+    "sourceId": "zaobao",
+    "sourceName": "联合早报",
+    "short": "早报",
+    "region": "intl",
+    "kind": "投资",
+    "weight": 64,
+    "title": "越南盼34省市各有越新工业园 黄总理：园区须提升质量吸引更高价值投资",
+    "url": "https://www.zaobao.com.sg/news/singapore/story20261203-10101082?ref=today-news-section-card-2",
     "date": "2026-12-03",
     "summary": "",
     "categories": [],
     "where": [
-     "美国"
+     "越南"
     ],
     "firms": [],
-    "score": 36
+    "score": 40
    }
   ],
   "total": 4,
@@ -625,49 +598,52 @@
  "industry": {
   "items": [
    {
-    "key": "ithome:https://www.ithome.com/1/036/132.htm",
+    "key": "qbitai:https://www.qbitai.com/2026/12/514540.html",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "short": "量子位",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 72,
+    "title": "魏牌三车齐发！首款纯电旗舰开启预订，混合固液电池5分钟补能260km",
+    "url": "https://www.qbitai.com/2026/12/514540.html",
+    "date": "2026-12-03",
+    "summary": "魏牌迈向全动力布局",
+    "categories": [
+     "智能车参考",
+     "魏牌"
+    ],
+    "score": 60
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/036/583.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "宝马阿尔宾纳官宣 2027 年汽车阵容：BMW ALPINA B7 和 XB7 首发亮相",
-    "url": "https://www.ithome.com/1/036/132.htm",
+    "title": "中国质量协会：2026 年燃油汽车用户满意度 81 分持平，智能化故障占比过半",
+    "url": "https://www.ithome.com/1/036/583.htm",
     "date": "2026-12-03",
-    "summary": "IT之家 12 月 3 日消息，宝马集团旗下专属独立品牌 BMW ALPINA（宝马阿尔宾纳）正式确认 2027 年产品阵容。 品牌首款量产车型 BMW ALPINA B7 将于 2027 年率先亮相，随后 BMW ALPINA XB7 也将在同年发布。两款车型将延续历史上 Alpina 车型最具代表性的命名传统，并以全新方式诠释这一拥有六十余年历史的品牌。 ▲ BMW ALPINA XB7（左）和 BMW ALPINA B7（右） …",
+    "summary": "IT之家 12 月 3 日消息，12 月 3 日，中国质量协会发布 2026 年中国燃油汽车行业用户满意度指数（CACSI）测评结果，该调查面向国内已购车的燃油汽车用户开展。 据官方公布信息，2026 年燃油汽车行业用户满意度指数为 81 分（IT之家注：满分 100 分），与上年持平，保持历史最高水平。用户忠诚度得分为 79 分，与上年持平；抱怨率为 13%，较上年上升 4 个百分点。用户预期质量得分仍高于感知质量。 产品质量方面，…",
     "categories": [],
     "score": 59
    },
    {
-    "key": "ithome:https://www.ithome.com/1/036/117.htm",
+    "key": "ithome:https://www.ithome.com/1/036/510.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "比亚迪匈牙利塞格德电动汽车工厂计划明年投产，目标 30 万辆年产能",
-    "url": "https://www.ithome.com/1/036/117.htm",
+    "title": "英特尔 CFO：AI 智能体推动 CPU 需求增长、2027 下半年增长更明显，计划将 Granite Rapids 产能翻倍",
+    "url": "https://www.ithome.com/1/036/510.htm",
     "date": "2026-12-03",
-    "summary": "IT之家 12 月 3 日消息，据新华社英文版报道，当地时间 2 日，匈牙利总理毛焦尔 · 彼得宣布，比亚迪位于匈牙利南部塞格德的电动汽车工厂 计划于 2027 年投产，目标年产能达到 30 万辆 。 毛焦尔是在与比亚迪董事长王传福、执行副总裁李柯会面后，通过 Facebook 公布这一消息的。双方就匈牙利与比亚迪的战略合作进行了讨论。 毛焦尔称，他向王传福明确提出，所有在匈牙利经营的企业都必须全面遵守匈牙利及欧盟法律，特别是环保和劳…",
+    "summary": "IT之家 12 月 3 日消息，当地时间 12 月 1 日，英特尔 CFO 戴夫 · 津斯纳（Dave Zinsner）出席第 30 届瑞银全球科技与人工智能大会，谈及数据中心 CPU 供应、AI 需求、先进制程、定制芯片业务及 PC 市场前景。 他表示，AI 推理和智能体（Agentic）等应用的快速发展，数据中心 CPU 需求正在快速增长，未来 AI 计算系统中的 CPU 与 GPU 配比有望进一步提高。 英特尔预计，随着相关需求…",
     "categories": [],
     "score": 59
-   },
-   {
-    "key": "dramx:https://www.dramx.com/News/AI/20261202-41553.html",
-    "sourceId": "dramx",
-    "sourceName": "TrendForce 集邦咨询",
-    "short": "集邦",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 66,
-    "title": "扩产/跨界，英伟达携台积电等伙伴推进5000亿美元AI基建与太空计算布局",
-    "url": "https://www.dramx.com/News/AI/20261202-41553.html",
-    "date": "2026-12-03",
-    "summary": "",
-    "categories": [],
-    "score": 57
    },
    {
     "key": "dramx:https://www.dramx.com/News/server/20261106-41404.html",
@@ -685,22 +661,22 @@
     "score": 57
    },
    {
-    "key": "zaobao:https://www.zaobao.com.sg/news/singapore/story20261203-10096869?ref=today-news-section-card-3",
-    "sourceId": "zaobao",
-    "sourceName": "联合早报",
-    "short": "早报",
-    "region": "intl",
-    "kind": "media",
-    "weight": 64,
-    "title": "平价超市消费满25元 持CHAS蓝橙卡每周可免费领全麦面包",
-    "url": "https://www.zaobao.com.sg/news/singapore/story20261203-10096869?ref=today-news-section-card-3",
+    "key": "dramx:https://www.dramx.com/News/made-sealing/20260514-40422.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 66,
+    "title": "CoWoS产能告急，英特尔EMIB搅动风",
+    "url": "https://www.dramx.com/News/made-sealing/20260514-40422.html",
     "date": "2026-12-03",
     "summary": "",
     "categories": [],
-    "score": 56
+    "score": 57
    }
   ],
-  "total": 11,
+  "total": 10,
   "note": ""
  },
  "consensus": {
@@ -718,8 +694,8 @@
    "region": "cn",
    "kind": "tech",
    "ok": true,
-   "count": 15,
-   "ms": 2506
+   "count": 16,
+   "ms": 2714
   },
   {
    "id": "gov-gwy",
@@ -728,7 +704,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1461
+   "ms": 1335
   },
   {
    "id": "gov-yaowen",
@@ -737,7 +713,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1657
+   "ms": 1358
   },
   {
    "id": "gov-zuixin",
@@ -746,7 +722,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1741
+   "ms": 1434
   },
   {
    "id": "guancha",
@@ -755,7 +731,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 1812
+   "ms": 1942
   },
   {
    "id": "huanqiu",
@@ -764,7 +740,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 2417
+   "ms": 540
   },
   {
    "id": "ithome",
@@ -773,7 +749,7 @@
    "kind": "tech",
    "ok": true,
    "count": 40,
-   "ms": 2160
+   "ms": 1696
   },
   {
    "id": "qbitai",
@@ -782,7 +758,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 2790
+   "ms": 2582
   },
   {
    "id": "sspai",
@@ -791,7 +767,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 1014
+   "ms": 5215
   },
   {
    "id": "arxiv",
@@ -800,7 +776,7 @@
    "kind": "academic",
    "ok": true,
    "count": 15,
-   "ms": 58
+   "ms": 178
   },
   {
    "id": "bbc",
@@ -808,8 +784,8 @@
    "region": "intl",
    "kind": "media",
    "ok": true,
-   "count": 30,
-   "ms": 152
+   "count": 33,
+   "ms": 127
   },
   {
    "id": "bbc-tech",
@@ -818,7 +794,7 @@
    "kind": "tech",
    "ok": true,
    "count": 21,
-   "ms": 151
+   "ms": 54
   },
   {
    "id": "eetimes",
@@ -827,7 +803,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 274
+   "ms": 1314
   },
   {
    "id": "hn",
@@ -836,7 +812,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 1511
+   "ms": 8769
   },
   {
    "id": "reuters",
@@ -845,7 +821,7 @@
    "kind": "media",
    "ok": false,
    "count": 0,
-   "ms": 2710,
+   "ms": 2988,
    "error": "HTTP 404"
   },
   {
@@ -855,7 +831,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 38
+   "ms": 138
   },
   {
    "id": "theverge",
@@ -864,7 +840,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 80
+   "ms": 90
   },
   {
    "id": "un-news",
@@ -873,7 +849,7 @@
    "kind": "official",
    "ok": true,
    "count": 30,
-   "ms": 875
+   "ms": 109
   },
   {
    "id": "zaobao",
@@ -881,8 +857,8 @@
    "region": "intl",
    "kind": "media",
    "ok": true,
-   "count": 21,
-   "ms": 105
+   "count": 19,
+   "ms": 314
   }
  ]
 }
