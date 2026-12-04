@@ -2,12 +2,12 @@
  "meta": {
   "date": "2026-12-04",
   "weekday": "周五",
-  "generatedAt": "2026-12-03T22:04:34.934Z",
+  "generatedAt": "2026-12-04T04:42:24.888Z",
   "mode": "ci",
-  "totalItems": 424,
+  "totalItems": 439,
   "cnSources": 9,
   "cnSourceTotal": 9,
-  "intlSources": 8,
+  "intlSources": 9,
   "intlSourceTotal": 10,
   "schema": 1
  },
@@ -51,7 +51,7 @@
    },
    {
     "label": "科技",
-    "text": "值得记一笔：Jensen Huang says AI chips were s…（BBC）。"
+    "text": "值得记一笔：Bitcoin at two-year low over AI e…（BBC Tech）。"
    },
    {
     "label": "内外",
@@ -59,7 +59,7 @@
    }
   ],
   "actions": [
-   "科技面值得跟进：Jensen Huang says AI chips …。"
+   "科技面值得跟进：Bitcoin at two-year low ove…。"
   ],
   "upcoming": [
    {
@@ -92,33 +92,33 @@
   },
   {
    "label": "科技",
-   "text": "Jensen Huang says AI chips were smugg…（BBC）"
+   "text": "Bitcoin at two-year low over AI encry…（BBC Tech）"
   },
   {
    "label": "合作",
-   "text": "欧盟混动汽车进口配额生效，奇瑞调整 OMODA、JAECOO 德国市场战略（IT之家）"
+   "text": "谷歌宣布投资 170 亿美元建佐治亚数据中心（集邦）"
   },
   {
    "label": "产业",
-   "text": "HBM、SSD、GPU、MLCC产能告急（集邦）"
+   "text": "涵盖洗衣机、净化器、电动牙刷、音箱，卢伟冰预告 4 款小米科技家电旗舰本月见（IT之家）"
   }
  ],
  "impact": [
   {
    "title": "跨境赌博防治条例",
    "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
-   "short": "国务院文件",
+   "short": "最新政策",
    "affects": "行业",
    "horizon": "1 个月内",
    "text": "1月1日 起施行，主要约束机构与企业，个人短期影响有限。"
   },
   {
-   "title": "欧盟混动汽车进口配额生效，奇瑞调整 OMODA、JAECOO 德国市场战略",
-   "url": "https://www.ithome.com/1/036/629.htm",
-   "short": "IT之家",
+   "title": "谷歌宣布投资 170 亿美元建佐治亚数据中心",
+   "url": "https://www.dramx.com/News/server/20261203-41565.html",
+   "short": "集邦",
    "affects": "行业",
    "horizon": "1-3 个月",
-   "text": "合作框架先动，价格和供给要过一段才传到终端。"
+   "text": "产能与就业先动，价格和供给要过一段才传到终端。"
   },
   {
    "title": "HBM、SSD、GPU、MLCC产能告急",
@@ -147,54 +147,54 @@
   "pro": [
    {
     "label": "产业面",
-    "text": "HBM、SSD、GPU、MLCC产能告急（集邦）"
+    "text": "涵盖洗衣机、净化器、电动牙刷、音箱，卢伟冰预告 4 款小米科技…（IT之家）"
    },
    {
     "label": "对外",
-    "text": "欧盟混动汽车进口配额生效，奇瑞调整 OMODA、JAECOO …｜合作类 · 欧盟、欧洲、德国"
+    "text": "谷歌宣布投资 170 亿美元建佐治亚数据中心｜投资类 · 谷歌"
    },
    {
     "label": "技术面",
-    "text": "Jensen Huang says AI chips were…（AI）"
+    "text": "Bitcoin at two-year low over AI…（AI）"
    }
   ]
  },
  "gov": {
-  "headline": "今天国务院层面无新增文件；最近一次文件是 2 天前（12月2日）",
+  "headline": "今天国务院层面无新增文件，政府网要闻 1 条；最近一次文件是 2 天前（12月2日）",
   "todayCount": 0,
-  "newsCount": 0,
+  "newsCount": 1,
   "weekCount": 2,
   "items": [
    {
-    "key": "gov-gwy:https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/202612/content_7087837.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
-    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
+    "url": "https://www.gov.cn/zhengce/202612/content_7087837.htm",
     "date": "2026-12-02",
-    "summary": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
+    "summary": "",
     "categories": [],
     "docNumber": "",
     "effectiveAt": "",
     "excerpt": "为深入推进基础教育高质量发展，加快建设教育强国，经党中央、国务院同意，现提出如下意见。",
-    "org": "国务院文件"
+    "org": "中共中央"
    },
    {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "跨境赌博防治条例",
     "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
     "date": "2026-11-30",
-    "summary": "跨境赌博防治条例",
+    "summary": "",
     "categories": [],
     "docNumber": "国令第852号",
     "effectiveAt": "2027-01-01",
@@ -202,17 +202,17 @@
     "org": "国务院令"
    },
    {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7085661.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7085661.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "基金会管理条例",
     "url": "https://www.gov.cn/zhengce/content/202611/content_7085661.htm",
     "date": "2026-11-10",
-    "summary": "基金会管理条例",
+    "summary": "",
     "categories": [],
     "docNumber": "国令第848号",
     "effectiveAt": "2027-01-01",
@@ -220,88 +220,106 @@
     "org": "国务院令"
    },
    {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7085591.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7085591.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "中医药传统知识保护条例",
     "url": "https://www.gov.cn/zhengce/content/202611/content_7085591.htm",
     "date": "2026-11-09",
-    "summary": "中医药传统知识保护条例",
+    "summary": "",
     "categories": [],
     "docNumber": "国令第850号",
     "effectiveAt": "2027-01-01",
     "excerpt": "国务院第97次常务会议通过，现予公布，自2027年1月1日起施行。",
     "org": "国务院令"
+   },
+   {
+    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7087966.htm",
+    "sourceId": "gov-yaowen",
+    "sourceName": "中国政府网 · 要闻",
+    "short": "要闻",
+    "region": "cn",
+    "kind": "official",
+    "weight": 90,
+    "title": "吴汉圣：增强党在新兴领域号召力凝聚力影响力",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7087966.htm",
+    "date": "2026-12-04",
+    "summary": "",
+    "categories": [],
+    "docNumber": "",
+    "effectiveAt": "",
+    "excerpt": "加强新兴领域党的建设是深入学习贯彻习近平党建思想的重要内容，也是增强党的号召力凝聚力影响力的重要途径。党的二十届五中全会通过的《中共中央关于持之以恒推进全面从严治党若干重大问题的决定》（以下简称《决定》）对突出抓好新兴领域党的建设作出重要部署，充分体现了以习…",
+    "org": "要闻"
    }
   ],
   "recent": [
    {
-    "key": "gov-gwy:https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/202612/content_7087837.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
-    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
+    "url": "https://www.gov.cn/zhengce/202612/content_7087837.htm",
     "date": "2026-12-02",
-    "summary": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
+    "summary": "",
     "categories": [],
     "docNumber": "",
     "effectiveAt": "",
     "excerpt": "为深入推进基础教育高质量发展，加快建设教育强国，经党中央、国务院同意，现提出如下意见。"
    },
    {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "跨境赌博防治条例",
     "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
     "date": "2026-11-30",
-    "summary": "跨境赌博防治条例",
+    "summary": "",
     "categories": [],
     "docNumber": "国令第852号",
     "effectiveAt": "2027-01-01",
     "excerpt": "国务院第100次常务会议通过，现予公布，自2027年1月1日起施行。"
    },
    {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7085661.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7085661.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "基金会管理条例",
     "url": "https://www.gov.cn/zhengce/content/202611/content_7085661.htm",
     "date": "2026-11-10",
-    "summary": "基金会管理条例",
+    "summary": "",
     "categories": [],
     "docNumber": "国令第848号",
     "effectiveAt": "2027-01-01",
     "excerpt": "国务院第96次常务会议修订通过，现予公布，自2027年1月1日起施行。"
    },
    {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7085591.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7085591.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "中医药传统知识保护条例",
     "url": "https://www.gov.cn/zhengce/content/202611/content_7085591.htm",
     "date": "2026-11-09",
-    "summary": "中医药传统知识保护条例",
+    "summary": "",
     "categories": [],
     "docNumber": "国令第850号",
     "effectiveAt": "2027-01-01",
@@ -322,45 +340,45 @@
     "categories": []
    },
    {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7085109.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7085109.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "国务院关于辽宁等9省区国家级自然保护区和国家级风景名胜区整合优化方案的批复",
     "url": "https://www.gov.cn/zhengce/content/202611/content_7085109.htm",
     "date": "2026-11-05",
-    "summary": "国务院关于辽宁等9省区国家级自然保护区和国家级风景名胜区整合优化方案的批复",
+    "summary": "",
     "categories": []
    },
    {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7085098.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
-    "region": "cn",
-    "kind": "official",
-    "weight": 100,
-    "title": "国务院关于修改和废止部分行政法规的决定",
-    "url": "https://www.gov.cn/zhengce/content/202611/content_7085098.htm",
-    "date": "2026-11-05",
-    "summary": "国务院关于修改和废止部分行政法规的决定",
-    "categories": []
-   },
-   {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7085101.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7085101.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "国务院办公厅关于2027年部分节假日安排的通知",
     "url": "https://www.gov.cn/zhengce/content/202611/content_7085101.htm",
     "date": "2026-11-05",
-    "summary": "国务院办公厅关于2027年部分节假日安排的通知",
+    "summary": "",
+    "categories": []
+   },
+   {
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7085098.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "国务院关于修改和废止部分行政法规的决定",
+    "url": "https://www.gov.cn/zhengce/content/202611/content_7085098.htm",
+    "date": "2026-11-05",
+    "summary": "",
     "categories": []
    }
   ],
@@ -369,6 +387,23 @@
  },
  "tech": {
   "items": [
+   {
+    "key": "bbc-tech:https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+    "sourceId": "bbc-tech",
+    "sourceName": "BBC Technology",
+    "short": "BBC Tech",
+    "region": "intl",
+    "kind": "tech",
+    "weight": 78,
+    "title": "Bitcoin at two-year low over AI encryption fears",
+    "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-04",
+    "summary": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
+    "categories": [],
+    "tag": "AI",
+    "raw": 98.9,
+    "score": 138.46
+   },
    {
     "key": "bbc:https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
     "sourceId": "bbc",
@@ -404,89 +439,66 @@
     "score": 128.94
    },
    {
-    "key": "eetimes:https://www.eetimes.com/lets-get-physical-ai-with-humanoid-robotics/",
-    "sourceId": "eetimes",
-    "sourceName": "EE Times",
-    "short": "EE Times",
-    "region": "intl",
-    "kind": "tech",
-    "weight": 74,
-    "title": "Let’s Get Physical (AI) with Humanoid Robotics",
-    "url": "https://www.eetimes.com/lets-get-physical-ai-with-humanoid-robotics/",
-    "date": "2026-12-03",
-    "summary": "Physical AI is moving from factory automation to autonomous robots as edge AI, sensors, and automotive tech converge. The post Let’s Get Physical (AI) with Humanoid Robotics appeared first on EE Times .",
-    "categories": [
-     "Blog",
-     "AI and Big Data",
-     "Humanoid Robotics",
-     "Physical AI",
-     "Robotics"
-    ],
-    "tag": "AI",
-    "raw": 87.7,
-    "score": 122.78
-   },
-   {
-    "key": "ithome:https://www.ithome.com/1/036/643.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 58,
-    "title": "Cloudflare 计划 2027 年全面转向后量子加密，比原计划提前两年",
-    "url": "https://www.ithome.com/1/036/643.htm",
-    "date": "2026-12-03",
-    "summary": "IT之家 12 月 3 日消息，据科技媒体 MacObserver 今天报道，Cloudflare 宣布加速后量子密码技术转型， 将全面实现后量子安全加密的目标从 2029 年提前至 2027 年 。 据报道，Cloudflare 的这项计划名为“Project Quantum Leap”，旨在应对量子计算和 AI 快速发展对现有互联网加密体系带来的安全威胁。 目前 HTTPS 连接、数字证书、银行交易和私人通信主要使用 RSA、椭圆…",
-    "categories": [],
-    "tag": "前沿",
-    "raw": 78.9,
-    "score": 90.735
-   },
-   {
-    "key": "ithome:https://www.ithome.com/1/036/611.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 58,
-    "title": "小马智行获长沙自动驾驶汽车测试号牌，第七代 Robotaxi 开展 L4 级路测",
-    "url": "https://www.ithome.com/1/036/611.htm",
-    "date": "2026-12-03",
-    "summary": "IT之家 12 月 3 日消息，小马智行今日发文，11 月 30 日，国家重点研发计划“车路云协同关键技术验证及综合应用示范项目”启动会暨自动驾驶汽车测试号牌发放仪式在长沙举行。 小马智行获颁长沙市自动驾驶汽车测试号牌，这意味着小马智行正式进入长沙智能网联汽车测试体系 。 IT之家从官方介绍获悉，长沙是全国 20 个智能网联汽车“车路云一体化”应用试点城市之一，测试场景、产业集群、科研平台与试点政策条件成熟，为智能网联汽车技术攻关、场…",
-    "categories": [],
-    "tag": "前沿",
-    "raw": 78.9,
-    "score": 90.735
-   },
-   {
-    "key": "dramx:https://www.dramx.com/News/Memory/20261203-41566.html",
+    "key": "dramx:https://www.dramx.com/News/made-sealing/20261204-41570.html",
     "sourceId": "dramx",
     "sourceName": "TrendForce 集邦咨询",
     "short": "集邦",
     "region": "cn",
     "kind": "tech",
     "weight": 66,
-    "title": "供需博弈下的端侧AI新解法：当SSD开始“分担”显存",
-    "url": "https://www.dramx.com/News/Memory/20261203-41566.html",
+    "title": "马斯克：人形机器人将于 2027 年四季度规模化生产",
+    "url": "https://www.dramx.com/News/made-sealing/20261204-41570.html",
     "date": "2026-12-04",
     "summary": "",
     "categories": [],
-    "tag": "半导体",
+    "tag": "前沿",
     "raw": 88.30000000000001,
-    "score": 83.885
+    "score": 101.545
    },
    {
-    "key": "dramx:https://www.dramx.com/News/made-sealing/20261203-41564.html",
+    "key": "ithome:https://www.ithome.com/1/036/849.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "Momenta 拿下长沙市自动驾驶汽车测试号牌，可在当地开展路测",
+    "url": "https://www.ithome.com/1/036/849.htm",
+    "date": "2026-12-04",
+    "summary": "IT之家 12 月 4 日消息，Momenta 今天（4 日）上午通过公众号宣布，11 月 30 日，Momenta 获颁长沙市自动驾驶汽车测试号牌，可在当地开展自动驾驶道路测试。此次获牌进一步拓展了 Momenta Robotaxi 在国内的测试范围。 IT之家从官方新闻稿获悉，长沙是 全国首批智能网联汽车“车路云一体化”应用试点城市之一 ，测试路网覆盖商圈、景区、高校和居住区等多类场景。 获牌后，Momenta 将在当地开展 Ro…",
+    "categories": [],
+    "tag": "前沿",
+    "raw": 87.9,
+    "score": 101.085
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/036/794.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "马斯克：特斯拉 Optimus 人形机器人预计 2027 年 Q4 规模化生产",
+    "url": "https://www.ithome.com/1/036/794.htm",
+    "date": "2026-12-04",
+    "summary": "IT之家 12 月 4 日消息，特斯拉 CEO 埃隆 · 马斯克于当地时间周四表示， 他预计通用型 Optimus 人形机器人将在“大约一年后”上市 。 马斯克在特斯拉 2026 年度股东大会上表示，从长远来看，Optimus 人形机器人预计将占特斯拉收入的 80%。“我认为这也是未来令人惊叹的一部分。谁不想拥有自己的个人 C-3PO 或 R2-D2 呢？我觉得每个人都会想要这样的东西，”他强调说。（IT之家注：C-3PO 和 R2-…",
+    "categories": [],
+    "tag": "前沿",
+    "raw": 87.9,
+    "score": 101.085
+   },
+   {
+    "key": "dramx:https://www.dramx.com/News/cailiao-shebei/20261204-41569.html",
     "sourceId": "dramx",
     "sourceName": "TrendForce 集邦咨询",
     "short": "集邦",
     "region": "cn",
     "kind": "tech",
     "weight": 66,
-    "title": "富士胶片宣布180亿日元，加码ArF光刻胶研发",
-    "url": "https://www.dramx.com/News/made-sealing/20261203-41564.html",
+    "title": "剑桥科技 15.2 亿元入股苏州鼎芯，绑定磷化铟光芯片供应",
+    "url": "https://www.dramx.com/News/cailiao-shebei/20261204-41569.html",
     "date": "2026-12-04",
     "summary": "",
     "categories": [],
@@ -496,35 +508,14 @@
    }
   ],
   "counts": {
-   "total": 162,
-   "today": 20,
-   "semiconductor": 15,
-   "ai": 42
+   "total": 171,
+   "today": 72,
+   "semiconductor": 20,
+   "ai": 43
   }
  },
  "coop": {
   "items": [
-   {
-    "key": "ithome:https://www.ithome.com/1/036/629.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "合作",
-    "weight": 58,
-    "title": "欧盟混动汽车进口配额生效，奇瑞调整 OMODA、JAECOO 德国市场战略",
-    "url": "https://www.ithome.com/1/036/629.htm",
-    "date": "2026-12-03",
-    "summary": "IT之家 12 月 3 日消息，据德国《商报》（Handelsblatt）12 月 2 日报道，奇瑞集团旗下 OMODA（欧萌达）和 JAECOO（杰酷）两大汽车品牌将调整德国市场的产品战略。 受欧盟新实施的混合动力汽车进口配额限制影响，这两大品牌计划从 2027 年起减少对混合动力车型的依赖，转而以传统燃油车和纯电动车为主。 奇瑞原本将混合动力技术作为 OMODA 和 JAECOO 开拓欧洲市场的重要卖点，但欧盟新的进口限制增加了混…",
-    "categories": [],
-    "where": [
-     "欧盟",
-     "欧洲",
-     "德国"
-    ],
-    "firms": [],
-    "score": 53
-   },
    {
     "key": "dramx:https://www.dramx.com/News/server/20261203-41565.html",
     "sourceId": "dramx",
@@ -543,51 +534,43 @@
      "谷歌"
     ],
     "score": 43
-   },
-   {
-    "key": "dramx:https://www.dramx.com/News/made-sealing/20261203-41559.html",
-    "sourceId": "dramx",
-    "sourceName": "TrendForce 集邦咨询",
-    "short": "集邦",
-    "region": "cn",
-    "kind": "投资",
-    "weight": 66,
-    "title": "日本陶瓷制造商NGK宣布投资2065亿日元",
-    "url": "https://www.dramx.com/News/made-sealing/20261203-41559.html",
-    "date": "2026-12-04",
-    "summary": "",
-    "categories": [],
-    "where": [
-     "日本"
-    ],
-    "firms": [],
-    "score": 41
-   },
-   {
-    "key": "ithome:https://www.ithome.com/1/036/630.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "机制",
-    "weight": 58,
-    "title": "阿里速卖通与比亚迪达成出海合作，首站落地英国并上架两款车型",
-    "url": "https://www.ithome.com/1/036/630.htm",
-    "date": "2026-12-03",
-    "summary": "IT之家 12 月 3 日消息，12 月 1 日，阿里巴巴旗下跨境电商平台速卖通（AliExpress）与比亚迪在 2026 年上海法兰克福汽配展期间宣布达成海外市场合作。 比亚迪官方旗舰店已在速卖通上线，首批上架两款车型，并加入平台 Brand+ 品牌出海项目，首站选择英国。速卖通表示，未来还将为更多中国新能源汽车品牌提供覆盖海外市场的全链路品牌营销解决方案。 在黑五期间，英国速卖通用户可在线购买 Dolphin G DM-i 与 …",
-    "categories": [],
-    "where": [
-     "英国"
-    ],
-    "firms": [],
-    "score": 37
    }
   ],
-  "total": 4,
+  "total": 1,
   "note": ""
  },
  "industry": {
   "items": [
+   {
+    "key": "ithome:https://www.ithome.com/1/036/815.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "涵盖洗衣机、净化器、电动牙刷、音箱，卢伟冰预告 4 款小米科技家电旗舰本月见",
+    "url": "https://www.ithome.com/1/036/815.htm",
+    "date": "2026-12-04",
+    "summary": "IT之家 12 月 4 日消息，今天（4 日）上午，小米集团合伙人兼总裁、手机部总裁、小米品牌总经理卢伟冰在微博发文宣布，12 月准备了 4 款科技家电旗舰新品。 卢伟冰还分享了这些产品背后的“一些创新思考”，IT之家附上原文如下： 小米科技家电，新技术，新体验 家电是一个非常成熟的产业，但大家对美好生活的期待，一直在变化。技术在进步，生活方式在改变，但一些家电的使用体验，还没有跟上时代的脚步。 我认为，成熟行业的创新机会，不仅在于提…",
+    "categories": [],
+    "score": 59
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/036/814.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "特斯拉汽车充电站虚拟排队系统在美国实际投用遇阻，部分车主素质不佳导致插队问题频发",
+    "url": "https://www.ithome.com/1/036/814.htm",
+    "date": "2026-12-04",
+    "summary": "IT之家 12 月 4 日消息，随着节假日期间特斯拉超级充电站（Supercharger）客流量持续增加，部分热门站点经常出现车辆排队等候充电的情况。为缓解这一问题，特斯拉此前测试了一套虚拟排队系统，近期已将其推广至美国 300 多个充电站。不过，该系统在实际使用中暴露出不少问题，许多车主反映部分无良司机并不遵守虚拟队列顺序。 按照这套机制，车辆抵达繁忙的超级充电站后，系统会提示车主加入等候名单，并提供预计等待时间。轮到车主后，系统会…",
+    "categories": [],
+    "score": 59
+   },
    {
     "key": "dramx:https://www.dramx.com/News/server/20261106-41404.html",
     "sourceId": "dramx",
@@ -619,52 +602,19 @@
     "score": 57
    },
    {
-    "key": "zaobao:https://www.zaobao.com.sg/news/singapore/story20261203-10101513?ref=today-news-section-card-1",
-    "sourceId": "zaobao",
-    "sourceName": "联合早报",
-    "short": "早报",
-    "region": "intl",
+    "key": "huanqiu:https://world.huanqiu.com/article/4UHayI1vgO2",
+    "sourceId": "huanqiu",
+    "sourceName": "环球网",
+    "short": "环球",
+    "region": "cn",
     "kind": "media",
-    "weight": 64,
-    "title": "越新工业园2.0可助越南实现经济目标 也为新加坡企业开拓发展空间",
-    "url": "https://www.zaobao.com.sg/news/singapore/story20261203-10101513?ref=today-news-section-card-1",
+    "weight": 56,
+    "title": "美议员鼓动\"立法封堵中国汽车\",中方:停止将经贸问题政治化",
+    "url": "https://world.huanqiu.com/article/4UHayI1vgO2",
     "date": "2026-12-04",
     "summary": "",
     "categories": [],
-    "score": 56
-   },
-   {
-    "key": "qbitai:https://www.qbitai.com/2026/12/514540.html",
-    "sourceId": "qbitai",
-    "sourceName": "量子位",
-    "short": "量子位",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 72,
-    "title": "魏牌三车齐发！首款纯电旗舰开启预订，混合固液电池5分钟补能260km",
-    "url": "https://www.qbitai.com/2026/12/514540.html",
-    "date": "2026-12-03",
-    "summary": "魏牌迈向全动力布局",
-    "categories": [
-     "智能车参考",
-     "魏牌"
-    ],
     "score": 52
-   },
-   {
-    "key": "ithome:https://www.ithome.com/1/036/638.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 58,
-    "title": "法国总统马克龙：欧洲必须参与 AI 竞争，不能只做中美技术的消费者",
-    "url": "https://www.ithome.com/1/036/638.htm",
-    "date": "2026-12-03",
-    "summary": "IT之家 12 月 3 日消息，据彭博社报道，法国总统马克龙今日在法国巴黎大皇宫出席第二届 Adopt AI 峰会。他在讲话中表示，为应对中美竞争，欧洲必须打造自己的人工智能。 IT之家从原报道获悉，马克龙表示：“ 欧洲别无选择 ， 必须参与 AI 竞争 ，因为这关系到我们将如何塑造自己的未来。如果我们不想仅仅成为美国或中国技术方案的消费者，就必须下决心塑造未来，开展创新、创办企业，确保我们采用欧洲自己的 AI 解决方案，并充分利用欧…",
-    "categories": [],
-    "score": 51
    }
   ],
   "total": 9,
@@ -672,10 +622,10 @@
  },
  "consensus": {
   "available": true,
-  "intlSourcesUp": 8,
+  "intlSourcesUp": 9,
   "cnSourcesUp": 9,
   "topics": [],
-  "note": "境外 8 个源、境内 9 个源同时覆盖；配对规则 = 同一议题 + 共享实体，语气按标题情绪词估算。",
+  "note": "境外 9 个源、境内 9 个源同时覆盖；配对规则 = 同一议题 + 共享实体，语气按标题情绪词估算。",
   "cnOnly": []
  },
  "health": [
@@ -686,7 +636,7 @@
    "kind": "tech",
    "ok": true,
    "count": 16,
-   "ms": 2429
+   "ms": 3166
   },
   {
    "id": "gov-gwy",
@@ -695,7 +645,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1361
+   "ms": 751
   },
   {
    "id": "gov-yaowen",
@@ -704,7 +654,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1590
+   "ms": 801
   },
   {
    "id": "gov-zuixin",
@@ -713,7 +663,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1667
+   "ms": 712
   },
   {
    "id": "guancha",
@@ -722,7 +672,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 1121
+   "ms": 2054
   },
   {
    "id": "huanqiu",
@@ -731,7 +681,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 1103
+   "ms": 1304
   },
   {
    "id": "ithome",
@@ -740,7 +690,7 @@
    "kind": "tech",
    "ok": true,
    "count": 40,
-   "ms": 1954
+   "ms": 915
   },
   {
    "id": "qbitai",
@@ -749,7 +699,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 2599
+   "ms": 4122
   },
   {
    "id": "sspai",
@@ -758,17 +708,16 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 1084
+   "ms": 1447
   },
   {
    "id": "arxiv",
    "name": "arXiv cs.AI",
    "region": "intl",
    "kind": "academic",
-   "ok": false,
-   "count": 0,
-   "ms": 30001,
-   "error": "硬超时 30s"
+   "ok": true,
+   "count": 15,
+   "ms": 55
   },
   {
    "id": "bbc",
@@ -777,7 +726,7 @@
    "kind": "media",
    "ok": true,
    "count": 38,
-   "ms": 180
+   "ms": 395
   },
   {
    "id": "bbc-tech",
@@ -786,7 +735,7 @@
    "kind": "tech",
    "ok": true,
    "count": 21,
-   "ms": 160
+   "ms": 97
   },
   {
    "id": "eetimes",
@@ -795,7 +744,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 190
+   "ms": 189
   },
   {
    "id": "hn",
@@ -804,7 +753,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 4614
+   "ms": 272
   },
   {
    "id": "reuters",
@@ -813,7 +762,7 @@
    "kind": "media",
    "ok": false,
    "count": 0,
-   "ms": 2650,
+   "ms": 2625,
    "error": "HTTP 404"
   },
   {
@@ -823,7 +772,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 40
+   "ms": 69
   },
   {
    "id": "theverge",
@@ -832,7 +781,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 26
+   "ms": 110
   },
   {
    "id": "un-news",
@@ -841,7 +790,7 @@
    "kind": "official",
    "ok": true,
    "count": 30,
-   "ms": 141
+   "ms": 33
   },
   {
    "id": "zaobao",
@@ -850,7 +799,7 @@
    "kind": "media",
    "ok": true,
    "count": 19,
-   "ms": 295
+   "ms": 118
   }
  ]
 }
