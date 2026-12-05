@@ -2,9 +2,9 @@
  "meta": {
   "date": "2026-12-05",
   "weekday": "周六",
-  "generatedAt": "2026-12-05T04:13:36.467Z",
+  "generatedAt": "2026-12-05T12:27:39.972Z",
   "mode": "ci",
-  "totalItems": 436,
+  "totalItems": 428,
   "cnSources": 9,
   "cnSourceTotal": 9,
   "intlSources": 9,
@@ -14,14 +14,14 @@
  "day": {
   "type": "前瞻性一天",
   "dist": {
-   "normal": 35,
-   "possibility": 17,
-   "foresight": 47
+   "normal": 21,
+   "possibility": 15,
+   "foresight": 65
   },
   "score": {
-   "sF": 49,
+   "sF": 81,
    "sP": 18,
-   "sN": 37
+   "sN": 25
   },
   "oneLine": "今天的关键词是「倒计时」：有明确的未来时间点，现在就把日程往前排更划算。",
   "signals": [
@@ -34,8 +34,20 @@
    {
     "bucket": "possibility",
     "w": 9,
-    "text": "市场异动 1 条：瑞银报告：2026 全球亿万富豪首破 3000…",
+    "text": "市场异动 1 条：鸿海精密 11 月销售额达 1.26 万亿新台…",
     "tag": "market"
+   },
+   {
+    "bucket": "foresight",
+    "w": 8,
+    "text": "技术节点：国际首次：我国全无线脑机接口随“小鼠航天员”奔赴太空",
+    "tag": "tech-anchor"
+   },
+   {
+    "bucket": "foresight",
+    "w": 8,
+    "text": "技术节点：我国首台自研 4500 米级深海遥控潜水器：“海马”号水下机器…",
+    "tag": "tech-anchor"
    },
    {
     "bucket": "foresight",
@@ -57,15 +69,15 @@
    },
    {
     "label": "科技",
-    "text": "值得记一笔：OpenAI’s annualized revenue repor…（TC）。"
+    "text": "值得记一笔：Keep AI under human control or ri…（BBC）。"
    },
    {
     "label": "内外",
-    "text": "今天没有一个议题被两侧同时提及，属于信息上比较「各说各话」的一天。"
+    "text": "同一件事两边都在说：地缘冲突。境内 1 条、境外 3 条，语气基本同向。"
    }
   ],
   "actions": [
-   "科技面值得跟进：OpenAI’s annualized revenue…。"
+   "科技面值得跟进：Keep AI under human control…。"
   ],
   "upcoming": [
    {
@@ -98,15 +110,15 @@
   },
   {
    "label": "科技",
-   "text": "OpenAI’s annualized revenue reportedl…（TC）"
-  },
-  {
-   "label": "合作",
-   "text": "“美国史上最大的单笔工业投资”：台积电美国第五座芯片厂动工（IT之家）"
+   "text": "Keep AI under human control or risk e…（BBC）"
   },
   {
    "label": "产业",
-   "text": "最高 250 次充放电：你补的维生素 B12，竟成为锌空气电池的“加速器”（IT之家）"
+   "text": "盐 + 煤热量接力，我国首个“零功率”上网项目投产（IT之家）"
+  },
+  {
+   "label": "内外",
+   "text": "地缘冲突：境内 1 条 / 境外 3 条，语气同向"
   }
  ],
  "impact": [
@@ -119,20 +131,20 @@
    "text": "1月1日 起施行，主要约束机构与企业，个人短期影响有限。"
   },
   {
-   "title": "“美国史上最大的单笔工业投资”：台积电美国第五座芯片厂动工",
-   "url": "https://www.ithome.com/1/037/358.htm",
-   "short": "IT之家",
-   "affects": "行业",
-   "horizon": "1-3 个月",
-   "text": "产能与就业先动，价格和供给要过一段才传到终端。"
-  },
-  {
    "title": "HBM、SSD、GPU、MLCC产能告急",
    "url": "https://www.dramx.com/News/server/20261106-41404.html",
    "short": "集邦",
    "affects": "两者",
    "horizon": "1-3 个月",
    "text": "价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
+  },
+  {
+   "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+   "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+   "short": "BBC",
+   "affects": "行业",
+   "horizon": "明年",
+   "text": "技术侧的变化不会立刻改变你的选择，但会影响明年的价格与供给。"
   }
  ],
  "summary": {
@@ -153,22 +165,22 @@
   "pro": [
    {
     "label": "产业面",
-    "text": "最高 250 次充放电：你补的维生素 B12，竟成为锌空气电池…（IT之家）"
-   },
-   {
-    "label": "对外",
-    "text": "“美国史上最大的单笔工业投资”：台积电美国第五座芯片厂动工｜投资类 · 美国、苹果、高通"
+    "text": "盐 + 煤热量接力，我国首个“零功率”上网项目投产（IT之家）"
    },
    {
     "label": "技术面",
-    "text": "OpenAI’s annualized revenue rep…（AI）"
+    "text": "Keep AI under human control or …（AI）"
+   },
+   {
+    "label": "要盯的数",
+    "text": "市场异动 1 条：鸿海精密 11 月销售额达 1.26 万亿新台…"
    }
   ]
  },
  "gov": {
-  "headline": "今天国务院层面无新增文件；最近一次文件是 3 天前（12月2日）",
+  "headline": "今天国务院层面无新增文件，政府网要闻 3 条；最近一次文件是 3 天前（12月2日）",
   "todayCount": 0,
-  "newsCount": 0,
+  "newsCount": 3,
   "weekCount": 2,
   "items": [
    {
@@ -242,6 +254,24 @@
     "effectiveAt": "2027-01-01",
     "excerpt": "国务院第97次常务会议通过，现予公布，自2027年1月1日起施行。",
     "org": "国务院令"
+   },
+   {
+    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7088029.htm",
+    "sourceId": "gov-yaowen",
+    "sourceName": "中国政府网 · 要闻",
+    "short": "要闻",
+    "region": "cn",
+    "kind": "official",
+    "weight": 90,
+    "title": "何立峰同法国经济、财政和工业、能源与数字主权部部长莱斯屈尔举行视频通话",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088029.htm",
+    "date": "2026-12-05",
+    "summary": "",
+    "categories": [],
+    "docNumber": "",
+    "effectiveAt": "",
+    "excerpt": "国务院副总理何立峰5日应约同对话法方牵头人，法国经济、财政和工业、能源与数字主权部部长莱斯屈尔举行视频通话，就近期中法经济财金合作和双方共同关心的问题深入交换意见。",
+    "org": "要闻"
    }
   ],
   "recent": [
@@ -376,59 +406,77 @@
  "tech": {
   "items": [
    {
-    "key": "techcrunch:https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-    "sourceId": "techcrunch",
-    "sourceName": "TechCrunch",
-    "short": "TC",
-    "region": "intl",
-    "kind": "tech",
-    "weight": 68,
-    "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-    "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-    "date": "2026-12-05",
-    "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-    "categories": [
-     "TC",
-     "AI",
-     "OpenAI"
-    ],
-    "tag": "AI",
-    "raw": 93.4,
-    "score": 130.76
-   },
-   {
-    "key": "bbc:https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+    "key": "bbc:https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
     "sourceId": "bbc",
     "sourceName": "BBC World",
     "short": "BBC",
     "region": "intl",
     "kind": "media",
     "weight": 82,
-    "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-    "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-04",
-    "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+    "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+    "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-05",
+    "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
     "categories": [],
     "tag": "AI",
-    "raw": 92.1,
-    "score": 128.94
+    "raw": 101.1,
+    "score": 141.54
    },
    {
-    "key": "un-news:https://news.un.org/feed/view/zh/story/2026/12/1143306",
-    "sourceId": "un-news",
-    "sourceName": "联合国新闻（中文）",
-    "short": "联合国",
+    "key": "bbc:https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
+    "sourceId": "bbc",
+    "sourceName": "BBC World",
+    "short": "BBC",
     "region": "intl",
-    "kind": "official",
-    "weight": 80,
-    "title": "全球贸易总额2026年预计再创历史新高 但增长集中在特定经济体和行业",
-    "url": "https://news.un.org/feed/view/zh/story/2026/12/1143306",
-    "date": "2026-12-04",
-    "summary": "联合国贸易和发展会议周五发布的最新《全球贸易动态》报告指出，预计2026年全球贸易总额将达到约41万亿美元，较2025年增长超过5万亿美元，再创历史新高。然而，贸易增长主要受到价格上涨和人工智能相关商品贸易快速增长的推动，增长在不同经济体、行业和贸易伙伴之间日益集中，全球贸易失衡也在持续扩大。",
+    "kind": "media",
+    "weight": 82,
+    "title": "Meet the face behind a viral AI chatbot",
+    "url": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-05",
+    "summary": "An AI chatbot modelled on real a woman has gone viral - with some clips being viewed more than 70 million times.",
     "categories": [],
     "tag": "AI",
-    "raw": 91,
-    "score": 127.39999999999999
+    "raw": 101.1,
+    "score": 141.54
+   },
+   {
+    "key": "bbc-tech:https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss",
+    "sourceId": "bbc-tech",
+    "sourceName": "BBC Technology",
+    "short": "BBC Tech",
+    "region": "intl",
+    "kind": "tech",
+    "weight": 78,
+    "title": "Anthropic investor warns of 'human extinction' threat from AI",
+    "url": "https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-05",
+    "summary": "Billionaire Skype co-founder and Anthropic investor Jaan Tallinn told the BBC that governments are not braced for the true impact of AI and they must take steps to regulate it.",
+    "categories": [],
+    "tag": "AI",
+    "raw": 98.9,
+    "score": 138.46
+   },
+   {
+    "key": "qbitai:https://www.qbitai.com/2026/12/515122.html",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "short": "量子位",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 72,
+    "title": "给机器人算时薪、给skill建工厂，逐际动力又爆非共识了",
+    "url": "https://www.qbitai.com/2026/12/515122.html",
+    "date": "2026-12-05",
+    "summary": "机器的身体可以被丢进火炉，但本事得留下来。",
+    "categories": [
+     "资讯",
+     "具身智能",
+     "机器人",
+     "逐际动力"
+    ],
+    "tag": "前沿",
+    "raw": 91.6,
+    "score": 105.33999999999999
    },
    {
     "key": "dramx:https://www.dramx.com/News/made-sealing/20261204-41570.html",
@@ -448,163 +496,81 @@
     "score": 101.545
    },
    {
-    "key": "ithome:https://www.ithome.com/1/037/363.htm",
+    "key": "ithome:https://www.ithome.com/1/037/521.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "特斯拉股东大会现场观众呼吁暂缓停产 Cybertruck，马斯克松口“到时候再看”",
-    "url": "https://www.ithome.com/1/037/363.htm",
+    "title": "国际首次：我国全无线脑机接口随“小鼠航天员”奔赴太空",
+    "url": "https://www.ithome.com/1/037/521.htm",
     "date": "2026-12-05",
-    "summary": "IT之家 12 月 5 日消息，据《商业内幕》报道，特斯拉股东大会上，Cybertruck 俨然成为了一头身披不锈钢外壳的“巨象”，是全场无法回避的话题。 投资者急切等待特斯拉与 SpaceX 潜在合并事宜的更多消息，以及 Optimus 机器人的最新进展。然而，真正引发全场最大反响的，却是即将停产的 Cybertruck。 当地时间 3 日的股东问答环节中，特斯拉 CEO 埃隆 · 马斯克首次提及 Cybertruck，现场观众随即…",
+    "summary": "IT之家 12 月 5 日消息，12 月 2 日 19 时 56 分，我国在酒泉卫星发射中心使用快舟十一号遥十运载火箭， 成功将迪迩六号、迪迩十一号空间试验器组合体发射升空 ，组合体顺利进入预定轨道，发射任务取得圆满成功。 据央视新闻今日报道， 4 只经地面训练和科学选拔的小鼠搭乘 AiTEM-2S 太空小鼠无人智能实验舱升空 ，执行在轨脑科学实验任务。 其中，“航思”“航灵”两只小鼠体内植入了西工大团队研制的“霄遥”脑机 1 号全无…",
     "categories": [],
     "tag": "前沿",
     "raw": 87.9,
     "score": 101.085
    },
    {
-    "key": "guancha:https://www.guancha.cn/kegongliliang/2026_12_04_911116.shtml",
-    "sourceId": "guancha",
-    "sourceName": "观察者网",
-    "short": "观察者",
+    "key": "ithome:https://www.ithome.com/1/037/491.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
     "region": "cn",
-    "kind": "media",
-    "weight": 60,
-    "title": "机器人的技能点，怎么点？",
-    "url": "https://www.guancha.cn/kegongliliang/2026_12_04_911116.shtml",
-    "date": "2026-12-04",
-    "summary": "",
+    "kind": "tech",
+    "weight": 58,
+    "title": "我国首台自研 4500 米级深海遥控潜水器：“海马”号水下机器人完成 1000 潜次作业任务",
+    "url": "https://www.ithome.com/1/037/491.htm",
+    "date": "2026-12-05",
+    "summary": "IT之家 12 月 5 日消息，据央视新闻从自然资源部了解到，今天（12 月 5 日）， 我国首台自主研发的 4500 米级深海遥控潜水器“海马”号，圆满完成第 1000 潜 次作业任务。 目前，“海马”号已谱系化发展至 3 台，核心部件国产化率达 100%，作业能力提升至 6000 米级， 可覆盖全球 98% 海域面积 。 IT之家注： “海马”号具备 10 吨级独立打捞能力， 已完成上百项深海搜寻打捞任务，还可以在海底完成精细作业…",
     "categories": [],
     "tag": "前沿",
-    "raw": 76,
-    "score": 87.39999999999999
-   },
-   {
-    "key": "un-news:https://news.un.org/feed/view/zh/story/2026/12/1143310",
-    "sourceId": "un-news",
-    "sourceName": "联合国新闻（中文）",
-    "short": "联合国",
-    "region": "intl",
-    "kind": "official",
-    "weight": 80,
-    "title": "联合国难民署确认发生网络安全事件 约66万人个人数据可能泄露",
-    "url": "https://news.un.org/feed/view/zh/story/2026/12/1143310",
-    "date": "2026-12-04",
-    "summary": "联合国难民署确认，其“难民健康综合信息系统”发生网络安全事件。一名外部威胁行为者利用该平台的漏洞，未经授权访问了系统存储的个人及健康相关数据，可能影响约66万人，其中包括来自11个国家的约14万人，其数据包含敏感健康信息。",
-    "categories": [],
-    "tag": "半导体",
-    "raw": 91,
-    "score": 86.45
+    "raw": 87.9,
+    "score": 101.085
    }
   ],
   "counts": {
    "total": 174,
-   "today": 60,
-   "semiconductor": 20,
-   "ai": 47
+   "today": 86,
+   "semiconductor": 17,
+   "ai": 49
   }
  },
  "coop": {
-  "items": [
-   {
-    "key": "ithome:https://www.ithome.com/1/037/358.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "投资",
-    "weight": 58,
-    "title": "“美国史上最大的单笔工业投资”：台积电美国第五座芯片厂动工",
-    "url": "https://www.ithome.com/1/037/358.htm",
-    "date": "2026-12-05",
-    "summary": "IT之家 12 月 5 日消息，科技媒体 The Verge 今天（12 月 5 日）发布博文， 报道称台积电在美国亚利桑那州凤凰城开始动工建设第五座芯片工厂，标志着台积电进一步扩大美国制造布局。 报道称在本次工厂奠基仪式中，美国总统特朗普在活动上发表讲话，称其为“美国历史上最大的单笔工业投资”。IT之家附上相关视频如下： 苹果董事会执行主席蒂姆 · 库克（Tim Cook）、AMD 首席执行官苏姿丰以及高通首席执行官克里斯蒂亚诺 ·…",
-    "categories": [],
-    "where": [
-     "美国"
-    ],
-    "firms": [
-     "苹果",
-     "高通",
-     "台积电"
-    ],
-    "score": 67
-   },
-   {
-    "key": "zaobao:https://www.zaobao.com.sg/news/singapore/story20261204-10106381?ref=today-news-section-card-9",
-    "sourceId": "zaobao",
-    "sourceName": "联合早报",
-    "short": "早报",
-    "region": "intl",
-    "kind": "合作",
-    "weight": 64,
-    "title": "新加坡不太可能以印尼绿电报价进口电力 能源贸工部：用户难接受五至七成溢价",
-    "url": "https://www.zaobao.com.sg/news/singapore/story20261204-10106381?ref=today-news-section-card-9",
-    "date": "2026-12-05",
-    "summary": "",
-    "categories": [],
-    "where": [
-     "新加坡",
-     "印尼"
-    ],
-    "firms": [],
-    "score": 48
-   },
-   {
-    "key": "ithome:https://www.ithome.com/1/037/373.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "投资",
-    "weight": 58,
-    "title": "台积电回应“对美投资追加 1000 亿美元”：未新增投资承诺",
-    "url": "https://www.ithome.com/1/037/373.htm",
-    "date": "2026-12-05",
-    "summary": "IT之家 12 月 5 日消息，路透社今天（12 月 5 日）发布博文，报道称台积电回应“对美投资追加 1,000 亿美元 （IT之家注：现汇率约合 6,680.6 亿元人民币） ”消息， 表示目前官方公布的在美投资总额仍为 2,650 亿美元 （现汇率约合 1.77 万亿元人民币） ，并未新增投资承诺。 在台积电亚利桑那州厂区扩建暨第五期工程动土典礼上，美国总统特朗普表示新启动的南厂区，将让台积电在亚利桑那州的总投资达到 3,650…",
-    "categories": [],
-    "where": [
-     "美国"
-    ],
-    "firms": [
-     "台积电"
-    ],
-    "score": 47
-   }
-  ],
-  "total": 3,
-  "note": ""
+  "items": [],
+  "total": 0,
+  "note": "今天没有抓到明确的中外合作类条目。"
  },
  "industry": {
   "items": [
    {
-    "key": "ithome:https://www.ithome.com/1/037/377.htm",
+    "key": "ithome:https://www.ithome.com/1/037/534.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "最高 250 次充放电：你补的维生素 B12，竟成为锌空气电池的“加速器”",
-    "url": "https://www.ithome.com/1/037/377.htm",
+    "title": "盐 + 煤热量接力，我国首个“零功率”上网项目投产",
+    "url": "https://www.ithome.com/1/037/534.htm",
     "date": "2026-12-05",
-    "summary": "IT之家 12 月 5 日消息，西班牙科尔多瓦大学上月（2026 年 11 月）发布博文，其研究团队成功研发可充电锌空气电池原型， 以维生素 B12 作为催化剂，成功实现最高 250 次充放电循环，为更安全、轻便且可持续的储能技术提供了新思路。 维生素 B12（又称钴胺素）是一种水溶性 B 族维生素，也是人体制造红细胞、维持神经系统正常运作和合成 DNA 不可缺少的营养素。 它因分子中心含钴元素而得名，人体无法自行合成，必须通过食物或…",
+    "summary": "IT之家 12 月 5 日消息，据央视新闻报道，我国首个“零功率”上网项目 12 月 5 日在唐山大唐王滩发电公司正式投产。 据介绍， “零功率”上网是指火电机组发电先不送上电网 ，而是转换成热暂时储存起来，为风电、光伏等新能源腾出空间，在无风或夜间等新能源发电能力不足的时段快速顶上，保障电网安全稳定运行。 IT之家注意到，项目配套 120 兆瓦电加热装置和 480 兆瓦时熔盐储热系统，安装 390℃ 高温熔盐罐与 210℃ 低温熔盐…",
     "categories": [],
     "score": 59
    },
    {
-    "key": "ithome:https://www.ithome.com/1/037/349.htm",
+    "key": "ithome:https://www.ithome.com/1/037/517.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "马斯克确认将为特斯拉引入车载投屏功能，暂不为汽车推出独立 App 应用商店",
-    "url": "https://www.ithome.com/1/037/349.htm",
+    "title": "全球首款：巴航工业 EATS 自动起飞系统获巴西民航局适航认证",
+    "url": "https://www.ithome.com/1/037/517.htm",
     "date": "2026-12-05",
-    "summary": "IT之家 12 月 5 日消息，特斯拉 CEO 埃隆 · 马斯克在当地时间周四举行的 2026 年年度股东大会上承诺，公司将推进特斯拉汽车集成车载投屏功能，用户后续能够轻松地把笔记本电脑或手机屏幕投射到汽车中控屏幕上。 事实上，早在一年前就有消息称特斯拉可能最终妥协，为旗下车型提供苹果 CarPlay 支持。根据此前披露的信息，特斯拉原生 CarPlay 可能会采用窗口化应用的形式运行，与特斯拉自有车机系统并行显示，类似于目前市场上一…",
+    "summary": "IT之家 12 月 5 日消息，巴西航空工业公司（Embraer，简称巴航工业）于当地时间 11 月 30 日宣布，其自动起飞系统（Embraer Auto Takeoff System，简称 EATS）已正式获得巴西国家民航局（ANAC）的适航认证。 搭载该系统的 E195-E2 由此成为 全球首款获准在商业航班中使用自动起飞技术的运输类民航客机 。 据悉，该系统最初以 E2TS（Embraer Enhanced Takeoff S…",
     "categories": [],
     "score": 59
    },
@@ -639,29 +605,71 @@
     "score": 57
    },
    {
-    "key": "huanqiu:https://tech.huanqiu.com/article/4UHsOcT49aj",
-    "sourceId": "huanqiu",
-    "sourceName": "环球网",
-    "short": "环球",
-    "region": "cn",
+    "key": "zaobao:https://www.zaobao.com.sg/news/singapore/story20261205-10109392?ref=today-news-section-card-7",
+    "sourceId": "zaobao",
+    "sourceName": "联合早报",
+    "short": "早报",
+    "region": "intl",
     "kind": "media",
-    "weight": 56,
-    "title": "2026全球智能制造与电子产品博览会澳门珠海同步开幕",
-    "url": "https://tech.huanqiu.com/article/4UHsOcT49aj",
+    "weight": 64,
+    "title": "20万元买电动车 充电力与宣传册不符 188车主请愿控诉",
+    "url": "https://www.zaobao.com.sg/news/singapore/story20261205-10109392?ref=today-news-section-card-7",
     "date": "2026-12-05",
     "summary": "",
     "categories": [],
-    "score": 52
+    "score": 56
    }
   ],
-  "total": 7,
+  "total": 13,
   "note": ""
  },
  "consensus": {
   "available": true,
   "intlSourcesUp": 9,
   "cnSourcesUp": 7,
-  "topics": [],
+  "topics": [
+   {
+    "id": "geopol",
+    "label": "地缘冲突",
+    "zhCount": 1,
+    "enCount": 3,
+    "zh": {
+     "key": "huanqiu:https://world.huanqiu.com/article/4UItm6BibwA",
+     "sourceId": "huanqiu",
+     "sourceName": "环球网",
+     "short": "环球",
+     "region": "cn",
+     "kind": "media",
+     "weight": 56,
+     "title": "以色列艾森科特组阁在即？",
+     "url": "https://world.huanqiu.com/article/4UItm6BibwA",
+     "date": "2026-12-05",
+     "summary": "",
+     "categories": []
+    },
+    "intl": {
+     "key": "un-news:https://news.un.org/feed/view/zh/story/2026/12/1143313",
+     "sourceId": "un-news",
+     "sourceName": "联合国新闻（中文）",
+     "short": "联合国",
+     "region": "intl",
+     "kind": "official",
+     "weight": 80,
+     "title": "【世界进行时】2026年12月4日",
+     "url": "https://news.un.org/feed/view/zh/story/2026/12/1143313",
+     "date": "2026-12-04",
+     "summary": "本期要点：古特雷斯警告非洲之角饥饿威胁加剧；联合国人权报告指控以色列在黎巴嫩犯有战争罪和危害人类罪；加沙暴雨洪灾造成严重影响；国际刑事法院开庭审理菲律宾前总统杜特尔特案；《禁止核武器条约》缔约国举行首次审议会议；开发署：全球人类发展进程受阻 最贫穷国家落后最严重；被占领土上超过5.64万户乌克兰家庭面临房产被俄罗斯没收的风险；西非再现海难，百余人遇难。",
+     "categories": []
+    },
+    "shared": [
+     "以色列"
+    ],
+    "zt": 0,
+    "et": 0,
+    "agree": true,
+    "strength": 76
+   }
+  ],
   "note": "境外 9 个源、境内 7 个源同时覆盖；配对规则 = 同一议题 + 共享实体，语气按标题情绪词估算。",
   "cnOnly": []
  },
@@ -673,7 +681,7 @@
    "kind": "tech",
    "ok": true,
    "count": 14,
-   "ms": 2714
+   "ms": 3228
   },
   {
    "id": "gov-gwy",
@@ -682,7 +690,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1601
+   "ms": 801
   },
   {
    "id": "gov-yaowen",
@@ -691,7 +699,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1816
+   "ms": 797
   },
   {
    "id": "gov-zuixin",
@@ -700,7 +708,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1988
+   "ms": 912
   },
   {
    "id": "guancha",
@@ -709,7 +717,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 2029
+   "ms": 3138
   },
   {
    "id": "huanqiu",
@@ -718,7 +726,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 667
+   "ms": 502
   },
   {
    "id": "ithome",
@@ -727,7 +735,7 @@
    "kind": "tech",
    "ok": true,
    "count": 40,
-   "ms": 2004
+   "ms": 1134
   },
   {
    "id": "qbitai",
@@ -736,7 +744,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 3059
+   "ms": 2518
   },
   {
    "id": "sspai",
@@ -745,7 +753,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 1421
+   "ms": 2141
   },
   {
    "id": "arxiv",
@@ -754,7 +762,7 @@
    "kind": "academic",
    "ok": true,
    "count": 15,
-   "ms": 81
+   "ms": 17
   },
   {
    "id": "bbc",
@@ -762,8 +770,8 @@
    "region": "intl",
    "kind": "media",
    "ok": true,
-   "count": 37,
-   "ms": 315
+   "count": 28,
+   "ms": 17
   },
   {
    "id": "bbc-tech",
@@ -772,7 +780,7 @@
    "kind": "tech",
    "ok": true,
    "count": 21,
-   "ms": 275
+   "ms": 7
   },
   {
    "id": "eetimes",
@@ -781,7 +789,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 438
+   "ms": 67
   },
   {
    "id": "hn",
@@ -790,7 +798,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 241
+   "ms": 48
   },
   {
    "id": "reuters",
@@ -799,7 +807,7 @@
    "kind": "media",
    "ok": false,
    "count": 0,
-   "ms": 2716,
+   "ms": 2527,
    "error": "HTTP 404"
   },
   {
@@ -809,7 +817,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 77
+   "ms": 36
   },
   {
    "id": "theverge",
@@ -818,7 +826,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 120
+   "ms": 18
   },
   {
    "id": "un-news",
@@ -827,7 +835,7 @@
    "kind": "official",
    "ok": true,
    "count": 30,
-   "ms": 106
+   "ms": 86
   },
   {
    "id": "zaobao",
@@ -835,8 +843,8 @@
    "region": "intl",
    "kind": "media",
    "ok": true,
-   "count": 19,
-   "ms": 288
+   "count": 20,
+   "ms": 77
   }
  ]
 }

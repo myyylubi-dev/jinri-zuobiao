@@ -4,9 +4,9 @@
   "weekday": "周六",
   "type": "前瞻性一天",
   "dist": {
-   "normal": 35,
-   "possibility": 17,
-   "foresight": 47
+   "normal": 21,
+   "possibility": 15,
+   "foresight": 65
   },
   "headline": "今天的关键词是「倒计时」：有明确的未来时间点，现在就把日程往前排更划算。"
  },
