@@ -2,9 +2,9 @@
  "meta": {
   "date": "2026-12-06",
   "weekday": "周日",
-  "generatedAt": "2026-12-06T03:51:29.115Z",
+  "generatedAt": "2026-12-06T12:23:44.867Z",
   "mode": "ci",
-  "totalItems": 419,
+  "totalItems": 424,
   "cnSources": 9,
   "cnSourceTotal": 9,
   "intlSources": 9,
@@ -14,13 +14,13 @@
  "day": {
   "type": "前瞻性一天",
   "dist": {
-   "normal": 37,
-   "possibility": 0,
-   "foresight": 63
+   "normal": 35,
+   "possibility": 17,
+   "foresight": 47
   },
   "score": {
-   "sF": 65,
-   "sP": 0,
+   "sF": 49,
+   "sP": 18,
    "sN": 37
   },
   "oneLine": "今天的关键词是「倒计时」：有明确的未来时间点，现在就把日程往前排更划算。",
@@ -32,10 +32,10 @@
     "tag": "policy-effective"
    },
    {
-    "bucket": "foresight",
-    "w": 8,
-    "text": "技术节点：全球首款：国产机器人上门帮你扔垃圾，接入华为鸿蒙生态",
-    "tag": "tech-anchor"
+    "bucket": "possibility",
+    "w": 9,
+    "text": "市场异动 1 条：华助会明年拨5283万元创新高 将加强儿童与家…",
+    "tag": "market"
    },
    {
     "bucket": "foresight",
@@ -61,7 +61,7 @@
    },
    {
     "label": "内外",
-    "text": "同一件事两边都在说：地缘冲突。境内 2 条、境外 3 条，语气基本同向。"
+    "text": "同一件事两边都在说：地缘冲突。境内 2 条、境外 2 条，语气基本同向。"
    }
   ],
   "actions": [
@@ -102,15 +102,15 @@
   },
   {
    "label": "合作",
-   "text": "梅赛德斯-奔驰与工会达成初步协议：保留德国所有工厂，员工同意延长工时（IT之家）"
+   "text": "新加坡阿曼将互派常驻大使 提升双边外交代表层级（早报）"
   },
   {
    "label": "产业",
-   "text": "首销期结束：字节 PICO Space Pro 头显今日按照零售价开启预售…（IT之家）"
+   "text": "马斯克：Colossus 2 数据中心 IT 电力容量将在约 30 天内翻倍（IT之家）"
   },
   {
    "label": "内外",
-   "text": "地缘冲突：境内 2 条 / 境外 3 条，语气同向"
+   "text": "地缘冲突：境内 2 条 / 境外 2 条，语气同向"
   }
  ],
  "impact": [
@@ -123,17 +123,17 @@
    "text": "1月1日 起施行，主要约束机构与企业，个人短期影响有限。"
   },
   {
-   "title": "梅赛德斯-奔驰与工会达成初步协议：保留德国所有工厂，员工同意延长工时",
-   "url": "https://www.ithome.com/1/037/612.htm",
-   "short": "IT之家",
+   "title": "新加坡阿曼将互派常驻大使 提升双边外交代表层级",
+   "url": "https://www.zaobao.com.sg/news/singapore/story20261206-10113217?ref=today-news-section-card-1",
+   "short": "早报",
    "affects": "行业",
    "horizon": "1-3 个月",
-   "text": "规则与机制先动，价格和供给要过一段才传到终端。"
+   "text": "合作框架先动，价格和供给要过一段才传到终端。"
   },
   {
-   "title": "HBM、SSD、GPU、MLCC产能告急",
-   "url": "https://www.dramx.com/News/server/20261106-41404.html",
-   "short": "集邦",
+   "title": "Purism 确认 RISC-V 智能手机 Librem 5 v2 升级进迭时空 K3 芯片，价格不变",
+   "url": "https://www.ithome.com/1/037/705.htm",
+   "short": "IT之家",
    "affects": "两者",
    "horizon": "1-3 个月",
    "text": "价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
@@ -147,7 +147,7 @@
    },
    {
     "label": "与你最近",
-    "text": "HBM、SSD、GPU、MLCC产能告急——价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
+    "text": "Purism 确认 RISC-V 智能手机 Librem …——价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
    },
    {
     "label": "下一个节点",
@@ -157,11 +157,11 @@
   "pro": [
    {
     "label": "产业面",
-    "text": "首销期结束：字节 PICO Space Pro 头显今日按照零…（IT之家）"
+    "text": "马斯克：Colossus 2 数据中心 IT 电力容量将在约 …（IT之家）"
    },
    {
     "label": "对外",
-    "text": "梅赛德斯-奔驰与工会达成初步协议：保留德国所有工厂，员工同意延…｜机制类 · 德国、奔驰"
+    "text": "新加坡阿曼将互派常驻大使 提升双边外交代表层级｜合作类 · 新加坡"
    },
    {
     "label": "技术面",
@@ -170,9 +170,9 @@
   ]
  },
  "gov": {
-  "headline": "今天国务院层面无新增文件；最近一次文件是 4 天前（12月2日）",
+  "headline": "今天国务院层面无新增文件，政府网要闻 1 条；最近一次文件是 4 天前（12月2日）",
   "todayCount": 0,
-  "newsCount": 0,
+  "newsCount": 1,
   "weekCount": 2,
   "items": [
    {
@@ -246,6 +246,24 @@
     "effectiveAt": "2027-01-01",
     "excerpt": "国务院第97次常务会议通过，现予公布，自2027年1月1日起施行。",
     "org": "国务院令"
+   },
+   {
+    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7088051.htm",
+    "sourceId": "gov-yaowen",
+    "sourceName": "中国政府网 · 要闻",
+    "short": "要闻",
+    "region": "cn",
+    "kind": "official",
+    "weight": 90,
+    "title": "为时代和人民放歌——习近平文化思想引领我国文艺事业展现新气象",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088051.htm",
+    "date": "2026-12-06",
+    "summary": "",
+    "categories": [],
+    "docNumber": "",
+    "effectiveAt": "",
+    "excerpt": "“广大文艺工作者要深刻把握民族复兴的时代主题，把人生追求、艺术生命同国家前途、民族命运、人民愿望紧密结合起来，以文弘业、以文培元，以文立心、以文铸魂，把文艺创造写到民族复兴的历史上、写在人民奋斗的征程中。”",
+    "org": "要闻"
    }
   ],
   "recent": [
@@ -355,6 +373,26 @@
     "score": 128.94
    },
    {
+    "key": "qbitai:https://www.qbitai.com/2026/12/515599.html",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "short": "量子位",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 72,
+    "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+    "url": "https://www.qbitai.com/2026/12/515599.html",
+    "date": "2026-12-06",
+    "summary": "Agent框架也有苦涩的教训",
+    "categories": [
+     "资讯",
+     "Agent框架"
+    ],
+    "tag": "AI",
+    "raw": 91.6,
+    "score": 128.23999999999998
+   },
+   {
     "key": "bbc-tech:https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
     "sourceId": "bbc-tech",
     "sourceName": "BBC Technology",
@@ -366,23 +404,6 @@
     "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-05",
     "summary": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
-    "categories": [],
-    "tag": "AI",
-    "raw": 89.9,
-    "score": 125.86
-   },
-   {
-    "key": "bbc-tech:https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-    "sourceId": "bbc-tech",
-    "sourceName": "BBC Technology",
-    "short": "BBC Tech",
-    "region": "intl",
-    "kind": "tech",
-    "weight": 78,
-    "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-    "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-05",
-    "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
     "categories": [],
     "tag": "AI",
     "raw": 89.9,
@@ -406,34 +427,34 @@
     "score": 101.545
    },
    {
-    "key": "ithome:https://www.ithome.com/1/037/591.htm",
+    "key": "ithome:https://www.ithome.com/1/037/713.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "全球首款：国产机器人上门帮你扔垃圾，接入华为鸿蒙生态",
-    "url": "https://www.ithome.com/1/037/591.htm",
+    "title": "小鹏悠游 Robotaxi 本月正式对公众开放，获 L4 级自动驾驶示范运营资质",
+    "url": "https://www.ithome.com/1/037/713.htm",
     "date": "2026-12-06",
-    "summary": "IT之家 12 月 6 日消息，据“成都发布”官方今日消息，野鸟（成都）科技有限公司自主研发的全自动上门垃圾清收机器人 X2，经科技查新认定，为 全球首款智能垃圾上门清收机器人 。 在位于成都市国家数据标注基地牧山园区的野鸟科技总部，研发团队正在对 X2 机器人进行软件系统的迭代与测试。经查新确认，这款 X2 机器人是目前全球首款智能垃圾上门清收机器人， 在行业内尚无直接竞品 。 该产品集自主导航、自主乘梯、智能避障、语音交互、自动倾…",
+    "summary": "IT之家 12 月 6 日消息，12 月 5 日，小鹏 12 周年司庆家年华在广州小鹏科技园举办，活动宣布「 小鹏悠游 」将于本月面向社会开放运营。 据介绍，活动当天，小鹏 Robotaxi 车队专程接送「十年 X」员工及家属来到司庆现场，让与企业长期同行的员工和家人共同体验小鹏自动驾驶的最新成果。依托量产辅助驾驶积累的模型、数据、端侧算力与整车工程能力，小鹏 Robotaxi 实现了快速突破： 从主驾有人道路测试到主驾无人道路测试用…",
     "categories": [],
     "tag": "前沿",
     "raw": 87.9,
     "score": 101.085
    },
    {
-    "key": "ithome:https://www.ithome.com/1/037/588.htm",
+    "key": "ithome:https://www.ithome.com/1/037/709.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "淘宝闪购宣布再建设 3 万个“骑士友好”社区，针对严格管理小区推出“碰一下开门”数字化留痕方案",
-    "url": "https://www.ithome.com/1/037/588.htm",
+    "title": "微软宣布加快 Edge 浏览器向后量子密码学过渡进程，2027 年 3 月 15 日起停止信任 ECDSA P-256 CA 密钥",
+    "url": "https://www.ithome.com/1/037/709.htm",
     "date": "2026-12-06",
-    "summary": "IT之家 12 月 6 日消息，在第二十三届《中国物业管理》杂志年会上，淘宝闪购宣布将携手全国各地继续共建 3 万个“骑手友好小区”。 淘宝闪购表示，在严格管理、需要登记的小区，外卖骑手容易遇到“进门难、停车难”问题，依托数字化“碰一下开门”能力，淘宝闪购打通小区通行权限和实时外卖订单，让骑士“碰一下”即可完成登记-开门-入园，全程线上留痕，实现“3 秒进门”。 ▲ 图源淘宝闪购 同时，淘宝闪购还正在探索“机器人进小区”模式，通过楼宇…",
+    "summary": "IT之家 12 月 6 日消息，当地时间 12 月 4 日，微软宣布加快 Edge 浏览器的后量子密码学（post-quantum cryptography，PQC）过渡时间表。 自 2027 年 3 月 15 日起，Edge 计划停止信任证书颁发机构（CA）证书中的 ECDSA P-256 (secp256r1) 密钥。 IT之家注意到，这一时间点与谷歌此前为 Chrome 浏览器设定的截止日期相同。 Edge 也在积极推进，计划于…",
     "categories": [],
     "tag": "前沿",
     "raw": 87.9,
@@ -464,52 +485,103 @@
   ],
   "counts": {
    "total": 174,
-   "today": 55,
-   "semiconductor": 19,
-   "ai": 45
+   "today": 72,
+   "semiconductor": 20,
+   "ai": 51
   }
  },
  "coop": {
   "items": [
    {
-    "key": "ithome:https://www.ithome.com/1/037/612.htm",
+    "key": "zaobao:https://www.zaobao.com.sg/news/singapore/story20261206-10113217?ref=today-news-section-card-1",
+    "sourceId": "zaobao",
+    "sourceName": "联合早报",
+    "short": "早报",
+    "region": "intl",
+    "kind": "合作",
+    "weight": 64,
+    "title": "新加坡阿曼将互派常驻大使 提升双边外交代表层级",
+    "url": "https://www.zaobao.com.sg/news/singapore/story20261206-10113217?ref=today-news-section-card-1",
+    "date": "2026-12-06",
+    "summary": "",
+    "categories": [],
+    "where": [
+     "新加坡"
+    ],
+    "firms": [],
+    "score": 40
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/037/704.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
-    "kind": "机制",
+    "kind": "投资",
     "weight": 58,
-    "title": "梅赛德斯-奔驰与工会达成初步协议：保留德国所有工厂，员工同意延长工时",
-    "url": "https://www.ithome.com/1/037/612.htm",
+    "title": "滴滴自动驾驶宣布将获得 MUTUA 战略投资，推进自动驾驶服务在欧洲落地",
+    "url": "https://www.ithome.com/1/037/704.htm",
     "date": "2026-12-06",
-    "summary": "IT之家 12 月 6 日消息，当地时间 12 月 6 日，梅赛德斯-奔驰集团股份公司和工会代表达成初步协议，将保留德国所有工厂并投入数十亿欧元升级；作为交换，员工不再维持 35 小时工作制且不会因此获得额外薪资，这场围绕本土工厂前景的漫长对峙就此落幕。 公司和工会联合发布的声明称， 奔驰将向德国整车及零部件工厂投入超过 70 亿欧元（IT之家注：现汇率约合 505.97 亿元人民币），员工每周增加 2.5 小时工时，且没有加班费。 …",
+    "summary": "IT之家 12 月 6 日消息，12 月 4 日，滴滴自动驾驶宣布将获得 MUTUA 战略投资。在 MUTUA 的支持下， 滴滴自动驾驶将稳步推进自动驾驶服务在欧洲落地 。 据介绍，MUTUA 是欧洲领先的保险和金融服务集团之一，在保险、金融及出行服务等领域拥有丰富的行业经验和深厚的本地化运营积累。 ▲ 滴滴自动驾驶在国内示范应用区域开展无人载客服务 官方表示， 滴滴自动驾驶已连续安全运行超 2300 天 ，新一代自动驾驶车辆在国内示…",
     "categories": [],
     "where": [
-     "德国"
+     "欧洲"
     ],
-    "firms": [
-     "奔驰"
+    "firms": [],
+    "score": 37
+   },
+   {
+    "key": "huanqiu:https://world.huanqiu.com/article/4UJcuNZ2uMG",
+    "sourceId": "huanqiu",
+    "sourceName": "环球网",
+    "short": "环球",
+    "region": "cn",
+    "kind": "机制",
+    "weight": 56,
+    "title": "美国等国发表所谓中国人权状况联合声明，中方驳斥",
+    "url": "https://world.huanqiu.com/article/4UJcuNZ2uMG",
+    "date": "2026-12-06",
+    "summary": "",
+    "categories": [],
+    "where": [
+     "美国"
     ],
-    "score": 47
+    "firms": [],
+    "score": 36
    }
   ],
-  "total": 1,
+  "total": 3,
   "note": ""
  },
  "industry": {
   "items": [
    {
-    "key": "ithome:https://www.ithome.com/1/037/611.htm",
+    "key": "ithome:https://www.ithome.com/1/037/720.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "首销期结束：字节 PICO Space Pro 头显今日按照零售价开启预售，售 15999 元起",
-    "url": "https://www.ithome.com/1/037/611.htm",
+    "title": "马斯克：Colossus 2 数据中心 IT 电力容量将在约 30 天内翻倍",
+    "url": "https://www.ithome.com/1/037/720.htm",
     "date": "2026-12-06",
-    "summary": "IT之家 12 月 6 日消息，字节旗下 XR 品牌 PICO 今日宣布，PICO Space Pro 头显首销期已结束，将于今日（12 月 6 日）上午 11:00 按照零售价 15999 元（256GB）/17499 元（512GB）开启预售。PICO 方面解释，目前产能正在全力爬坡中，暂时还无法做到现货供应。本次预售数量有限，预计到货时间为 12 月 20 日左右。 IT之家注意到，PICO 还公布了今日凌晨的销售战报，PICO…",
+    "summary": "IT之家 12 月 6 日消息，马斯克在 X 上发文称，SpaceX 的 Colossus 2 数据中心 IT 电力容量将在约 30 天内增至目前的两倍。 根据其转发的消息， Colossus 2 目前是全球最大的 AI 数据中心，IT 电力容量达 1246 兆瓦 ，超过亚马逊位于新卡莱尔园区的 1037 兆瓦和 OpenAI 位于阿比林的“星际之门”数据中心的 824 兆瓦。 据此推算，Colossus 2 的 IT 电力容量届时将…",
+    "categories": [],
+    "score": 59
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/037/705.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "Purism 确认 RISC-V 智能手机 Librem 5 v2 升级进迭时空 K3 芯片，价格不变",
+    "url": "https://www.ithome.com/1/037/705.htm",
+    "date": "2026-12-06",
+    "summary": "IT之家 12 月 6 日消息，自由软硬件制造商 Purism 当地时间本月 3 日宣布，其开发中的 RISC-V + Linux 智能手机 Librem 5 v2 将采用进迭时空 (SpacemiT) K3 芯片 ，定价保持 1,599 美元 （IT之家注：现汇率约合 10,691 元人民币） 。 Purism 此前计划在 Librem 5 v2 上搭载进迭时空的 K1。 更新的 K3 SoC 拥有架构层面的提升 ， 大幅增强了高负…",
     "categories": [],
     "score": 59
    },
@@ -544,21 +616,6 @@
     "score": 57
    },
    {
-    "key": "huanqiu:https://tech.huanqiu.com/article/4UHsOcT49aj",
-    "sourceId": "huanqiu",
-    "sourceName": "环球网",
-    "short": "环球",
-    "region": "cn",
-    "kind": "media",
-    "weight": 56,
-    "title": "2026全球智能制造与电子产品博览会澳门珠海同步开幕",
-    "url": "https://tech.huanqiu.com/article/4UHsOcT49aj",
-    "date": "2026-12-06",
-    "summary": "",
-    "categories": [],
-    "score": 52
-   },
-   {
     "key": "huanqiu:https://china.huanqiu.com/article/4UJUT6hMjXr",
     "sourceId": "huanqiu",
     "sourceName": "环球网",
@@ -586,7 +643,7 @@
     "id": "geopol",
     "label": "地缘冲突",
     "zhCount": 2,
-    "enCount": 3,
+    "enCount": 2,
     "zh": {
      "key": "huanqiu:https://world.huanqiu.com/article/4UItm6BibwA",
      "sourceId": "huanqiu",
@@ -621,7 +678,7 @@
     "zt": 0,
     "et": 0,
     "agree": true,
-    "strength": 82
+    "strength": 76
    }
   ],
   "note": "境外 8 个源、境内 7 个源同时覆盖；配对规则 = 同一议题 + 共享实体，语气按标题情绪词估算。",
@@ -635,7 +692,7 @@
    "kind": "tech",
    "ok": true,
    "count": 14,
-   "ms": 2891
+   "ms": 6877
   },
   {
    "id": "gov-gwy",
@@ -644,7 +701,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1004
+   "ms": 1781
   },
   {
    "id": "gov-yaowen",
@@ -653,7 +710,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 953
+   "ms": 1628
   },
   {
    "id": "gov-zuixin",
@@ -662,7 +719,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1098
+   "ms": 1666
   },
   {
    "id": "guancha",
@@ -671,7 +728,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 2312
+   "ms": 2086
   },
   {
    "id": "huanqiu",
@@ -680,7 +737,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 1462
+   "ms": 637
   },
   {
    "id": "ithome",
@@ -689,7 +746,7 @@
    "kind": "tech",
    "ok": true,
    "count": 40,
-   "ms": 1152
+   "ms": 2047
   },
   {
    "id": "qbitai",
@@ -698,7 +755,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 2318
+   "ms": 2840
   },
   {
    "id": "sspai",
@@ -707,7 +764,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 1391
+   "ms": 1629
   },
   {
    "id": "arxiv",
@@ -716,7 +773,7 @@
    "kind": "academic",
    "ok": true,
    "count": 15,
-   "ms": 52
+   "ms": 166
   },
   {
    "id": "bbc",
@@ -724,8 +781,8 @@
    "region": "intl",
    "kind": "media",
    "ok": true,
-   "count": 23,
-   "ms": 122
+   "count": 26,
+   "ms": 540
   },
   {
    "id": "bbc-tech",
@@ -734,7 +791,7 @@
    "kind": "tech",
    "ok": true,
    "count": 21,
-   "ms": 9
+   "ms": 127
   },
   {
    "id": "eetimes",
@@ -743,7 +800,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 106
+   "ms": 226
   },
   {
    "id": "hn",
@@ -752,7 +809,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 2160
+   "ms": 3615
   },
   {
    "id": "reuters",
@@ -761,7 +818,7 @@
    "kind": "media",
    "ok": false,
    "count": 0,
-   "ms": 2541,
+   "ms": 2584,
    "error": "HTTP 404"
   },
   {
@@ -771,7 +828,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 34
+   "ms": 111
   },
   {
    "id": "theverge",
@@ -780,7 +837,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 27
+   "ms": 128
   },
   {
    "id": "un-news",
@@ -789,7 +846,7 @@
    "kind": "official",
    "ok": true,
    "count": 30,
-   "ms": 43
+   "ms": 103
   },
   {
    "id": "zaobao",
@@ -797,8 +854,8 @@
    "region": "intl",
    "kind": "media",
    "ok": true,
-   "count": 16,
-   "ms": 118
+   "count": 18,
+   "ms": 170
   }
  ]
 }
