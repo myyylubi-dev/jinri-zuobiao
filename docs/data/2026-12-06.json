@@ -2,9 +2,9 @@
  "meta": {
   "date": "2026-12-06",
   "weekday": "周日",
-  "generatedAt": "2026-12-05T18:50:33.143Z",
+  "generatedAt": "2026-12-06T03:51:29.115Z",
   "mode": "ci",
-  "totalItems": 424,
+  "totalItems": 419,
   "cnSources": 9,
   "cnSourceTotal": 9,
   "intlSources": 9,
@@ -14,14 +14,14 @@
  "day": {
   "type": "前瞻性一天",
   "dist": {
-   "normal": 28,
+   "normal": 37,
    "possibility": 0,
-   "foresight": 72
+   "foresight": 63
   },
   "score": {
-   "sF": 81,
+   "sF": 65,
    "sP": 0,
-   "sN": 32
+   "sN": 37
   },
   "oneLine": "今天的关键词是「倒计时」：有明确的未来时间点，现在就把日程往前排更划算。",
   "signals": [
@@ -34,13 +34,7 @@
    {
     "bucket": "foresight",
     "w": 8,
-    "text": "技术节点：我国科学家取得量子纠错突破：首次在超导体系成套演示表面码逻辑运…",
-    "tag": "tech-anchor"
-   },
-   {
-    "bucket": "foresight",
-    "w": 8,
-    "text": "技术节点：国际首次：我国全无线脑机接口随“小鼠航天员”奔赴太空",
+    "text": "技术节点：全球首款：国产机器人上门帮你扔垃圾，接入华为鸿蒙生态",
     "tag": "tech-anchor"
    },
    {
@@ -63,15 +57,15 @@
    },
    {
     "label": "科技",
-    "text": "值得记一笔：Keep AI under human control or ri…（BBC）。"
+    "text": "值得记一笔：Meet the face behind a viral AI c…（BBC）。"
    },
    {
     "label": "内外",
-    "text": "同一件事两边都在说：地缘冲突。境内 1 条、境外 2 条，语气基本同向。"
+    "text": "同一件事两边都在说：地缘冲突。境内 2 条、境外 3 条，语气基本同向。"
    }
   ],
   "actions": [
-   "科技面值得跟进：Keep AI under human control…。"
+   "科技面值得跟进：Meet the face behind a vira…。"
   ],
   "upcoming": [
    {
@@ -104,19 +98,19 @@
   },
   {
    "label": "科技",
-   "text": "Keep AI under human control or risk e…（BBC）"
+   "text": "Meet the face behind a viral AI chatb…（BBC）"
   },
   {
    "label": "合作",
-   "text": "韩国年度出口额首破万亿美元，三星、SK 海力士高管获最高产业界勋章（IT之家）"
+   "text": "梅赛德斯-奔驰与工会达成初步协议：保留德国所有工厂，员工同意延长工时（IT之家）"
   },
   {
    "label": "产业",
-   "text": "“AI+IC”告别单点试水：半导体智能制造加速走向工程化（集邦）"
+   "text": "首销期结束：字节 PICO Space Pro 头显今日按照零售价开启预售…（IT之家）"
   },
   {
    "label": "内外",
-   "text": "地缘冲突：境内 1 条 / 境外 2 条，语气同向"
+   "text": "地缘冲突：境内 2 条 / 境外 3 条，语气同向"
   }
  ],
  "impact": [
@@ -129,12 +123,12 @@
    "text": "1月1日 起施行，主要约束机构与企业，个人短期影响有限。"
   },
   {
-   "title": "韩国年度出口额首破万亿美元，三星、SK 海力士高管获最高产业界勋章",
-   "url": "https://www.ithome.com/1/037/548.htm",
+   "title": "梅赛德斯-奔驰与工会达成初步协议：保留德国所有工厂，员工同意延长工时",
+   "url": "https://www.ithome.com/1/037/612.htm",
    "short": "IT之家",
    "affects": "行业",
    "horizon": "1-3 个月",
-   "text": "订单与出货先动，价格和供给要过一段才传到终端。"
+   "text": "规则与机制先动，价格和供给要过一段才传到终端。"
   },
   {
    "title": "HBM、SSD、GPU、MLCC产能告急",
@@ -163,15 +157,15 @@
   "pro": [
    {
     "label": "产业面",
-    "text": "“AI+IC”告别单点试水：半导体智能制造加速走向工程化（集邦）"
+    "text": "首销期结束：字节 PICO Space Pro 头显今日按照零…（IT之家）"
    },
    {
     "label": "对外",
-    "text": "韩国年度出口额首破万亿美元，三星、SK 海力士高管获最高产业界…｜贸易类 · 韩国、三星、SK"
+    "text": "梅赛德斯-奔驰与工会达成初步协议：保留德国所有工厂，员工同意延…｜机制类 · 德国、奔驰"
    },
    {
     "label": "技术面",
-    "text": "Keep AI under human control or …（AI）"
+    "text": "Meet the face behind a viral AI…（AI）"
    }
   ]
  },
@@ -344,23 +338,6 @@
  "tech": {
   "items": [
    {
-    "key": "bbc:https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-    "sourceId": "bbc",
-    "sourceName": "BBC World",
-    "short": "BBC",
-    "region": "intl",
-    "kind": "media",
-    "weight": 82,
-    "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-    "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-05",
-    "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
-    "categories": [],
-    "tag": "AI",
-    "raw": 92.1,
-    "score": 128.94
-   },
-   {
     "key": "bbc:https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
     "sourceId": "bbc",
     "sourceName": "BBC World",
@@ -378,17 +355,34 @@
     "score": 128.94
    },
    {
-    "key": "bbc-tech:https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss",
+    "key": "bbc-tech:https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
     "sourceId": "bbc-tech",
     "sourceName": "BBC Technology",
     "short": "BBC Tech",
     "region": "intl",
     "kind": "tech",
     "weight": 78,
-    "title": "Anthropic investor warns of 'human extinction' threat from AI",
-    "url": "https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss",
+    "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+    "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-05",
-    "summary": "Billionaire Skype co-founder and Anthropic investor Jaan Tallinn told the BBC that governments are not braced for the true impact of AI and they must take steps to regulate it.",
+    "summary": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
+    "categories": [],
+    "tag": "AI",
+    "raw": 89.9,
+    "score": 125.86
+   },
+   {
+    "key": "bbc-tech:https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+    "sourceId": "bbc-tech",
+    "sourceName": "BBC Technology",
+    "short": "BBC Tech",
+    "region": "intl",
+    "kind": "tech",
+    "weight": 78,
+    "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+    "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-05",
+    "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
     "categories": [],
     "tag": "AI",
     "raw": 89.9,
@@ -412,6 +406,40 @@
     "score": 101.545
    },
    {
+    "key": "ithome:https://www.ithome.com/1/037/591.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "全球首款：国产机器人上门帮你扔垃圾，接入华为鸿蒙生态",
+    "url": "https://www.ithome.com/1/037/591.htm",
+    "date": "2026-12-06",
+    "summary": "IT之家 12 月 6 日消息，据“成都发布”官方今日消息，野鸟（成都）科技有限公司自主研发的全自动上门垃圾清收机器人 X2，经科技查新认定，为 全球首款智能垃圾上门清收机器人 。 在位于成都市国家数据标注基地牧山园区的野鸟科技总部，研发团队正在对 X2 机器人进行软件系统的迭代与测试。经查新确认，这款 X2 机器人是目前全球首款智能垃圾上门清收机器人， 在行业内尚无直接竞品 。 该产品集自主导航、自主乘梯、智能避障、语音交互、自动倾…",
+    "categories": [],
+    "tag": "前沿",
+    "raw": 87.9,
+    "score": 101.085
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/037/588.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "淘宝闪购宣布再建设 3 万个“骑士友好”社区，针对严格管理小区推出“碰一下开门”数字化留痕方案",
+    "url": "https://www.ithome.com/1/037/588.htm",
+    "date": "2026-12-06",
+    "summary": "IT之家 12 月 6 日消息，在第二十三届《中国物业管理》杂志年会上，淘宝闪购宣布将携手全国各地继续共建 3 万个“骑手友好小区”。 淘宝闪购表示，在严格管理、需要登记的小区，外卖骑手容易遇到“进门难、停车难”问题，依托数字化“碰一下开门”能力，淘宝闪购打通小区通行权限和实时外卖订单，让骑士“碰一下”即可完成登记-开门-入园，全程线上留痕，实现“3 秒进门”。 ▲ 图源淘宝闪购 同时，淘宝闪购还正在探索“机器人进小区”模式，通过楼宇…",
+    "categories": [],
+    "tag": "前沿",
+    "raw": 87.9,
+    "score": 101.085
+   },
+   {
     "key": "qbitai:https://www.qbitai.com/2026/12/515122.html",
     "sourceId": "qbitai",
     "sourceName": "量子位",
@@ -432,120 +460,59 @@
     "tag": "前沿",
     "raw": 82.6,
     "score": 94.98999999999998
-   },
-   {
-    "key": "ithome:https://www.ithome.com/1/037/558.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 58,
-    "title": "我国科学家取得量子纠错突破：首次在超导体系成套演示表面码逻辑运算，107 比特“祖冲之 3.2 号”取得新进展",
-    "url": "https://www.ithome.com/1/037/558.htm",
-    "date": "2026-12-05",
-    "summary": "IT之家 12 月 5 日消息，中国科学技术大学潘建伟、朱晓波、彭承志、陈福升等科学家，联合清华大学陈建鑫课题组等，首次在超导体系上成套演示了表面码逻辑运算。 这一成果标志着超导量子纠错从“受保护的逻辑存储”迈向“主动的容错逻辑运算”，为通用容错量子计算奠定了关键技术基础。相关成果于 12 月 4 日发表于《科学》（Science）。 ▲ 基于“Patch”的表面码逻辑操作架构：数据 Patch 存储逻辑比特，辅助 Patch 承担路…",
-    "categories": [],
-    "tag": "前沿",
-    "raw": 78.9,
-    "score": 90.735
-   },
-   {
-    "key": "ithome:https://www.ithome.com/1/037/521.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 58,
-    "title": "国际首次：我国全无线脑机接口随“小鼠航天员”奔赴太空",
-    "url": "https://www.ithome.com/1/037/521.htm",
-    "date": "2026-12-05",
-    "summary": "IT之家 12 月 5 日消息，12 月 2 日 19 时 56 分，我国在酒泉卫星发射中心使用快舟十一号遥十运载火箭， 成功将迪迩六号、迪迩十一号空间试验器组合体发射升空 ，组合体顺利进入预定轨道，发射任务取得圆满成功。 据央视新闻今日报道， 4 只经地面训练和科学选拔的小鼠搭乘 AiTEM-2S 太空小鼠无人智能实验舱升空 ，执行在轨脑科学实验任务。 其中，“航思”“航灵”两只小鼠体内植入了西工大团队研制的“霄遥”脑机 1 号全无…",
-    "categories": [],
-    "tag": "前沿",
-    "raw": 78.9,
-    "score": 90.735
    }
   ],
   "counts": {
-   "total": 175,
-   "today": 16,
-   "semiconductor": 16,
-   "ai": 48
+   "total": 174,
+   "today": 55,
+   "semiconductor": 19,
+   "ai": 45
   }
  },
  "coop": {
   "items": [
    {
-    "key": "ithome:https://www.ithome.com/1/037/548.htm",
+    "key": "ithome:https://www.ithome.com/1/037/612.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
-    "kind": "贸易",
+    "kind": "机制",
     "weight": 58,
-    "title": "韩国年度出口额首破万亿美元，三星、SK 海力士高管获最高产业界勋章",
-    "url": "https://www.ithome.com/1/037/548.htm",
-    "date": "2026-12-05",
-    "summary": "IT之家 12 月 5 日消息，在韩国首尔 COEX 举办的第 63 届“贸易日”纪念仪式上，韩国政府向推动年度出口额首次突破 1 万亿美元 （现汇率约合 6.68 万亿元人民币） 的贸易有功人士授勋， 三星电子副社长金在俊 （Kim Jae-joon）与 SK 海力士副社长姜镇洙 （Kang Jin-soo）双双获颁韩国产业界最高荣誉 —— 金塔产业勋章。 ▲ 韩国总统李在明向 SK 海力士副社长姜镇洙授勋后拍摄的纪念照 本届贸易日…",
+    "title": "梅赛德斯-奔驰与工会达成初步协议：保留德国所有工厂，员工同意延长工时",
+    "url": "https://www.ithome.com/1/037/612.htm",
+    "date": "2026-12-06",
+    "summary": "IT之家 12 月 6 日消息，当地时间 12 月 6 日，梅赛德斯-奔驰集团股份公司和工会代表达成初步协议，将保留德国所有工厂并投入数十亿欧元升级；作为交换，员工不再维持 35 小时工作制且不会因此获得额外薪资，这场围绕本土工厂前景的漫长对峙就此落幕。 公司和工会联合发布的声明称， 奔驰将向德国整车及零部件工厂投入超过 70 亿欧元（IT之家注：现汇率约合 505.97 亿元人民币），员工每周增加 2.5 小时工时，且没有加班费。 …",
     "categories": [],
     "where": [
-     "韩国"
+     "德国"
     ],
     "firms": [
-     "三星",
-     "SK"
-    ],
-    "score": 57
-   },
-   {
-    "key": "ithome:https://www.ithome.com/1/037/551.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "投资",
-    "weight": 58,
-    "title": "SK on 电池拟出售常州合资厂股权，在华基地仅剩盐城",
-    "url": "https://www.ithome.com/1/037/551.htm",
-    "date": "2026-12-05",
-    "summary": "IT之家 12 月 5 日消息，据韩联社报道，韩国电池行业 4 日消息，SK 集团旗下电池公司 SK on 于今年 8 月签署协议，拟以 3.36 亿元人民币出售其所持有的北京电控爱思开科技有限公司（简称“电控爱思开科技”）全部 49% 股权。交易完成后，SK on 在华生产基地将仅剩盐城一处。 IT之家从报道获悉，电控爱思开科技由 SK on 与北汽集团于 2013 年合资成立。该公司 2019 年在常州建成的工厂， 是 SK 集团…",
-    "categories": [],
-    "where": [
-     "韩国"
-    ],
-    "firms": [
-     "SK"
+     "奔驰"
     ],
     "score": 47
-   },
-   {
-    "key": "ithome:https://www.ithome.com/1/037/549.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "往来",
-    "weight": 58,
-    "title": "中国商飞 C909 将首次执飞澳大利亚定期客运航线，印尼翎亚航空 2027 年 3 月开通巴厘岛航线",
-    "url": "https://www.ithome.com/1/037/549.htm",
-    "date": "2026-12-05",
-    "summary": "IT之家 12 月 5 日消息，印尼航空公司翎亚航空（TransNusa）宣布将于 2027 年 3 月开通巴厘岛登巴萨至澳大利亚达尔文的直飞航线，相关机票已于当地时间 12 月 3 日开售。 根据澳大利亚媒体 Karryon 今日报道，该航线计划于 2027 年 3 月 18 日首航，每周运营 5 班，班期为周一、周三、周四、周五和周日，使用中国商飞 C909（原 ARJ21）支线客机执飞，采用 95 座全经济舱布局。 根据已披露的…",
-    "categories": [],
-    "where": [
-     "澳大利亚",
-     "印尼"
-    ],
-    "firms": [],
-    "score": 45
    }
   ],
-  "total": 3,
+  "total": 1,
   "note": ""
  },
  "industry": {
   "items": [
+   {
+    "key": "ithome:https://www.ithome.com/1/037/611.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "首销期结束：字节 PICO Space Pro 头显今日按照零售价开启预售，售 15999 元起",
+    "url": "https://www.ithome.com/1/037/611.htm",
+    "date": "2026-12-06",
+    "summary": "IT之家 12 月 6 日消息，字节旗下 XR 品牌 PICO 今日宣布，PICO Space Pro 头显首销期已结束，将于今日（12 月 6 日）上午 11:00 按照零售价 15999 元（256GB）/17499 元（512GB）开启预售。PICO 方面解释，目前产能正在全力爬坡中，暂时还无法做到现货供应。本次预售数量有限，预计到货时间为 12 月 20 日左右。 IT之家注意到，PICO 还公布了今日凌晨的销售战报，PICO…",
+    "categories": [],
+    "score": 59
+   },
    {
     "key": "dramx:https://www.dramx.com/News/AI/20261204-41575.html",
     "sourceId": "dramx",
@@ -592,34 +559,19 @@
     "score": 52
    },
    {
-    "key": "ithome:https://www.ithome.com/1/037/534.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
+    "key": "huanqiu:https://china.huanqiu.com/article/4UJUT6hMjXr",
+    "sourceId": "huanqiu",
+    "sourceName": "环球网",
+    "short": "环球",
     "region": "cn",
-    "kind": "tech",
-    "weight": 58,
-    "title": "盐 + 煤热量接力，我国首个“零功率”上网项目投产",
-    "url": "https://www.ithome.com/1/037/534.htm",
-    "date": "2026-12-05",
-    "summary": "IT之家 12 月 5 日消息，据央视新闻报道，我国首个“零功率”上网项目 12 月 5 日在唐山大唐王滩发电公司正式投产。 据介绍， “零功率”上网是指火电机组发电先不送上电网 ，而是转换成热暂时储存起来，为风电、光伏等新能源腾出空间，在无风或夜间等新能源发电能力不足的时段快速顶上，保障电网安全稳定运行。 IT之家注意到，项目配套 120 兆瓦电加热装置和 480 兆瓦时熔盐储热系统，安装 390℃ 高温熔盐罐与 210℃ 低温熔盐…",
+    "kind": "media",
+    "weight": 56,
+    "title": "我国机械工业出口量质双升",
+    "url": "https://china.huanqiu.com/article/4UJUT6hMjXr",
+    "date": "2026-12-06",
+    "summary": "",
     "categories": [],
-    "score": 51
-   },
-   {
-    "key": "ithome:https://www.ithome.com/1/037/517.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 58,
-    "title": "全球首款：巴航工业 EATS 自动起飞系统获巴西民航局适航认证",
-    "url": "https://www.ithome.com/1/037/517.htm",
-    "date": "2026-12-05",
-    "summary": "IT之家 12 月 5 日消息，巴西航空工业公司（Embraer，简称巴航工业）于当地时间 11 月 30 日宣布，其自动起飞系统（Embraer Auto Takeoff System，简称 EATS）已正式获得巴西国家民航局（ANAC）的适航认证。 搭载该系统的 E195-E2 由此成为 全球首款获准在商业航班中使用自动起飞技术的运输类民航客机 。 据悉，该系统最初以 E2TS（Embraer Enhanced Takeoff S…",
-    "categories": [],
-    "score": 51
+    "score": 52
    }
   ],
   "total": 8,
@@ -633,8 +585,8 @@
    {
     "id": "geopol",
     "label": "地缘冲突",
-    "zhCount": 1,
-    "enCount": 2,
+    "zhCount": 2,
+    "enCount": 3,
     "zh": {
      "key": "huanqiu:https://world.huanqiu.com/article/4UItm6BibwA",
      "sourceId": "huanqiu",
@@ -669,7 +621,7 @@
     "zt": 0,
     "et": 0,
     "agree": true,
-    "strength": 70
+    "strength": 82
    }
   ],
   "note": "境外 8 个源、境内 7 个源同时覆盖；配对规则 = 同一议题 + 共享实体，语气按标题情绪词估算。",
@@ -683,7 +635,7 @@
    "kind": "tech",
    "ok": true,
    "count": 14,
-   "ms": 2545
+   "ms": 2891
   },
   {
    "id": "gov-gwy",
@@ -692,7 +644,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 608
+   "ms": 1004
   },
   {
    "id": "gov-yaowen",
@@ -701,7 +653,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 394
+   "ms": 953
   },
   {
    "id": "gov-zuixin",
@@ -710,7 +662,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 503
+   "ms": 1098
   },
   {
    "id": "guancha",
@@ -719,7 +671,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 1698
+   "ms": 2312
   },
   {
    "id": "huanqiu",
@@ -728,7 +680,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 4009
+   "ms": 1462
   },
   {
    "id": "ithome",
@@ -737,7 +689,7 @@
    "kind": "tech",
    "ok": true,
    "count": 40,
-   "ms": 554
+   "ms": 1152
   },
   {
    "id": "qbitai",
@@ -746,7 +698,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 1679
+   "ms": 2318
   },
   {
    "id": "sspai",
@@ -755,7 +707,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 2143
+   "ms": 1391
   },
   {
    "id": "arxiv",
@@ -764,7 +716,7 @@
    "kind": "academic",
    "ok": true,
    "count": 15,
-   "ms": 167
+   "ms": 52
   },
   {
    "id": "bbc",
@@ -772,8 +724,8 @@
    "region": "intl",
    "kind": "media",
    "ok": true,
-   "count": 25,
-   "ms": 80
+   "count": 23,
+   "ms": 122
   },
   {
    "id": "bbc-tech",
@@ -782,7 +734,7 @@
    "kind": "tech",
    "ok": true,
    "count": 21,
-   "ms": 24
+   "ms": 9
   },
   {
    "id": "eetimes",
@@ -791,7 +743,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 460
+   "ms": 106
   },
   {
    "id": "hn",
@@ -800,7 +752,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 331
+   "ms": 2160
   },
   {
    "id": "reuters",
@@ -809,7 +761,7 @@
    "kind": "media",
    "ok": false,
    "count": 0,
-   "ms": 2866,
+   "ms": 2541,
    "error": "HTTP 404"
   },
   {
@@ -819,7 +771,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 484
+   "ms": 34
   },
   {
    "id": "theverge",
@@ -828,7 +780,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 82
+   "ms": 27
   },
   {
    "id": "un-news",
@@ -837,7 +789,7 @@
    "kind": "official",
    "ok": true,
    "count": 30,
-   "ms": 132
+   "ms": 43
   },
   {
    "id": "zaobao",
@@ -845,8 +797,8 @@
    "region": "intl",
    "kind": "media",
    "ok": true,
-   "count": 19,
-   "ms": 199
+   "count": 16,
+   "ms": 118
   }
  ]
 }
