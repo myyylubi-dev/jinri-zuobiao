@@ -1,0 +1,772 @@
+{
+ "meta": {
+  "date": "2026-12-08",
+  "weekday": "周二",
+  "generatedAt": "2026-12-07T23:54:41.767Z",
+  "mode": "ci",
+  "totalItems": 429,
+  "cnSources": 9,
+  "cnSourceTotal": 9,
+  "intlSources": 9,
+  "intlSourceTotal": 10,
+  "schema": 1
+ },
+ "day": {
+  "type": "前瞻性一天",
+  "dist": {
+   "normal": 39,
+   "possibility": 18,
+   "foresight": 43
+  },
+  "score": {
+   "sF": 42,
+   "sP": 18,
+   "sN": 39
+  },
+  "oneLine": "今天的关键词是「倒计时」：有明确的未来时间点，现在就把日程往前排更划算。",
+  "signals": [
+   {
+    "bucket": "possibility",
+    "w": 9,
+    "text": "市场异动 1 条：哈佛研究：美国仅 2.9% 消费者为 AI 付…",
+    "tag": "market"
+   },
+   {
+    "bucket": "foresight",
+    "w": 7.040000000000001,
+    "text": "1月1日（24 天后）起施行：跨境赌博防治条例",
+    "tag": "policy-effective"
+   },
+   {
+    "bucket": "foresight",
+    "w": 7.040000000000001,
+    "text": "1月1日（24 天后）起施行：基金会管理条例",
+    "tag": "policy-effective"
+   },
+   {
+    "bucket": "foresight",
+    "w": 7.040000000000001,
+    "text": "1月1日（24 天后）起施行：中医药传统知识保护条例",
+    "tag": "policy-effective"
+   }
+  ],
+  "takeaways": [
+   {
+    "label": "政策",
+    "text": "今天没有新增，最近一次是 6 天前的《中共中央办公厅 国务院办公厅关于深入推进基础教…》，最近一个施行节点在 1月1日。"
+   },
+   {
+    "label": "科技",
+    "text": "值得记一笔：OpenAI boss says US government wa…（BBC）。"
+   },
+   {
+    "label": "内外",
+    "text": "今天没有一个议题被两侧同时提及，属于信息上比较「各说各话」的一天。"
+   }
+  ],
+  "actions": [
+   "科技面值得跟进：OpenAI boss says US governm…。"
+  ],
+  "upcoming": [
+   {
+    "date": "2027-01-01",
+    "title": "跨境赌博防治条例",
+    "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+    "days": 24,
+    "docNumber": "国令第852号"
+   },
+   {
+    "date": "2027-01-01",
+    "title": "基金会管理条例",
+    "url": "https://www.gov.cn/zhengce/content/202611/content_7085661.htm",
+    "days": 24,
+    "docNumber": "国令第848号"
+   },
+   {
+    "date": "2027-01-01",
+    "title": "中医药传统知识保护条例",
+    "url": "https://www.gov.cn/zhengce/content/202611/content_7085591.htm",
+    "days": 24,
+    "docNumber": "国令第850号"
+   }
+  ]
+ },
+ "overview": [
+  {
+   "label": "政策",
+   "text": "今天没有新增，最近一次是 6 天前的《中共中央办公厅 国务院办公厅关于深入推进基础教…》，最近一个施行节点在 1月1日。"
+  },
+  {
+   "label": "科技",
+   "text": "OpenAI boss says US government wants …（BBC）"
+  },
+  {
+   "label": "合作",
+   "text": "SpaceX 回应“与特斯拉 3.5 万亿美元并购告吹”：继续专注于执行独…（IT之家）"
+  },
+  {
+   "label": "产业",
+   "text": "“AI+IC”告别单点试水：半导体智能制造加速走向工程化（集邦）"
+  }
+ ],
+ "impact": [
+  {
+   "title": "跨境赌博防治条例",
+   "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+   "short": "国务院文件",
+   "affects": "行业",
+   "horizon": "1 个月内",
+   "text": "1月1日 起施行，主要约束机构与企业，个人短期影响有限。"
+  },
+  {
+   "title": "SpaceX 回应“与特斯拉 3.5 万亿美元并购告吹”：继续专注于执行独立运营的战略与使命",
+   "url": "https://www.ithome.com/1/038/278.htm",
+   "short": "IT之家",
+   "affects": "行业",
+   "horizon": "1-3 个月",
+   "text": "产能与就业先动，价格和供给要过一段才传到终端。"
+  },
+  {
+   "title": "HBM、SSD、GPU、MLCC产能告急",
+   "url": "https://www.dramx.com/News/server/20261106-41404.html",
+   "short": "集邦",
+   "affects": "两者",
+   "horizon": "1-3 个月",
+   "text": "价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
+  }
+ ],
+ "summary": {
+  "people": [
+   {
+    "label": "要不要动",
+    "text": "今天没有必须立刻处理的事，可以把注意力留给长期的事。"
+   },
+   {
+    "label": "与你最近",
+    "text": "HBM、SSD、GPU、MLCC产能告急——价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
+   },
+   {
+    "label": "下一个节点",
+    "text": "1月1日（24 天后）起《跨境赌博防治条例》施行。"
+   }
+  ],
+  "pro": [
+   {
+    "label": "产业面",
+    "text": "“AI+IC”告别单点试水：半导体智能制造加速走向工程化（集邦）"
+   },
+   {
+    "label": "对外",
+    "text": "SpaceX 回应“与特斯拉 3.5 万亿美元并购告吹”：继续…｜投资类 · 美国、特斯拉"
+   },
+   {
+    "label": "技术面",
+    "text": "OpenAI boss says US government …（AI）"
+   }
+  ]
+ },
+ "gov": {
+  "headline": "今天国务院层面无新增文件；最近一次文件是 6 天前（12月2日）",
+  "todayCount": 0,
+  "newsCount": 0,
+  "weekCount": 1,
+  "items": [
+   {
+    "key": "gov-gwy:https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
+    "date": "2026-12-02",
+    "summary": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
+    "categories": [],
+    "docNumber": "",
+    "effectiveAt": "",
+    "excerpt": "为深入推进基础教育高质量发展，加快建设教育强国，经党中央、国务院同意，现提出如下意见。",
+    "org": "国务院文件"
+   },
+   {
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "跨境赌博防治条例",
+    "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+    "date": "2026-11-30",
+    "summary": "跨境赌博防治条例",
+    "categories": [],
+    "docNumber": "国令第852号",
+    "effectiveAt": "2027-01-01",
+    "excerpt": "国务院第100次常务会议通过，现予公布，自2027年1月1日起施行。",
+    "org": "国务院令"
+   },
+   {
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7085661.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "基金会管理条例",
+    "url": "https://www.gov.cn/zhengce/content/202611/content_7085661.htm",
+    "date": "2026-11-10",
+    "summary": "基金会管理条例",
+    "categories": [],
+    "docNumber": "国令第848号",
+    "effectiveAt": "2027-01-01",
+    "excerpt": "国务院第96次常务会议修订通过，现予公布，自2027年1月1日起施行。",
+    "org": "国务院令"
+   },
+   {
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7085591.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "中医药传统知识保护条例",
+    "url": "https://www.gov.cn/zhengce/content/202611/content_7085591.htm",
+    "date": "2026-11-09",
+    "summary": "中医药传统知识保护条例",
+    "categories": [],
+    "docNumber": "国令第850号",
+    "effectiveAt": "2027-01-01",
+    "excerpt": "国务院第97次常务会议通过，现予公布，自2027年1月1日起施行。",
+    "org": "国务院令"
+   }
+  ],
+  "recent": [
+   {
+    "key": "gov-gwy:https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
+    "date": "2026-12-02",
+    "summary": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
+    "categories": [],
+    "docNumber": "",
+    "effectiveAt": "",
+    "excerpt": "为深入推进基础教育高质量发展，加快建设教育强国，经党中央、国务院同意，现提出如下意见。"
+   },
+   {
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "跨境赌博防治条例",
+    "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+    "date": "2026-11-30",
+    "summary": "跨境赌博防治条例",
+    "categories": [],
+    "docNumber": "国令第852号",
+    "effectiveAt": "2027-01-01",
+    "excerpt": "国务院第100次常务会议通过，现予公布，自2027年1月1日起施行。"
+   },
+   {
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7085661.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "基金会管理条例",
+    "url": "https://www.gov.cn/zhengce/content/202611/content_7085661.htm",
+    "date": "2026-11-10",
+    "summary": "基金会管理条例",
+    "categories": [],
+    "docNumber": "国令第848号",
+    "effectiveAt": "2027-01-01",
+    "excerpt": "国务院第96次常务会议修订通过，现予公布，自2027年1月1日起施行。"
+   },
+   {
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7085591.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "中医药传统知识保护条例",
+    "url": "https://www.gov.cn/zhengce/content/202611/content_7085591.htm",
+    "date": "2026-11-09",
+    "summary": "中医药传统知识保护条例",
+    "categories": [],
+    "docNumber": "国令第850号",
+    "effectiveAt": "2027-01-01",
+    "excerpt": "国务院第97次常务会议通过，现予公布，自2027年1月1日起施行。"
+   }
+  ],
+  "latestDate": "2026-12-02",
+  "latestTitle": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见"
+ },
+ "tech": {
+  "items": [
+   {
+    "key": "bbc:https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+    "sourceId": "bbc",
+    "sourceName": "BBC World",
+    "short": "BBC",
+    "region": "intl",
+    "kind": "media",
+    "weight": 82,
+    "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+    "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-07",
+    "summary": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
+    "categories": [],
+    "tag": "AI",
+    "raw": 92.1,
+    "score": 128.94
+   },
+   {
+    "key": "dramx:https://www.dramx.com/News/Memory/20261205-41560.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 66,
+    "title": "慧荣科技加入NVIDIA MGX AI 工厂生态",
+    "url": "https://www.dramx.com/News/Memory/20261205-41560.html",
+    "date": "2026-12-08",
+    "summary": "",
+    "categories": [],
+    "tag": "AI",
+    "raw": 88.30000000000001,
+    "score": 123.62
+   },
+   {
+    "key": "eetimes:https://www.eetimes.com/efficient-dense-and-clean-power-for-ai-data-centers-adi-at-electronica-2026/",
+    "sourceId": "eetimes",
+    "sourceName": "EE Times",
+    "short": "EE Times",
+    "region": "intl",
+    "kind": "tech",
+    "weight": 74,
+    "title": "Efficient, Dense, and Clean Power for AI Data Centers: ADI at electronica 2026",
+    "url": "https://www.eetimes.com/efficient-dense-and-clean-power-for-ai-data-centers-adi-at-electronica-2026/",
+    "date": "2026-12-07",
+    "summary": "See how ADI tackles AI data center power limits with efficient, dense, low-noise Silent Switcher and µModule designs. The post Efficient, Dense, and Clean Power for AI Data Centers: ADI at electronica 2026 appeared firs…",
+    "categories": [
+     "Sponsored content",
+     "AI and Big Data"
+    ],
+    "tag": "AI",
+    "raw": 87.7,
+    "score": 122.78
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/038/286.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "IBM 将举办系列活动，加速企业后量子密码迁移",
+    "url": "https://www.ithome.com/1/038/286.htm",
+    "date": "2026-12-07",
+    "summary": "IT之家 12 月 7 日消息，IBM 今日宣布启动系列活动， 帮助企业和政府加快向后量子密码学（PQC）转移 。美国国家安全局（NSA）和英国国家网络安全中心（NCSC）曾在此前发布指令，要求加快相关迁移工作。 IBM 表示，AI 领域近期取得的进展，正帮助研究人员发现新的加密攻击方式。各组织不能等到具备容错能力的量子计算机问世后才采取行动。替换存在安全漏洞的密码技术，必须从现在开始。 IT之家注意到，IBM 已将后量子安全防护集成…",
+    "categories": [],
+    "tag": "前沿",
+    "raw": 78.9,
+    "score": 90.735
+   },
+   {
+    "key": "dramx:https://www.dramx.com/News/IC/20261207-41585.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 66,
+    "title": "汇顶新一代安全芯片打通智能设备后量子升级路径",
+    "url": "https://www.dramx.com/News/IC/20261207-41585.html",
+    "date": "2026-12-08",
+    "summary": "",
+    "categories": [],
+    "tag": "半导体",
+    "raw": 88.30000000000001,
+    "score": 83.885
+   },
+   {
+    "key": "zaobao:https://www.zaobao.com.sg/news/world/story20261208-10120195?ref=today-news-section-card-2",
+    "sourceId": "zaobao",
+    "sourceName": "联合早报",
+    "short": "早报",
+    "region": "intl",
+    "kind": "media",
+    "weight": 64,
+    "title": "英伟达法务长证词曝光 议员对黄仁勋生更多疑窦",
+    "url": "https://www.zaobao.com.sg/news/world/story20261208-10120195?ref=today-news-section-card-2",
+    "date": "2026-12-08",
+    "summary": "",
+    "categories": [],
+    "tag": "半导体",
+    "raw": 87.2,
+    "score": 82.84
+   },
+   {
+    "key": "eetimes:https://www.eetimes.com/why-sk-hynix-shelved-plan-to-build-nand-fab-in-new-york/",
+    "sourceId": "eetimes",
+    "sourceName": "EE Times",
+    "short": "EE Times",
+    "region": "intl",
+    "kind": "tech",
+    "weight": 74,
+    "title": "Why SK Hynix Shelved Plan to Build NAND Fab in New York",
+    "url": "https://www.eetimes.com/why-sk-hynix-shelved-plan-to-build-nand-fab-in-new-york/",
+    "date": "2026-12-07",
+    "summary": "Memory market dynamics and geopolitics seem to have played a vital role in the cancellation of a $45 billion memory fab project. The post Why SK Hynix Shelved Plan to Build NAND Fab in New York appeared first on EE Time…",
+    "categories": [
+     "News",
+     "Supply Chain & Distribution",
+     "chip manufacturing",
+     "geopolitics",
+     "NAND flash",
+     "Semiconductors",
+     "supply and demand",
+     "Wafer Fabs"
+    ],
+    "tag": "半导体",
+    "raw": 81.7,
+    "score": 77.615
+   }
+  ],
+  "counts": {
+   "total": 179,
+   "today": 17,
+   "semiconductor": 20,
+   "ai": 59
+  }
+ },
+ "coop": {
+  "items": [
+   {
+    "key": "ithome:https://www.ithome.com/1/038/278.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "投资",
+    "weight": 58,
+    "title": "SpaceX 回应“与特斯拉 3.5 万亿美元并购告吹”：继续专注于执行独立运营的战略与使命",
+    "url": "https://www.ithome.com/1/038/278.htm",
+    "date": "2026-12-07",
+    "summary": "IT之家 12 月 7 日消息，12 月 7 日，SpaceX 在提交给美国证券交易委员会的文件中披露，公司董事会特别委员会此前一直在评估与特斯拉潜在合并的可能性，但双方经过讨论后， 未能就交易价格及其他条款达成一致 。因此，特别委员会决定终止对与特斯拉合并方案的评估，SpaceX 董事会已解散该委员会。 SpaceX 表示， 公司将继续专注于执行独立运营的战略与使命 。此次披露意味着，双方此前探讨的潜在合并方案已不再推进。 在此之前…",
+    "categories": [],
+    "where": [
+     "美国"
+    ],
+    "firms": [
+     "特斯拉"
+    ],
+    "score": 47
+   },
+   {
+    "key": "sspai:https://sspai.com/post/120108",
+    "sourceId": "sspai",
+    "sourceName": "少数派",
+    "short": "少数派",
+    "region": "cn",
+    "kind": "合作",
+    "weight": 42,
+    "title": "派早报：特斯拉 FSD 在中国落地",
+    "url": "https://sspai.com/post/120108",
+    "date": "2026-12-06",
+    "summary": "特斯拉 FSD 在中国落地 黄仁勋在美国国会受到严厉质询 税务总局明确个人折价出售闲置物品无需缴纳个税 美国国家安全局考虑限制 AI 密码学研究 因应潜在安全风险，Chrome 宣布弃用 ECDSA P-256 证书 《咬文嚼字》发布 2026 年十大流行语 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
+    "categories": [],
+    "where": [
+     "美国"
+    ],
+    "firms": [
+     "特斯拉"
+    ],
+    "score": 39
+   }
+  ],
+  "total": 2,
+  "note": ""
+ },
+ "industry": {
+  "items": [
+   {
+    "key": "dramx:https://www.dramx.com/News/AI/20261204-41575.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 66,
+    "title": "“AI+IC”告别单点试水：半导体智能制造加速走向工程化",
+    "url": "https://www.dramx.com/News/AI/20261204-41575.html",
+    "date": "2026-12-08",
+    "summary": "",
+    "categories": [],
+    "score": 57
+   },
+   {
+    "key": "dramx:https://www.dramx.com/News/server/20261106-41404.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 66,
+    "title": "HBM、SSD、GPU、MLCC产能告急",
+    "url": "https://www.dramx.com/News/server/20261106-41404.html",
+    "date": "2026-12-08",
+    "summary": "",
+    "categories": [],
+    "score": 57
+   },
+   {
+    "key": "huanqiu:https://mil.huanqiu.com/article/4UL0xe7VDMb",
+    "sourceId": "huanqiu",
+    "sourceName": "环球网",
+    "short": "环球",
+    "region": "cn",
+    "kind": "media",
+    "weight": 56,
+    "title": "在珠海航展近距离观摩“钢铁洪流”作战新模式",
+    "url": "https://mil.huanqiu.com/article/4UL0xe7VDMb",
+    "date": "2026-12-08",
+    "summary": "",
+    "categories": [],
+    "score": 52
+   },
+   {
+    "key": "huanqiu:https://finance.huanqiu.com/article/4UKRDIoqVjr",
+    "sourceId": "huanqiu",
+    "sourceName": "环球网",
+    "short": "环球",
+    "region": "cn",
+    "kind": "media",
+    "weight": 56,
+    "title": "工信部公布2026年国家先进制造业集群名单",
+    "url": "https://finance.huanqiu.com/article/4UKRDIoqVjr",
+    "date": "2026-12-08",
+    "summary": "",
+    "categories": [],
+    "score": 52
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/038/319.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "IT早报 1208：特斯拉与 SpaceX 终止谈判；小米 18 定档 12 月 10 日；乘联会崔东树建议推出老头乐 C7 驾照；曝日系车在中国产量降至峰值 4 成...",
+    "url": "https://www.ithome.com/1/038/319.htm",
+    "date": "2026-12-07",
+    "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 8 日星期二，今天的重要科技资讯有： 1. 人类史上最大并购案告吹？特斯拉与 SpaceX 终止业务合并谈判，盘前跌超 10% 特斯拉向 SEC 提交文件宣布终止与 SpaceX 的潜在业务合并谈判，双方未就估值等条款达成一致，消息公布后特斯拉美股盘前一度跌超 10%。>> 查看详情 2. 小米 18 手机定档 12 月 10 日发布：搭载高通第六代骁龙 8 至尊版处理器，双 …",
+    "categories": [],
+    "score": 51
+   }
+  ],
+  "total": 13,
+  "note": ""
+ },
+ "consensus": {
+  "available": true,
+  "intlSourcesUp": 8,
+  "cnSourcesUp": 7,
+  "topics": [],
+  "note": "境外 8 个源、境内 7 个源同时覆盖；配对规则 = 同一议题 + 共享实体，语气按标题情绪词估算。",
+  "cnOnly": []
+ },
+ "health": [
+  {
+   "id": "dramx",
+   "name": "TrendForce 集邦咨询",
+   "region": "cn",
+   "kind": "tech",
+   "ok": true,
+   "count": 15,
+   "ms": 2538
+  },
+  {
+   "id": "gov-gwy",
+   "name": "中国政府网 · 国务院文件",
+   "region": "cn",
+   "kind": "official",
+   "ok": true,
+   "count": 40,
+   "ms": 1203
+  },
+  {
+   "id": "gov-yaowen",
+   "name": "中国政府网 · 要闻",
+   "region": "cn",
+   "kind": "official",
+   "ok": true,
+   "count": 40,
+   "ms": 1478
+  },
+  {
+   "id": "gov-zuixin",
+   "name": "中国政府网 · 最新政策",
+   "region": "cn",
+   "kind": "official",
+   "ok": true,
+   "count": 40,
+   "ms": 1610
+  },
+  {
+   "id": "guancha",
+   "name": "观察者网",
+   "region": "cn",
+   "kind": "media",
+   "ok": true,
+   "count": 30,
+   "ms": 1057
+  },
+  {
+   "id": "huanqiu",
+   "name": "环球网",
+   "region": "cn",
+   "kind": "media",
+   "ok": true,
+   "count": 30,
+   "ms": 1895
+  },
+  {
+   "id": "ithome",
+   "name": "IT之家",
+   "region": "cn",
+   "kind": "tech",
+   "ok": true,
+   "count": 40,
+   "ms": 1497
+  },
+  {
+   "id": "qbitai",
+   "name": "量子位",
+   "region": "cn",
+   "kind": "tech",
+   "ok": true,
+   "count": 10,
+   "ms": 2326
+  },
+  {
+   "id": "sspai",
+   "name": "少数派",
+   "region": "cn",
+   "kind": "tech",
+   "ok": true,
+   "count": 10,
+   "ms": 982
+  },
+  {
+   "id": "arxiv",
+   "name": "arXiv cs.AI",
+   "region": "intl",
+   "kind": "academic",
+   "ok": true,
+   "count": 15,
+   "ms": 134
+  },
+  {
+   "id": "bbc",
+   "name": "BBC World",
+   "region": "intl",
+   "kind": "media",
+   "ok": true,
+   "count": 33,
+   "ms": 289
+  },
+  {
+   "id": "bbc-tech",
+   "name": "BBC Technology",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 21,
+   "ms": 167
+  },
+  {
+   "id": "eetimes",
+   "name": "EE Times",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 10,
+   "ms": 143
+  },
+  {
+   "id": "hn",
+   "name": "Hacker News",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 20,
+   "ms": 4642
+  },
+  {
+   "id": "reuters",
+   "name": "Reuters",
+   "region": "intl",
+   "kind": "media",
+   "ok": false,
+   "count": 0,
+   "ms": 2341,
+   "error": "HTTP 404"
+  },
+  {
+   "id": "techcrunch",
+   "name": "TechCrunch",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 20,
+   "ms": 39
+  },
+  {
+   "id": "theverge",
+   "name": "The Verge",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 10,
+   "ms": 36
+  },
+  {
+   "id": "un-news",
+   "name": "联合国新闻（中文）",
+   "region": "intl",
+   "kind": "official",
+   "ok": true,
+   "count": 30,
+   "ms": 109
+  },
+  {
+   "id": "zaobao",
+   "name": "联合早报",
+   "region": "intl",
+   "kind": "media",
+   "ok": true,
+   "count": 15,
+   "ms": 113
+  }
+ ]
+}
