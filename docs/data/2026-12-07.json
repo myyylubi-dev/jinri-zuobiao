@@ -2,9 +2,9 @@
  "meta": {
   "date": "2026-12-07",
   "weekday": "周一",
-  "generatedAt": "2026-12-06T18:48:12.016Z",
+  "generatedAt": "2026-12-07T04:10:18.618Z",
   "mode": "ci",
-  "totalItems": 433,
+  "totalItems": 437,
   "cnSources": 9,
   "cnSourceTotal": 9,
   "intlSources": 9,
@@ -14,14 +14,14 @@
  "day": {
   "type": "前瞻性一天",
   "dist": {
-   "normal": 27,
-   "possibility": 16,
-   "foresight": 57
+   "normal": 35,
+   "possibility": 17,
+   "foresight": 47
   },
   "score": {
-   "sF": 65,
+   "sF": 49,
    "sP": 18,
-   "sN": 31
+   "sN": 37
   },
   "oneLine": "今天的关键词是「倒计时」：有明确的未来时间点，现在就把日程往前排更划算。",
   "signals": [
@@ -34,14 +34,8 @@
    {
     "bucket": "possibility",
     "w": 9,
-    "text": "市场异动 1 条：华助会明年拨5283万元创新高 将加强儿童与家…",
+    "text": "市场异动 1 条：英伟达重新审查在台部分产品出货情况 台股一度大…",
     "tag": "market"
-   },
-   {
-    "bucket": "foresight",
-    "w": 8,
-    "text": "技术节点：小鹏：预计 2027 年 1 月高阶通用人形机器人进入硬件量产…",
-    "tag": "tech-anchor"
    },
    {
     "bucket": "foresight",
@@ -63,7 +57,7 @@
    },
    {
     "label": "科技",
-    "text": "值得记一笔：慧荣科技加入NVIDIA MGX AI 工厂生态（集邦）。"
+    "text": "值得记一笔：I let an AI agent organise my lif…（BBC）。"
    },
    {
     "label": "内外",
@@ -71,7 +65,7 @@
    }
   ],
   "actions": [
-   "科技面值得跟进：慧荣科技加入NVIDIA MGX AI 工厂生态。"
+   "科技面值得跟进：I let an AI agent organise …。"
   ],
   "upcoming": [
    {
@@ -104,30 +98,30 @@
   },
   {
    "label": "科技",
-   "text": "慧荣科技加入NVIDIA MGX AI 工厂生态（集邦）"
+   "text": "I let an AI agent organise my life an…（BBC）"
   },
   {
    "label": "合作",
-   "text": "新加坡阿曼将互派常驻大使 提升双边外交代表层级（早报）"
+   "text": "派早报：特斯拉 FSD 在中国落地（少数派）"
   },
   {
    "label": "产业",
-   "text": "“AI+IC”告别单点试水：半导体智能制造加速走向工程化（集邦）"
+   "text": "参展装备超 3000 件！第十六届中国国际航空航天博览会在广东珠海开幕（IT之家）"
   }
  ],
  "impact": [
   {
    "title": "跨境赌博防治条例",
    "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
-   "short": "国务院文件",
+   "short": "最新政策",
    "affects": "行业",
    "horizon": "1 个月内",
    "text": "1月1日 起施行，主要约束机构与企业，个人短期影响有限。"
   },
   {
-   "title": "新加坡阿曼将互派常驻大使 提升双边外交代表层级",
-   "url": "https://www.zaobao.com.sg/news/singapore/story20261206-10113217?ref=today-news-section-card-1",
-   "short": "早报",
+   "title": "派早报：特斯拉 FSD 在中国落地",
+   "url": "https://sspai.com/post/120108",
+   "short": "少数派",
    "affects": "行业",
    "horizon": "1-3 个月",
    "text": "合作框架先动，价格和供给要过一段才传到终端。"
@@ -159,15 +153,15 @@
   "pro": [
    {
     "label": "产业面",
-    "text": "“AI+IC”告别单点试水：半导体智能制造加速走向工程化（集邦）"
+    "text": "参展装备超 3000 件！第十六届中国国际航空航天博览会在广东…（IT之家）"
    },
    {
     "label": "对外",
-    "text": "新加坡阿曼将互派常驻大使 提升双边外交代表层级｜合作类 · 新加坡"
+    "text": "派早报：特斯拉 FSD 在中国落地｜合作类 · 美国、特斯拉"
    },
    {
     "label": "技术面",
-    "text": "慧荣科技加入NVIDIA MGX AI 工厂生态（AI）"
+    "text": "I let an AI agent organise my l…（AI）"
    }
   ]
  },
@@ -178,35 +172,35 @@
   "weekCount": 2,
   "items": [
    {
-    "key": "gov-gwy:https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/202612/content_7087837.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
-    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
+    "url": "https://www.gov.cn/zhengce/202612/content_7087837.htm",
     "date": "2026-12-02",
-    "summary": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
+    "summary": "",
     "categories": [],
     "docNumber": "",
     "effectiveAt": "",
     "excerpt": "为深入推进基础教育高质量发展，加快建设教育强国，经党中央、国务院同意，现提出如下意见。",
-    "org": "国务院文件"
+    "org": "中共中央"
    },
    {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "跨境赌博防治条例",
     "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
     "date": "2026-11-30",
-    "summary": "跨境赌博防治条例",
+    "summary": "",
     "categories": [],
     "docNumber": "国令第852号",
     "effectiveAt": "2027-01-01",
@@ -214,17 +208,17 @@
     "org": "国务院令"
    },
    {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7085661.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7085661.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "基金会管理条例",
     "url": "https://www.gov.cn/zhengce/content/202611/content_7085661.htm",
     "date": "2026-11-10",
-    "summary": "基金会管理条例",
+    "summary": "",
     "categories": [],
     "docNumber": "国令第848号",
     "effectiveAt": "2027-01-01",
@@ -232,17 +226,17 @@
     "org": "国务院令"
    },
    {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7085591.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7085591.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "中医药传统知识保护条例",
     "url": "https://www.gov.cn/zhengce/content/202611/content_7085591.htm",
     "date": "2026-11-09",
-    "summary": "中医药传统知识保护条例",
+    "summary": "",
     "categories": [],
     "docNumber": "国令第850号",
     "effectiveAt": "2027-01-01",
@@ -252,68 +246,68 @@
   ],
   "recent": [
    {
-    "key": "gov-gwy:https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/202612/content_7087837.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
-    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
+    "url": "https://www.gov.cn/zhengce/202612/content_7087837.htm",
     "date": "2026-12-02",
-    "summary": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
+    "summary": "",
     "categories": [],
     "docNumber": "",
     "effectiveAt": "",
     "excerpt": "为深入推进基础教育高质量发展，加快建设教育强国，经党中央、国务院同意，现提出如下意见。"
    },
    {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "跨境赌博防治条例",
     "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
     "date": "2026-11-30",
-    "summary": "跨境赌博防治条例",
+    "summary": "",
     "categories": [],
     "docNumber": "国令第852号",
     "effectiveAt": "2027-01-01",
     "excerpt": "国务院第100次常务会议通过，现予公布，自2027年1月1日起施行。"
    },
    {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7085661.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7085661.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "基金会管理条例",
     "url": "https://www.gov.cn/zhengce/content/202611/content_7085661.htm",
     "date": "2026-11-10",
-    "summary": "基金会管理条例",
+    "summary": "",
     "categories": [],
     "docNumber": "国令第848号",
     "effectiveAt": "2027-01-01",
     "excerpt": "国务院第96次常务会议修订通过，现予公布，自2027年1月1日起施行。"
    },
    {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7085591.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7085591.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "中医药传统知识保护条例",
     "url": "https://www.gov.cn/zhengce/content/202611/content_7085591.htm",
     "date": "2026-11-09",
-    "summary": "中医药传统知识保护条例",
+    "summary": "",
     "categories": [],
     "docNumber": "国令第850号",
     "effectiveAt": "2027-01-01",
@@ -325,6 +319,23 @@
  },
  "tech": {
   "items": [
+   {
+    "key": "bbc:https://www.bbc.co.uk/news/articles/cxvg21mzypyyo?at_medium=RSS&at_campaign=rss",
+    "sourceId": "bbc",
+    "sourceName": "BBC World",
+    "short": "BBC",
+    "region": "intl",
+    "kind": "media",
+    "weight": 82,
+    "title": "I let an AI agent organise my life and it became weirdly protective of me",
+    "url": "https://www.bbc.co.uk/news/articles/cxvg21mzypyyo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-06",
+    "summary": "Could an AI agent make me feel like a Zen master of life admin? For one month, I gave it access to my tech and data to see what would happen.",
+    "categories": [],
+    "tag": "AI",
+    "raw": 92.1,
+    "score": 128.94
+   },
    {
     "key": "dramx:https://www.dramx.com/News/Memory/20261205-41560.html",
     "sourceId": "dramx",
@@ -343,82 +354,38 @@
     "score": 123.62
    },
    {
-    "key": "techcrunch:https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
-    "sourceId": "techcrunch",
-    "sourceName": "TechCrunch",
-    "short": "TC",
-    "region": "intl",
-    "kind": "tech",
-    "weight": 68,
-    "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
-    "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
-    "date": "2026-12-06",
-    "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
-    "categories": [
-     "Transportation",
-     "hyundai",
-     "zoox",
-     "Motional",
-     "techcrunch mobility"
-    ],
-    "tag": "AI",
-    "raw": 84.4,
-    "score": 118.16
-   },
-   {
-    "key": "techcrunch:https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-    "sourceId": "techcrunch",
-    "sourceName": "TechCrunch",
-    "short": "TC",
-    "region": "intl",
-    "kind": "tech",
-    "weight": 68,
-    "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-    "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-    "date": "2026-12-06",
-    "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
-    "categories": [
-     "AI",
-     "Media & Entertainment",
-     "Startups"
-    ],
-    "tag": "AI",
-    "raw": 84.4,
-    "score": 118.16
-   },
-   {
-    "key": "dramx:https://www.dramx.com/News/made-sealing/20261204-41570.html",
-    "sourceId": "dramx",
-    "sourceName": "TrendForce 集邦咨询",
-    "short": "集邦",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 66,
-    "title": "马斯克：人形机器人将于 2027 年四季度规模化生产",
-    "url": "https://www.dramx.com/News/made-sealing/20261204-41570.html",
-    "date": "2026-12-07",
-    "summary": "",
-    "categories": [],
-    "tag": "前沿",
-    "raw": 88.30000000000001,
-    "score": 101.545
-   },
-   {
-    "key": "ithome:https://www.ithome.com/1/037/777.htm",
+    "key": "ithome:https://www.ithome.com/1/037/921.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "小鹏：预计 2027 年 1 月高阶通用人形机器人进入硬件量产阶段",
-    "url": "https://www.ithome.com/1/037/777.htm",
-    "date": "2026-12-06",
-    "summary": "IT之家 12 月 6 日消息，12 月 5 日，小鹏 12 周年司庆家年华在广州小鹏科技园举办，小鹏集团董事长兼 CEO 何小鹏与员工及员工家属共庆小鹏成立十二周年。 据官方介绍，继广州车展集体「上岗」后，小鹏高阶通用人形机器人 IRON 在司庆现场承担迎宾、讲解与交流等任务，并以「小鹏员工」的身份登台分享成长经历。面对大型活动中密集的人流、多样化的服务需求，IRON 能够自主感知环境、理解人的需求，并灵活作出回应。从车展导购到大型…",
+    "title": "海盗船承认部分 NAUTILUS II 液冷出现漏液：支架压力过大致泵壳开裂，已暂停发货",
+    "url": "https://www.ithome.com/1/037/921.htm",
+    "date": "2026-12-07",
+    "summary": "IT之家 12 月 7 日消息，PC DIY 硬件制造商 CORSAIR（海盗船）北京时间昨日在 Reddit 平台承认，其今年 9 月推出的 NAUTILUS II 系列处理器一体式液冷散热器出现个别漏液案例 。 ▲ NAUTILUS II RS 根据海盗船的测试分析，此类故障的原因是原装安装支架可能会对液冷水泵的泵壳施加过大的压力， 在极少数 (1/2000) 的情况下会导致泵壳开裂 ；未发现明显损坏的设备在长期可靠性测试中没有出…",
+    "categories": [],
+    "tag": "AI",
+    "raw": 87.9,
+    "score": 123.06
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/037/853.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "身高 2.05 米，全球最高全尺寸双足人形机器人“鸿鹄贰号”发布",
+    "url": "https://www.ithome.com/1/037/853.htm",
+    "date": "2026-12-07",
+    "summary": "IT之家 12 月 7 日消息，成都人形机器人创新中心（以下简称创新中心）今日宣布推出面向工业、工程级的全尺寸人形机器人 —— 鸿鹄贰号 。 创新中心介绍称，作为全球最高全尺寸双足人形机器人整机， 鸿鹄贰号高度达 2.05 米 。凭借自研“最强大脑”、高自由度本体架构、高精度触觉感知，一举突破多项全国、全球纪录。 鸿鹄贰号搭载创新中心自研人形机器人 “最强大脑” ，能够实现环境认知、记忆更新、任务规划与操作执行的端到端协同。接收任务指…",
     "categories": [],
     "tag": "前沿",
-    "raw": 78.9,
-    "score": 90.735
+    "raw": 87.9,
+    "score": 101.085
    },
    {
     "key": "qbitai:https://www.qbitai.com/2026/12/515122.html",
@@ -443,15 +410,32 @@
     "score": 84.63999999999999
    },
    {
-    "key": "zaobao:https://www.zaobao.com.sg/news/world/story20261206-10114415?ref=today-news-section-card-5",
+    "key": "dramx:https://www.dramx.com/News/AI/20261206-41576.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 66,
+    "title": "国产训练 GPU 迈入万卡交付时代，摩尔线程 2 万卡落地，国产替代主线持续受益",
+    "url": "https://www.dramx.com/News/AI/20261206-41576.html",
+    "date": "2026-12-07",
+    "summary": "",
+    "categories": [],
+    "tag": "半导体",
+    "raw": 88.30000000000001,
+    "score": 83.885
+   },
+   {
+    "key": "zaobao:https://www.zaobao.com.sg/news/china/story20261207-10115558?ref=today-news-section-card-3",
     "sourceId": "zaobao",
     "sourceName": "联合早报",
     "short": "早报",
     "region": "intl",
     "kind": "media",
     "weight": 64,
-    "title": "美司法部调查英伟达 称未发现黄仁勋犯罪",
-    "url": "https://www.zaobao.com.sg/news/world/story20261206-10114415?ref=today-news-section-card-5",
+    "title": "新晶片限制措施或进一步拉大中美AI差距",
+    "url": "https://www.zaobao.com.sg/news/china/story20261207-10115558?ref=today-news-section-card-3",
     "date": "2026-12-07",
     "summary": "",
     "categories": [],
@@ -461,58 +445,71 @@
    }
   ],
   "counts": {
-   "total": 174,
-   "today": 15,
-   "semiconductor": 22,
-   "ai": 48
+   "total": 180,
+   "today": 69,
+   "semiconductor": 19,
+   "ai": 54
   }
  },
  "coop": {
   "items": [
    {
-    "key": "zaobao:https://www.zaobao.com.sg/news/singapore/story20261206-10113217?ref=today-news-section-card-1",
-    "sourceId": "zaobao",
-    "sourceName": "联合早报",
-    "short": "早报",
-    "region": "intl",
-    "kind": "合作",
-    "weight": 64,
-    "title": "新加坡阿曼将互派常驻大使 提升双边外交代表层级",
-    "url": "https://www.zaobao.com.sg/news/singapore/story20261206-10113217?ref=today-news-section-card-1",
-    "date": "2026-12-07",
-    "summary": "",
-    "categories": [],
-    "where": [
-     "新加坡"
-    ],
-    "firms": [],
-    "score": 40
-   },
-   {
-    "key": "huanqiu:https://world.huanqiu.com/article/4UJcuNZ2uMG",
-    "sourceId": "huanqiu",
-    "sourceName": "环球网",
-    "short": "环球",
+    "key": "sspai:https://sspai.com/post/120108",
+    "sourceId": "sspai",
+    "sourceName": "少数派",
+    "short": "少数派",
     "region": "cn",
-    "kind": "机制",
-    "weight": 56,
-    "title": "美国等国发表所谓中国人权状况联合声明，中方驳斥",
-    "url": "https://world.huanqiu.com/article/4UJcuNZ2uMG",
-    "date": "2026-12-07",
-    "summary": "",
+    "kind": "合作",
+    "weight": 42,
+    "title": "派早报：特斯拉 FSD 在中国落地",
+    "url": "https://sspai.com/post/120108",
+    "date": "2026-12-06",
+    "summary": "特斯拉 FSD 在中国落地 黄仁勋在美国国会受到严厉质询 税务总局明确个人折价出售闲置物品无需缴纳个税 美国国家安全局考虑限制 AI 密码学研究 因应潜在安全风险，Chrome 宣布弃用 ECDSA P-256 证书 《咬文嚼字》发布 2026 年十大流行语 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
     "categories": [],
     "where": [
      "美国"
     ],
-    "firms": [],
-    "score": 36
+    "firms": [
+     "特斯拉"
+    ],
+    "score": 39
    }
   ],
-  "total": 4,
+  "total": 1,
   "note": ""
  },
  "industry": {
   "items": [
+   {
+    "key": "ithome:https://www.ithome.com/1/037/879.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "参展装备超 3000 件！第十六届中国国际航空航天博览会在广东珠海开幕",
+    "url": "https://www.ithome.com/1/037/879.htm",
+    "date": "2026-12-07",
+    "summary": "IT之家 12 月 7 日消息，据央视新闻报道，第十六届中国国际航空航天博览会（中国航展）12 月 7 日上午在广东珠海开幕。 本届航展以“一展三区”的全新面貌登场，构建起全域联动的展示新格局。 吸引了来自近 50 个国家和地区的 1100 余家企业参加 ，参展装备超 3000 件。 此外， 一系列专业会议论坛、主题演出、发布活动也将同期登场 。 综合IT之家此前报道，已有多款新型装备率先官宣并亮相，包括运-20B、歼 10 双座外贸…",
+    "categories": [],
+    "score": 59
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/037/874.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "机械革命无界 14X、无界 14X 斗战版轻薄本新品开售，3994.15 元起",
+    "url": "https://www.ithome.com/1/037/874.htm",
+    "date": "2026-12-07",
+    "summary": "IT之家 12 月 7 日消息，机械革命 (Mechevo) 此前上架的 AMD 锐龙 AI 9 H 365 / 锐龙 7 H 449 款无界 14X 、 AMD 锐龙 7 8845HS 款无界 14X 斗战版 2026 轻薄笔记本电脑现已开售，到手价 3994.15 元起。 这些款式皆采用全金属机身，内置 80Whr 电池， 轻约 1.45kg ；内置并联双热管 + 双风扇散热系统；支持 96GB 内存 + 8TB 存储；集成人脸识…",
+    "categories": [],
+    "score": 59
+   },
    {
     "key": "dramx:https://www.dramx.com/News/AI/20261204-41575.html",
     "sourceId": "dramx",
@@ -544,52 +541,22 @@
     "score": 57
    },
    {
-    "key": "zaobao:https://www.zaobao.com.sg/news/singapore/story20261206-10113314?ref=today-news-section-card-4",
-    "sourceId": "zaobao",
-    "sourceName": "联合早报",
-    "short": "早报",
-    "region": "intl",
+    "key": "guancha:https://www.guancha.cn/shijiekexiansheng/2026_12_07_910976.shtml",
+    "sourceId": "guancha",
+    "sourceName": "观察者网",
+    "short": "观察者",
+    "region": "cn",
     "kind": "media",
-    "weight": 64,
-    "title": "新加坡与阿曼深化经贸合作 发掘进出口与经济区发展商机",
-    "url": "https://www.zaobao.com.sg/news/singapore/story20261206-10113314?ref=today-news-section-card-4",
+    "weight": 60,
+    "title": "为圆特朗普制造回流梦，赴美六年的台积电经历了什么？",
+    "url": "https://www.guancha.cn/shijiekexiansheng/2026_12_07_910976.shtml",
     "date": "2026-12-07",
     "summary": "",
     "categories": [],
-    "score": 56
-   },
-   {
-    "key": "huanqiu:https://china.huanqiu.com/article/4UJUT6hMjXr",
-    "sourceId": "huanqiu",
-    "sourceName": "环球网",
-    "short": "环球",
-    "region": "cn",
-    "kind": "media",
-    "weight": 56,
-    "title": "我国机械工业出口量质双升",
-    "url": "https://china.huanqiu.com/article/4UJUT6hMjXr",
-    "date": "2026-12-07",
-    "summary": "",
-    "categories": [],
-    "score": 52
-   },
-   {
-    "key": "ithome:https://www.ithome.com/1/037/783.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 58,
-    "title": "索尼新款 DualSense Edge 精英手柄悄然上架，电池续航有所提升",
-    "url": "https://www.ithome.com/1/037/783.htm",
-    "date": "2026-12-06",
-    "summary": "IT之家 12 月 6 日消息，据多名玩家分享，索尼现已在海外市场悄然上架新款 DualSense Edge 精英手柄，型号为 CFI-ZCP2。 据 Reddit 用户 Raging_Rooster 所述，他通过售后换机拿到了这款新型号 DualSense Edge。新手柄采用更加简洁的包装设计，原装收纳盒改为布面材质，内部配件包含不同的摇杆帽、背键等， 附赠的数据线改为 C-C ，可直接连上 PS5 Slim 主机前面板的 C 口…",
-    "categories": [],
-    "score": 51
+    "score": 54
    }
   ],
-  "total": 8,
+  "total": 10,
   "note": ""
  },
  "consensus": {
@@ -607,8 +574,8 @@
    "region": "cn",
    "kind": "tech",
    "ok": true,
-   "count": 14,
-   "ms": 2776
+   "count": 15,
+   "ms": 5715
   },
   {
    "id": "gov-gwy",
@@ -617,7 +584,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1426
+   "ms": 871
   },
   {
    "id": "gov-yaowen",
@@ -626,7 +593,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1555
+   "ms": 786
   },
   {
    "id": "gov-zuixin",
@@ -635,7 +602,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1657
+   "ms": 760
   },
   {
    "id": "guancha",
@@ -644,7 +611,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 2340
+   "ms": 2364
   },
   {
    "id": "huanqiu",
@@ -653,7 +620,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 525
+   "ms": 662
   },
   {
    "id": "ithome",
@@ -662,7 +629,7 @@
    "kind": "tech",
    "ok": true,
    "count": 40,
-   "ms": 1915
+   "ms": 934
   },
   {
    "id": "qbitai",
@@ -671,7 +638,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 3325
+   "ms": 3066
   },
   {
    "id": "sspai",
@@ -680,7 +647,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 1679
+   "ms": 1727
   },
   {
    "id": "arxiv",
@@ -689,7 +656,7 @@
    "kind": "academic",
    "ok": true,
    "count": 15,
-   "ms": 280
+   "ms": 56
   },
   {
    "id": "bbc",
@@ -697,8 +664,8 @@
    "region": "intl",
    "kind": "media",
    "ok": true,
-   "count": 33,
-   "ms": 267
+   "count": 36,
+   "ms": 49
   },
   {
    "id": "bbc-tech",
@@ -707,7 +674,7 @@
    "kind": "tech",
    "ok": true,
    "count": 21,
-   "ms": 165
+   "ms": 22
   },
   {
    "id": "eetimes",
@@ -716,7 +683,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 214
+   "ms": 177
   },
   {
    "id": "hn",
@@ -725,7 +692,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 321
+   "ms": 276
   },
   {
    "id": "reuters",
@@ -734,7 +701,7 @@
    "kind": "media",
    "ok": false,
    "count": 0,
-   "ms": 2674,
+   "ms": 2710,
    "error": "HTTP 404"
   },
   {
@@ -744,7 +711,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 48
+   "ms": 133
   },
   {
    "id": "theverge",
@@ -753,7 +720,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 58
+   "ms": 65
   },
   {
    "id": "un-news",
@@ -762,7 +729,7 @@
    "kind": "official",
    "ok": true,
    "count": 30,
-   "ms": 765
+   "ms": 66
   },
   {
    "id": "zaobao",
@@ -771,7 +738,7 @@
    "kind": "media",
    "ok": true,
    "count": 20,
-   "ms": 218
+   "ms": 276
   }
  ]
 }
