@@ -2,9 +2,9 @@
  "meta": {
   "date": "2026-12-07",
   "weekday": "周一",
-  "generatedAt": "2026-12-07T04:10:18.618Z",
+  "generatedAt": "2026-12-07T13:59:46.928Z",
   "mode": "ci",
-  "totalItems": 437,
+  "totalItems": 430,
   "cnSources": 9,
   "cnSourceTotal": 9,
   "intlSources": 9,
@@ -14,14 +14,14 @@
  "day": {
   "type": "前瞻性一天",
   "dist": {
-   "normal": 35,
-   "possibility": 17,
-   "foresight": 47
+   "normal": 47,
+   "possibility": 0,
+   "foresight": 53
   },
   "score": {
    "sF": 49,
-   "sP": 18,
-   "sN": 37
+   "sP": 0,
+   "sN": 43
   },
   "oneLine": "今天的关键词是「倒计时」：有明确的未来时间点，现在就把日程往前排更划算。",
   "signals": [
@@ -30,12 +30,6 @@
     "w": 10.240000000000002,
     "text": "1月1日（25 天后）起施行：跨境赌博防治条例",
     "tag": "policy-effective"
-   },
-   {
-    "bucket": "possibility",
-    "w": 9,
-    "text": "市场异动 1 条：英伟达重新审查在台部分产品出货情况 台股一度大…",
-    "tag": "market"
    },
    {
     "bucket": "foresight",
@@ -57,7 +51,7 @@
    },
    {
     "label": "科技",
-    "text": "值得记一笔：I let an AI agent organise my lif…（BBC）。"
+    "text": "值得记一笔：OpenAI boss says US government wa…（BBC）。"
    },
    {
     "label": "内外",
@@ -65,7 +59,7 @@
    }
   ],
   "actions": [
-   "科技面值得跟进：I let an AI agent organise …。"
+   "科技面值得跟进：OpenAI boss says US governm…。"
   ],
   "upcoming": [
    {
@@ -98,33 +92,33 @@
   },
   {
    "label": "科技",
-   "text": "I let an AI agent organise my life an…（BBC）"
+   "text": "OpenAI boss says US government wants …（BBC）"
   },
   {
    "label": "合作",
-   "text": "派早报：特斯拉 FSD 在中国落地（少数派）"
+   "text": "人类史上最大并购案告吹？特斯拉与 SpaceX 终止业务合并谈判，盘前跌超…（IT之家）"
   },
   {
    "label": "产业",
-   "text": "参展装备超 3000 件！第十六届中国国际航空航天博览会在广东珠海开幕（IT之家）"
+   "text": "TrendForce 数据：五大企业级固态硬盘制造商 2026Q3 相关营…（IT之家）"
   }
  ],
  "impact": [
   {
    "title": "跨境赌博防治条例",
    "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
-   "short": "最新政策",
+   "short": "国务院文件",
    "affects": "行业",
    "horizon": "1 个月内",
    "text": "1月1日 起施行，主要约束机构与企业，个人短期影响有限。"
   },
   {
-   "title": "派早报：特斯拉 FSD 在中国落地",
-   "url": "https://sspai.com/post/120108",
-   "short": "少数派",
+   "title": "人类史上最大并购案告吹？特斯拉与 SpaceX 终止业务合并谈判，盘前跌超 10%",
+   "url": "https://www.ithome.com/1/038/259.htm",
+   "short": "IT之家",
    "affects": "行业",
    "horizon": "1-3 个月",
-   "text": "合作框架先动，价格和供给要过一段才传到终端。"
+   "text": "产能与就业先动，价格和供给要过一段才传到终端。"
   },
   {
    "title": "HBM、SSD、GPU、MLCC产能告急",
@@ -153,54 +147,54 @@
   "pro": [
    {
     "label": "产业面",
-    "text": "参展装备超 3000 件！第十六届中国国际航空航天博览会在广东…（IT之家）"
+    "text": "TrendForce 数据：五大企业级固态硬盘制造商 2026…（IT之家）"
    },
    {
     "label": "对外",
-    "text": "派早报：特斯拉 FSD 在中国落地｜合作类 · 美国、特斯拉"
+    "text": "人类史上最大并购案告吹？特斯拉与 SpaceX 终止业务合并谈…｜投资类 · 美国、拉美、特斯拉"
    },
    {
     "label": "技术面",
-    "text": "I let an AI agent organise my l…（AI）"
+    "text": "OpenAI boss says US government …（AI）"
    }
   ]
  },
  "gov": {
-  "headline": "今天国务院层面无新增文件；最近一次文件是 5 天前（12月2日）",
+  "headline": "今天国务院层面无新增文件，政府网要闻 4 条；最近一次文件是 5 天前（12月2日）",
   "todayCount": 0,
-  "newsCount": 0,
+  "newsCount": 4,
   "weekCount": 2,
   "items": [
    {
-    "key": "gov-zuixin:https://www.gov.cn/zhengce/202612/content_7087837.htm",
-    "sourceId": "gov-zuixin",
-    "sourceName": "中国政府网 · 最新政策",
-    "short": "最新政策",
+    "key": "gov-gwy:https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
-    "url": "https://www.gov.cn/zhengce/202612/content_7087837.htm",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
     "date": "2026-12-02",
-    "summary": "",
+    "summary": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
     "categories": [],
     "docNumber": "",
     "effectiveAt": "",
     "excerpt": "为深入推进基础教育高质量发展，加快建设教育强国，经党中央、国务院同意，现提出如下意见。",
-    "org": "中共中央"
+    "org": "国务院文件"
    },
    {
-    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
-    "sourceId": "gov-zuixin",
-    "sourceName": "中国政府网 · 最新政策",
-    "short": "最新政策",
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "跨境赌博防治条例",
     "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
     "date": "2026-11-30",
-    "summary": "",
+    "summary": "跨境赌博防治条例",
     "categories": [],
     "docNumber": "国令第852号",
     "effectiveAt": "2027-01-01",
@@ -208,17 +202,17 @@
     "org": "国务院令"
    },
    {
-    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7085661.htm",
-    "sourceId": "gov-zuixin",
-    "sourceName": "中国政府网 · 最新政策",
-    "short": "最新政策",
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7085661.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "基金会管理条例",
     "url": "https://www.gov.cn/zhengce/content/202611/content_7085661.htm",
     "date": "2026-11-10",
-    "summary": "",
+    "summary": "基金会管理条例",
     "categories": [],
     "docNumber": "国令第848号",
     "effectiveAt": "2027-01-01",
@@ -226,88 +220,106 @@
     "org": "国务院令"
    },
    {
-    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7085591.htm",
-    "sourceId": "gov-zuixin",
-    "sourceName": "中国政府网 · 最新政策",
-    "short": "最新政策",
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7085591.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "中医药传统知识保护条例",
     "url": "https://www.gov.cn/zhengce/content/202611/content_7085591.htm",
     "date": "2026-11-09",
-    "summary": "",
+    "summary": "中医药传统知识保护条例",
     "categories": [],
     "docNumber": "国令第850号",
     "effectiveAt": "2027-01-01",
     "excerpt": "国务院第97次常务会议通过，现予公布，自2027年1月1日起施行。",
     "org": "国务院令"
+   },
+   {
+    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7088098.htm",
+    "sourceId": "gov-yaowen",
+    "sourceName": "中国政府网 · 要闻",
+    "short": "要闻",
+    "region": "cn",
+    "kind": "official",
+    "weight": 90,
+    "title": "上海市委主要负责同志职务调整",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088098.htm",
+    "date": "2026-12-07",
+    "summary": "",
+    "categories": [],
+    "docNumber": "",
+    "effectiveAt": "",
+    "excerpt": "日前，中共中央决定：张国清同志兼任上海市委委员、常委、书记。",
+    "org": "要闻"
    }
   ],
   "recent": [
    {
-    "key": "gov-zuixin:https://www.gov.cn/zhengce/202612/content_7087837.htm",
-    "sourceId": "gov-zuixin",
-    "sourceName": "中国政府网 · 最新政策",
-    "short": "最新政策",
+    "key": "gov-gwy:https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
-    "url": "https://www.gov.cn/zhengce/202612/content_7087837.htm",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
     "date": "2026-12-02",
-    "summary": "",
+    "summary": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
     "categories": [],
     "docNumber": "",
     "effectiveAt": "",
     "excerpt": "为深入推进基础教育高质量发展，加快建设教育强国，经党中央、国务院同意，现提出如下意见。"
    },
    {
-    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
-    "sourceId": "gov-zuixin",
-    "sourceName": "中国政府网 · 最新政策",
-    "short": "最新政策",
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "跨境赌博防治条例",
     "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
     "date": "2026-11-30",
-    "summary": "",
+    "summary": "跨境赌博防治条例",
     "categories": [],
     "docNumber": "国令第852号",
     "effectiveAt": "2027-01-01",
     "excerpt": "国务院第100次常务会议通过，现予公布，自2027年1月1日起施行。"
    },
    {
-    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7085661.htm",
-    "sourceId": "gov-zuixin",
-    "sourceName": "中国政府网 · 最新政策",
-    "short": "最新政策",
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7085661.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "基金会管理条例",
     "url": "https://www.gov.cn/zhengce/content/202611/content_7085661.htm",
     "date": "2026-11-10",
-    "summary": "",
+    "summary": "基金会管理条例",
     "categories": [],
     "docNumber": "国令第848号",
     "effectiveAt": "2027-01-01",
     "excerpt": "国务院第96次常务会议修订通过，现予公布，自2027年1月1日起施行。"
    },
    {
-    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7085591.htm",
-    "sourceId": "gov-zuixin",
-    "sourceName": "中国政府网 · 最新政策",
-    "short": "最新政策",
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7085591.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "中医药传统知识保护条例",
     "url": "https://www.gov.cn/zhengce/content/202611/content_7085591.htm",
     "date": "2026-11-09",
-    "summary": "",
+    "summary": "中医药传统知识保护条例",
     "categories": [],
     "docNumber": "国令第850号",
     "effectiveAt": "2027-01-01",
@@ -319,6 +331,23 @@
  },
  "tech": {
   "items": [
+   {
+    "key": "bbc:https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+    "sourceId": "bbc",
+    "sourceName": "BBC World",
+    "short": "BBC",
+    "region": "intl",
+    "kind": "media",
+    "weight": 82,
+    "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+    "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-07",
+    "summary": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
+    "categories": [],
+    "tag": "AI",
+    "raw": 101.1,
+    "score": 141.54
+   },
    {
     "key": "bbc:https://www.bbc.co.uk/news/articles/cxvg21mzypyyo?at_medium=RSS&at_campaign=rss",
     "sourceId": "bbc",
@@ -337,77 +366,86 @@
     "score": 128.94
    },
    {
-    "key": "dramx:https://www.dramx.com/News/Memory/20261205-41560.html",
-    "sourceId": "dramx",
-    "sourceName": "TrendForce 集邦咨询",
-    "short": "集邦",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 66,
-    "title": "慧荣科技加入NVIDIA MGX AI 工厂生态",
-    "url": "https://www.dramx.com/News/Memory/20261205-41560.html",
-    "date": "2026-12-07",
-    "summary": "",
-    "categories": [],
-    "tag": "AI",
-    "raw": 88.30000000000001,
-    "score": 123.62
-   },
-   {
-    "key": "ithome:https://www.ithome.com/1/037/921.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 58,
-    "title": "海盗船承认部分 NAUTILUS II 液冷出现漏液：支架压力过大致泵壳开裂，已暂停发货",
-    "url": "https://www.ithome.com/1/037/921.htm",
-    "date": "2026-12-07",
-    "summary": "IT之家 12 月 7 日消息，PC DIY 硬件制造商 CORSAIR（海盗船）北京时间昨日在 Reddit 平台承认，其今年 9 月推出的 NAUTILUS II 系列处理器一体式液冷散热器出现个别漏液案例 。 ▲ NAUTILUS II RS 根据海盗船的测试分析，此类故障的原因是原装安装支架可能会对液冷水泵的泵壳施加过大的压力， 在极少数 (1/2000) 的情况下会导致泵壳开裂 ；未发现明显损坏的设备在长期可靠性测试中没有出…",
-    "categories": [],
-    "tag": "AI",
-    "raw": 87.9,
-    "score": 123.06
-   },
-   {
-    "key": "ithome:https://www.ithome.com/1/037/853.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 58,
-    "title": "身高 2.05 米，全球最高全尺寸双足人形机器人“鸿鹄贰号”发布",
-    "url": "https://www.ithome.com/1/037/853.htm",
-    "date": "2026-12-07",
-    "summary": "IT之家 12 月 7 日消息，成都人形机器人创新中心（以下简称创新中心）今日宣布推出面向工业、工程级的全尺寸人形机器人 —— 鸿鹄贰号 。 创新中心介绍称，作为全球最高全尺寸双足人形机器人整机， 鸿鹄贰号高度达 2.05 米 。凭借自研“最强大脑”、高自由度本体架构、高精度触觉感知，一举突破多项全国、全球纪录。 鸿鹄贰号搭载创新中心自研人形机器人 “最强大脑” ，能够实现环境认知、记忆更新、任务规划与操作执行的端到端协同。接收任务指…",
-    "categories": [],
-    "tag": "前沿",
-    "raw": 87.9,
-    "score": 101.085
-   },
-   {
-    "key": "qbitai:https://www.qbitai.com/2026/12/515122.html",
+    "key": "qbitai:https://www.qbitai.com/2026/12/515849.html",
     "sourceId": "qbitai",
     "sourceName": "量子位",
     "short": "量子位",
     "region": "cn",
     "kind": "tech",
     "weight": 72,
-    "title": "给机器人算时薪、给skill建工厂，逐际动力又爆非共识了",
-    "url": "https://www.qbitai.com/2026/12/515122.html",
-    "date": "2026-12-05",
-    "summary": "机器的身体可以被丢进火炉，但本事得留下来。",
+    "title": "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？",
+    "url": "https://www.qbitai.com/2026/12/515849.html",
+    "date": "2026-12-07",
+    "summary": "20万用户验证、覆盖29省招录库",
     "categories": [
      "资讯",
-     "具身智能",
-     "机器人",
-     "逐际动力"
+     "Agent",
+     "纸鸢AI志愿填报助理",
+     "高考志愿"
     ],
+    "tag": "AI",
+    "raw": 91.6,
+    "score": 128.23999999999998
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/038/286.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "IBM 将举办系列活动，加速企业后量子密码迁移",
+    "url": "https://www.ithome.com/1/038/286.htm",
+    "date": "2026-12-07",
+    "summary": "IT之家 12 月 7 日消息，IBM 今日宣布启动系列活动， 帮助企业和政府加快向后量子密码学（PQC）转移 。美国国家安全局（NSA）和英国国家网络安全中心（NCSC）曾在此前发布指令，要求加快相关迁移工作。 IBM 表示，AI 领域近期取得的进展，正帮助研究人员发现新的加密攻击方式。各组织不能等到具备容错能力的量子计算机问世后才采取行动。替换存在安全漏洞的密码技术，必须从现在开始。 IT之家注意到，IBM 已将后量子安全防护集成…",
+    "categories": [],
     "tag": "前沿",
-    "raw": 73.6,
-    "score": 84.63999999999999
+    "raw": 87.9,
+    "score": 101.085
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/038/243.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "中电信量子集团与海光完成联合验证，实现 40 比特全振幅量子线路仿真",
+    "url": "https://www.ithome.com/1/038/243.htm",
+    "date": "2026-12-07",
+    "summary": "IT之家 12 月 7 日消息，海光信息今日宣布，近日，中电信量子集团依托海光信息 DCU-3G 算力集群，完成天衍全振幅仿真机 40 比特量子线路仿真及性能验证。 通过双方在计算后端联合优化，固定线路仿真实现 2.51 倍加速，复杂随机线路仿真实现 1.70 倍加速。 量子计算仿真是开展量子算法设计、线路优化及应用研究的重要技术手段，也是推动量子计算技术发展的重要基础。 据介绍，其中 全振幅仿真属于量子仿真中门槛最高、对硬件要求最苛…",
+    "categories": [],
+    "tag": "前沿",
+    "raw": 87.9,
+    "score": 101.085
+   },
+   {
+    "key": "eetimes:https://www.eetimes.com/why-sk-hynix-shelved-plan-to-build-nand-fab-in-new-york/",
+    "sourceId": "eetimes",
+    "sourceName": "EE Times",
+    "short": "EE Times",
+    "region": "intl",
+    "kind": "tech",
+    "weight": 74,
+    "title": "Why SK Hynix Shelved Plan to Build NAND Fab in New York",
+    "url": "https://www.eetimes.com/why-sk-hynix-shelved-plan-to-build-nand-fab-in-new-york/",
+    "date": "2026-12-07",
+    "summary": "Memory market dynamics and geopolitics seem to have played a vital role in the cancellation of a $45 billion memory fab project. The post Why SK Hynix Shelved Plan to Build NAND Fab in New York appeared first on EE Time…",
+    "categories": [
+     "News",
+     "Supply Chain & Distribution",
+     "chip manufacturing",
+     "geopolitics",
+     "NAND flash",
+     "Semiconductors",
+     "supply and demand",
+     "Wafer Fabs"
+    ],
+    "tag": "半导体",
+    "raw": 90.7,
+    "score": 86.16499999999999
    },
    {
     "key": "dramx:https://www.dramx.com/News/AI/20261206-41576.html",
@@ -425,34 +463,60 @@
     "tag": "半导体",
     "raw": 88.30000000000001,
     "score": 83.885
-   },
-   {
-    "key": "zaobao:https://www.zaobao.com.sg/news/china/story20261207-10115558?ref=today-news-section-card-3",
-    "sourceId": "zaobao",
-    "sourceName": "联合早报",
-    "short": "早报",
-    "region": "intl",
-    "kind": "media",
-    "weight": 64,
-    "title": "新晶片限制措施或进一步拉大中美AI差距",
-    "url": "https://www.zaobao.com.sg/news/china/story20261207-10115558?ref=today-news-section-card-3",
-    "date": "2026-12-07",
-    "summary": "",
-    "categories": [],
-    "tag": "半导体",
-    "raw": 87.2,
-    "score": 82.84
    }
   ],
   "counts": {
-   "total": 180,
-   "today": 69,
-   "semiconductor": 19,
-   "ai": 54
+   "total": 175,
+   "today": 96,
+   "semiconductor": 18,
+   "ai": 55
   }
  },
  "coop": {
   "items": [
+   {
+    "key": "ithome:https://www.ithome.com/1/038/259.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "投资",
+    "weight": 58,
+    "title": "人类史上最大并购案告吹？特斯拉与 SpaceX 终止业务合并谈判，盘前跌超 10%",
+    "url": "https://www.ithome.com/1/038/259.htm",
+    "date": "2026-12-07",
+    "summary": "IT之家 12 月 7 日消息，特斯拉 12 月 7 日向美国证券交易委员会（SEC）提交 8-K 文件，宣布终止与 SpaceX 就潜在业务合并的谈判，双方未能就估值等交易条款达成一致。截至IT之家发文，特斯拉美股盘前一度跌超 10%。 据文件披露，特斯拉董事会此前成立特别委员会，目的是探索通过业务合并等方式深化与 SpaceX 的关系；两家公司各自的特别委员会随后就潜在合并的具体条款展开谈判，但未能达成一致。随着谈判终止， 特斯拉…",
+    "categories": [],
+    "where": [
+     "美国",
+     "拉美"
+    ],
+    "firms": [
+     "特斯拉"
+    ],
+    "score": 55
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/038/278.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "投资",
+    "weight": 58,
+    "title": "SpaceX 回应“与特斯拉 3.5 万亿美元并购告吹”：继续专注于执行独立运营的战略与使命",
+    "url": "https://www.ithome.com/1/038/278.htm",
+    "date": "2026-12-07",
+    "summary": "IT之家 12 月 7 日消息，12 月 7 日，SpaceX 在提交给美国证券交易委员会的文件中披露，公司董事会特别委员会此前一直在评估与特斯拉潜在合并的可能性，但双方经过讨论后， 未能就交易价格及其他条款达成一致 。因此，特别委员会决定终止对与特斯拉合并方案的评估，SpaceX 董事会已解散该委员会。 SpaceX 表示， 公司将继续专注于执行独立运营的战略与使命 。此次披露意味着，双方此前探讨的潜在合并方案已不再推进。 在此之前…",
+    "categories": [],
+    "where": [
+     "美国"
+    ],
+    "firms": [
+     "特斯拉"
+    ],
+    "score": 47
+   },
    {
     "key": "sspai:https://sspai.com/post/120108",
     "sourceId": "sspai",
@@ -475,38 +539,38 @@
     "score": 39
    }
   ],
-  "total": 1,
+  "total": 3,
   "note": ""
  },
  "industry": {
   "items": [
    {
-    "key": "ithome:https://www.ithome.com/1/037/879.htm",
+    "key": "ithome:https://www.ithome.com/1/038/282.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "参展装备超 3000 件！第十六届中国国际航空航天博览会在广东珠海开幕",
-    "url": "https://www.ithome.com/1/037/879.htm",
+    "title": "TrendForce 数据：五大企业级固态硬盘制造商 2026Q3 相关营收环比 +48.2%",
+    "url": "https://www.ithome.com/1/038/282.htm",
     "date": "2026-12-07",
-    "summary": "IT之家 12 月 7 日消息，据央视新闻报道，第十六届中国国际航空航天博览会（中国航展）12 月 7 日上午在广东珠海开幕。 本届航展以“一展三区”的全新面貌登场，构建起全域联动的展示新格局。 吸引了来自近 50 个国家和地区的 1100 余家企业参加 ，参展装备超 3000 件。 此外， 一系列专业会议论坛、主题演出、发布活动也将同期登场 。 综合IT之家此前报道，已有多款新型装备率先官宣并亮相，包括运-20B、歼 10 双座外贸…",
+    "summary": "IT之家 12 月 7 日消息，TrendForce（集邦）今日指出，企业级固态硬盘 (eSSD) 市场在 2026 年第 3 季度实现强劲增值：合约价格环比增幅近 20%， 五大业者相关营收更是环比大增 48.2% 。 eSSD 市场在 2026Q3 同时经历北美客户持续扩大智能体服务、部分其它市场积极建立库存的影响，整体呈现产销两旺的态势。然而到本季度，外部环境的变化为 eSSD 的牛市踩下刹车， 机构预计产业营收在本季度的增长将…",
     "categories": [],
     "score": 59
    },
    {
-    "key": "ithome:https://www.ithome.com/1/037/874.htm",
+    "key": "ithome:https://www.ithome.com/1/038/277.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "机械革命无界 14X、无界 14X 斗战版轻薄本新品开售，3994.15 元起",
-    "url": "https://www.ithome.com/1/037/874.htm",
+    "title": "消息称三星电子晶圆代工向现代汽车提议升级 ADAS 芯片工艺至 2nm",
+    "url": "https://www.ithome.com/1/038/277.htm",
     "date": "2026-12-07",
-    "summary": "IT之家 12 月 7 日消息，机械革命 (Mechevo) 此前上架的 AMD 锐龙 AI 9 H 365 / 锐龙 7 H 449 款无界 14X 、 AMD 锐龙 7 8845HS 款无界 14X 斗战版 2026 轻薄笔记本电脑现已开售，到手价 3994.15 元起。 这些款式皆采用全金属机身，内置 80Whr 电池， 轻约 1.45kg ；内置并联双热管 + 双风扇散热系统；支持 96GB 内存 + 8TB 存储；集成人脸识…",
+    "summary": "IT之家 12 月 7 日消息，韩媒 ZDNET Korea 当地时间今日报道称，三星电子旗下晶圆代工业务已向客户现代汽车提议， 希望将 ADAS（高级驾驶辅助系统）芯片的工艺从此前规划的 5nm 升级至 2nm 。 三星晶圆代工当前在车用级 2nm 制程 SF2A 上仅有一家大客户，即特斯拉。但这也意味着 SF2A 的盈利前景与特斯拉的需求高度绑定 。如果现代汽车也选择 SF2A，那么风险将得到稀释，三星晶圆代工的前期研发固定投入也…",
     "categories": [],
     "score": 59
    },
@@ -541,30 +605,30 @@
     "score": 57
    },
    {
-    "key": "guancha:https://www.guancha.cn/shijiekexiansheng/2026_12_07_910976.shtml",
-    "sourceId": "guancha",
-    "sourceName": "观察者网",
-    "short": "观察者",
-    "region": "cn",
+    "key": "zaobao:https://www.zaobao.com.sg/news/singapore/story20261207-10117736?ref=today-news-section-card-13",
+    "sourceId": "zaobao",
+    "sourceName": "联合早报",
+    "short": "早报",
+    "region": "intl",
     "kind": "media",
-    "weight": 60,
-    "title": "为圆特朗普制造回流梦，赴美六年的台积电经历了什么？",
-    "url": "https://www.guancha.cn/shijiekexiansheng/2026_12_07_910976.shtml",
+    "weight": 64,
+    "title": "饮料惊见死苍蝇漂浮 消费者举报 食品局调查",
+    "url": "https://www.zaobao.com.sg/news/singapore/story20261207-10117736?ref=today-news-section-card-13",
     "date": "2026-12-07",
     "summary": "",
     "categories": [],
-    "score": 54
+    "score": 56
    }
   ],
-  "total": 10,
+  "total": 12,
   "note": ""
  },
  "consensus": {
   "available": true,
-  "intlSourcesUp": 7,
+  "intlSourcesUp": 8,
   "cnSourcesUp": 7,
   "topics": [],
-  "note": "境外 7 个源、境内 7 个源同时覆盖；配对规则 = 同一议题 + 共享实体，语气按标题情绪词估算。",
+  "note": "境外 8 个源、境内 7 个源同时覆盖；配对规则 = 同一议题 + 共享实体，语气按标题情绪词估算。",
   "cnOnly": []
  },
  "health": [
@@ -574,8 +638,8 @@
    "region": "cn",
    "kind": "tech",
    "ok": true,
-   "count": 15,
-   "ms": 5715
+   "count": 14,
+   "ms": 7254
   },
   {
    "id": "gov-gwy",
@@ -584,7 +648,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 871
+   "ms": 1827
   },
   {
    "id": "gov-yaowen",
@@ -593,7 +657,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 786
+   "ms": 1895
   },
   {
    "id": "gov-zuixin",
@@ -602,7 +666,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 760
+   "ms": 1973
   },
   {
    "id": "guancha",
@@ -611,7 +675,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 2364
+   "ms": 2262
   },
   {
    "id": "huanqiu",
@@ -620,7 +684,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 662
+   "ms": 1535
   },
   {
    "id": "ithome",
@@ -629,7 +693,7 @@
    "kind": "tech",
    "ok": true,
    "count": 40,
-   "ms": 934
+   "ms": 2233
   },
   {
    "id": "qbitai",
@@ -638,7 +702,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 3066
+   "ms": 5285
   },
   {
    "id": "sspai",
@@ -647,7 +711,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 1727
+   "ms": 2068
   },
   {
    "id": "arxiv",
@@ -656,7 +720,7 @@
    "kind": "academic",
    "ok": true,
    "count": 15,
-   "ms": 56
+   "ms": 168
   },
   {
    "id": "bbc",
@@ -664,8 +728,8 @@
    "region": "intl",
    "kind": "media",
    "ok": true,
-   "count": 36,
-   "ms": 49
+   "count": 31,
+   "ms": 357
   },
   {
    "id": "bbc-tech",
@@ -674,7 +738,7 @@
    "kind": "tech",
    "ok": true,
    "count": 21,
-   "ms": 22
+   "ms": 438
   },
   {
    "id": "eetimes",
@@ -683,7 +747,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 177
+   "ms": 195
   },
   {
    "id": "hn",
@@ -692,7 +756,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 276
+   "ms": 435
   },
   {
    "id": "reuters",
@@ -701,7 +765,7 @@
    "kind": "media",
    "ok": false,
    "count": 0,
-   "ms": 2710,
+   "ms": 2979,
    "error": "HTTP 404"
   },
   {
@@ -720,7 +784,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 65
+   "ms": 99
   },
   {
    "id": "un-news",
@@ -729,7 +793,7 @@
    "kind": "official",
    "ok": true,
    "count": 30,
-   "ms": 66
+   "ms": 217
   },
   {
    "id": "zaobao",
@@ -737,8 +801,8 @@
    "region": "intl",
    "kind": "media",
    "ok": true,
-   "count": 20,
-   "ms": 276
+   "count": 19,
+   "ms": 250
   }
  ]
 }
