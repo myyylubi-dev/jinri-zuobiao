@@ -1,0 +1,710 @@
+{
+ "meta": {
+  "date": "2026-12-10",
+  "weekday": "周四",
+  "generatedAt": "2026-12-09T17:11:50.361Z",
+  "mode": "ci",
+  "totalItems": 434,
+  "cnSources": 9,
+  "cnSourceTotal": 9,
+  "intlSources": 9,
+  "intlSourceTotal": 10,
+  "schema": 1
+ },
+ "day": {
+  "type": "正常一天",
+  "dist": {
+   "normal": 50,
+   "possibility": 0,
+   "foresight": 50
+  },
+  "score": {
+   "sF": 44,
+   "sP": 0,
+   "sN": 45
+  },
+  "oneLine": "今天没有新的国务院文件，科技面是产业与产品消息，内外共识落在既有议题上。对普通人来说，是照常过的一天。",
+  "signals": [
+   {
+    "bucket": "foresight",
+    "w": 8,
+    "text": "技术节点：【视频】中国国产军用人形机器人首次亮相珠海航展",
+    "tag": "tech-anchor"
+   },
+   {
+    "bucket": "foresight",
+    "w": 7.040000000000001,
+    "text": "1月1日（22 天后）起施行：跨境赌博防治条例",
+    "tag": "policy-effective"
+   },
+   {
+    "bucket": "foresight",
+    "w": 7.040000000000001,
+    "text": "1月1日（22 天后）起施行：基金会管理条例",
+    "tag": "policy-effective"
+   }
+  ],
+  "takeaways": [
+   {
+    "label": "政策",
+    "text": "今天没有新增，最近一次是 8 天前的《中共中央办公厅 国务院办公厅关于深入推进基础教…》，最近一个施行节点在 1月1日。"
+   },
+   {
+    "label": "科技",
+    "text": "值得记一笔：Anthropic tries to block Claude A…（BBC）。"
+   },
+   {
+    "label": "内外",
+    "text": "今天没有一个议题被两侧同时提及，属于信息上比较「各说各话」的一天。"
+   }
+  ],
+  "actions": [
+   "科技面值得跟进：Anthropic tries to block Cl…。"
+  ],
+  "upcoming": [
+   {
+    "date": "2027-01-01",
+    "title": "跨境赌博防治条例",
+    "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+    "days": 22,
+    "docNumber": "国令第852号"
+   },
+   {
+    "date": "2027-01-01",
+    "title": "基金会管理条例",
+    "url": "https://www.gov.cn/zhengce/content/202611/content_7085661.htm",
+    "days": 22,
+    "docNumber": "国令第848号"
+   }
+  ]
+ },
+ "overview": [
+  {
+   "label": "政策",
+   "text": "今天没有新增，最近一次是 8 天前的《中共中央办公厅 国务院办公厅关于深入推进基础教…》，最近一个施行节点在 1月1日。"
+  },
+  {
+   "label": "科技",
+   "text": "Anthropic tries to block Claude AI fr…（BBC）"
+  },
+  {
+   "label": "合作",
+   "text": "IBM 与亚马逊 AWS 官宣联手：帮助企业部署 AI 智能体，应对量子风险（IT之家）"
+  },
+  {
+   "label": "产业",
+   "text": "三星电子将以145亿美元收购冷却系统制造商（集邦）"
+  }
+ ],
+ "impact": [
+  {
+   "title": "跨境赌博防治条例",
+   "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+   "short": "最新政策",
+   "affects": "行业",
+   "horizon": "1 个月内",
+   "text": "1月1日 起施行，主要约束机构与企业，个人短期影响有限。"
+  },
+  {
+   "title": "IBM 与亚马逊 AWS 官宣联手：帮助企业部署 AI 智能体，应对量子风险",
+   "url": "https://www.ithome.com/1/039/517.htm",
+   "short": "IT之家",
+   "affects": "行业",
+   "horizon": "1-3 个月",
+   "text": "合作框架先动，价格和供给要过一段才传到终端。"
+  },
+  {
+   "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+   "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+   "short": "BBC",
+   "affects": "行业",
+   "horizon": "明年",
+   "text": "技术侧的变化不会立刻改变你的选择，但会影响明年的价格与供给。"
+  }
+ ],
+ "summary": {
+  "people": [
+   {
+    "label": "要不要动",
+    "text": "今天没有必须立刻处理的事，可以把注意力留给长期的事。"
+   },
+   {
+    "label": "下一个节点",
+    "text": "1月1日（22 天后）起《跨境赌博防治条例》施行。"
+   }
+  ],
+  "pro": [
+   {
+    "label": "产业面",
+    "text": "三星电子将以145亿美元收购冷却系统制造商（集邦）"
+   },
+   {
+    "label": "对外",
+    "text": "IBM 与亚马逊 AWS 官宣联手：帮助企业部署 AI 智能体…｜合作类 · 现代、亚马逊"
+   },
+   {
+    "label": "技术面",
+    "text": "Anthropic tries to block Claude…（AI）"
+   }
+  ]
+ },
+ "gov": {
+  "headline": "今天国务院层面无新增文件；最近一次文件是 8 天前（12月2日）",
+  "todayCount": 0,
+  "newsCount": 0,
+  "weekCount": 0,
+  "items": [
+   {
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/202612/content_7087837.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
+    "url": "https://www.gov.cn/zhengce/202612/content_7087837.htm",
+    "date": "2026-12-02",
+    "summary": "",
+    "categories": [],
+    "docNumber": "",
+    "effectiveAt": "",
+    "excerpt": "为深入推进基础教育高质量发展，加快建设教育强国，经党中央、国务院同意，现提出如下意见。",
+    "org": "中共中央"
+   },
+   {
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "跨境赌博防治条例",
+    "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+    "date": "2026-11-30",
+    "summary": "",
+    "categories": [],
+    "docNumber": "国令第852号",
+    "effectiveAt": "2027-01-01",
+    "excerpt": "国务院第100次常务会议通过，现予公布，自2027年1月1日起施行。",
+    "org": "国务院令"
+   },
+   {
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7085661.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "基金会管理条例",
+    "url": "https://www.gov.cn/zhengce/content/202611/content_7085661.htm",
+    "date": "2026-11-10",
+    "summary": "",
+    "categories": [],
+    "docNumber": "国令第848号",
+    "effectiveAt": "2027-01-01",
+    "excerpt": "国务院第96次常务会议修订通过，现予公布，自2027年1月1日起施行。",
+    "org": "国务院令"
+   }
+  ],
+  "recent": [
+   {
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/202612/content_7087837.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
+    "url": "https://www.gov.cn/zhengce/202612/content_7087837.htm",
+    "date": "2026-12-02",
+    "summary": "",
+    "categories": [],
+    "docNumber": "",
+    "effectiveAt": "",
+    "excerpt": "为深入推进基础教育高质量发展，加快建设教育强国，经党中央、国务院同意，现提出如下意见。"
+   },
+   {
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "跨境赌博防治条例",
+    "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+    "date": "2026-11-30",
+    "summary": "",
+    "categories": [],
+    "docNumber": "国令第852号",
+    "effectiveAt": "2027-01-01",
+    "excerpt": "国务院第100次常务会议通过，现予公布，自2027年1月1日起施行。"
+   },
+   {
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7085661.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "基金会管理条例",
+    "url": "https://www.gov.cn/zhengce/content/202611/content_7085661.htm",
+    "date": "2026-11-10",
+    "summary": "",
+    "categories": [],
+    "docNumber": "国令第848号",
+    "effectiveAt": "2027-01-01",
+    "excerpt": "国务院第96次常务会议修订通过，现予公布，自2027年1月1日起施行。"
+   }
+  ],
+  "latestDate": "2026-12-02",
+  "latestTitle": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见"
+ },
+ "tech": {
+  "items": [
+   {
+    "key": "bbc:https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+    "sourceId": "bbc",
+    "sourceName": "BBC World",
+    "short": "BBC",
+    "region": "intl",
+    "kind": "media",
+    "weight": 82,
+    "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+    "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-09",
+    "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+    "categories": [],
+    "tag": "AI",
+    "raw": 92.1,
+    "score": 128.94
+   },
+   {
+    "key": "bbc-tech:https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
+    "sourceId": "bbc-tech",
+    "sourceName": "BBC Technology",
+    "short": "BBC Tech",
+    "region": "intl",
+    "kind": "tech",
+    "weight": 78,
+    "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+    "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-09",
+    "summary": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
+    "categories": [],
+    "tag": "AI",
+    "raw": 89.9,
+    "score": 125.86
+   },
+   {
+    "key": "eetimes:https://www.eetimes.com/alpha-and-omega-semiconductors-silicon-carbide-sic-mosfets-and-gan-fets-for-ai-psu-applications/",
+    "sourceId": "eetimes",
+    "sourceName": "EE Times",
+    "short": "EE Times",
+    "region": "intl",
+    "kind": "tech",
+    "weight": 74,
+    "title": "Alpha and Omega Semiconductor’s Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU Applications",
+    "url": "https://www.eetimes.com/alpha-and-omega-semiconductors-silicon-carbide-sic-mosfets-and-gan-fets-for-ai-psu-applications/",
+    "date": "2026-12-09",
+    "summary": "Discover AOS SiC MOSFETs and GaN FETs for efficient, high-density AI data center power systems—watch the overview. The post Alpha and Omega Semiconductor’s Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU Applicati…",
+    "categories": [
+     "Sponsored content",
+     "GaN",
+     "Semiconductors",
+     "SiC"
+    ],
+    "tag": "AI",
+    "raw": 87.7,
+    "score": 122.78
+   },
+   {
+    "key": "zaobao:https://www.zaobao.com.sg/news/china/story20261209-10126517",
+    "sourceId": "zaobao",
+    "sourceName": "联合早报",
+    "short": "早报",
+    "region": "intl",
+    "kind": "media",
+    "weight": 64,
+    "title": "【视频】中国国产军用人形机器人首次亮相珠海航展",
+    "url": "https://www.zaobao.com.sg/news/china/story20261209-10126517",
+    "date": "2026-12-10",
+    "summary": "",
+    "categories": [],
+    "tag": "前沿",
+    "raw": 87.2,
+    "score": 100.28
+   },
+   {
+    "key": "huanqiu:https://tech.huanqiu.com/article/4UM1amyyFni",
+    "sourceId": "huanqiu",
+    "sourceName": "环球网",
+    "short": "环球",
+    "region": "cn",
+    "kind": "media",
+    "weight": 56,
+    "title": "我科研团队在量子纠错领域达到关键里程碑",
+    "url": "https://tech.huanqiu.com/article/4UM1amyyFni",
+    "date": "2026-12-10",
+    "summary": "",
+    "categories": [],
+    "tag": "前沿",
+    "raw": 82.80000000000001,
+    "score": 95.22
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/039/531.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "谷歌量子计算机将进驻麻省理工学院校园，明年启动安装",
+    "url": "https://www.ithome.com/1/039/531.htm",
+    "date": "2026-12-09",
+    "summary": "IT之家 12 月 9 日消息，谷歌今天宣布将在麻省理工学院（MIT）新建的量子系统实验室，部署首台商用本地量子计算机，让顶尖研究人员能够使用全新科研设备。 IT之家注意到，该系统由谷歌量子 AI 负责建造、部署和维护，安装在位于美国马萨诸塞州剑桥市的 MIT 新建量子系统实验室内，预计明年启动安装工作。 同时，这是谷歌量子 AI 首次在外部部署量子计算系统。谷歌表示，MIT 数十年来都是量子领域最重要的学术中心，谷歌团队最初都是通过…",
+    "categories": [],
+    "tag": "前沿",
+    "raw": 78.9,
+    "score": 90.735
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/039/513.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "谷歌最新研究：13 台量子计算机协同计算，理论上 21 秒即可破解比特币私钥",
+    "url": "https://www.ithome.com/1/039/513.htm",
+    "date": "2026-12-09",
+    "summary": "IT之家 12 月 9 日消息，谷歌量子 AI 团队于当地时间 12 月 8 日发布的一篇研究论文显示，通过量子网络连接 13 台容错量子计算机，理论上可以将破解比特币所使用的椭圆曲线私钥的时间缩短至约 21 秒。 研究人员估算，这一方案能够将比特币交易确认前遭遇量子攻击的成功概率从 61.4% 提高至 96.6%。 这篇题为《Quantum attacks on elliptic curve cryptography within …",
+    "categories": [],
+    "tag": "前沿",
+    "raw": 78.9,
+    "score": 90.735
+   }
+  ],
+  "counts": {
+   "total": 175,
+   "today": 19,
+   "semiconductor": 14,
+   "ai": 52
+  }
+ },
+ "coop": {
+  "items": [
+   {
+    "key": "ithome:https://www.ithome.com/1/039/517.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "合作",
+    "weight": 58,
+    "title": "IBM 与亚马逊 AWS 官宣联手：帮助企业部署 AI 智能体，应对量子风险",
+    "url": "https://www.ithome.com/1/039/517.htm",
+    "date": "2026-12-09",
+    "summary": "IT之家 12 月 9 日消息，IBM 公司今日发布公告，宣布与亚马逊 AWS 成立 IBM AWS 转型团队（IATG）， 助力企业规模化部署经认证的 AI 智能体并应对量子风险 。 该团队整合了经 IBM 认证的 AI 智能体、核心系统现代化、面向受监管行业的 AI 驱动业务流程，以及由前置部署的工程单元提供的 IBM 后量子密码（PQC）服务。 IBM 官方表示，各组织正在投入 AI 转型，但其关键业务数据和上下文仍大量存在于支…",
+    "categories": [],
+    "where": [],
+    "firms": [
+     "现代",
+     "亚马逊"
+    ],
+    "score": 49
+   },
+   {
+    "key": "un-news:https://news.un.org/feed/view/zh/story/2026/12/1143326",
+    "sourceId": "un-news",
+    "sourceName": "联合国新闻（中文）",
+    "short": "联合国",
+    "region": "intl",
+    "kind": "机制",
+    "weight": 80,
+    "title": "联合国警告非洲毒品贩运威胁和平与安全 呼吁加强预防和区域合作",
+    "url": "https://news.un.org/feed/view/zh/story/2026/12/1143326",
+    "date": "2026-12-08",
+    "summary": "安理会周二召开关于“非洲毒品贩运对和平与安全的威胁：加强预防与区域合作”的简报会。两位联合国高级官员在会上发出警告：毒品贩运已从刑事司法问题演变为威胁非洲和平、安全与稳定的紧迫挑战。",
+    "categories": [],
+    "where": [
+     "非洲"
+    ],
+    "firms": [],
+    "score": 48
+   }
+  ],
+  "total": 2,
+  "note": ""
+ },
+ "industry": {
+  "items": [
+   {
+    "key": "dramx:https://www.dramx.com/News/made-sealing/20261209-41587.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 66,
+    "title": "三星电子将以145亿美元收购冷却系统制造商",
+    "url": "https://www.dramx.com/News/made-sealing/20261209-41587.html",
+    "date": "2026-12-10",
+    "summary": "",
+    "categories": [],
+    "score": 57
+   },
+   {
+    "key": "dramx:https://www.dramx.com/News/made-sealing/20261208-41581.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 66,
+    "title": "总投资20亿元！诺德凯总部项目开工",
+    "url": "https://www.dramx.com/News/made-sealing/20261208-41581.html",
+    "date": "2026-12-10",
+    "summary": "",
+    "categories": [],
+    "score": 57
+   },
+   {
+    "key": "huanqiu:https://china.huanqiu.com/article/4UMHtGFhn8S",
+    "sourceId": "huanqiu",
+    "sourceName": "环球网",
+    "short": "环球",
+    "region": "cn",
+    "kind": "media",
+    "weight": 56,
+    "title": "数览中国脉动｜烟火暖流里的消费底气",
+    "url": "https://china.huanqiu.com/article/4UMHtGFhn8S",
+    "date": "2026-12-10",
+    "summary": "",
+    "categories": [],
+    "score": 52
+   },
+   {
+    "key": "huanqiu:https://finance.huanqiu.com/article/4UM2aVlrgcF",
+    "sourceId": "huanqiu",
+    "sourceName": "环球网",
+    "short": "环球",
+    "region": "cn",
+    "kind": "media",
+    "weight": 56,
+    "title": "工业和信息化部：加强新一代通信网规划建设",
+    "url": "https://finance.huanqiu.com/article/4UM2aVlrgcF",
+    "date": "2026-12-10",
+    "summary": "",
+    "categories": [],
+    "score": 52
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/039/549.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "Unity 中国与吉利汽车共建联合研究中心，探索 AI 座舱千人千面生成式 UI",
+    "url": "https://www.ithome.com/1/039/549.htm",
+    "date": "2026-12-09",
+    "summary": "IT之家 12 月 9 日消息，Unity 中国与吉利汽车研究院（宁波）有限公司共建的“ 吉利汽车 | Unity 中国联合研究中心 ”于 12 月 4 日在上海正式签约成立。 研究中心聚焦下一代人机交互范式与空间智能体领域，开展前瞻研究、关键技术攻关与工程验证，设三大合作方向： AI 座舱交互新范式 ：面向 AI 原生座舱（AIOS）演进趋势，围绕“人找服务”到“服务找人”的零层级交互变革，共建空间智能体架构、智能体记忆驱动的千人千…",
+    "categories": [],
+    "score": 51
+   }
+  ],
+  "total": 14,
+  "note": ""
+ },
+ "consensus": {
+  "available": true,
+  "intlSourcesUp": 9,
+  "cnSourcesUp": 7,
+  "topics": [],
+  "note": "境外 9 个源、境内 7 个源同时覆盖；配对规则 = 同一议题 + 共享实体，语气按标题情绪词估算。",
+  "cnOnly": []
+ },
+ "health": [
+  {
+   "id": "dramx",
+   "name": "TrendForce 集邦咨询",
+   "region": "cn",
+   "kind": "tech",
+   "ok": true,
+   "count": 15,
+   "ms": 2940
+  },
+  {
+   "id": "gov-gwy",
+   "name": "中国政府网 · 国务院文件",
+   "region": "cn",
+   "kind": "official",
+   "ok": true,
+   "count": 40,
+   "ms": 1655
+  },
+  {
+   "id": "gov-yaowen",
+   "name": "中国政府网 · 要闻",
+   "region": "cn",
+   "kind": "official",
+   "ok": true,
+   "count": 40,
+   "ms": 1431
+  },
+  {
+   "id": "gov-zuixin",
+   "name": "中国政府网 · 最新政策",
+   "region": "cn",
+   "kind": "official",
+   "ok": true,
+   "count": 40,
+   "ms": 1386
+  },
+  {
+   "id": "guancha",
+   "name": "观察者网",
+   "region": "cn",
+   "kind": "media",
+   "ok": true,
+   "count": 30,
+   "ms": 2454
+  },
+  {
+   "id": "huanqiu",
+   "name": "环球网",
+   "region": "cn",
+   "kind": "media",
+   "ok": true,
+   "count": 30,
+   "ms": 513
+  },
+  {
+   "id": "ithome",
+   "name": "IT之家",
+   "region": "cn",
+   "kind": "tech",
+   "ok": true,
+   "count": 40,
+   "ms": 1605
+  },
+  {
+   "id": "qbitai",
+   "name": "量子位",
+   "region": "cn",
+   "kind": "tech",
+   "ok": true,
+   "count": 10,
+   "ms": 3345
+  },
+  {
+   "id": "sspai",
+   "name": "少数派",
+   "region": "cn",
+   "kind": "tech",
+   "ok": true,
+   "count": 10,
+   "ms": 1462
+  },
+  {
+   "id": "arxiv",
+   "name": "arXiv cs.AI",
+   "region": "intl",
+   "kind": "academic",
+   "ok": true,
+   "count": 15,
+   "ms": 126
+  },
+  {
+   "id": "bbc",
+   "name": "BBC World",
+   "region": "intl",
+   "kind": "media",
+   "ok": true,
+   "count": 36,
+   "ms": 277
+  },
+  {
+   "id": "bbc-tech",
+   "name": "BBC Technology",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 21,
+   "ms": 38
+  },
+  {
+   "id": "eetimes",
+   "name": "EE Times",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 10,
+   "ms": 422
+  },
+  {
+   "id": "hn",
+   "name": "Hacker News",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 20,
+   "ms": 271
+  },
+  {
+   "id": "reuters",
+   "name": "Reuters",
+   "region": "intl",
+   "kind": "media",
+   "ok": false,
+   "count": 0,
+   "ms": 2708,
+   "error": "HTTP 404"
+  },
+  {
+   "id": "techcrunch",
+   "name": "TechCrunch",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 20,
+   "ms": 501
+  },
+  {
+   "id": "theverge",
+   "name": "The Verge",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 10,
+   "ms": 81
+  },
+  {
+   "id": "un-news",
+   "name": "联合国新闻（中文）",
+   "region": "intl",
+   "kind": "official",
+   "ok": true,
+   "count": 30,
+   "ms": 53
+  },
+  {
+   "id": "zaobao",
+   "name": "联合早报",
+   "region": "intl",
+   "kind": "media",
+   "ok": true,
+   "count": 17,
+   "ms": 171
+  }
+ ]
+}
