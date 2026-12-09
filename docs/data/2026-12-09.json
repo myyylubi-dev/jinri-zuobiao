@@ -2,9 +2,9 @@
  "meta": {
   "date": "2026-12-09",
   "weekday": "周三",
-  "generatedAt": "2026-12-08T21:59:13.498Z",
+  "generatedAt": "2026-12-09T07:37:28.096Z",
   "mode": "ci",
-  "totalItems": 427,
+  "totalItems": 432,
   "cnSources": 9,
   "cnSourceTotal": 9,
   "intlSources": 9,
@@ -14,22 +14,28 @@
  "day": {
   "type": "前瞻性一天",
   "dist": {
-   "normal": 36,
-   "possibility": 23,
-   "foresight": 41
+   "normal": 30,
+   "possibility": 16,
+   "foresight": 53
   },
   "score": {
-   "sF": 42,
-   "sP": 24,
-   "sN": 37
+   "sF": 58,
+   "sP": 18,
+   "sN": 33
   },
   "oneLine": "今天的关键词是「倒计时」：有明确的未来时间点，现在就把日程往前排更划算。",
   "signals": [
    {
     "bucket": "possibility",
-    "w": 12,
-    "text": "市场异动 2 条：微软服务故障导致用户转向开源办公软件项目，Li…",
+    "w": 9,
+    "text": "市场异动 1 条：暴涨 500%！2026 年 Linux 内核…",
     "tag": "market"
+   },
+   {
+    "bucket": "foresight",
+    "w": 8,
+    "text": "技术节点：【视频】中国军用人形机器人首次亮相珠海航展",
+    "tag": "tech-anchor"
    },
    {
     "bucket": "foresight",
@@ -57,7 +63,7 @@
    },
    {
     "label": "科技",
-    "text": "值得记一笔：World on borrowed time with AI sa…（BBC）。"
+    "text": "值得记一笔：AI warning from doctors as famili…（BBC Tech）。"
    },
    {
     "label": "内外",
@@ -65,7 +71,7 @@
    }
   ],
   "actions": [
-   "科技面值得跟进：World on borrowed time with…。"
+   "科技面值得跟进：AI warning from doctors as …。"
   ],
   "upcoming": [
    {
@@ -98,15 +104,15 @@
   },
   {
    "label": "科技",
-   "text": "World on borrowed time with AI safety…（BBC）"
+   "text": "AI warning from doctors as families b…（BBC Tech）"
   },
   {
    "label": "合作",
-   "text": "派早报：特斯拉 FSD 在中国落地（少数派）"
+   "text": "联合国警告非洲毒品贩运威胁和平与安全 呼吁加强预防和区域合作（联合国）"
   },
   {
    "label": "产业",
-   "text": "总投资20亿元！诺德凯总部项目开工（集邦）"
+   "text": "乘联分会崔东树：我国汽车出口迎爆发式增长，今年前 11 个月 1092 万…（IT之家）"
   }
  ],
  "impact": [
@@ -119,17 +125,17 @@
    "text": "1月1日 起施行，主要约束机构与企业，个人短期影响有限。"
   },
   {
-   "title": "派早报：特斯拉 FSD 在中国落地",
-   "url": "https://sspai.com/post/120108",
-   "short": "少数派",
+   "title": "联合国警告非洲毒品贩运威胁和平与安全 呼吁加强预防和区域合作",
+   "url": "https://news.un.org/feed/view/zh/story/2026/12/1143326",
+   "short": "联合国",
    "affects": "行业",
    "horizon": "1-3 个月",
-   "text": "合作框架先动，价格和供给要过一段才传到终端。"
+   "text": "规则与机制先动，价格和供给要过一段才传到终端。"
   },
   {
-   "title": "HBM、SSD、GPU、MLCC产能告急",
-   "url": "https://www.dramx.com/News/server/20261106-41404.html",
-   "short": "集邦",
+   "title": "乘联分会崔东树：我国汽车出口迎爆发式增长，今年前 11 个月 1092 万台同比大增 49%",
+   "url": "https://www.ithome.com/1/039/143.htm",
+   "short": "IT之家",
    "affects": "两者",
    "horizon": "1-3 个月",
    "text": "价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
@@ -143,7 +149,7 @@
    },
    {
     "label": "与你最近",
-    "text": "HBM、SSD、GPU、MLCC产能告急——价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
+    "text": "乘联分会崔东树：我国汽车出口迎爆发式增长，今年前 11 个…——价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
    },
    {
     "label": "下一个节点",
@@ -153,22 +159,22 @@
   "pro": [
    {
     "label": "产业面",
-    "text": "总投资20亿元！诺德凯总部项目开工（集邦）"
+    "text": "乘联分会崔东树：我国汽车出口迎爆发式增长，今年前 11 个月 …（IT之家）"
    },
    {
     "label": "对外",
-    "text": "派早报：特斯拉 FSD 在中国落地｜合作类 · 美国、特斯拉"
+    "text": "联合国警告非洲毒品贩运威胁和平与安全 呼吁加强预防和区域合作｜机制类 · 非洲"
    },
    {
     "label": "技术面",
-    "text": "World on borrowed time with AI …（AI）"
+    "text": "AI warning from doctors as fami…（AI）"
    }
   ]
  },
  "gov": {
-  "headline": "今天国务院层面无新增文件；最近一次文件是 7 天前（12月2日）",
+  "headline": "今天国务院层面无新增文件，政府网要闻 3 条；最近一次文件是 7 天前（12月2日）",
   "todayCount": 0,
-  "newsCount": 0,
+  "newsCount": 3,
   "weekCount": 1,
   "items": [
    {
@@ -242,6 +248,24 @@
     "effectiveAt": "2027-01-01",
     "excerpt": "国务院第97次常务会议通过，现予公布，自2027年1月1日起施行。",
     "org": "国务院令"
+   },
+   {
+    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7088263.htm",
+    "sourceId": "gov-yaowen",
+    "sourceName": "中国政府网 · 要闻",
+    "short": "要闻",
+    "region": "cn",
+    "kind": "official",
+    "weight": 90,
+    "title": "向“新”转型，为世界提供发展新范式——中国创新为全球拓展增长空间",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088263.htm",
+    "date": "2026-12-09",
+    "summary": "",
+    "categories": [],
+    "docNumber": "",
+    "effectiveAt": "",
+    "excerpt": "12月7日，习近平总书记主持中共中央政治局会议。会议指出：“主动适应引领新一轮科技革命和产业变革，增强发展动力，激发社会活力”“推动经济持续向新向优向好发展”。",
+    "org": "要闻"
    }
   ],
   "recent": [
@@ -320,6 +344,40 @@
  "tech": {
   "items": [
    {
+    "key": "bbc-tech:https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
+    "sourceId": "bbc-tech",
+    "sourceName": "BBC Technology",
+    "short": "BBC Tech",
+    "region": "intl",
+    "kind": "tech",
+    "weight": 78,
+    "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+    "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-09",
+    "summary": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
+    "categories": [],
+    "tag": "AI",
+    "raw": 98.9,
+    "score": 138.46
+   },
+   {
+    "key": "bbc-tech:https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+    "sourceId": "bbc-tech",
+    "sourceName": "BBC Technology",
+    "short": "BBC Tech",
+    "region": "intl",
+    "kind": "tech",
+    "weight": 78,
+    "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+    "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-09",
+    "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+    "categories": [],
+    "tag": "AI",
+    "raw": 98.9,
+    "score": 138.46
+   },
+   {
     "key": "bbc:https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
     "sourceId": "bbc",
     "sourceName": "BBC World",
@@ -337,127 +395,102 @@
     "score": 128.94
    },
    {
-    "key": "bbc-tech:https://www.bbc.co.uk/sounds/play/live:bbc_world_service_west_africa?at_medium=RSS&at_campaign=rss",
-    "sourceId": "bbc-tech",
-    "sourceName": "BBC Technology",
-    "short": "BBC Tech",
-    "region": "intl",
-    "kind": "tech",
-    "weight": 78,
-    "title": "Tech Life",
-    "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_west_africa?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-08",
-    "summary": "AI is helping to provide essential government services to the people of Ukraine.",
-    "categories": [],
-    "tag": "AI",
-    "raw": 89.9,
-    "score": 125.86
-   },
-   {
-    "key": "techcrunch:https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-    "sourceId": "techcrunch",
-    "sourceName": "TechCrunch",
-    "short": "TC",
-    "region": "intl",
-    "kind": "tech",
-    "weight": 68,
-    "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-    "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-    "date": "2026-12-08",
-    "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing…",
-    "categories": [
-     "AI",
-     "agentic ai",
-     "Enterprise"
-    ],
-    "tag": "AI",
-    "raw": 84.4,
-    "score": 118.16
-   },
-   {
-    "key": "ithome:https://www.ithome.com/1/038/935.htm",
+    "key": "ithome:https://www.ithome.com/1/039/146.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "天翼电信终端公司联合优必选发布人形机器人营业员“小优”，计划向全国数万家电信营业厅拓展",
-    "url": "https://www.ithome.com/1/038/935.htm",
-    "date": "2026-12-08",
-    "summary": "IT之家 12 月 8 日消息，据优必选官方消息，天翼电信终端公司近日联合优必选，在 2026 数智科技生态大会发布超仿生人形机器人营业员“小优”， 计划逐步向全国数万家电信营业厅网点拓展 。 IT之家了解到，“小优”基于优必选超仿生人形机器人 U1 Pro 打造，围绕电信营业厅迎宾引流、咨询分流、业务引导和品牌展示等需求，可在入口承担迎宾接待与智能导览，主动感知用户到访并引导分流；在业务区提供业务咨询、套餐推荐、手机咨询及故障报修信…",
+    "title": "IDC：今年前三季度全球家用清洁机器人出货 3034.2 万台，同比增长 18.6%",
+    "url": "https://www.ithome.com/1/039/146.htm",
+    "date": "2026-12-09",
+    "summary": "IT之家 12 月 9 日消息，国际数据公司（IDC）最新《全球家用清洁机器人追踪报告》显示，2026 年第三季度全球家用清洁机器人出货 979.3 万台，同比增长 2.9%，增速较上半年出现明显回落；前三季度累计出货 3034.2 万台，同比增长 18.6%，其中扫地机器人仍为最大品类，出货 2162.7 万台，同比增长 16.7%；割草机器人进入季节性回落，泳池机器人旺季尾声延续调整，擦窗机器人维持韧性增长。 IDC 认为，这一增…",
     "categories": [],
     "tag": "前沿",
-    "raw": 78.9,
-    "score": 90.735
+    "raw": 87.9,
+    "score": 101.085
    },
    {
-    "key": "dramx:https://www.dramx.com/News/igbt/20261208-41582.html",
-    "sourceId": "dramx",
-    "sourceName": "TrendForce 集邦咨询",
-    "short": "集邦",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 66,
-    "title": "两家企业签约，达成功率半导体合作",
-    "url": "https://www.dramx.com/News/igbt/20261208-41582.html",
-    "date": "2026-12-09",
-    "summary": "",
-    "categories": [],
-    "tag": "半导体",
-    "raw": 88.30000000000001,
-    "score": 83.885
-   },
-   {
-    "key": "dramx:https://www.dramx.com/News/IC/20261207-41585.html",
-    "sourceId": "dramx",
-    "sourceName": "TrendForce 集邦咨询",
-    "short": "集邦",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 66,
-    "title": "汇顶新一代安全芯片打通智能设备后量子升级路径",
-    "url": "https://www.dramx.com/News/IC/20261207-41585.html",
-    "date": "2026-12-09",
-    "summary": "",
-    "categories": [],
-    "tag": "半导体",
-    "raw": 88.30000000000001,
-    "score": 83.885
-   },
-   {
-    "key": "techcrunch:https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
-    "sourceId": "techcrunch",
-    "sourceName": "TechCrunch",
-    "short": "TC",
+    "key": "zaobao:https://www.zaobao.com.sg/news/china/story20261209-10126517",
+    "sourceId": "zaobao",
+    "sourceName": "联合早报",
+    "short": "早报",
     "region": "intl",
+    "kind": "media",
+    "weight": 64,
+    "title": "【视频】中国军用人形机器人首次亮相珠海航展",
+    "url": "https://www.zaobao.com.sg/news/china/story20261209-10126517",
+    "date": "2026-12-09",
+    "summary": "",
+    "categories": [],
+    "tag": "前沿",
+    "raw": 87.2,
+    "score": 100.28
+   },
+   {
+    "key": "huanqiu:https://tech.huanqiu.com/article/4UM1amyyFni",
+    "sourceId": "huanqiu",
+    "sourceName": "环球网",
+    "short": "环球",
+    "region": "cn",
+    "kind": "media",
+    "weight": 56,
+    "title": "我科研团队在量子纠错领域达到关键里程碑",
+    "url": "https://tech.huanqiu.com/article/4UM1amyyFni",
+    "date": "2026-12-09",
+    "summary": "",
+    "categories": [],
+    "tag": "前沿",
+    "raw": 82.80000000000001,
+    "score": 95.22
+   },
+   {
+    "key": "dramx:https://www.dramx.com/News/cailiao-shebei/20261209-41589.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
     "kind": "tech",
-    "weight": 68,
-    "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
-    "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
-    "date": "2026-12-08",
-    "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
-    "categories": [
-     "AI",
-     "AI chips",
-     "Jensen Huang",
-     "Megaspeed",
-     "nvidia"
-    ],
+    "weight": 66,
+    "title": "三星等联合实现 High‑NA EUV 18nm 钌布线验证",
+    "url": "https://www.dramx.com/News/cailiao-shebei/20261209-41589.html",
+    "date": "2026-12-09",
+    "summary": "",
+    "categories": [],
     "tag": "半导体",
-    "raw": 84.4,
-    "score": 80.18
+    "raw": 88.30000000000001,
+    "score": 83.885
    }
   ],
   "counts": {
-   "total": 175,
-   "today": 17,
-   "semiconductor": 20,
-   "ai": 49
+   "total": 179,
+   "today": 76,
+   "semiconductor": 19,
+   "ai": 50
   }
  },
  "coop": {
   "items": [
+   {
+    "key": "un-news:https://news.un.org/feed/view/zh/story/2026/12/1143326",
+    "sourceId": "un-news",
+    "sourceName": "联合国新闻（中文）",
+    "short": "联合国",
+    "region": "intl",
+    "kind": "机制",
+    "weight": 80,
+    "title": "联合国警告非洲毒品贩运威胁和平与安全 呼吁加强预防和区域合作",
+    "url": "https://news.un.org/feed/view/zh/story/2026/12/1143326",
+    "date": "2026-12-08",
+    "summary": "安理会周二召开关于“非洲毒品贩运对和平与安全的威胁：加强预防与区域合作”的简报会。两位联合国高级官员在会上发出警告：毒品贩运已从刑事司法问题演变为威胁非洲和平、安全与稳定的紧迫挑战。",
+    "categories": [],
+    "where": [
+     "非洲"
+    ],
+    "firms": [],
+    "score": 48
+   },
    {
     "key": "sspai:https://sspai.com/post/120108",
     "sourceId": "sspai",
@@ -480,11 +513,56 @@
     "score": 39
    }
   ],
-  "total": 1,
+  "total": 2,
   "note": ""
  },
  "industry": {
   "items": [
+   {
+    "key": "ithome:https://www.ithome.com/1/039/143.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "乘联分会崔东树：我国汽车出口迎爆发式增长，今年前 11 个月 1092 万台同比大增 49%",
+    "url": "https://www.ithome.com/1/039/143.htm",
+    "date": "2026-12-09",
+    "summary": "IT之家 12 月 9 日消息，乘联分会秘书长崔东树今天（9 日）下午通过个人公众号发文指出，2026 年我国汽车出口迎来 爆发式增长 。 IT之家从数据中获悉，2026 年 1-11 月汽车出口 1092 万台，同比大增 49%， 大幅甩开往年同期水平 。其中，11 月出口 118.6 万台，同比增速 46%，环比大幅上升 7%，增长爆发力突出。 2026 年 1-11 月汽车出口总额 1,906 亿美元 （IT之家注：现汇率约合 …",
+    "categories": [],
+    "score": 59
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/039/116.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "EXTRA Computer 推出“尽可能欧洲制造”迷你主机：机身、主板、内存、存储均在欧生产",
+    "url": "https://www.ithome.com/1/039/116.htm",
+    "date": "2026-12-09",
+    "summary": "IT之家 12 月 9 日消息，德国企业 EXTRA Computer 近日推出了 exone Business Mini EUROPA X15 fanless 迷你主机。这一机型的机身、主板、内存、存储均在欧生产， 实现了“尽可能欧洲制造” 。 IT之家了解到，该设备的机身由德国企业用铝材铣削而成；内部 Mini-STX 主板由 Kontron（控创）在德国开发并在斯洛文尼亚加工；Goodram 品牌持有方 Wilk Elektro…",
+    "categories": [],
+    "score": 59
+   },
+   {
+    "key": "dramx:https://www.dramx.com/News/made-sealing/20261209-41587.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 66,
+    "title": "三星电子将以145亿美元收购冷却系统制造商",
+    "url": "https://www.dramx.com/News/made-sealing/20261209-41587.html",
+    "date": "2026-12-09",
+    "summary": "",
+    "categories": [],
+    "score": 57
+   },
    {
     "key": "dramx:https://www.dramx.com/News/made-sealing/20261208-41581.html",
     "sourceId": "dramx",
@@ -501,67 +579,22 @@
     "score": 57
    },
    {
-    "key": "dramx:https://www.dramx.com/News/server/20261106-41404.html",
-    "sourceId": "dramx",
-    "sourceName": "TrendForce 集邦咨询",
-    "short": "集邦",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 66,
-    "title": "HBM、SSD、GPU、MLCC产能告急",
-    "url": "https://www.dramx.com/News/server/20261106-41404.html",
-    "date": "2026-12-09",
-    "summary": "",
-    "categories": [],
-    "score": 57
-   },
-   {
-    "key": "zaobao:https://www.zaobao.com.sg/news/singapore/story20261208-10121247?ref=today-news-section-card-4",
-    "sourceId": "zaobao",
-    "sourceName": "联合早报",
-    "short": "早报",
-    "region": "intl",
-    "kind": "media",
-    "weight": 64,
-    "title": "明年国际航空业成本涨幅料高于收入增幅 或推高机票价",
-    "url": "https://www.zaobao.com.sg/news/singapore/story20261208-10121247?ref=today-news-section-card-4",
-    "date": "2026-12-09",
-    "summary": "",
-    "categories": [],
-    "score": 56
-   },
-   {
-    "key": "zaobao:https://www.zaobao.com.sg/news/singapore/story20261209-10124975",
-    "sourceId": "zaobao",
-    "sourceName": "联合早报",
-    "short": "早报",
-    "region": "intl",
-    "kind": "media",
-    "weight": 64,
-    "title": "乌美汽车城续约至2040年 逾九成单位入驻",
-    "url": "https://www.zaobao.com.sg/news/singapore/story20261209-10124975",
-    "date": "2026-12-09",
-    "summary": "",
-    "categories": [],
-    "score": 56
-   },
-   {
-    "key": "huanqiu:https://world.huanqiu.com/article/4UL6obaWC9B",
+    "key": "huanqiu:https://finance.huanqiu.com/article/4UM2aVlrgcF",
     "sourceId": "huanqiu",
     "sourceName": "环球网",
     "short": "环球",
     "region": "cn",
     "kind": "media",
     "weight": 56,
-    "title": "美航空航天局公布罗曼空间望远镜传回的首批图像",
-    "url": "https://world.huanqiu.com/article/4UL6obaWC9B",
+    "title": "工业和信息化部：加强新一代通信网规划建设",
+    "url": "https://finance.huanqiu.com/article/4UM2aVlrgcF",
     "date": "2026-12-09",
     "summary": "",
     "categories": [],
     "score": 52
    }
   ],
-  "total": 15,
+  "total": 11,
   "note": ""
  },
  "consensus": {
@@ -579,8 +612,8 @@
    "region": "cn",
    "kind": "tech",
    "ok": true,
-   "count": 15,
-   "ms": 2697
+   "count": 16,
+   "ms": 2546
   },
   {
    "id": "gov-gwy",
@@ -589,7 +622,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 2097
+   "ms": 755
   },
   {
    "id": "gov-yaowen",
@@ -598,7 +631,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 2161
+   "ms": 802
   },
   {
    "id": "gov-zuixin",
@@ -607,7 +640,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 2241
+   "ms": 847
   },
   {
    "id": "guancha",
@@ -616,7 +649,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 4339
+   "ms": 2774
   },
   {
    "id": "huanqiu",
@@ -625,7 +658,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 1884
+   "ms": 1073
   },
   {
    "id": "ithome",
@@ -634,7 +667,7 @@
    "kind": "tech",
    "ok": true,
    "count": 40,
-   "ms": 2402
+   "ms": 946
   },
   {
    "id": "qbitai",
@@ -643,7 +676,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 3543
+   "ms": 4174
   },
   {
    "id": "sspai",
@@ -652,7 +685,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 1350
+   "ms": 1261
   },
   {
    "id": "arxiv",
@@ -661,7 +694,7 @@
    "kind": "academic",
    "ok": true,
    "count": 15,
-   "ms": 305
+   "ms": 158
   },
   {
    "id": "bbc",
@@ -670,7 +703,7 @@
    "kind": "media",
    "ok": true,
    "count": 31,
-   "ms": 307
+   "ms": 255
   },
   {
    "id": "bbc-tech",
@@ -679,7 +712,7 @@
    "kind": "tech",
    "ok": true,
    "count": 21,
-   "ms": 209
+   "ms": 240
   },
   {
    "id": "eetimes",
@@ -688,7 +721,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 262
+   "ms": 137
   },
   {
    "id": "hn",
@@ -697,7 +730,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 393
+   "ms": 2263
   },
   {
    "id": "reuters",
@@ -706,7 +739,7 @@
    "kind": "media",
    "ok": false,
    "count": 0,
-   "ms": 2784,
+   "ms": 2530,
    "error": "HTTP 404"
   },
   {
@@ -716,7 +749,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 84
+   "ms": 69
   },
   {
    "id": "theverge",
@@ -725,7 +758,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 98
+   "ms": 158
   },
   {
    "id": "un-news",
@@ -734,7 +767,7 @@
    "kind": "official",
    "ok": true,
    "count": 30,
-   "ms": 947
+   "ms": 283
   },
   {
    "id": "zaobao",
@@ -742,8 +775,8 @@
    "region": "intl",
    "kind": "media",
    "ok": true,
-   "count": 15,
-   "ms": 937
+   "count": 19,
+   "ms": 230
   }
  ]
 }
