@@ -1,0 +1,853 @@
+{
+ "meta": {
+  "date": "2026-12-11",
+  "weekday": "周五",
+  "generatedAt": "2026-12-10T18:45:32.940Z",
+  "mode": "ci",
+  "totalItems": 433,
+  "cnSources": 9,
+  "cnSourceTotal": 9,
+  "intlSources": 9,
+  "intlSourceTotal": 10,
+  "schema": 1
+ },
+ "day": {
+  "type": "正常一天",
+  "dist": {
+   "normal": 37,
+   "possibility": 33,
+   "foresight": 30
+  },
+  "score": {
+   "sF": 30,
+   "sP": 34,
+   "sN": 38
+  },
+  "oneLine": "今天没有新的国务院文件，科技面是产业与产品消息，内外共识落在既有议题上。对普通人来说，是照常过的一天。",
+  "signals": [
+   {
+    "bucket": "possibility",
+    "w": 9,
+    "text": "市场异动 1 条：乌克兰明年国防开支创新高 占国内生产总值43.…",
+    "tag": "market"
+   },
+   {
+    "bucket": "foresight",
+    "w": 8,
+    "text": "技术节点：【视频】中国国产军用人形机器人首次亮相珠海航展",
+    "tag": "tech-anchor"
+   },
+   {
+    "bucket": "possibility",
+    "w": 8,
+    "text": "宏观口径变化：2399 元汉王 M6 Pro 录写本发售：6 英寸 …",
+    "tag": "macro"
+   },
+   {
+    "bucket": "foresight",
+    "w": 7.040000000000001,
+    "text": "1月1日（21 天后）起施行：跨境赌博防治条例",
+    "tag": "policy-effective"
+   }
+  ],
+  "takeaways": [
+   {
+    "label": "政策",
+    "text": "今天没有新增，最近一次是 9 天前的《中共中央办公厅 国务院办公厅关于深入推进基础教…》，最近一个施行节点在 1月1日。"
+   },
+   {
+    "label": "科技",
+    "text": "值得记一笔：卖过内衣又进军AI 被美国起诉的中国商人邵树伟什么来头？（早报）。"
+   },
+   {
+    "label": "内外",
+    "text": "同一件事两边都在说：经济与货币。境内 1 条、境外 1 条，语气基本同向。"
+   }
+  ],
+  "actions": [
+   "1月1日（21 天后）起《跨境赌博防治条例》施行，涉及你的部分提前看原文。",
+   "科技面值得跟进：卖过内衣又进军AI 被美国起诉的中国商人邵树伟什么来头？。"
+  ],
+  "upcoming": [
+   {
+    "date": "2027-01-01",
+    "title": "跨境赌博防治条例",
+    "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+    "days": 21,
+    "docNumber": "国令第852号"
+   }
+  ]
+ },
+ "overview": [
+  {
+   "label": "政策",
+   "text": "今天没有新增，最近一次是 9 天前的《中共中央办公厅 国务院办公厅关于深入推进基础教…》，最近一个施行节点在 1月1日。"
+  },
+  {
+   "label": "科技",
+   "text": "卖过内衣又进军AI 被美国起诉的中国商人邵树伟什么来头？（早报）"
+  },
+  {
+   "label": "合作",
+   "text": "谷歌、三星合作智能眼镜登陆美韩市场：支持 Gemini，售 395 美元起（IT之家）"
+  },
+  {
+   "label": "产业",
+   "text": "天成先进完成4.8亿元A轮融资，150亿布局先进封装产能（集邦）"
+  },
+  {
+   "label": "内外",
+   "text": "经济与货币：境内 1 条 / 境外 1 条，语气同向"
+  }
+ ],
+ "impact": [
+  {
+   "title": "跨境赌博防治条例",
+   "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+   "short": "国务院文件",
+   "affects": "行业",
+   "horizon": "1 个月内",
+   "text": "1月1日 起施行，主要约束机构与企业，个人短期影响有限。"
+  },
+  {
+   "title": "谷歌、三星合作智能眼镜登陆美韩市场：支持 Gemini，售 395 美元起",
+   "url": "https://www.ithome.com/1/040/182.htm",
+   "short": "IT之家",
+   "affects": "行业",
+   "horizon": "1-3 个月",
+   "text": "规则与机制先动，价格和供给要过一段才传到终端。"
+  },
+  {
+   "title": "天成先进完成4.8亿元A轮融资，150亿布局先进封装产能",
+   "url": "https://www.dramx.com/News/made-sealing/20261210-41593.html",
+   "short": "集邦",
+   "affects": "两者",
+   "horizon": "1-3 个月",
+   "text": "价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
+  }
+ ],
+ "summary": {
+  "people": [
+   {
+    "label": "要不要动",
+    "text": "1月1日（21 天后）起《跨境赌博防治条例》施行，涉及你的部分提前看原文。"
+   },
+   {
+    "label": "与你最近",
+    "text": "天成先进完成4.8亿元A轮融资，150亿布局先进封装产能——价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
+   },
+   {
+    "label": "下一个节点",
+    "text": "1月1日（21 天后）起《跨境赌博防治条例》施行。"
+   }
+  ],
+  "pro": [
+   {
+    "label": "产业面",
+    "text": "天成先进完成4.8亿元A轮融资，150亿布局先进封装产能（集邦）"
+   },
+   {
+    "label": "对外",
+    "text": "谷歌、三星合作智能眼镜登陆美韩市场：支持 Gemini，售 3…｜机制类 · 美国、韩国、三星"
+   },
+   {
+    "label": "技术面",
+    "text": "卖过内衣又进军AI 被美国起诉的中国商人邵树伟什么来头？（AI）"
+   }
+  ]
+ },
+ "gov": {
+  "headline": "今天国务院层面无新增文件；最近一次文件是 9 天前（12月2日）",
+  "todayCount": 0,
+  "newsCount": 0,
+  "weekCount": 0,
+  "items": [
+   {
+    "key": "gov-gwy:https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
+    "date": "2026-12-02",
+    "summary": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
+    "categories": [],
+    "docNumber": "",
+    "effectiveAt": "",
+    "excerpt": "为深入推进基础教育高质量发展，加快建设教育强国，经党中央、国务院同意，现提出如下意见。",
+    "org": "国务院文件"
+   },
+   {
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "跨境赌博防治条例",
+    "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+    "date": "2026-11-30",
+    "summary": "跨境赌博防治条例",
+    "categories": [],
+    "docNumber": "国令第852号",
+    "effectiveAt": "2027-01-01",
+    "excerpt": "国务院第100次常务会议通过，现予公布，自2027年1月1日起施行。",
+    "org": "国务院令"
+   },
+   {
+    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7088359.htm",
+    "sourceId": "gov-yaowen",
+    "sourceName": "中国政府网 · 要闻",
+    "short": "要闻",
+    "region": "cn",
+    "kind": "official",
+    "weight": 90,
+    "title": "中国电商物流指数连续四个月环比上升",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088359.htm",
+    "date": "2026-12-10",
+    "summary": "",
+    "categories": [],
+    "docNumber": "",
+    "effectiveAt": "",
+    "excerpt": "中国物流与采购联合会今天（12月10日）发布，11月份中国电商物流指数为112.3点，环比回升0.2点。8月以来，该指数已连续四个月保持环比上升态势。",
+    "org": "要闻"
+   },
+   {
+    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7088356.htm",
+    "sourceId": "gov-yaowen",
+    "sourceName": "中国政府网 · 要闻",
+    "short": "要闻",
+    "region": "cn",
+    "kind": "official",
+    "weight": 90,
+    "title": "李强出席中央经济工作会议并讲话",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088356.htm",
+    "date": "2026-12-10",
+    "summary": "",
+    "categories": [],
+    "docNumber": "",
+    "effectiveAt": "",
+    "excerpt": "12月9日至10日，中央经济工作会议在北京举行。中共中央政治局常委李强出席会议并讲话。",
+    "org": "要闻"
+   }
+  ],
+  "recent": [
+   {
+    "key": "gov-gwy:https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
+    "date": "2026-12-02",
+    "summary": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
+    "categories": [],
+    "docNumber": "",
+    "effectiveAt": "",
+    "excerpt": "为深入推进基础教育高质量发展，加快建设教育强国，经党中央、国务院同意，现提出如下意见。"
+   },
+   {
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "跨境赌博防治条例",
+    "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+    "date": "2026-11-30",
+    "summary": "跨境赌博防治条例",
+    "categories": [],
+    "docNumber": "国令第852号",
+    "effectiveAt": "2027-01-01",
+    "excerpt": "国务院第100次常务会议通过，现予公布，自2027年1月1日起施行。"
+   }
+  ],
+  "latestDate": "2026-12-02",
+  "latestTitle": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见"
+ },
+ "tech": {
+  "items": [
+   {
+    "key": "zaobao:https://www.zaobao.com.sg/news/china/story20261210-10133617?ref=today-news-section-card-10",
+    "sourceId": "zaobao",
+    "sourceName": "联合早报",
+    "short": "早报",
+    "region": "intl",
+    "kind": "media",
+    "weight": 64,
+    "title": "卖过内衣又进军AI 被美国起诉的中国商人邵树伟什么来头？",
+    "url": "https://www.zaobao.com.sg/news/china/story20261210-10133617?ref=today-news-section-card-10",
+    "date": "2026-12-11",
+    "summary": "",
+    "categories": [],
+    "tag": "AI",
+    "raw": 87.2,
+    "score": 122.08
+   },
+   {
+    "key": "techcrunch:https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+    "sourceId": "techcrunch",
+    "sourceName": "TechCrunch",
+    "short": "TC",
+    "region": "intl",
+    "kind": "tech",
+    "weight": 68,
+    "title": "Instinct brings its AI agent to Google Messages with RCS support",
+    "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+    "date": "2026-12-10",
+    "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+    "categories": [
+     "AI",
+     "Startups",
+     "ai agent",
+     "In Brief",
+     "instinct"
+    ],
+    "tag": "AI",
+    "raw": 84.4,
+    "score": 118.16
+   },
+   {
+    "key": "techcrunch:https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
+    "sourceId": "techcrunch",
+    "sourceName": "TechCrunch",
+    "short": "TC",
+    "region": "intl",
+    "kind": "tech",
+    "weight": 68,
+    "title": "Meta adds paid plan to Edits with more storage and higher AI limits",
+    "url": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
+    "date": "2026-12-10",
+    "summary": "Meta's video-editing app will also offer a free tier called Edits Cloud, which includes 10GB of storage.",
+    "categories": [
+     "Apps",
+     "Social",
+     "edits",
+     "Meta"
+    ],
+    "tag": "AI",
+    "raw": 84.4,
+    "score": 118.16
+   },
+   {
+    "key": "zaobao:https://www.zaobao.com.sg/news/china/story20261209-10126517",
+    "sourceId": "zaobao",
+    "sourceName": "联合早报",
+    "short": "早报",
+    "region": "intl",
+    "kind": "media",
+    "weight": 64,
+    "title": "【视频】中国国产军用人形机器人首次亮相珠海航展",
+    "url": "https://www.zaobao.com.sg/news/china/story20261209-10126517",
+    "date": "2026-12-11",
+    "summary": "",
+    "categories": [],
+    "tag": "前沿",
+    "raw": 87.2,
+    "score": 100.28
+   },
+   {
+    "key": "qbitai:https://www.qbitai.com/2026/12/516244.html",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "short": "量子位",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 72,
+    "title": "考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一",
+    "url": "https://www.qbitai.com/2026/12/516244.html",
+    "date": "2026-12-10",
+    "summary": "都是大模型，套上一层Agentic架构，机器人干活的水平就不一样了.",
+    "categories": [
+     "资讯",
+     "具身大脑",
+     "千诀科技"
+    ],
+    "tag": "前沿",
+    "raw": 82.6,
+    "score": 94.98999999999998
+   },
+   {
+    "key": "dramx:https://www.dramx.com/News/Memory/20261210-41598.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 66,
+    "title": "铠侠参展MTS2027存储产业趋势研讨会，荣获“AI存储卓越贡献奖”",
+    "url": "https://www.dramx.com/News/Memory/20261210-41598.html",
+    "date": "2026-12-11",
+    "summary": "",
+    "categories": [],
+    "tag": "半导体",
+    "raw": 88.30000000000001,
+    "score": 83.885
+   },
+   {
+    "key": "dramx:https://www.dramx.com/News/Memory/20261210-41597.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 66,
+    "title": "科摩思携全系新品矩阵亮相MTS2027，共话存储新机遇",
+    "url": "https://www.dramx.com/News/Memory/20261210-41597.html",
+    "date": "2026-12-11",
+    "summary": "",
+    "categories": [],
+    "tag": "半导体",
+    "raw": 88.30000000000001,
+    "score": 83.885
+   }
+  ],
+  "counts": {
+   "total": 173,
+   "today": 17,
+   "semiconductor": 18,
+   "ai": 48
+  }
+ },
+ "coop": {
+  "items": [
+   {
+    "key": "ithome:https://www.ithome.com/1/040/182.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "机制",
+    "weight": 58,
+    "title": "谷歌、三星合作智能眼镜登陆美韩市场：支持 Gemini，售 395 美元起",
+    "url": "https://www.ithome.com/1/040/182.htm",
+    "date": "2026-12-10",
+    "summary": "IT之家 12 月 10 日消息，谷歌与三星电子联合推出的智能眼镜于当地时间 12 月 10 日正式上市，首发市场包括美国和韩国。整机重约 41 克，不同款式的实际重量略有差异。 该产品由谷歌、三星与眼镜品牌 Warby Parker、Gentle Monster 合作开发，内置谷歌 Gemini 人工智能助手，提供语音交互、实时翻译、导航及视觉识别等功能。 其中 Warby Parker 系列仅在美国上市，Gentle Monste…",
+    "categories": [],
+    "where": [
+     "美国",
+     "韩国"
+    ],
+    "firms": [
+     "三星",
+     "谷歌"
+    ],
+    "score": 65
+   },
+   {
+    "key": "un-news:https://news.un.org/feed/view/zh/story/2026/12/1143326",
+    "sourceId": "un-news",
+    "sourceName": "联合国新闻（中文）",
+    "short": "联合国",
+    "region": "intl",
+    "kind": "机制",
+    "weight": 80,
+    "title": "联合国警告非洲毒品贩运威胁和平与安全 呼吁加强预防和区域合作",
+    "url": "https://news.un.org/feed/view/zh/story/2026/12/1143326",
+    "date": "2026-12-08",
+    "summary": "安理会周二召开关于“非洲毒品贩运对和平与安全的威胁：加强预防与区域合作”的简报会。两位联合国高级官员在会上发出警告：毒品贩运已从刑事司法问题演变为威胁非洲和平、安全与稳定的紧迫挑战。",
+    "categories": [],
+    "where": [
+     "非洲"
+    ],
+    "firms": [],
+    "score": 48
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/040/149.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "机制",
+    "weight": 58,
+    "title": "玛莎拉蒂将探索与尊界开展潜在渠道合作，在中国大陆借助后者的豪华汽车销售网络",
+    "url": "https://www.ithome.com/1/040/149.htm",
+    "date": "2026-12-10",
+    "summary": "IT之家 12 月 10 日消息，玛莎拉蒂品牌今日发布为自身量身定制的全新增长战略规划， 该规划包括一项焕新的商业战略 ，其重点在于严谨的定价、库存管理及更高效的销售网络，同时确保客户体验与品牌的豪华定位相符。 玛莎拉蒂 Levante IT之家获悉，在欧洲和北美两大核心市场，玛莎拉蒂计划优化零售网络，聚焦潜力最大的网点，以提升经销商效率和盈利能力。 在中国大陆，玛莎拉蒂将探索与尊界开展潜在的渠道合作 ，借助尊界现有的豪华汽车销售网络…",
+    "categories": [],
+    "where": [
+     "欧洲"
+    ],
+    "firms": [],
+    "score": 37
+   },
+   {
+    "key": "huanqiu:https://world.huanqiu.com/article/4UN41GrGUuC",
+    "sourceId": "huanqiu",
+    "sourceName": "环球网",
+    "short": "环球",
+    "region": "cn",
+    "kind": "合作",
+    "weight": 56,
+    "title": "美国众议院通过禁止进口中国汽车的法案，外交部回应",
+    "url": "https://world.huanqiu.com/article/4UN41GrGUuC",
+    "date": "2026-12-11",
+    "summary": "",
+    "categories": [],
+    "where": [
+     "美国"
+    ],
+    "firms": [],
+    "score": 36
+   }
+  ],
+  "total": 4,
+  "note": ""
+ },
+ "industry": {
+  "items": [
+   {
+    "key": "dramx:https://www.dramx.com/News/made-sealing/20261210-41593.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 66,
+    "title": "天成先进完成4.8亿元A轮融资，150亿布局先进封装产能",
+    "url": "https://www.dramx.com/News/made-sealing/20261210-41593.html",
+    "date": "2026-12-11",
+    "summary": "",
+    "categories": [],
+    "score": 57
+   },
+   {
+    "key": "dramx:https://www.dramx.com/News/server/20261106-41404.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 66,
+    "title": "HBM、SSD、GPU、MLCC产能告急",
+    "url": "https://www.dramx.com/News/server/20261106-41404.html",
+    "date": "2026-12-11",
+    "summary": "",
+    "categories": [],
+    "score": 57
+   },
+   {
+    "key": "huanqiu:https://mil.huanqiu.com/article/4UMnpCvP56x",
+    "sourceId": "huanqiu",
+    "sourceName": "环球网",
+    "short": "环球",
+    "region": "cn",
+    "kind": "media",
+    "weight": 56,
+    "title": "新装备扎堆首展首飞！珠海航展看见航空新高度",
+    "url": "https://mil.huanqiu.com/article/4UMnpCvP56x",
+    "date": "2026-12-11",
+    "summary": "",
+    "categories": [],
+    "score": 52
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/040/189.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "AI 购物也能货比三家：苹果 Siri 联合创始人拟制定 AI 购物智能体开放协议，希望能帮消费者争取到最优惠的价格",
+    "url": "https://www.ithome.com/1/040/189.htm",
+    "date": "2026-12-10",
+    "summary": "IT之家 12 月 10 日消息，Siri 联合创始人汤姆 · 格鲁伯（Tom Gruber）正与 AI 企业家本 · 维戈达（Ben Vigoda）合作成立非营利组织 Agentic Ecommerce Commons，计划制定一套面向 AI 购物智能体的开放通信协议，希望让 AI 智能体在网购过程中更好地维护消费者利益，帮助用户识别虚假商品信息、筛选可靠商家并争取更合适的交易条件。 据《连线》（WIRED）当地时间 12 月 9 …",
+    "categories": [],
+    "score": 51
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/040/151.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "玛莎拉蒂目标将豪华汽车市场覆盖率提升一倍，从 35% 扩大至 75%",
+    "url": "https://www.ithome.com/1/040/151.htm",
+    "date": "2026-12-10",
+    "summary": "IT之家 12 月 10 日消息，玛莎拉蒂品牌今日发布为自身量身定制的全新增长战略规划，围绕产品焕新、战略合作伙伴关系和全球销售网络优化三大支柱展开。 该规划植根于品牌的意大利 GranTurismo 豪华旅行车基因， 旨在将其在豪华汽车市场的覆盖率从目前的 35% 扩大至 75% ， 其中包括重返具有盈利属性的 E 级细分市场 。 玛莎拉蒂母公司 —— Stellantis 集团介绍称，这一量身定制的战略将由玛莎拉蒂品牌专属团队负责…",
+    "categories": [],
+    "score": 51
+   }
+  ],
+  "total": 10,
+  "note": ""
+ },
+ "consensus": {
+  "available": true,
+  "intlSourcesUp": 9,
+  "cnSourcesUp": 7,
+  "topics": [
+   {
+    "id": "macro",
+    "label": "经济与货币",
+    "zhCount": 1,
+    "enCount": 1,
+    "zh": {
+     "key": "huanqiu:https://world.huanqiu.com/article/4UMonbKWjh3",
+     "sourceId": "huanqiu",
+     "sourceName": "环球网",
+     "short": "环球",
+     "region": "cn",
+     "kind": "media",
+     "weight": 56,
+     "title": "美联储宣布加息25个基点 上调利率预测",
+     "url": "https://world.huanqiu.com/article/4UMonbKWjh3",
+     "date": "2026-12-11",
+     "summary": "",
+     "categories": []
+    },
+    "intl": {
+     "key": "zaobao:https://www.zaobao.com.sg/news/world/story20261210-10137219",
+     "sourceId": "zaobao",
+     "sourceName": "联合早报",
+     "short": "早报",
+     "region": "intl",
+     "kind": "media",
+     "weight": 64,
+     "title": "美联储再加息 特朗普批沃什不愿力争降息",
+     "url": "https://www.zaobao.com.sg/news/world/story20261210-10137219",
+     "date": "2026-12-11",
+     "summary": "",
+     "categories": []
+    },
+    "shared": [
+     "美联储"
+    ],
+    "zt": 0,
+    "et": 0,
+    "agree": true,
+    "strength": 64
+   },
+   {
+    "id": "ev",
+    "label": "新能源车",
+    "zhCount": 1,
+    "enCount": 1,
+    "zh": {
+     "key": "ithome:https://www.ithome.com/1/040/148.htm",
+     "sourceId": "ithome",
+     "sourceName": "IT之家",
+     "short": "IT之家",
+     "region": "cn",
+     "kind": "tech",
+     "weight": 58,
+     "title": "玛莎拉蒂、鸿蒙智行、江淮汽车、引望合作细节公布：中国大陆市场，纯电及增程车型计划采用尊界品牌",
+     "url": "https://www.ithome.com/1/040/148.htm",
+     "date": "2026-12-10",
+     "summary": "IT之家 12 月 10 日消息， Stellantis 集团今晚官宣玛莎拉蒂与鸿蒙智行、江淮汽车和引望达成合作 。 ▲ 玛莎拉蒂 Levante Stellantis 集团还公布了此次的合作细节： 在中国大陆以外的市场， 玛莎拉蒂将主导车辆关键属性的定义 ，涵盖概念、设计、性能、驾驶动态、验证、质量及客户体验等方面。 在中国大陆市场， 纯电动车型及增程式电动车型计划采用尊界（MAEXTRO）新能源汽车品牌 ，玛莎拉蒂负责主导设计和底…",
+     "categories": []
+    },
+    "intl": {
+     "key": "zaobao:https://www.zaobao.com.sg/news/singapore/story20261210-10133607?ref=today-news-section-card-5",
+     "sourceId": "zaobao",
+     "sourceName": "联合早报",
+     "short": "早报",
+     "region": "intl",
+     "kind": "media",
+     "weight": 64,
+     "title": "电动车车牌明年3月换新貌 车主需注意什么？",
+     "url": "https://www.zaobao.com.sg/news/singapore/story20261210-10133607?ref=today-news-section-card-5",
+     "date": "2026-12-11",
+     "summary": "",
+     "categories": []
+    },
+    "shared": [
+     "电动车"
+    ],
+    "zt": 1,
+    "et": 0,
+    "agree": true,
+    "strength": 64
+   }
+  ],
+  "note": "境外 9 个源、境内 7 个源同时覆盖；配对规则 = 同一议题 + 共享实体，语气按标题情绪词估算。",
+  "cnOnly": []
+ },
+ "health": [
+  {
+   "id": "dramx",
+   "name": "TrendForce 集邦咨询",
+   "region": "cn",
+   "kind": "tech",
+   "ok": true,
+   "count": 14,
+   "ms": 2734
+  },
+  {
+   "id": "gov-gwy",
+   "name": "中国政府网 · 国务院文件",
+   "region": "cn",
+   "kind": "official",
+   "ok": true,
+   "count": 40,
+   "ms": 2096
+  },
+  {
+   "id": "gov-yaowen",
+   "name": "中国政府网 · 要闻",
+   "region": "cn",
+   "kind": "official",
+   "ok": true,
+   "count": 40,
+   "ms": 2221
+  },
+  {
+   "id": "gov-zuixin",
+   "name": "中国政府网 · 最新政策",
+   "region": "cn",
+   "kind": "official",
+   "ok": true,
+   "count": 40,
+   "ms": 2338
+  },
+  {
+   "id": "guancha",
+   "name": "观察者网",
+   "region": "cn",
+   "kind": "media",
+   "ok": true,
+   "count": 30,
+   "ms": 2325
+  },
+  {
+   "id": "huanqiu",
+   "name": "环球网",
+   "region": "cn",
+   "kind": "media",
+   "ok": true,
+   "count": 30,
+   "ms": 769
+  },
+  {
+   "id": "ithome",
+   "name": "IT之家",
+   "region": "cn",
+   "kind": "tech",
+   "ok": true,
+   "count": 40,
+   "ms": 2258
+  },
+  {
+   "id": "qbitai",
+   "name": "量子位",
+   "region": "cn",
+   "kind": "tech",
+   "ok": true,
+   "count": 10,
+   "ms": 3577
+  },
+  {
+   "id": "sspai",
+   "name": "少数派",
+   "region": "cn",
+   "kind": "tech",
+   "ok": true,
+   "count": 10,
+   "ms": 1491
+  },
+  {
+   "id": "arxiv",
+   "name": "arXiv cs.AI",
+   "region": "intl",
+   "kind": "academic",
+   "ok": true,
+   "count": 15,
+   "ms": 151
+  },
+  {
+   "id": "bbc",
+   "name": "BBC World",
+   "region": "intl",
+   "kind": "media",
+   "ok": true,
+   "count": 35,
+   "ms": 314
+  },
+  {
+   "id": "bbc-tech",
+   "name": "BBC Technology",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 21,
+   "ms": 301
+  },
+  {
+   "id": "eetimes",
+   "name": "EE Times",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 10,
+   "ms": 900
+  },
+  {
+   "id": "hn",
+   "name": "Hacker News",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 20,
+   "ms": 23195
+  },
+  {
+   "id": "reuters",
+   "name": "Reuters",
+   "region": "intl",
+   "kind": "media",
+   "ok": false,
+   "count": 0,
+   "ms": 2864,
+   "error": "HTTP 404"
+  },
+  {
+   "id": "techcrunch",
+   "name": "TechCrunch",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 20,
+   "ms": 1373
+  },
+  {
+   "id": "theverge",
+   "name": "The Verge",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 10,
+   "ms": 52
+  },
+  {
+   "id": "un-news",
+   "name": "联合国新闻（中文）",
+   "region": "intl",
+   "kind": "official",
+   "ok": true,
+   "count": 30,
+   "ms": 78
+  },
+  {
+   "id": "zaobao",
+   "name": "联合早报",
+   "region": "intl",
+   "kind": "media",
+   "ok": true,
+   "count": 18,
+   "ms": 349
+  }
+ ]
+}
