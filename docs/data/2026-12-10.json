@@ -2,9 +2,9 @@
  "meta": {
   "date": "2026-12-10",
   "weekday": "周四",
-  "generatedAt": "2026-12-10T01:00:20.255Z",
+  "generatedAt": "2026-12-10T11:13:54.093Z",
   "mode": "ci",
-  "totalItems": 435,
+  "totalItems": 436,
   "cnSources": 9,
   "cnSourceTotal": 9,
   "intlSources": 9,
@@ -14,17 +14,23 @@
  "day": {
   "type": "前瞻性一天",
   "dist": {
-   "normal": 39,
-   "possibility": 16,
-   "foresight": 45
+   "normal": 29,
+   "possibility": 31,
+   "foresight": 40
   },
   "score": {
    "sF": 44,
-   "sP": 16,
-   "sN": 39
+   "sP": 34,
+   "sN": 33
   },
   "oneLine": "今天的关键词是「倒计时」：有明确的未来时间点，现在就把日程往前排更划算。",
   "signals": [
+   {
+    "bucket": "possibility",
+    "w": 9,
+    "text": "市场异动 1 条：小米卢伟冰：2026 年手机行业迎来前所未有的…",
+    "tag": "market"
+   },
    {
     "bucket": "foresight",
     "w": 8,
@@ -34,7 +40,7 @@
    {
     "bucket": "possibility",
     "w": 8,
-    "text": "宏观口径变化：特朗普指责美联储试图通过加息“扼杀”美国经济",
+    "text": "宏观口径变化：美联储宣布加息25个基点 上调利率预测",
     "tag": "macro"
    },
    {
@@ -57,15 +63,15 @@
    },
    {
     "label": "科技",
-    "text": "值得记一笔：Anthropic tries to block Claude A…（BBC）。"
+    "text": "值得记一笔：Nothing plans to be more than a c…（TC）。"
    },
    {
     "label": "内外",
-    "text": "今天没有一个议题被两侧同时提及，属于信息上比较「各说各话」的一天。"
+    "text": "同一件事两边都在说：新能源车。境内 1 条、境外 1 条，语气基本同向。"
    }
   ],
   "actions": [
-   "科技面值得跟进：Anthropic tries to block Cl…。"
+   "科技面值得跟进：Nothing plans to be more th…。"
   ],
   "upcoming": [
    {
@@ -91,15 +97,15 @@
   },
   {
    "label": "科技",
-   "text": "Anthropic tries to block Claude AI fr…（BBC）"
+   "text": "Nothing plans to be more than a chall…（TC）"
   },
   {
    "label": "合作",
-   "text": "联合国警告非洲毒品贩运威胁和平与安全 呼吁加强预防和区域合作（联合国）"
+   "text": "雷诺与吉利扩大合作，将在阿根廷、韩国和巴西拓展汽车品牌分销业务（IT之家）"
   },
   {
    "label": "产业",
-   "text": "传音 Infinix Note 70 Pro 手机设计图曝光：7000mA…（IT之家）"
+   "text": "大疆农业发布 T120 农业无人机、智能补给站与 SV 智能灌溉系统（IT之家）"
   }
  ],
  "impact": [
@@ -112,17 +118,17 @@
    "text": "1月1日 起施行，主要约束机构与企业，个人短期影响有限。"
   },
   {
-   "title": "联合国警告非洲毒品贩运威胁和平与安全 呼吁加强预防和区域合作",
-   "url": "https://news.un.org/feed/view/zh/story/2026/12/1143326",
-   "short": "联合国",
+   "title": "雷诺与吉利扩大合作，将在阿根廷、韩国和巴西拓展汽车品牌分销业务",
+   "url": "https://www.ithome.com/1/040/093.htm",
+   "short": "IT之家",
    "affects": "行业",
    "horizon": "1-3 个月",
    "text": "规则与机制先动，价格和供给要过一段才传到终端。"
   },
   {
-   "title": "美国会拟通过三项出口管制法案 收紧中国获取先进AI算力渠道",
-   "url": "https://www.zaobao.com.sg/news/china/story20261210-10131835",
-   "short": "早报",
+   "title": "天成先进完成4.8亿元A轮融资，150亿布局先进封装产能",
+   "url": "https://www.dramx.com/News/made-sealing/20261210-41593.html",
+   "short": "集邦",
    "affects": "两者",
    "horizon": "1-3 个月",
    "text": "价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
@@ -136,7 +142,7 @@
    },
    {
     "label": "与你最近",
-    "text": "美国会拟通过三项出口管制法案 收紧中国获取先进AI算力渠道——价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
+    "text": "天成先进完成4.8亿元A轮融资，150亿布局先进封装产能——价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
    },
    {
     "label": "下一个节点",
@@ -146,22 +152,22 @@
   "pro": [
    {
     "label": "产业面",
-    "text": "传音 Infinix Note 70 Pro 手机设计图曝光：…（IT之家）"
+    "text": "大疆农业发布 T120 农业无人机、智能补给站与 SV 智能灌…（IT之家）"
    },
    {
     "label": "对外",
-    "text": "联合国警告非洲毒品贩运威胁和平与安全 呼吁加强预防和区域合作｜机制类 · 非洲"
+    "text": "雷诺与吉利扩大合作，将在阿根廷、韩国和巴西拓展汽车品牌分销业务｜机制类 · 韩国、巴西、阿根廷"
    },
    {
     "label": "技术面",
-    "text": "Anthropic tries to block Claude…（AI）"
+    "text": "Nothing plans to be more than a…（AI）"
    }
   ]
  },
  "gov": {
-  "headline": "今天国务院层面无新增文件；最近一次文件是 8 天前（12月2日）",
+  "headline": "今天国务院层面无新增文件，政府网要闻 4 条；最近一次文件是 8 天前（12月2日）",
   "todayCount": 0,
-  "newsCount": 0,
+  "newsCount": 4,
   "weekCount": 0,
   "items": [
    {
@@ -217,6 +223,42 @@
     "effectiveAt": "2027-01-01",
     "excerpt": "国务院第96次常务会议修订通过，现予公布，自2027年1月1日起施行。",
     "org": "国务院令"
+   },
+   {
+    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7088335.htm",
+    "sourceId": "gov-yaowen",
+    "sourceName": "中国政府网 · 要闻",
+    "short": "要闻",
+    "region": "cn",
+    "kind": "official",
+    "weight": 90,
+    "title": "中央经济工作会议在北京举行 习近平发表重要讲话",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088335.htm",
+    "date": "2026-12-10",
+    "summary": "",
+    "categories": [],
+    "docNumber": "",
+    "effectiveAt": "",
+    "excerpt": "中央经济工作会议12月9日至10日在北京举行。中共中央总书记、国家主席、中央军委主席习近平出席会议并发表重要讲话。中共中央政治局常委李强、赵乐际、王沪宁、蔡奇、丁薛祥、李希出席会议。",
+    "org": "要闻"
+   },
+   {
+    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7088326.htm",
+    "sourceId": "gov-yaowen",
+    "sourceName": "中国政府网 · 要闻",
+    "short": "要闻",
+    "region": "cn",
+    "kind": "official",
+    "weight": 90,
+    "title": "从中国入世25年看全球经贸的“中国动能”",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088326.htm",
+    "date": "2026-12-10",
+    "summary": "",
+    "categories": [],
+    "docNumber": "",
+    "effectiveAt": "",
+    "excerpt": "为世界贸易组织第143个成员。加入世贸组织25年来，中国恪守入世承诺，深度融入全球价值链，不断共享发展机遇、贡献治理智慧，始终以开放之姿拥抱世界，以融合之势汇聚合力，以发展之效普惠各方。海外人士普遍认为，中国坚持对外开放，不仅通过入世实现经济和贸易快速发展，…",
+    "org": "要闻"
    }
   ],
   "recent": [
@@ -278,6 +320,28 @@
  "tech": {
   "items": [
    {
+    "key": "techcrunch:https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+    "sourceId": "techcrunch",
+    "sourceName": "TechCrunch",
+    "short": "TC",
+    "region": "intl",
+    "kind": "tech",
+    "weight": 68,
+    "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+    "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+    "date": "2026-12-10",
+    "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+    "categories": [
+     "AI",
+     "hardware",
+     "nothing",
+     "smartphone"
+    ],
+    "tag": "AI",
+    "raw": 93.4,
+    "score": 130.76
+   },
+   {
     "key": "bbc:https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
     "sourceId": "bbc",
     "sourceName": "BBC World",
@@ -312,28 +376,6 @@
     "score": 125.86
    },
    {
-    "key": "eetimes:https://www.eetimes.com/alpha-and-omega-semiconductors-silicon-carbide-sic-mosfets-and-gan-fets-for-ai-psu-applications/",
-    "sourceId": "eetimes",
-    "sourceName": "EE Times",
-    "short": "EE Times",
-    "region": "intl",
-    "kind": "tech",
-    "weight": 74,
-    "title": "Alpha and Omega Semiconductor’s Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU Applications",
-    "url": "https://www.eetimes.com/alpha-and-omega-semiconductors-silicon-carbide-sic-mosfets-and-gan-fets-for-ai-psu-applications/",
-    "date": "2026-12-09",
-    "summary": "Discover AOS SiC MOSFETs and GaN FETs for efficient, high-density AI data center power systems—watch the overview. The post Alpha and Omega Semiconductor’s Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU Applicati…",
-    "categories": [
-     "Sponsored content",
-     "GaN",
-     "Semiconductors",
-     "SiC"
-    ],
-    "tag": "AI",
-    "raw": 87.7,
-    "score": 122.78
-   },
-   {
     "key": "zaobao:https://www.zaobao.com.sg/news/china/story20261209-10126517",
     "sourceId": "zaobao",
     "sourceName": "联合早报",
@@ -351,32 +393,15 @@
     "score": 100.28
    },
    {
-    "key": "huanqiu:https://tech.huanqiu.com/article/4UM1amyyFni",
-    "sourceId": "huanqiu",
-    "sourceName": "环球网",
-    "short": "环球",
-    "region": "cn",
-    "kind": "media",
-    "weight": 56,
-    "title": "我科研团队在量子纠错领域达到关键里程碑",
-    "url": "https://tech.huanqiu.com/article/4UM1amyyFni",
-    "date": "2026-12-10",
-    "summary": "",
-    "categories": [],
-    "tag": "前沿",
-    "raw": 82.80000000000001,
-    "score": 95.22
-   },
-   {
-    "key": "dramx:https://www.dramx.com/News/cailiao-shebei/20261209-41589.html",
+    "key": "dramx:https://www.dramx.com/News/Memory/20261210-41598.html",
     "sourceId": "dramx",
     "sourceName": "TrendForce 集邦咨询",
     "short": "集邦",
     "region": "cn",
     "kind": "tech",
     "weight": 66,
-    "title": "三星等联合实现 High‑NA EUV 18nm 钌布线验证",
-    "url": "https://www.dramx.com/News/cailiao-shebei/20261209-41589.html",
+    "title": "铠侠参展MTS2027存储产业趋势研讨会，荣获“AI存储卓越贡献奖”",
+    "url": "https://www.dramx.com/News/Memory/20261210-41598.html",
     "date": "2026-12-10",
     "summary": "",
     "categories": [],
@@ -385,32 +410,70 @@
     "score": 83.885
    },
    {
-    "key": "dramx:https://www.dramx.com/News/igbt/20261208-41582.html",
+    "key": "dramx:https://www.dramx.com/News/Memory/20261210-41597.html",
     "sourceId": "dramx",
     "sourceName": "TrendForce 集邦咨询",
     "short": "集邦",
     "region": "cn",
     "kind": "tech",
     "weight": 66,
-    "title": "两家企业签约，达成功率半导体合作",
-    "url": "https://www.dramx.com/News/igbt/20261208-41582.html",
+    "title": "科摩思携全系新品矩阵亮相MTS2027，共话存储新机遇",
+    "url": "https://www.dramx.com/News/Memory/20261210-41597.html",
     "date": "2026-12-10",
     "summary": "",
     "categories": [],
     "tag": "半导体",
     "raw": 88.30000000000001,
     "score": 83.885
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/040/006.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "congatec 推出 \"Wildcat Lake\" 单板计算机 conga-PC300，Pico-ITX 尺寸",
+    "url": "https://www.ithome.com/1/040/006.htm",
+    "date": "2026-12-10",
+    "summary": "IT之家 12 月 10 日消息，德国嵌入式与边缘设备制造商 congatec（康佳特）本月早些时候宣布推出基于第 3 代英特尔酷睿处理器 \"Wildcat Lake\" (WCL) 的 conga-PC300 单板计算机。 这一产品采用 100×72 (mm) 的 Pico-ITX 外形规格， 板载 LPDDR5X 内存、UFS 3.1 存储 ，提供 1 个 M.2 M-Key (PCIe ×2) 插槽。 其提供 2 个 USB-A、…",
+    "categories": [],
+    "tag": "半导体",
+    "raw": 87.9,
+    "score": 83.505
    }
   ],
   "counts": {
-   "total": 177,
-   "today": 29,
-   "semiconductor": 22,
-   "ai": 56
+   "total": 176,
+   "today": 83,
+   "semiconductor": 18,
+   "ai": 58
   }
  },
  "coop": {
   "items": [
+   {
+    "key": "ithome:https://www.ithome.com/1/040/093.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "机制",
+    "weight": 58,
+    "title": "雷诺与吉利扩大合作，将在阿根廷、韩国和巴西拓展汽车品牌分销业务",
+    "url": "https://www.ithome.com/1/040/093.htm",
+    "date": "2026-12-10",
+    "summary": "IT之家 12 月 10 日消息，雷诺集团今天宣布与吉利汽车集团签署新战略合作协议，进一步加强双方的合作伙伴关系。 IT之家从官方新闻稿获悉，雷诺阿根廷将成为吉利汽车品牌新能源车型（包含混合动力、插电式混合动力和纯电动车型）在阿根廷的官方经销商；雷诺韩国将成为吉利汽车品牌汽车在韩国的官方经销商； 但须获得相关反垄断批准 。",
+    "categories": [],
+    "where": [
+     "韩国",
+     "巴西",
+     "阿根廷"
+    ],
+    "firms": [],
+    "score": 53
+   },
    {
     "key": "un-news:https://news.un.org/feed/view/zh/story/2026/12/1143326",
     "sourceId": "un-news",
@@ -431,127 +494,108 @@
     "score": 48
    },
    {
-    "key": "zaobao:https://www.zaobao.com.sg/news/world/story20261210-10131684?ref=today-news-section-card-8",
-    "sourceId": "zaobao",
-    "sourceName": "联合早报",
-    "short": "早报",
-    "region": "intl",
-    "kind": "贸易",
-    "weight": 64,
-    "title": "英伟达涉台湾客户晶片交付问题 或面临巨额罚款",
-    "url": "https://www.zaobao.com.sg/news/world/story20261210-10131684?ref=today-news-section-card-8",
-    "date": "2026-12-10",
-    "summary": "",
-    "categories": [],
-    "where": [],
-    "firms": [
-     "英伟达"
-    ],
-    "score": 42
-   },
-   {
-    "key": "ithome:https://www.ithome.com/1/039/588.htm",
+    "key": "ithome:https://www.ithome.com/1/040/078.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "机制",
     "weight": 58,
-    "title": "买卖不成仁义在：SpaceX CFO 称仍希望与特斯拉保持合作，即便双方“联姻”失败",
-    "url": "https://www.ithome.com/1/039/588.htm",
-    "date": "2026-12-09",
-    "summary": "IT之家 12 月 10 日消息，SpaceX 没能与特斯拉联姻，并不代表双方就要分道扬镳。据《商业内幕》报道，SpaceX CFO 布雷特 · 约翰森认为，合并未能成行，不应影响两家公司继续开展业务合作。 当地时间 8 日，约翰森在富国银行 TMT 峰会上接受采访时表示：“我完全相信，双方能够 从商业层面携手 ，推进所有有助于两家公司发展的工作。” SpaceX 和特斯拉在估值问题上未能达成一致，双方因此宣布终止此前备受瞩目的合并谈…",
+    "title": "玛莎拉蒂品牌日今晚举行，或带来与尊界合作最新消息",
+    "url": "https://www.ithome.com/1/040/078.htm",
+    "date": "2026-12-10",
+    "summary": "IT之家 12 月 10 日消息，玛莎拉蒂官方宣布，「玛莎拉蒂品牌日」活动将于 2026 年 12 月 10 日北京时间 21:00 举行（活动地点位于意大利北部都市摩德纳）。 据IT之家 12 月 8 日报道， 玛莎拉蒂通过社交媒体发布了一组新跑车预告图 。官方尚未透露新车名称、技术参数或具体亮相时间。三张图片展示的内容都不多，只有一张能够看到部分可辨认的车身外观。其中一处细节，展示了集成摄像头的电子外后视镜。 据博主 @一针鉴车 …",
     "categories": [],
-    "where": [],
-    "firms": [
-     "特斯拉"
+    "where": [
+     "意大利"
     ],
-    "score": 39
+    "firms": [],
+    "score": 37
    },
    {
-    "key": "ithome:https://www.ithome.com/1/039/586.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
+    "key": "huanqiu:https://world.huanqiu.com/article/4UN41GrGUuC",
+    "sourceId": "huanqiu",
+    "sourceName": "环球网",
+    "short": "环球",
     "region": "cn",
     "kind": "合作",
-    "weight": 58,
-    "title": "不再只靠英伟达？5 家顶尖 AI 巨头携手博通秘密研发定制芯片",
-    "url": "https://www.ithome.com/1/039/586.htm",
-    "date": "2026-12-09",
-    "summary": "IT之家 12 月 10 日消息，在最新财报电话会议上，博通（Broadcom）披露称正与 5 家前沿大模型开发商合作， 共同制定自研 XPU 芯片的发展路线图，相关产品计划于 2029 年及以后陆续部署，从而帮助其进一步降低对英伟达芯片的依赖。 XPU 是博通面向云厂商和 AI 企业提供的定制化加速芯片，可根据客户的模型架构与算力需求进行专门设计。 与通用 GPU 相比，这类芯片在能效比和单位成本上更具优势，近年来成为大模型厂商降低…",
+    "weight": 56,
+    "title": "美国众议院通过禁止进口中国汽车的法案，外交部回应",
+    "url": "https://world.huanqiu.com/article/4UN41GrGUuC",
+    "date": "2026-12-10",
+    "summary": "",
     "categories": [],
-    "where": [],
-    "firms": [
-     "英伟达"
+    "where": [
+     "美国"
     ],
-    "score": 39
+    "firms": [],
+    "score": 36
    }
   ],
-  "total": 5,
+  "total": 4,
   "note": ""
  },
  "industry": {
   "items": [
    {
-    "key": "ithome:https://www.ithome.com/1/039/598.htm",
+    "key": "ithome:https://www.ithome.com/1/040/012.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "传音 Infinix Note 70 Pro 手机设计图曝光：7000mAh 容量电池",
-    "url": "https://www.ithome.com/1/039/598.htm",
+    "title": "大疆农业发布 T120 农业无人机、智能补给站与 SV 智能灌溉系统",
+    "url": "https://www.ithome.com/1/040/012.htm",
     "date": "2026-12-10",
-    "summary": "IT之家 12 月 10 日消息，科技媒体 91Mobile 昨日（12 月 9 日）发布博文， 分享了一组设计渲染图，展示了传音 Infinix Note 70 Pro 手机的正面与背面。 外观方面，，新机背部延续了大型摄像头模组的设计，但模组更大、更厚。背面面板似乎改用黑色玻璃材质，取代了 Note 60 Pro 上与机身同色的塑料面板。 机身采用平直铝合金边框，正面是大尺寸屏幕和窄边框。目前曝光的是白色版本，后续可能还有更多配色…",
+    "summary": "IT之家 12 月 10 日消息，大疆农业今日发布三款智能农机装备：旗舰农业无人飞机 T120、智能补给站和 SV 智能灌溉系统， 覆盖空中植保和田间灌溉 。其中，智能补给站与 SV 智能灌溉系统是大疆农业在无人机之外首次发布的两个新品类。 据介绍，T120 在喷洒、播撒、吊运三大作业场景的能力均有提升，算法、算力与安全系统同步升级；智能补给站在满足补给条件时，充电 3 分钟即可支撑满载循环作业；SV 智能灌溉系统支持轮灌预演与一键均…",
     "categories": [],
     "score": 59
    },
    {
-    "key": "dramx:https://www.dramx.com/News/made-sealing/20261209-41587.html",
+    "key": "ithome:https://www.ithome.com/1/039/998.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "荣耀 Power3 手机疑似备案，消息称搭载天玑 8500 系增强芯、拥有 14000mAh± 超大电池",
+    "url": "https://www.ithome.com/1/039/998.htm",
+    "date": "2026-12-10",
+    "summary": "IT之家 12 月 10 日消息，博主 @数码闲聊站 刚刚发文爆料，称荣耀 Power3 手机疑似备案。他透露，新机代号 Krupp， 搭载天玑 8500 系增强芯、拥有 14000mAh± 超大电池 ，暂定 1 月登场。 荣耀 Power3 疑似备案了，代号 Krupp，7 英寸 1.5K 超大屏，工程机是 TM，天玑 8500 系增强芯，14000mAh± 超大电池，90W 快充，ID 还是果味大矩阵，云漫雪岭好看， 暂定 1 月…",
+    "categories": [],
+    "score": 59
+   },
+   {
+    "key": "dramx:https://www.dramx.com/News/made-sealing/20261210-41593.html",
     "sourceId": "dramx",
     "sourceName": "TrendForce 集邦咨询",
     "short": "集邦",
     "region": "cn",
     "kind": "tech",
     "weight": 66,
-    "title": "三星电子将以145亿美元收购冷却系统制造商",
-    "url": "https://www.dramx.com/News/made-sealing/20261209-41587.html",
+    "title": "天成先进完成4.8亿元A轮融资，150亿布局先进封装产能",
+    "url": "https://www.dramx.com/News/made-sealing/20261210-41593.html",
     "date": "2026-12-10",
     "summary": "",
     "categories": [],
     "score": 57
    },
    {
-    "key": "dramx:https://www.dramx.com/News/made-sealing/20261208-41581.html",
+    "key": "dramx:https://www.dramx.com/News/server/20261106-41404.html",
     "sourceId": "dramx",
     "sourceName": "TrendForce 集邦咨询",
     "short": "集邦",
     "region": "cn",
     "kind": "tech",
     "weight": 66,
-    "title": "总投资20亿元！诺德凯总部项目开工",
-    "url": "https://www.dramx.com/News/made-sealing/20261208-41581.html",
+    "title": "HBM、SSD、GPU、MLCC产能告急",
+    "url": "https://www.dramx.com/News/server/20261106-41404.html",
     "date": "2026-12-10",
     "summary": "",
     "categories": [],
     "score": 57
-   },
-   {
-    "key": "zaobao:https://www.zaobao.com.sg/news/china/story20261210-10131835",
-    "sourceId": "zaobao",
-    "sourceName": "联合早报",
-    "short": "早报",
-    "region": "intl",
-    "kind": "media",
-    "weight": 64,
-    "title": "美国会拟通过三项出口管制法案 收紧中国获取先进AI算力渠道",
-    "url": "https://www.zaobao.com.sg/news/china/story20261210-10131835",
-    "date": "2026-12-10",
-    "summary": "",
-    "categories": [],
-    "score": 56
    },
    {
     "key": "huanqiu:https://mil.huanqiu.com/article/4UMnpCvP56x",
@@ -569,14 +613,56 @@
     "score": 52
    }
   ],
-  "total": 15,
+  "total": 9,
   "note": ""
  },
  "consensus": {
   "available": true,
   "intlSourcesUp": 9,
   "cnSourcesUp": 7,
-  "topics": [],
+  "topics": [
+   {
+    "id": "ev",
+    "label": "新能源车",
+    "zhCount": 1,
+    "enCount": 1,
+    "zh": {
+     "key": "ithome:https://www.ithome.com/1/040/093.htm",
+     "sourceId": "ithome",
+     "sourceName": "IT之家",
+     "short": "IT之家",
+     "region": "cn",
+     "kind": "tech",
+     "weight": 58,
+     "title": "雷诺与吉利扩大合作，将在阿根廷、韩国和巴西拓展汽车品牌分销业务",
+     "url": "https://www.ithome.com/1/040/093.htm",
+     "date": "2026-12-10",
+     "summary": "IT之家 12 月 10 日消息，雷诺集团今天宣布与吉利汽车集团签署新战略合作协议，进一步加强双方的合作伙伴关系。 IT之家从官方新闻稿获悉，雷诺阿根廷将成为吉利汽车品牌新能源车型（包含混合动力、插电式混合动力和纯电动车型）在阿根廷的官方经销商；雷诺韩国将成为吉利汽车品牌汽车在韩国的官方经销商； 但须获得相关反垄断批准 。",
+     "categories": []
+    },
+    "intl": {
+     "key": "zaobao:https://www.zaobao.com.sg/news/singapore/story20261210-10132447?ref=today-news-section-card-9",
+     "sourceId": "zaobao",
+     "sourceName": "联合早报",
+     "short": "早报",
+     "region": "intl",
+     "kind": "media",
+     "weight": 64,
+     "title": "电动车明年3月起改用深蓝底白字车牌 现有车主一年内须更换",
+     "url": "https://www.zaobao.com.sg/news/singapore/story20261210-10132447?ref=today-news-section-card-9",
+     "date": "2026-12-10",
+     "summary": "",
+     "categories": []
+    },
+    "shared": [
+     "电动车"
+    ],
+    "zt": 1,
+    "et": 0,
+    "agree": true,
+    "strength": 64
+   }
+  ],
   "note": "境外 9 个源、境内 7 个源同时覆盖；配对规则 = 同一议题 + 共享实体，语气按标题情绪词估算。",
   "cnOnly": []
  },
@@ -587,8 +673,8 @@
    "region": "cn",
    "kind": "tech",
    "ok": true,
-   "count": 15,
-   "ms": 4738
+   "count": 14,
+   "ms": 2774
   },
   {
    "id": "gov-gwy",
@@ -597,7 +683,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1029
+   "ms": 1106
   },
   {
    "id": "gov-yaowen",
@@ -606,7 +692,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1224
+   "ms": 1308
   },
   {
    "id": "gov-zuixin",
@@ -615,7 +701,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1294
+   "ms": 1390
   },
   {
    "id": "guancha",
@@ -624,7 +710,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 1613
+   "ms": 1680
   },
   {
    "id": "huanqiu",
@@ -633,7 +719,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 545
+   "ms": 319
   },
   {
    "id": "ithome",
@@ -642,7 +728,7 @@
    "kind": "tech",
    "ok": true,
    "count": 40,
-   "ms": 1663
+   "ms": 1936
   },
   {
    "id": "qbitai",
@@ -651,7 +737,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 2769
+   "ms": 2699
   },
   {
    "id": "sspai",
@@ -660,7 +746,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 2449
+   "ms": 2686
   },
   {
    "id": "arxiv",
@@ -669,7 +755,7 @@
    "kind": "academic",
    "ok": true,
    "count": 15,
-   "ms": 82
+   "ms": 62
   },
   {
    "id": "bbc",
@@ -678,7 +764,7 @@
    "kind": "media",
    "ok": true,
    "count": 37,
-   "ms": 162
+   "ms": 113
   },
   {
    "id": "bbc-tech",
@@ -687,7 +773,7 @@
    "kind": "tech",
    "ok": true,
    "count": 21,
-   "ms": 323
+   "ms": 171
   },
   {
    "id": "eetimes",
@@ -696,7 +782,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 249
+   "ms": 175
   },
   {
    "id": "hn",
@@ -705,7 +791,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 7656
+   "ms": 487
   },
   {
    "id": "reuters",
@@ -714,7 +800,7 @@
    "kind": "media",
    "ok": false,
    "count": 0,
-   "ms": 2666,
+   "ms": 2681,
    "error": "HTTP 404"
   },
   {
@@ -724,7 +810,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 52
+   "ms": 44
   },
   {
    "id": "theverge",
@@ -742,7 +828,7 @@
    "kind": "official",
    "ok": true,
    "count": 30,
-   "ms": 118
+   "ms": 108
   },
   {
    "id": "zaobao",
@@ -750,8 +836,8 @@
    "region": "intl",
    "kind": "media",
    "ok": true,
-   "count": 17,
-   "ms": 179
+   "count": 19,
+   "ms": 296
   }
  ]
 }
