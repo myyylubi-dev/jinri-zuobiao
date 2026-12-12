@@ -2,9 +2,9 @@
  "meta": {
   "date": "2026-12-12",
   "weekday": "周六",
-  "generatedAt": "2026-12-11T19:58:39.167Z",
+  "generatedAt": "2026-12-12T03:31:57.772Z",
   "mode": "ci",
-  "totalItems": 426,
+  "totalItems": 427,
   "cnSources": 9,
   "cnSourceTotal": 9,
   "intlSources": 9,
@@ -12,36 +12,24 @@
   "schema": 1
  },
  "day": {
-  "type": "前瞻性一天",
+  "type": "正常一天",
   "dist": {
-   "normal": 37,
-   "possibility": 18,
-   "foresight": 45
+   "normal": 55,
+   "possibility": 28,
+   "foresight": 17
   },
   "score": {
-   "sF": 46,
-   "sP": 18,
-   "sN": 38
+   "sF": 14,
+   "sP": 24,
+   "sN": 47
   },
-  "oneLine": "今天的关键词是「倒计时」：有明确的未来时间点，现在就把日程往前排更划算。",
+  "oneLine": "今天没有新的国务院文件，科技面是产业与产品消息，内外共识落在既有议题上。对普通人来说，是照常过的一天。",
   "signals": [
    {
     "bucket": "possibility",
-    "w": 9,
-    "text": "市场异动 1 条：小米卢伟冰：过去一年内存成本暴涨近四倍",
+    "w": 12,
+    "text": "市场异动 2 条：被唱衰三年 X 逆势成 AI 圈“主场”，马斯…",
     "tag": "market"
-   },
-   {
-    "bucket": "foresight",
-    "w": 8,
-    "text": "技术节点：国内首个深海机器人研究院成立",
-    "tag": "tech-anchor"
-   },
-   {
-    "bucket": "foresight",
-    "w": 8,
-    "text": "技术节点：贾跃亭旗下 FFR 交付首台工业人形机器人，All New F…",
-    "tag": "tech-anchor"
    },
    {
     "bucket": "foresight",
@@ -57,16 +45,16 @@
    },
    {
     "label": "科技",
-    "text": "值得记一笔：Huang testimony angers US lawmake…（BBC）。"
+    "text": "值得记一笔：Who is Time Person of The Year Da…（BBC）。"
    },
    {
     "label": "内外",
-    "text": "同一件事两边都在说：地缘冲突。境内 3 条、境外 1 条，语气基本同向。"
+    "text": "同一件事两边都在说：地缘冲突。境内 2 条、境外 1 条，语气基本同向。"
    }
   ],
   "actions": [
    "1月1日（20 天后）起《跨境赌博防治条例》施行，涉及你的部分提前看原文。",
-   "科技面值得跟进：Huang testimony angers US l…。"
+   "科技面值得跟进：Who is Time Person of The Y…。"
   ],
   "upcoming": [
    {
@@ -85,19 +73,19 @@
   },
   {
    "label": "科技",
-   "text": "Huang testimony angers US lawmakers d…（BBC）"
+   "text": "Who is Time Person of The Year Dario …（BBC）"
   },
   {
    "label": "合作",
-   "text": "同一天两条消息落地：欧盟磨刀，中国问计（观察者）"
+   "text": "美国参院通过拨款法案 待特朗普签署即可避免政府停摆（早报）"
   },
   {
    "label": "产业",
-   "text": "HBM、SSD、GPU、MLCC产能告急（集邦）"
+   "text": "欧洲三家航司遭网络攻击，瑞安航空、威兹航空、Jet2 超 57.5 万名乘…（IT之家）"
   },
   {
    "label": "内外",
-   "text": "地缘冲突：境内 3 条 / 境外 1 条，语气同向"
+   "text": "地缘冲突：境内 2 条 / 境外 1 条，语气同向"
   }
  ],
  "impact": [
@@ -110,12 +98,12 @@
    "text": "1月1日 起施行，主要约束机构与企业，个人短期影响有限。"
   },
   {
-   "title": "同一天两条消息落地：欧盟磨刀，中国问计",
-   "url": "https://www.guancha.cn/ZhouXiaoMing/2026_12_11_911875.shtml",
-   "short": "观察者",
+   "title": "美国参院通过拨款法案 待特朗普签署即可避免政府停摆",
+   "url": "https://www.zaobao.com.sg/news/world/story20261212-10143361?ref=today-news-section-card-1",
+   "short": "早报",
    "affects": "行业",
    "horizon": "1-3 个月",
-   "text": "合作框架先动，价格和供给要过一段才传到终端。"
+   "text": "规则与机制先动，价格和供给要过一段才传到终端。"
   },
   {
    "title": "HBM、SSD、GPU、MLCC产能告急",
@@ -144,22 +132,22 @@
   "pro": [
    {
     "label": "产业面",
-    "text": "HBM、SSD、GPU、MLCC产能告急（集邦）"
+    "text": "欧洲三家航司遭网络攻击，瑞安航空、威兹航空、Jet2 超 57…（IT之家）"
    },
    {
     "label": "对外",
-    "text": "同一天两条消息落地：欧盟磨刀，中国问计｜合作类 · 欧盟"
+    "text": "美国参院通过拨款法案 待特朗普签署即可避免政府停摆｜机制类 · 美国"
    },
    {
     "label": "技术面",
-    "text": "Huang testimony angers US lawma…（AI）"
+    "text": "Who is Time Person of The Year …（AI）"
    }
   ]
  },
  "gov": {
-  "headline": "今天国务院层面无新增文件；最近一次文件是 10 天前（12月2日）",
+  "headline": "今天国务院层面无新增文件，政府网要闻 7 条；最近一次文件是 10 天前（12月2日）",
   "todayCount": 0,
-  "newsCount": 0,
+  "newsCount": 7,
   "weekCount": 0,
   "items": [
    {
@@ -199,39 +187,39 @@
     "org": "国务院令"
    },
    {
-    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7088496.htm",
+    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7088528.htm",
     "sourceId": "gov-yaowen",
     "sourceName": "中国政府网 · 要闻",
     "short": "要闻",
     "region": "cn",
     "kind": "official",
     "weight": 90,
-    "title": "同舟共济 破浪前行——写在习近平主席赴美国迈阿密出席二十国集团领导人第二十一次峰会之际",
-    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088496.htm",
-    "date": "2026-12-11",
+    "title": "加力“四稳”，让高质量发展成色更足",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088528.htm",
+    "date": "2026-12-12",
     "summary": "",
     "categories": [],
     "docNumber": "",
     "effectiveAt": "",
-    "excerpt": "应美利坚合众国总统特朗普邀请，国家主席习近平将于12月13日至16日赴迈阿密出席二十国集团领导人第二十一次峰会。",
+    "excerpt": "日前召开的中央经济工作会议部署明年经济工作，明确要求“加力稳就业、稳企业、稳市场、稳预期，推动经济持续向新向优向好发展”。“四稳”一以贯之，“加力”分量更重，释放出坚持稳中求进、以更有力举措推动高质量发展的鲜明信号。",
     "org": "要闻"
    },
    {
-    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7088492.htm",
+    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7088524.htm",
     "sourceId": "gov-yaowen",
     "sourceName": "中国政府网 · 要闻",
     "short": "要闻",
     "region": "cn",
     "kind": "official",
     "weight": 90,
-    "title": "我国粮食再获丰收 连续三年产量超过1.4万亿斤",
-    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088492.htm",
-    "date": "2026-12-11",
+    "title": "稳中求进真抓实干 奋力开创高质量发展新局面——与会同志谈贯彻落实中央经济工作会议精神",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088524.htm",
+    "date": "2026-12-12",
     "summary": "",
     "categories": [],
     "docNumber": "",
     "effectiveAt": "",
-    "excerpt": "国家统计局今天（12月11日）发布全年粮食生产数据。2026年，我国粮食生产实现增产丰收，连续三年稳定在1.4万亿斤以上。",
+    "excerpt": "中央经济工作会议12月9日至10日在北京举行。习近平总书记出席会议并发表重要讲话。会议期间，部分与会同志接受新华社记者采访，围绕会议精神畅谈理解体会和下一步工作打算。",
     "org": "要闻"
    }
   ],
@@ -277,23 +265,6 @@
  "tech": {
   "items": [
    {
-    "key": "bbc:https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-    "sourceId": "bbc",
-    "sourceName": "BBC World",
-    "short": "BBC",
-    "region": "intl",
-    "kind": "media",
-    "weight": 82,
-    "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-    "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-11",
-    "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
-    "categories": [],
-    "tag": "AI",
-    "raw": 92.1,
-    "score": 128.94
-   },
-   {
     "key": "bbc:https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
     "sourceId": "bbc",
     "sourceName": "BBC World",
@@ -328,15 +299,32 @@
     "score": 125.86
    },
    {
-    "key": "zaobao:https://www.zaobao.com.sg/news/singapore/story20261211-10136696?ref=today-news-section-card-1",
+    "key": "bbc-tech:https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+    "sourceId": "bbc-tech",
+    "sourceName": "BBC Technology",
+    "short": "BBC Tech",
+    "region": "intl",
+    "kind": "tech",
+    "weight": 78,
+    "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+    "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-11",
+    "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+    "categories": [],
+    "tag": "AI",
+    "raw": 89.9,
+    "score": 125.86
+   },
+   {
+    "key": "zaobao:https://www.zaobao.com.sg/news/singapore/story20261211-10137271?ref=today-news-section-card-4",
     "sourceId": "zaobao",
     "sourceName": "联合早报",
     "short": "早报",
     "region": "intl",
     "kind": "media",
     "weight": 64,
-    "title": "榜鹅数码园区与周边组屋首设机器人区域 黄总理：拥抱新科技 助国人适应转型",
-    "url": "https://www.zaobao.com.sg/news/singapore/story20261211-10136696?ref=today-news-section-card-1",
+    "title": "机器人走出实验室走入组屋区 五点看榜鹅机器人区域",
+    "url": "https://www.zaobao.com.sg/news/singapore/story20261211-10137271?ref=today-news-section-card-4",
     "date": "2026-12-12",
     "summary": "",
     "categories": [],
@@ -345,38 +333,21 @@
     "score": 100.28
    },
    {
-    "key": "huanqiu:https://china.huanqiu.com/article/4UNT4gdeUYg",
-    "sourceId": "huanqiu",
-    "sourceName": "环球网",
-    "short": "环球",
-    "region": "cn",
+    "key": "zaobao:https://www.zaobao.com.sg/news/world/story20261212-10143021?ref=today-news-section-card-5",
+    "sourceId": "zaobao",
+    "sourceName": "联合早报",
+    "short": "早报",
+    "region": "intl",
     "kind": "media",
-    "weight": 56,
-    "title": "国内首个深海机器人研究院成立",
-    "url": "https://china.huanqiu.com/article/4UNT4gdeUYg",
+    "weight": 64,
+    "title": "美政府宣布对量子计算技术实施出口管制",
+    "url": "https://www.zaobao.com.sg/news/world/story20261212-10143021?ref=today-news-section-card-5",
     "date": "2026-12-12",
     "summary": "",
     "categories": [],
     "tag": "前沿",
-    "raw": 82.80000000000001,
-    "score": 95.22
-   },
-   {
-    "key": "ithome:https://www.ithome.com/1/040/749.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 58,
-    "title": "贾跃亭旗下 FFR 交付首台工业人形机器人，All New Futurist Ultra 标价 12.99 万美元",
-    "url": "https://www.ithome.com/1/040/749.htm",
-    "date": "2026-12-11",
-    "summary": "IT之家 12 月 11 日消息，贾跃亭担任 CEO 的 FF EAI Robotics Ecosystem（FFR）宣布，已向美国工业设备及技术服务商 Hodge Industrial Technologies 交付旗舰全尺寸人形机器人 All New Futurist Ultra。这是 FFR 首笔工业领域机器人订单及交付，也是该公司首次在美国佐治亚州完成机器人交付。 FFR 于当地时间 12 月 10 日发布公告称，双方签署了 …",
-    "categories": [],
-    "tag": "前沿",
-    "raw": 78.9,
-    "score": 90.735
+    "raw": 87.2,
+    "score": 100.28
    },
    {
     "key": "dramx:https://www.dramx.com/News/Memory/20261211-41607.html",
@@ -394,17 +365,91 @@
     "tag": "半导体",
     "raw": 88.30000000000001,
     "score": 83.885
+   },
+   {
+    "key": "dramx:https://www.dramx.com/News/IC/20261211-41602.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 66,
+    "title": "联发科整合台积电 CoWoS-L 与英特尔 EMIB 技术",
+    "url": "https://www.dramx.com/News/IC/20261211-41602.html",
+    "date": "2026-12-12",
+    "summary": "",
+    "categories": [],
+    "tag": "半导体",
+    "raw": 88.30000000000001,
+    "score": 83.885
    }
   ],
   "counts": {
    "total": 174,
-   "today": 18,
-   "semiconductor": 16,
-   "ai": 51
+   "today": 60,
+   "semiconductor": 15,
+   "ai": 59
   }
  },
  "coop": {
   "items": [
+   {
+    "key": "zaobao:https://www.zaobao.com.sg/news/world/story20261212-10143361?ref=today-news-section-card-1",
+    "sourceId": "zaobao",
+    "sourceName": "联合早报",
+    "short": "早报",
+    "region": "intl",
+    "kind": "机制",
+    "weight": 64,
+    "title": "美国参院通过拨款法案 待特朗普签署即可避免政府停摆",
+    "url": "https://www.zaobao.com.sg/news/world/story20261212-10143361?ref=today-news-section-card-1",
+    "date": "2026-12-12",
+    "summary": "",
+    "categories": [],
+    "where": [
+     "美国"
+    ],
+    "firms": [],
+    "score": 40
+   },
+   {
+    "key": "zaobao:https://www.zaobao.com.sg/news/china/story20261212-10143111?ref=today-news-section-card-9",
+    "sourceId": "zaobao",
+    "sourceName": "联合早报",
+    "short": "早报",
+    "region": "intl",
+    "kind": "贸易",
+    "weight": 64,
+    "title": "习特会前夕 中国采购11个月来最大一批美国高粱",
+    "url": "https://www.zaobao.com.sg/news/china/story20261212-10143111?ref=today-news-section-card-9",
+    "date": "2026-12-12",
+    "summary": "",
+    "categories": [],
+    "where": [
+     "美国"
+    ],
+    "firms": [],
+    "score": 40
+   },
+   {
+    "key": "zaobao:https://www.zaobao.com.sg/news/world/story20261212-10143418",
+    "sourceId": "zaobao",
+    "sourceName": "联合早报",
+    "short": "早报",
+    "region": "intl",
+    "kind": "合作",
+    "weight": 64,
+    "title": "莫迪十余年来首次正式访加拿大 修复双边关系",
+    "url": "https://www.zaobao.com.sg/news/world/story20261212-10143418",
+    "date": "2026-12-12",
+    "summary": "",
+    "categories": [],
+    "where": [
+     "加拿大"
+    ],
+    "firms": [],
+    "score": 40
+   },
    {
     "key": "guancha:https://www.guancha.cn/ZhouXiaoMing/2026_12_11_911875.shtml",
     "sourceId": "guancha",
@@ -425,30 +470,60 @@
     "score": 38
    },
    {
-    "key": "ithome:https://www.ithome.com/1/040/749.htm",
+    "key": "ithome:https://www.ithome.com/1/040/842.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "贸易",
     "weight": 58,
-    "title": "贾跃亭旗下 FFR 交付首台工业人形机器人，All New Futurist Ultra 标价 12.99 万美元",
-    "url": "https://www.ithome.com/1/040/749.htm",
-    "date": "2026-12-11",
-    "summary": "IT之家 12 月 11 日消息，贾跃亭担任 CEO 的 FF EAI Robotics Ecosystem（FFR）宣布，已向美国工业设备及技术服务商 Hodge Industrial Technologies 交付旗舰全尺寸人形机器人 All New Futurist Ultra。这是 FFR 首笔工业领域机器人订单及交付，也是该公司首次在美国佐治亚州完成机器人交付。 FFR 于当地时间 12 月 10 日发布公告称，双方签署了 …",
+    "title": "全球限 25 辆：Spyker 手动挡 V8 超跑完成首笔加密货币订单",
+    "url": "https://www.ithome.com/1/040/842.htm",
+    "date": "2026-12-12",
+    "summary": "IT之家 12 月 12 日消息，汽车媒体 motor 昨日（12 月 11 日）发布博文，报道称荷兰超跑品牌 Spyker 宣布， 旗下 C8 Preliator XXV Coupé 已完成首笔加密货币交易 ，至少有一位客户使用数字资产付款购车。 IT之家援引博文介绍，Spyker 目标客户是净资产至少 3,000 万美元 （IT之家注：现汇率约合 2.01 亿元人民币） 的超高净值人群，以及高价值车辆藏家和成功企业家，所打造的 C…",
     "categories": [],
     "where": [
-     "美国"
+     "荷兰"
     ],
     "firms": [],
-    "score": 22
+    "score": 37
    }
   ],
-  "total": 2,
+  "total": 6,
   "note": ""
  },
  "industry": {
   "items": [
+   {
+    "key": "ithome:https://www.ithome.com/1/040/829.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "欧洲三家航司遭网络攻击，瑞安航空、威兹航空、Jet2 超 57.5 万名乘客个人资料被盗",
+    "url": "https://www.ithome.com/1/040/829.htm",
+    "date": "2026-12-12",
+    "summary": "IT之家 12 月 12 日消息，据路透社报道，当地时间 11 日，欧洲三家廉价航空公司瑞安航空、维兹航空和 Jet2 披露遭遇网络攻击， 超过 57.5 万名乘客的个人资料被盗 。 据涉事公司及媒体披露，其中一起数据泄露事件涉及第三方支付处理商。 总部位于爱尔兰的瑞安航空透露，遭窃数据来自总部位于伦敦的支付处理商 APEXX，包括乘客姓名、联系方式和预订编号，不涉及支付信息。瑞安航空在声明中指出：此次事件发生在 APEXX 的系统内…",
+    "categories": [],
+    "score": 59
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/040/814.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "OpenAI 首款消费级 AI 硬件跳票，奥尔特曼喊话媒体别跟进爆料内容",
+    "url": "https://www.ithome.com/1/040/814.htm",
+    "date": "2026-12-12",
+    "summary": "IT之家 12 月 12 日消息，《财富》杂志昨日（12 月 11 日）发布博文，报道称 OpenAI 的首款消费级硬件设备（ 非首款联名硬件 ）将推迟至 2027 年公布。 在围绕着新一代模型 GPT-6.3 Astra 举行的记者会上 ，OpenAI 首席执行官萨姆 · 奥尔特曼（Sam Altman）罕见谈及这款设备。 他表示，真正意义上的全新形态产品十分罕见，并恳请媒体不要报道可能出现的泄露消息， 表示“请让我们给大家一个惊喜…",
+    "categories": [],
+    "score": 59
+   },
    {
     "key": "dramx:https://www.dramx.com/News/server/20261106-41404.html",
     "sourceId": "dramx",
@@ -480,52 +555,22 @@
     "score": 57
    },
    {
-    "key": "huanqiu:https://china.huanqiu.com/article/4UNd1jtXVRK",
-    "sourceId": "huanqiu",
-    "sourceName": "环球网",
-    "short": "环球",
-    "region": "cn",
+    "key": "zaobao:https://www.zaobao.com.sg/news/world/story20261212-10143584",
+    "sourceId": "zaobao",
+    "sourceName": "联合早报",
+    "short": "早报",
+    "region": "intl",
     "kind": "media",
-    "weight": 56,
-    "title": "祝贺！我国新增4个联合国旅游组织“最佳旅游乡村”",
-    "url": "https://china.huanqiu.com/article/4UNd1jtXVRK",
+    "weight": 64,
+    "title": "美商务部针对进口电池及储能系统启动关税调查",
+    "url": "https://www.zaobao.com.sg/news/world/story20261212-10143584",
     "date": "2026-12-12",
     "summary": "",
     "categories": [],
-    "score": 52
-   },
-   {
-    "key": "huanqiu:https://world.huanqiu.com/article/4UNTheYdJj1",
-    "sourceId": "huanqiu",
-    "sourceName": "环球网",
-    "short": "环球",
-    "region": "cn",
-    "kind": "media",
-    "weight": 56,
-    "title": "美对华汽车禁令争议不断，中方：损害的是美国消费者的利益",
-    "url": "https://world.huanqiu.com/article/4UNTheYdJj1",
-    "date": "2026-12-12",
-    "summary": "",
-    "categories": [],
-    "score": 52
-   },
-   {
-    "key": "ithome:https://www.ithome.com/1/040/758.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 58,
-    "title": "卢放因工作安排调整辞任岚图汽车董事长，蒋焘接任",
-    "url": "https://www.ithome.com/1/040/758.htm",
-    "date": "2026-12-11",
-    "summary": "IT之家 12 月 11 日消息，岚图汽车今日晚间在港交所发布公告，因工作安排调整，卢放已辞任公司董事长、执行董事等职务，执行董事蒋焘获选举为董事会董事长，均自 2026 年 12 月 11 日起生效。 公告显示，卢放已确认其与董事会并无意见分歧，亦无其他与辞任有关的事项须提请股东及联交所垂注。辞任生效后，董事会成员由 9 名变为 8 名，未低于《公司法》规定的法定最低人数，公司正物色合适人选填补空缺，并将适时完成委任程序。 ▲ 卢放…",
-    "categories": [],
-    "score": 51
+    "score": 56
    }
   ],
-  "total": 8,
+  "total": 9,
   "note": ""
  },
  "consensus": {
@@ -536,7 +581,7 @@
    {
     "id": "geopol",
     "label": "地缘冲突",
-    "zhCount": 3,
+    "zhCount": 2,
     "enCount": 1,
     "zh": {
      "key": "huanqiu:https://world.huanqiu.com/article/4UNeTvE6Ysw",
@@ -553,15 +598,15 @@
      "categories": []
     },
     "intl": {
-     "key": "zaobao:https://www.zaobao.com.sg/news/world/story20261211-10142661",
+     "key": "zaobao:https://www.zaobao.com.sg/news/world/story20261212-10143089?ref=today-news-section-card-6",
      "sourceId": "zaobao",
      "sourceName": "联合早报",
      "short": "早报",
      "region": "intl",
      "kind": "media",
      "weight": 64,
-     "title": "以色列新政府加强遏制定居者暴力 欧盟期待改善关系",
-     "url": "https://www.zaobao.com.sg/news/world/story20261211-10142661",
+     "title": "艾森科特上任首日誓言加强以色列军队建设",
+     "url": "https://www.zaobao.com.sg/news/world/story20261212-10143089?ref=today-news-section-card-6",
      "date": "2026-12-12",
      "summary": "",
      "categories": []
@@ -570,9 +615,9 @@
      "以色列"
     ],
     "zt": 0,
-    "et": 1,
+    "et": 0,
     "agree": true,
-    "strength": 76
+    "strength": 70
    }
   ],
   "note": "境外 9 个源、境内 7 个源同时覆盖；配对规则 = 同一议题 + 共享实体，语气按标题情绪词估算。",
@@ -586,7 +631,7 @@
    "kind": "tech",
    "ok": true,
    "count": 15,
-   "ms": 2739
+   "ms": 3311
   },
   {
    "id": "gov-gwy",
@@ -595,7 +640,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 929
+   "ms": 686
   },
   {
    "id": "gov-yaowen",
@@ -604,7 +649,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1135
+   "ms": 904
   },
   {
    "id": "gov-zuixin",
@@ -613,7 +658,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1217
+   "ms": 1072
   },
   {
    "id": "guancha",
@@ -622,7 +667,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 1314
+   "ms": 1775
   },
   {
    "id": "huanqiu",
@@ -631,7 +676,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 441
+   "ms": 1057
   },
   {
    "id": "ithome",
@@ -640,7 +685,7 @@
    "kind": "tech",
    "ok": true,
    "count": 40,
-   "ms": 1659
+   "ms": 1099
   },
   {
    "id": "qbitai",
@@ -649,7 +694,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 2069
+   "ms": 2319
   },
   {
    "id": "sspai",
@@ -658,7 +703,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 1178
+   "ms": 1337
   },
   {
    "id": "arxiv",
@@ -667,7 +712,7 @@
    "kind": "academic",
    "ok": true,
    "count": 15,
-   "ms": 110
+   "ms": 174
   },
   {
    "id": "bbc",
@@ -675,8 +720,8 @@
    "region": "intl",
    "kind": "media",
    "ok": true,
-   "count": 25,
-   "ms": 154
+   "count": 28,
+   "ms": 180
   },
   {
    "id": "bbc-tech",
@@ -685,7 +730,7 @@
    "kind": "tech",
    "ok": true,
    "count": 21,
-   "ms": 153
+   "ms": 181
   },
   {
    "id": "eetimes",
@@ -694,7 +739,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 163
+   "ms": 337
   },
   {
    "id": "hn",
@@ -703,7 +748,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 5636
+   "ms": 3581
   },
   {
    "id": "reuters",
@@ -712,7 +757,7 @@
    "kind": "media",
    "ok": false,
    "count": 0,
-   "ms": 2605,
+   "ms": 2742,
    "error": "HTTP 404"
   },
   {
@@ -722,7 +767,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 65
+   "ms": 91
   },
   {
    "id": "theverge",
@@ -731,7 +776,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 29
+   "ms": 84
   },
   {
    "id": "un-news",
@@ -740,7 +785,7 @@
    "kind": "official",
    "ok": true,
    "count": 30,
-   "ms": 108
+   "ms": 148
   },
   {
    "id": "zaobao",
@@ -748,8 +793,8 @@
    "region": "intl",
    "kind": "media",
    "ok": true,
-   "count": 20,
-   "ms": 130
+   "count": 18,
+   "ms": 238
   }
  ]
 }
