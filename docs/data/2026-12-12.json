@@ -2,9 +2,9 @@
  "meta": {
   "date": "2026-12-12",
   "weekday": "周六",
-  "generatedAt": "2026-12-12T03:31:57.772Z",
+  "generatedAt": "2026-12-12T12:16:50.267Z",
   "mode": "ci",
-  "totalItems": 427,
+  "totalItems": 430,
   "cnSources": 9,
   "cnSourceTotal": 9,
   "intlSources": 9,
@@ -14,21 +14,21 @@
  "day": {
   "type": "正常一天",
   "dist": {
-   "normal": 55,
-   "possibility": 28,
+   "normal": 60,
+   "possibility": 22,
    "foresight": 17
   },
   "score": {
    "sF": 14,
-   "sP": 24,
-   "sN": 47
+   "sP": 18,
+   "sN": 49
   },
   "oneLine": "今天没有新的国务院文件，科技面是产业与产品消息，内外共识落在既有议题上。对普通人来说，是照常过的一天。",
   "signals": [
    {
     "bucket": "possibility",
-    "w": 12,
-    "text": "市场异动 2 条：被唱衰三年 X 逆势成 AI 圈“主场”，马斯…",
+    "w": 9,
+    "text": "市场异动 1 条：小米卢伟冰：过去一年内存成本暴涨近四倍",
     "tag": "market"
    },
    {
@@ -45,16 +45,16 @@
    },
    {
     "label": "科技",
-    "text": "值得记一笔：Who is Time Person of The Year Da…（BBC）。"
+    "text": "值得记一笔：通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027（量子位）。"
    },
    {
     "label": "内外",
-    "text": "同一件事两边都在说：地缘冲突。境内 2 条、境外 1 条，语气基本同向。"
+    "text": "同一件事两边都在说：地缘冲突。境内 1 条、境外 2 条，语气基本同向。"
    }
   ],
   "actions": [
    "1月1日（20 天后）起《跨境赌博防治条例》施行，涉及你的部分提前看原文。",
-   "科技面值得跟进：Who is Time Person of The Y…。"
+   "科技面值得跟进：通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技M…。"
   ],
   "upcoming": [
    {
@@ -73,19 +73,19 @@
   },
   {
    "label": "科技",
-   "text": "Who is Time Person of The Year Dario …（BBC）"
+   "text": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027（量子位）"
   },
   {
    "label": "合作",
-   "text": "美国参院通过拨款法案 待特朗普签署即可避免政府停摆（早报）"
+   "text": "日产宣布投资 14 亿美元升级美国工厂，新一代 Xterra 计划 202…（IT之家）"
   },
   {
    "label": "产业",
-   "text": "欧洲三家航司遭网络攻击，瑞安航空、威兹航空、Jet2 超 57.5 万名乘…（IT之家）"
+   "text": "QQ 音乐臻品全景声 3.0 上线小米汽车，适用 25 扬声器配置车型（IT之家）"
   },
   {
    "label": "内外",
-   "text": "地缘冲突：境内 2 条 / 境外 1 条，语气同向"
+   "text": "地缘冲突：境内 1 条 / 境外 2 条，语气同向"
   }
  ],
  "impact": [
@@ -98,12 +98,12 @@
    "text": "1月1日 起施行，主要约束机构与企业，个人短期影响有限。"
   },
   {
-   "title": "美国参院通过拨款法案 待特朗普签署即可避免政府停摆",
-   "url": "https://www.zaobao.com.sg/news/world/story20261212-10143361?ref=today-news-section-card-1",
-   "short": "早报",
+   "title": "日产宣布投资 14 亿美元升级美国工厂，新一代 Xterra 计划 2029 年夏季投产",
+   "url": "https://www.ithome.com/1/041/004.htm",
+   "short": "IT之家",
    "affects": "行业",
    "horizon": "1-3 个月",
-   "text": "规则与机制先动，价格和供给要过一段才传到终端。"
+   "text": "产能与就业先动，价格和供给要过一段才传到终端。"
   },
   {
    "title": "HBM、SSD、GPU、MLCC产能告急",
@@ -132,22 +132,22 @@
   "pro": [
    {
     "label": "产业面",
-    "text": "欧洲三家航司遭网络攻击，瑞安航空、威兹航空、Jet2 超 57…（IT之家）"
+    "text": "QQ 音乐臻品全景声 3.0 上线小米汽车，适用 25 扬声器…（IT之家）"
    },
    {
     "label": "对外",
-    "text": "美国参院通过拨款法案 待特朗普签署即可避免政府停摆｜机制类 · 美国"
+    "text": "日产宣布投资 14 亿美元升级美国工厂，新一代 Xterra …｜投资类 · 美国、日产"
    },
    {
     "label": "技术面",
-    "text": "Who is Time Person of The Year …（AI）"
+    "text": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2…（AI）"
    }
   ]
  },
  "gov": {
-  "headline": "今天国务院层面无新增文件，政府网要闻 7 条；最近一次文件是 10 天前（12月2日）",
+  "headline": "今天国务院层面无新增文件，政府网要闻 8 条；最近一次文件是 10 天前（12月2日）",
   "todayCount": 0,
-  "newsCount": 7,
+  "newsCount": 8,
   "weekCount": 0,
   "items": [
    {
@@ -187,6 +187,24 @@
     "org": "国务院令"
    },
    {
+    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7088580.htm",
+    "sourceId": "gov-yaowen",
+    "sourceName": "中国政府网 · 要闻",
+    "short": "要闻",
+    "region": "cn",
+    "kind": "official",
+    "weight": 90,
+    "title": "“确保经济工作始终沿着正确方向稳步前进”——2026年中央经济工作会议侧记",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088580.htm",
+    "date": "2026-12-12",
+    "summary": "",
+    "categories": [],
+    "docNumber": "",
+    "effectiveAt": "",
+    "excerpt": "2026年，“十五五”开局之年，时间刻度标注发展方位。回望这一年，在以习近平同志为核心的党中央坚强领导下，中国经济稳健前行，动能向新、结构向优态势更趋明显。",
+    "org": "要闻"
+   },
+   {
     "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7088528.htm",
     "sourceId": "gov-yaowen",
     "sourceName": "中国政府网 · 要闻",
@@ -202,24 +220,6 @@
     "docNumber": "",
     "effectiveAt": "",
     "excerpt": "日前召开的中央经济工作会议部署明年经济工作，明确要求“加力稳就业、稳企业、稳市场、稳预期，推动经济持续向新向优向好发展”。“四稳”一以贯之，“加力”分量更重，释放出坚持稳中求进、以更有力举措推动高质量发展的鲜明信号。",
-    "org": "要闻"
-   },
-   {
-    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7088524.htm",
-    "sourceId": "gov-yaowen",
-    "sourceName": "中国政府网 · 要闻",
-    "short": "要闻",
-    "region": "cn",
-    "kind": "official",
-    "weight": 90,
-    "title": "稳中求进真抓实干 奋力开创高质量发展新局面——与会同志谈贯彻落实中央经济工作会议精神",
-    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088524.htm",
-    "date": "2026-12-12",
-    "summary": "",
-    "categories": [],
-    "docNumber": "",
-    "effectiveAt": "",
-    "excerpt": "中央经济工作会议12月9日至10日在北京举行。习近平总书记出席会议并发表重要讲话。会议期间，部分与会同志接受新华社记者采访，围绕会议精神畅谈理解体会和下一步工作打算。",
     "org": "要闻"
    }
   ],
@@ -265,89 +265,79 @@
  "tech": {
   "items": [
    {
-    "key": "bbc:https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
-    "sourceId": "bbc",
-    "sourceName": "BBC World",
-    "short": "BBC",
-    "region": "intl",
-    "kind": "media",
-    "weight": 82,
-    "title": "Who is Time Person of The Year Dario Amodei?",
-    "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-11",
-    "summary": "It comes as advances made by AI are triggering increased concerns about the technology.",
-    "categories": [],
+    "key": "qbitai:https://www.qbitai.com/2026/12/516713.html",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "short": "量子位",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 72,
+    "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+    "url": "https://www.qbitai.com/2026/12/516713.html",
+    "date": "2026-12-12",
+    "summary": "机器人必须及时应对变化",
+    "categories": [
+     "资讯",
+     "首页轮播",
+     "酷哇科技"
+    ],
     "tag": "AI",
-    "raw": 92.1,
-    "score": 128.94
+    "raw": 91.6,
+    "score": 128.23999999999998
    },
    {
-    "key": "bbc-tech:https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
-    "sourceId": "bbc-tech",
-    "sourceName": "BBC Technology",
-    "short": "BBC Tech",
+    "key": "qbitai:https://www.qbitai.com/2026/12/516705.html",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "short": "量子位",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 72,
+    "title": "听懂，正在成为端侧智能的“第一瓶颈”",
+    "url": "https://www.qbitai.com/2026/12/516705.html",
+    "date": "2026-12-12",
+    "summary": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”",
+    "categories": [
+     "资讯",
+     "中兴"
+    ],
+    "tag": "AI",
+    "raw": 91.6,
+    "score": 128.23999999999998
+   },
+   {
+    "key": "theverge:https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+    "sourceId": "theverge",
+    "sourceName": "The Verge",
+    "short": "Verge",
     "region": "intl",
     "kind": "tech",
-    "weight": 78,
-    "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
-    "url": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-11",
-    "summary": "Eaton Zveare is a hacker who tries to find weaknesses before criminals can - but AI is changing the game.",
+    "weight": 64,
+    "title": "AI fan films have none of their low-budget predecessors’ human charm",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+    "date": "2026-12-12",
+    "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of pr…",
     "categories": [],
     "tag": "AI",
-    "raw": 89.9,
-    "score": 125.86
+    "raw": 91.2,
+    "score": 127.67999999999999
    },
    {
-    "key": "bbc-tech:https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-    "sourceId": "bbc-tech",
-    "sourceName": "BBC Technology",
-    "short": "BBC Tech",
-    "region": "intl",
+    "key": "ithome:https://www.ithome.com/1/040/999.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
     "kind": "tech",
-    "weight": 78,
-    "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-    "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-11",
-    "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
-    "categories": [],
-    "tag": "AI",
-    "raw": 89.9,
-    "score": 125.86
-   },
-   {
-    "key": "zaobao:https://www.zaobao.com.sg/news/singapore/story20261211-10137271?ref=today-news-section-card-4",
-    "sourceId": "zaobao",
-    "sourceName": "联合早报",
-    "short": "早报",
-    "region": "intl",
-    "kind": "media",
-    "weight": 64,
-    "title": "机器人走出实验室走入组屋区 五点看榜鹅机器人区域",
-    "url": "https://www.zaobao.com.sg/news/singapore/story20261211-10137271?ref=today-news-section-card-4",
+    "weight": 58,
+    "title": "潘建伟院士：2035 年量子计算机或威胁现行公钥密码，建议尽早迁移加密体系",
+    "url": "https://www.ithome.com/1/040/999.htm",
     "date": "2026-12-12",
-    "summary": "",
+    "summary": "IT之家 12 月 12 日消息，据上海证券报，12 月 12 日，中国科学院院士、中国科学技术大学常务副校长潘建伟在 2026 量子科技和产业大会上作《量子信息与量子网络的现状与展望》主旨报告。 潘建伟提到， 尽早部署向抗量子计算的密码体系迁移，到 2035 年有望实现容错通用量子计算机，对现行公钥密码构成实质性威胁。 IT之家注意到，当地时间 12 月 5 日， Anthropic 和 OpenAI 共同发布声明 ，两家 AI 公…",
     "categories": [],
     "tag": "前沿",
-    "raw": 87.2,
-    "score": 100.28
-   },
-   {
-    "key": "zaobao:https://www.zaobao.com.sg/news/world/story20261212-10143021?ref=today-news-section-card-5",
-    "sourceId": "zaobao",
-    "sourceName": "联合早报",
-    "short": "早报",
-    "region": "intl",
-    "kind": "media",
-    "weight": 64,
-    "title": "美政府宣布对量子计算技术实施出口管制",
-    "url": "https://www.zaobao.com.sg/news/world/story20261212-10143021?ref=today-news-section-card-5",
-    "date": "2026-12-12",
-    "summary": "",
-    "categories": [],
-    "tag": "前沿",
-    "raw": 87.2,
-    "score": 100.28
+    "raw": 87.9,
+    "score": 101.085
    },
    {
     "key": "dramx:https://www.dramx.com/News/Memory/20261211-41607.html",
@@ -382,73 +372,54 @@
     "tag": "半导体",
     "raw": 88.30000000000001,
     "score": 83.885
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/041/020.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "消费者需求疲软，闪迪下调 2027 年消费级 NAND 需求预期",
+    "url": "https://www.ithome.com/1/041/020.htm",
+    "date": "2026-12-12",
+    "summary": "IT之家 12 月 12 日消息，当地时间 12 月 10 日，闪迪 CEO 戴维 · 戈克勒（David Goeckeler）在巴克莱银行第 24 届年度全球科技大会上表达了他对于市场走势的看法。 据称，过去两到三个月，消费电子设备市场需求略低于公司预期。受此影响，闪迪下调了对 2027 年消费级 NAND 闪存市场的需求预期，预计相关市场的闪存比特需求将持平或小幅下降。 戈克勒表示，AI 带来的存储需求仍然强劲，公司最大的超大规模…",
+    "categories": [],
+    "tag": "半导体",
+    "raw": 87.9,
+    "score": 83.505
    }
   ],
   "counts": {
-   "total": 174,
-   "today": 60,
-   "semiconductor": 15,
-   "ai": 59
+   "total": 171,
+   "today": 76,
+   "semiconductor": 14,
+   "ai": 56
   }
  },
  "coop": {
   "items": [
    {
-    "key": "zaobao:https://www.zaobao.com.sg/news/world/story20261212-10143361?ref=today-news-section-card-1",
-    "sourceId": "zaobao",
-    "sourceName": "联合早报",
-    "short": "早报",
-    "region": "intl",
-    "kind": "机制",
-    "weight": 64,
-    "title": "美国参院通过拨款法案 待特朗普签署即可避免政府停摆",
-    "url": "https://www.zaobao.com.sg/news/world/story20261212-10143361?ref=today-news-section-card-1",
+    "key": "ithome:https://www.ithome.com/1/041/004.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "投资",
+    "weight": 58,
+    "title": "日产宣布投资 14 亿美元升级美国工厂，新一代 Xterra 计划 2029 年夏季投产",
+    "url": "https://www.ithome.com/1/041/004.htm",
     "date": "2026-12-12",
-    "summary": "",
+    "summary": "IT之家 12 月 12 日消息，日产汽车于当地时间 12 月 11 日宣布，将向美国工厂投资 14 亿美元 （IT之家注：现汇率约合 93.69 亿元人民币） 升级生产设施，以支持新一代 SUV、皮卡及混合动力汽车的生产。 日产表示，此次投资主要涉及美国田纳西州和密西西比州的工厂，预计到 2030 年将创造约 1500 个就业岗位。 其中，近 7 亿美元将用于升级田纳西州的士麦那（Smyrna）整车装配厂和迪卡特（Decherd）动…",
     "categories": [],
     "where": [
      "美国"
     ],
-    "firms": [],
-    "score": 40
-   },
-   {
-    "key": "zaobao:https://www.zaobao.com.sg/news/china/story20261212-10143111?ref=today-news-section-card-9",
-    "sourceId": "zaobao",
-    "sourceName": "联合早报",
-    "short": "早报",
-    "region": "intl",
-    "kind": "贸易",
-    "weight": 64,
-    "title": "习特会前夕 中国采购11个月来最大一批美国高粱",
-    "url": "https://www.zaobao.com.sg/news/china/story20261212-10143111?ref=today-news-section-card-9",
-    "date": "2026-12-12",
-    "summary": "",
-    "categories": [],
-    "where": [
-     "美国"
+    "firms": [
+     "日产"
     ],
-    "firms": [],
-    "score": 40
-   },
-   {
-    "key": "zaobao:https://www.zaobao.com.sg/news/world/story20261212-10143418",
-    "sourceId": "zaobao",
-    "sourceName": "联合早报",
-    "short": "早报",
-    "region": "intl",
-    "kind": "合作",
-    "weight": 64,
-    "title": "莫迪十余年来首次正式访加拿大 修复双边关系",
-    "url": "https://www.zaobao.com.sg/news/world/story20261212-10143418",
-    "date": "2026-12-12",
-    "summary": "",
-    "categories": [],
-    "where": [
-     "加拿大"
-    ],
-    "firms": [],
-    "score": 40
+    "score": 47
    },
    {
     "key": "guancha:https://www.guancha.cn/ZhouXiaoMing/2026_12_11_911875.shtml",
@@ -470,57 +441,61 @@
     "score": 38
    },
    {
-    "key": "ithome:https://www.ithome.com/1/040/842.htm",
+    "key": "ithome:https://www.ithome.com/1/041/027.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
-    "kind": "贸易",
+    "kind": "投资",
     "weight": 58,
-    "title": "全球限 25 辆：Spyker 手动挡 V8 超跑完成首笔加密货币订单",
-    "url": "https://www.ithome.com/1/040/842.htm",
+    "title": "英特尔马来西亚槟城先进封装厂 PG18 计划 2027 年 1 月开业：计划投资 27 亿美元，EMIB-T 量产同步启动",
+    "url": "https://www.ithome.com/1/041/027.htm",
     "date": "2026-12-12",
-    "summary": "IT之家 12 月 12 日消息，汽车媒体 motor 昨日（12 月 11 日）发布博文，报道称荷兰超跑品牌 Spyker 宣布， 旗下 C8 Preliator XXV Coupé 已完成首笔加密货币交易 ，至少有一位客户使用数字资产付款购车。 IT之家援引博文介绍，Spyker 目标客户是净资产至少 3,000 万美元 （IT之家注：现汇率约合 2.01 亿元人民币） 的超高净值人群，以及高价值车辆藏家和成功企业家，所打造的 C…",
+    "summary": "IT之家 12 月 12 日消息，英特尔在 12 月初的一场线上先进封装圆桌会议上披露了多项进展：其新一代 EMIB-T 封装已完成首个客户流片，计划 2027 年进入量产爬坡；位于马来西亚槟城的先进封装园区也已接近完工，首座工厂 PG18 将于 2027 年 1 月正式开业。 据 PC Watch 和《Chosun Biz》报道，英特尔计划在 2027 至 2028 年为该园区的厂房及自动化设备投入约 27 亿美元 （IT之家注：现…",
     "categories": [],
     "where": [
-     "荷兰"
+     "马来西亚"
+    ],
+    "firms": [],
+    "score": 37
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/041/026.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "合作",
+    "weight": 58,
+    "title": "商务部约谈通用汽车等美国车企：就网联汽车安全法案表明立场，提醒不要做有损中美经贸关系稳定的事",
+    "url": "https://www.ithome.com/1/041/026.htm",
+    "date": "2026-12-12",
+    "summary": "IT之家 12 月 12 日消息，商务部新闻发言人今日就约谈通用汽车等美国车企有关问题答记者问。 发言人确认，商务部近日约谈了通用汽车等美国车企，了解《2026 年网联汽车安全法案》具体情况，并提醒有关企业不要做有损中美经贸关系稳定的事，共同维护全球汽车产业链供应链稳定。 他表示，长期以来中国政府欢迎美国车企来华投资兴业，致力于提供稳定、公平和可预期的营商环境，使外国企业在华与中国企业、中国产品开展公平公正竞争。中方信守承诺、履行世贸…",
+    "categories": [],
+    "where": [
+     "美国"
     ],
     "firms": [],
     "score": 37
    }
   ],
-  "total": 6,
+  "total": 4,
   "note": ""
  },
  "industry": {
   "items": [
    {
-    "key": "ithome:https://www.ithome.com/1/040/829.htm",
+    "key": "ithome:https://www.ithome.com/1/040/970.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "欧洲三家航司遭网络攻击，瑞安航空、威兹航空、Jet2 超 57.5 万名乘客个人资料被盗",
-    "url": "https://www.ithome.com/1/040/829.htm",
+    "title": "QQ 音乐臻品全景声 3.0 上线小米汽车，适用 25 扬声器配置车型",
+    "url": "https://www.ithome.com/1/040/970.htm",
     "date": "2026-12-12",
-    "summary": "IT之家 12 月 12 日消息，据路透社报道，当地时间 11 日，欧洲三家廉价航空公司瑞安航空、维兹航空和 Jet2 披露遭遇网络攻击， 超过 57.5 万名乘客的个人资料被盗 。 据涉事公司及媒体披露，其中一起数据泄露事件涉及第三方支付处理商。 总部位于爱尔兰的瑞安航空透露，遭窃数据来自总部位于伦敦的支付处理商 APEXX，包括乘客姓名、联系方式和预订编号，不涉及支付信息。瑞安航空在声明中指出：此次事件发生在 APEXX 的系统内…",
-    "categories": [],
-    "score": 59
-   },
-   {
-    "key": "ithome:https://www.ithome.com/1/040/814.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 58,
-    "title": "OpenAI 首款消费级 AI 硬件跳票，奥尔特曼喊话媒体别跟进爆料内容",
-    "url": "https://www.ithome.com/1/040/814.htm",
-    "date": "2026-12-12",
-    "summary": "IT之家 12 月 12 日消息，《财富》杂志昨日（12 月 11 日）发布博文，报道称 OpenAI 的首款消费级硬件设备（ 非首款联名硬件 ）将推迟至 2027 年公布。 在围绕着新一代模型 GPT-6.3 Astra 举行的记者会上 ，OpenAI 首席执行官萨姆 · 奥尔特曼（Sam Altman）罕见谈及这款设备。 他表示，真正意义上的全新形态产品十分罕见，并恳请媒体不要报道可能出现的泄露消息， 表示“请让我们给大家一个惊喜…",
+    "summary": "IT之家 12 月 12 日消息，QQ 音乐今日宣布，QQ 音乐 臻品全景声 3.0 正式上线小米汽车。 三维声场渲染，声音方位清晰可辨，细腻还原每一处音乐细节。 IT之家获悉，该功能适用于支持 25 扬声器配置的车型。 据小米汽车此前介绍，小米汽车 25 扬声器配置，包含 5 个高音扬声器、5 个中音扬声器、4 个低音扬声器、1 个重低音扬声器、4 个天空扬声器、4 个环绕扬声器和 2 个头枕扬声器；具备 7.1.4 杜比全景声功能…",
     "categories": [],
     "score": 59
    },
@@ -555,22 +530,22 @@
     "score": 57
    },
    {
-    "key": "zaobao:https://www.zaobao.com.sg/news/world/story20261212-10143584",
-    "sourceId": "zaobao",
-    "sourceName": "联合早报",
-    "short": "早报",
-    "region": "intl",
+    "key": "huanqiu:https://china.huanqiu.com/article/4UOS7ofVX5n",
+    "sourceId": "huanqiu",
+    "sourceName": "环球网",
+    "short": "环球",
+    "region": "cn",
     "kind": "media",
-    "weight": 64,
-    "title": "美商务部针对进口电池及储能系统启动关税调查",
-    "url": "https://www.zaobao.com.sg/news/world/story20261212-10143584",
+    "weight": 56,
+    "title": "2026年全国粮食单产首次突破400公斤",
+    "url": "https://china.huanqiu.com/article/4UOS7ofVX5n",
     "date": "2026-12-12",
     "summary": "",
     "categories": [],
-    "score": 56
+    "score": 52
    }
   ],
-  "total": 9,
+  "total": 5,
   "note": ""
  },
  "consensus": {
@@ -581,32 +556,32 @@
    {
     "id": "geopol",
     "label": "地缘冲突",
-    "zhCount": 2,
-    "enCount": 1,
+    "zhCount": 1,
+    "enCount": 2,
     "zh": {
-     "key": "huanqiu:https://world.huanqiu.com/article/4UNeTvE6Ysw",
-     "sourceId": "huanqiu",
-     "sourceName": "环球网",
-     "short": "环球",
+     "key": "guancha:https://www.guancha.cn/LiuYanTing/2026_12_11_911974.shtml",
+     "sourceId": "guancha",
+     "sourceName": "观察者网",
+     "short": "观察者",
      "region": "cn",
      "kind": "media",
-     "weight": 56,
-     "title": "特朗普称已邀请以色列新一任总理艾森科特赴白宫会晤",
-     "url": "https://world.huanqiu.com/article/4UNeTvE6Ysw",
-     "date": "2026-12-12",
+     "weight": 60,
+     "title": "以色列新内阁，究竟能在“大局为重”的口号下坚持多久？",
+     "url": "https://www.guancha.cn/LiuYanTing/2026_12_11_911974.shtml",
+     "date": "2026-12-11",
      "summary": "",
      "categories": []
     },
     "intl": {
-     "key": "zaobao:https://www.zaobao.com.sg/news/world/story20261212-10143089?ref=today-news-section-card-6",
+     "key": "zaobao:https://www.zaobao.com.sg/news/world/story20261212-10145360",
      "sourceId": "zaobao",
      "sourceName": "联合早报",
      "short": "早报",
      "region": "intl",
      "kind": "media",
      "weight": 64,
-     "title": "艾森科特上任首日誓言加强以色列军队建设",
-     "url": "https://www.zaobao.com.sg/news/world/story20261212-10143089?ref=today-news-section-card-6",
+     "title": "以媒：以色列驻美大使将辞职",
+     "url": "https://www.zaobao.com.sg/news/world/story20261212-10145360",
      "date": "2026-12-12",
      "summary": "",
      "categories": []
@@ -631,7 +606,7 @@
    "kind": "tech",
    "ok": true,
    "count": 15,
-   "ms": 3311
+   "ms": 2691
   },
   {
    "id": "gov-gwy",
@@ -640,7 +615,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 686
+   "ms": 1186
   },
   {
    "id": "gov-yaowen",
@@ -649,7 +624,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 904
+   "ms": 1260
   },
   {
    "id": "gov-zuixin",
@@ -658,7 +633,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1072
+   "ms": 1359
   },
   {
    "id": "guancha",
@@ -667,7 +642,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 1775
+   "ms": 3531
   },
   {
    "id": "huanqiu",
@@ -676,7 +651,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 1057
+   "ms": 1510
   },
   {
    "id": "ithome",
@@ -685,7 +660,7 @@
    "kind": "tech",
    "ok": true,
    "count": 40,
-   "ms": 1099
+   "ms": 1345
   },
   {
    "id": "qbitai",
@@ -694,7 +669,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 2319
+   "ms": 4899
   },
   {
    "id": "sspai",
@@ -703,7 +678,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 1337
+   "ms": 1179
   },
   {
    "id": "arxiv",
@@ -712,7 +687,7 @@
    "kind": "academic",
    "ok": true,
    "count": 15,
-   "ms": 174
+   "ms": 106
   },
   {
    "id": "bbc",
@@ -720,8 +695,8 @@
    "region": "intl",
    "kind": "media",
    "ok": true,
-   "count": 28,
-   "ms": 180
+   "count": 31,
+   "ms": 127
   },
   {
    "id": "bbc-tech",
@@ -730,7 +705,7 @@
    "kind": "tech",
    "ok": true,
    "count": 21,
-   "ms": 181
+   "ms": 24
   },
   {
    "id": "eetimes",
@@ -739,7 +714,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 337
+   "ms": 255
   },
   {
    "id": "hn",
@@ -748,7 +723,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 3581
+   "ms": 1266
   },
   {
    "id": "reuters",
@@ -757,7 +732,7 @@
    "kind": "media",
    "ok": false,
    "count": 0,
-   "ms": 2742,
+   "ms": 2761,
    "error": "HTTP 404"
   },
   {
@@ -767,7 +742,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 91
+   "ms": 106
   },
   {
    "id": "theverge",
@@ -776,7 +751,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 84
+   "ms": 131
   },
   {
    "id": "un-news",
@@ -785,7 +760,7 @@
    "kind": "official",
    "ok": true,
    "count": 30,
-   "ms": 148
+   "ms": 99
   },
   {
    "id": "zaobao",
@@ -794,7 +769,7 @@
    "kind": "media",
    "ok": true,
    "count": 18,
-   "ms": 238
+   "ms": 688
   }
  ]
 }
