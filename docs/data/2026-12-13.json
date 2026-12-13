@@ -2,9 +2,9 @@
  "meta": {
   "date": "2026-12-13",
   "weekday": "周日",
-  "generatedAt": "2026-12-12T18:46:22.858Z",
+  "generatedAt": "2026-12-13T02:07:21.021Z",
   "mode": "ci",
-  "totalItems": 428,
+  "totalItems": 431,
   "cnSources": 9,
   "cnSourceTotal": 9,
   "intlSources": 9,
@@ -14,21 +14,21 @@
  "day": {
   "type": "正常一天",
   "dist": {
-   "normal": 47,
-   "possibility": 20,
-   "foresight": 33
+   "normal": 43,
+   "possibility": 25,
+   "foresight": 32
   },
   "score": {
    "sF": 30,
-   "sP": 18,
-   "sN": 43
+   "sP": 24,
+   "sN": 41
   },
   "oneLine": "今天没有新的国务院文件，科技面是产业与产品消息，内外共识落在既有议题上。对普通人来说，是照常过的一天。",
   "signals": [
    {
     "bucket": "possibility",
-    "w": 9,
-    "text": "市场异动 1 条：小米卢伟冰：过去一年内存成本暴涨近四倍",
+    "w": 12,
+    "text": "市场异动 2 条：数十年来罕见大跌！金价，最新预测",
     "tag": "market"
    },
    {
@@ -55,7 +55,7 @@
    },
    {
     "label": "内外",
-    "text": "今天没有一个议题被两侧同时提及，属于信息上比较「各说各话」的一天。"
+    "text": "同一件事两边都在说：地缘冲突。境内 2 条、境外 2 条，语气基本同向。"
    }
   ],
   "actions": [
@@ -83,34 +83,38 @@
   },
   {
    "label": "合作",
-   "text": "日产宣布投资 14 亿美元升级美国工厂，新一代 Xterra 计划 202…（IT之家）"
+   "text": "极星汽车与 Meta 达成合作，用户可在部分地区利用 Muse AI 智能…（IT之家）"
   },
   {
    "label": "产业",
-   "text": "HBM、SSD、GPU、MLCC产能告急（集邦）"
+   "text": "华为徐直军：要有底线思维，提前做好 AI 关键供应产能准备和国产化替代（IT之家）"
+  },
+  {
+   "label": "内外",
+   "text": "地缘冲突：境内 2 条 / 境外 2 条，语气同向"
   }
  ],
  "impact": [
   {
    "title": "跨境赌博防治条例",
    "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
-   "short": "国务院文件",
+   "short": "最新政策",
    "affects": "行业",
    "horizon": "1 个月内",
    "text": "1月1日 起施行，主要约束机构与企业，个人短期影响有限。"
   },
   {
-   "title": "日产宣布投资 14 亿美元升级美国工厂，新一代 Xterra 计划 2029 年夏季投产",
-   "url": "https://www.ithome.com/1/041/004.htm",
+   "title": "极星汽车与 Meta 达成合作，用户可在部分地区利用 Muse AI 智能体安排购车试驾",
+   "url": "https://www.ithome.com/1/041/082.htm",
    "short": "IT之家",
    "affects": "行业",
    "horizon": "1-3 个月",
-   "text": "产能与就业先动，价格和供给要过一段才传到终端。"
+   "text": "规则与机制先动，价格和供给要过一段才传到终端。"
   },
   {
-   "title": "HBM、SSD、GPU、MLCC产能告急",
-   "url": "https://www.dramx.com/News/server/20261106-41404.html",
-   "short": "集邦",
+   "title": "华为徐直军：要有底线思维，提前做好 AI 关键供应产能准备和国产化替代",
+   "url": "https://www.ithome.com/1/041/086.htm",
+   "short": "IT之家",
    "affects": "两者",
    "horizon": "1-3 个月",
    "text": "价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
@@ -124,7 +128,7 @@
    },
    {
     "label": "与你最近",
-    "text": "HBM、SSD、GPU、MLCC产能告急——价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
+    "text": "华为徐直军：要有底线思维，提前做好 AI 关键供应产能准备…——价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
    },
    {
     "label": "下一个节点",
@@ -134,11 +138,11 @@
   "pro": [
    {
     "label": "产业面",
-    "text": "HBM、SSD、GPU、MLCC产能告急（集邦）"
+    "text": "华为徐直军：要有底线思维，提前做好 AI 关键供应产能准备和国…（IT之家）"
    },
    {
     "label": "对外",
-    "text": "日产宣布投资 14 亿美元升级美国工厂，新一代 Xterra …｜投资类 · 美国、日产"
+    "text": "极星汽车与 Meta 达成合作，用户可在部分地区利用 Muse…｜机制类 · 英国、Meta"
    },
    {
     "label": "技术面",
@@ -147,41 +151,41 @@
   ]
  },
  "gov": {
-  "headline": "今天国务院层面无新增文件；最近一次文件是 11 天前（12月2日）",
+  "headline": "今天国务院层面无新增文件，政府网要闻 2 条；最近一次文件是 11 天前（12月2日）",
   "todayCount": 0,
-  "newsCount": 0,
+  "newsCount": 2,
   "weekCount": 0,
   "items": [
    {
-    "key": "gov-gwy:https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/202612/content_7087837.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
-    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
+    "url": "https://www.gov.cn/zhengce/202612/content_7087837.htm",
     "date": "2026-12-02",
-    "summary": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
+    "summary": "",
     "categories": [],
     "docNumber": "",
     "effectiveAt": "",
     "excerpt": "为深入推进基础教育高质量发展，加快建设教育强国，经党中央、国务院同意，现提出如下意见。",
-    "org": "国务院文件"
+    "org": "中共中央"
    },
    {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "跨境赌博防治条例",
     "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
     "date": "2026-11-30",
-    "summary": "跨境赌博防治条例",
+    "summary": "",
     "categories": [],
     "docNumber": "国令第852号",
     "effectiveAt": "2027-01-01",
@@ -189,72 +193,72 @@
     "org": "国务院令"
    },
    {
-    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7088606.htm",
+    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7088617.htm",
     "sourceId": "gov-yaowen",
     "sourceName": "中国政府网 · 要闻",
     "short": "要闻",
     "region": "cn",
     "kind": "official",
     "weight": 90,
-    "title": "新华社评论员：把内需潜力变为发展势能——论学习贯彻中央经济工作会议精神",
-    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088606.htm",
-    "date": "2026-12-12",
+    "title": "人民日报评论员：着力推动经济转型发展——论学习贯彻中央经济工作会议精神",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088617.htm",
+    "date": "2026-12-13",
     "summary": "",
     "categories": [],
     "docNumber": "",
     "effectiveAt": "",
-    "excerpt": "学习贯彻中央经济工作会议精神，要深刻领会培育和激发内需潜力的丰富内涵和实践要求，切实把内需潜力转化为高质量发展的强大势能。",
+    "excerpt": "现代化的根基，决定高质量发展的成色。",
     "org": "要闻"
    },
    {
-    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7088601.htm",
+    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7088612.htm",
     "sourceId": "gov-yaowen",
     "sourceName": "中国政府网 · 要闻",
     "short": "要闻",
     "region": "cn",
     "kind": "official",
     "weight": 90,
-    "title": "从习近平主席G20时间读懂全球发展中的中国担当",
-    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088601.htm",
-    "date": "2026-12-12",
+    "title": "把握主动锐意进取做好明年经济工作——中央经济工作会议激励社会各界实干笃行谱新篇",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088612.htm",
+    "date": "2026-12-13",
     "summary": "",
     "categories": [],
     "docNumber": "",
     "effectiveAt": "",
-    "excerpt": "中国国家主席习近平将于12月13日至16日赴美国迈阿密出席二十国集团领导人第二十一次峰会并发表重要讲话，围绕“促进经济增长和繁荣”主题阐述中方立场主张。",
+    "excerpt": "中央经济工作会议12月9日至10日在北京举行。习近平总书记出席会议并发表重要讲话。",
     "org": "要闻"
    }
   ],
   "recent": [
    {
-    "key": "gov-gwy:https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/202612/content_7087837.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
-    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
+    "url": "https://www.gov.cn/zhengce/202612/content_7087837.htm",
     "date": "2026-12-02",
-    "summary": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
+    "summary": "",
     "categories": [],
     "docNumber": "",
     "effectiveAt": "",
     "excerpt": "为深入推进基础教育高质量发展，加快建设教育强国，经党中央、国务院同意，现提出如下意见。"
    },
    {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "跨境赌博防治条例",
     "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
     "date": "2026-11-30",
-    "summary": "跨境赌博防治条例",
+    "summary": "",
     "categories": [],
     "docNumber": "国令第852号",
     "effectiveAt": "2027-01-01",
@@ -301,29 +305,21 @@
     "score": 123.62
    },
    {
-    "key": "techcrunch:https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-    "sourceId": "techcrunch",
-    "sourceName": "TechCrunch",
-    "short": "TC",
-    "region": "intl",
+    "key": "ithome:https://www.ithome.com/1/041/091.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
     "kind": "tech",
-    "weight": 68,
-    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-    "date": "2026-12-12",
-    "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-    "categories": [
-     "AI",
-     "Government & Policy",
-     "whistleblower",
-     "OpenAI",
-     "Anthropic",
-     "ai safety",
-     "encode"
-    ],
+    "weight": 58,
+    "title": "报告称 AI 导致入门级岗位流失，美国经济每年或损失 110 亿美元",
+    "url": "https://www.ithome.com/1/041/091.htm",
+    "date": "2026-12-13",
+    "summary": "IT之家 12 月 13 日消息，据 CNBC 报道，当地时间周四发布的一份新报告指出，由于人工智能（AI）导致应届大学毕业生的白领就业机会减少，这可能给美国经济带来数十亿美元的损失，并导致劳动力市场其他领域的萎缩。 经济分析公司 Implan 表示，刚获得学位的毕业生正面临更严峻的就业市场，这将导致他们的收入降低、消费能力减弱。Implan 估计，由于这些流失的就业岗位，美国国内生产总值（GDP）每年可能损失约 110 亿美元 （I…",
+    "categories": [],
     "tag": "AI",
-    "raw": 84.4,
-    "score": 118.16
+    "raw": 87.9,
+    "score": 123.06
    },
    {
     "key": "ithome:https://www.ithome.com/1/041/052.htm",
@@ -343,40 +339,6 @@
     "score": 90.735
    },
    {
-    "key": "ithome:https://www.ithome.com/1/041/035.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 58,
-    "title": "海康威视：终止分拆控股子公司海康机器人上市",
-    "url": "https://www.ithome.com/1/041/035.htm",
-    "date": "2026-12-12",
-    "summary": "IT之家 12 月 12 日消息，海康威视 12 月 11 日晚间公告称，公司董事会审议通过议案， 同意终止分拆所属控股子公司杭州海康机器人股份有限公司至深交所创业板上市并撤回相关上市申请文件 。 公司承诺自公告披露之日起一个月内，不再筹划重大资产重组事项 (含分拆上市)。 IT之家注意到， 海康威视筹划海康机器人分拆上市已久 。公告显示，2021 年 12 月， 海康威视董事会同意授权公司经营层启动分拆海康机器人至境内上市的前期筹备…",
-    "categories": [],
-    "tag": "前沿",
-    "raw": 78.9,
-    "score": 90.735
-   },
-   {
-    "key": "zaobao:https://www.zaobao.com.sg/news/china/story20261212-10145892?ref=today-news-section-card-9",
-    "sourceId": "zaobao",
-    "sourceName": "联合早报",
-    "short": "早报",
-    "region": "intl",
-    "kind": "media",
-    "weight": 64,
-    "title": "华为轮值董事长：昇腾今年发货量突破百万",
-    "url": "https://www.zaobao.com.sg/news/china/story20261212-10145892?ref=today-news-section-card-9",
-    "date": "2026-12-13",
-    "summary": "",
-    "categories": [],
-    "tag": "半导体",
-    "raw": 87.2,
-    "score": 82.84
-   },
-   {
     "key": "huanqiu:https://world.huanqiu.com/article/4UOHYxnGrYN",
     "sourceId": "huanqiu",
     "sourceName": "环球网",
@@ -392,57 +354,75 @@
     "tag": "半导体",
     "raw": 82.80000000000001,
     "score": 78.66000000000001
+   },
+   {
+    "key": "qbitai:https://www.qbitai.com/2026/12/516661.html",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "short": "量子位",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 72,
+    "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+    "url": "https://www.qbitai.com/2026/12/516661.html",
+    "date": "2026-12-11",
+    "summary": "两款语音模型，一并放送",
+    "categories": [
+     "资讯",
+     "DeepMind",
+     "谷歌"
+    ],
+    "tag": "产品",
+    "raw": 73.6,
+    "score": 62.559999999999995
+   },
+   {
+    "key": "bbc-tech:https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+    "sourceId": "bbc-tech",
+    "sourceName": "BBC Technology",
+    "short": "BBC Tech",
+    "region": "intl",
+    "kind": "tech",
+    "weight": 78,
+    "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+    "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-12",
+    "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+    "categories": [],
+    "tag": "科技",
+    "raw": 63.900000000000006,
+    "score": 51.120000000000005
    }
   ],
   "counts": {
-   "total": 170,
-   "today": 17,
-   "semiconductor": 17,
-   "ai": 48
+   "total": 171,
+   "today": 35,
+   "semiconductor": 12,
+   "ai": 57
   }
  },
  "coop": {
   "items": [
    {
-    "key": "ithome:https://www.ithome.com/1/041/004.htm",
+    "key": "ithome:https://www.ithome.com/1/041/082.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
-    "kind": "投资",
+    "kind": "机制",
     "weight": 58,
-    "title": "日产宣布投资 14 亿美元升级美国工厂，新一代 Xterra 计划 2029 年夏季投产",
-    "url": "https://www.ithome.com/1/041/004.htm",
-    "date": "2026-12-12",
-    "summary": "IT之家 12 月 12 日消息，日产汽车于当地时间 12 月 11 日宣布，将向美国工厂投资 14 亿美元 （IT之家注：现汇率约合 93.69 亿元人民币） 升级生产设施，以支持新一代 SUV、皮卡及混合动力汽车的生产。 日产表示，此次投资主要涉及美国田纳西州和密西西比州的工厂，预计到 2030 年将创造约 1500 个就业岗位。 其中，近 7 亿美元将用于升级田纳西州的士麦那（Smyrna）整车装配厂和迪卡特（Decherd）动…",
+    "title": "极星汽车与 Meta 达成合作，用户可在部分地区利用 Muse AI 智能体安排购车试驾",
+    "url": "https://www.ithome.com/1/041/082.htm",
+    "date": "2026-12-13",
+    "summary": "IT之家 12 月 13 日消息，极星（Polestar）宣布与 Meta 合作，用户可以在 Meta Muse 通过文字聊天或语音指令了解极星旗下电动汽车、比较不同车型及配置，甚至直接预约试驾，无须再手动浏览官方网站或填写预约表格。 据极星官方消息，这项新功能目前已在瑞典、挪威、丹麦和英国上线。用户只需通过文字或语音告诉 Muse 自己的购车需求，AI 智能体便会协助浏览极星不同车型及可选配置。当用户希望进一步预约试驾时，Muse …",
     "categories": [],
     "where": [
-     "美国"
+     "英国"
     ],
     "firms": [
-     "日产"
+     "Meta"
     ],
     "score": 47
-   },
-   {
-    "key": "ithome:https://www.ithome.com/1/041/046.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "往来",
-    "weight": 58,
-    "title": "“马东铁”开通运营，中国标准轨距客运动车组首次在马来西亚投入商用",
-    "url": "https://www.ithome.com/1/041/046.htm",
-    "date": "2026-12-12",
-    "summary": "IT之家 12 月 12 日消息，据央视新闻报道，今天（12 日），马来西亚东海岸铁路（ECRL，简称马东铁）一期工程 —— 哥打巴鲁至鹅唛段正式开通运营。 作为中马高质量共建“一带一路”的旗舰项目，“马东铁”线路设计全长约 665 公里，一期工程约 520 公里，途经吉兰丹、登嘉楼、彭亨和雪兰莪四州，设有 16 座车站。 IT之家获悉，“马东铁”是马来西亚历史上首条采用标准轨距的电气化客货共线铁路，也是 中国标准轨距客运动车组首次在…",
-    "categories": [],
-    "where": [
-     "马来西亚",
-     "一带一路"
-    ],
-    "firms": [],
-    "score": 45
    },
    {
     "key": "guancha:https://www.guancha.cn/ZhouXiaoMing/2026_12_11_911875.shtml",
@@ -462,51 +442,28 @@
     ],
     "firms": [],
     "score": 38
-   },
-   {
-    "key": "ithome:https://www.ithome.com/1/041/027.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "投资",
-    "weight": 58,
-    "title": "英特尔马来西亚槟城先进封装厂 PG18 计划 2027 年 1 月开业：计划投资 27 亿美元，EMIB-T 量产同步启动",
-    "url": "https://www.ithome.com/1/041/027.htm",
-    "date": "2026-12-12",
-    "summary": "IT之家 12 月 12 日消息，英特尔在 12 月初的一场线上先进封装圆桌会议上披露了多项进展：其新一代 EMIB-T 封装已完成首个客户流片，计划 2027 年进入量产爬坡；位于马来西亚槟城的先进封装园区也已接近完工，首座工厂 PG18 将于 2027 年 1 月正式开业。 据 PC Watch 和《Chosun Biz》报道，英特尔计划在 2027 至 2028 年为该园区的厂房及自动化设备投入约 27 亿美元 （IT之家注：现…",
-    "categories": [],
-    "where": [
-     "马来西亚"
-    ],
-    "firms": [],
-    "score": 37
-   },
-   {
-    "key": "ithome:https://www.ithome.com/1/041/026.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "合作",
-    "weight": 58,
-    "title": "商务部约谈通用汽车等美国车企：就网联汽车安全法案表明立场，提醒不要做有损中美经贸关系稳定的事",
-    "url": "https://www.ithome.com/1/041/026.htm",
-    "date": "2026-12-12",
-    "summary": "IT之家 12 月 12 日消息，商务部新闻发言人今日就约谈通用汽车等美国车企有关问题答记者问。 发言人确认，商务部近日约谈了通用汽车等美国车企，了解《2026 年网联汽车安全法案》具体情况，并提醒有关企业不要做有损中美经贸关系稳定的事，共同维护全球汽车产业链供应链稳定。 他表示，长期以来中国政府欢迎美国车企来华投资兴业，致力于提供稳定、公平和可预期的营商环境，使外国企业在华与中国企业、中国产品开展公平公正竞争。中方信守承诺、履行世贸…",
-    "categories": [],
-    "where": [
-     "美国"
-    ],
-    "firms": [],
-    "score": 37
    }
   ],
-  "total": 5,
+  "total": 2,
   "note": ""
  },
  "industry": {
   "items": [
+   {
+    "key": "ithome:https://www.ithome.com/1/041/086.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "华为徐直军：要有底线思维，提前做好 AI 关键供应产能准备和国产化替代",
+    "url": "https://www.ithome.com/1/041/086.htm",
+    "date": "2026-12-13",
+    "summary": "IT之家 12 月 13 日消息，华为“心声社区”日前发布华为轮值董事长徐直军在“2026 全球核心供应伙伴大会”上的致辞。徐直军表示，将与各方共同推进中国人工智能战略落地。但面对未来技术发展和地缘政治的不确定性，若要实现共同的战略目标，我们还要面对三个关键挑战： 第一是供应资源挑战。 AI 需求大爆发，关键物料的用量倍速甚至几倍速增长，全球供应资源准备不足，物料、先进制程、底层装备等持续紧张，同时地缘政治和竞争还在不断加剧资源争夺，…",
+    "categories": [],
+    "score": 59
+   },
    {
     "key": "dramx:https://www.dramx.com/News/server/20261106-41404.html",
     "sourceId": "dramx",
@@ -538,59 +495,86 @@
     "score": 57
    },
    {
-    "key": "huanqiu:https://china.huanqiu.com/article/4UOS7ofVX5n",
+    "key": "huanqiu:https://china.huanqiu.com/article/4UPGzXJYXtO",
     "sourceId": "huanqiu",
     "sourceName": "环球网",
     "short": "环球",
     "region": "cn",
     "kind": "media",
     "weight": 56,
-    "title": "2026年全国粮食单产首次突破400公斤",
-    "url": "https://china.huanqiu.com/article/4UOS7ofVX5n",
+    "title": "汽车出口、海上风电持续领跑 一组数据看经济蓬勃新动能",
+    "url": "https://china.huanqiu.com/article/4UPGzXJYXtO",
     "date": "2026-12-13",
     "summary": "",
     "categories": [],
     "score": 52
    },
    {
-    "key": "ithome:https://www.ithome.com/1/041/053.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
+    "key": "huanqiu:https://mil.huanqiu.com/article/4UPHBzpRWi1",
+    "sourceId": "huanqiu",
+    "sourceName": "环球网",
+    "short": "环球",
     "region": "cn",
-    "kind": "tech",
-    "weight": 58,
-    "title": "FIA 国际汽联主席为比亚迪仰望 U9X 颁发证书，503.17km/h 刷新全球量产纯电汽车单向极速纪录",
-    "url": "https://www.ithome.com/1/041/053.htm",
-    "date": "2026-12-12",
-    "summary": "IT之家 12 月 12 日消息，12 月 12 日，2026 FIA 国际汽联年度颁奖盛典（FIA Awards）在上海西岸国际会展中心举行，这是该盛典首次落地中国。 据比亚迪官方透露，活动现场，FIA 主席穆罕默德 · 本 · 苏拉耶姆（ H.E . Mohammed Ben Sulayem）向比亚迪集团品牌及公关处总经理李云飞、仰望汽车总经理胡晓庆颁发仰望 U9X 极速纪录徽章和认证证书。11 月，仰望 U9X 以 503.17…",
+    "kind": "media",
+    "weight": 56,
+    "title": "来珠海看航空航天展 怎么看到海里去了？",
+    "url": "https://mil.huanqiu.com/article/4UPHBzpRWi1",
+    "date": "2026-12-13",
+    "summary": "",
     "categories": [],
-    "score": 51
-   },
-   {
-    "key": "ithome:https://www.ithome.com/1/041/047.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 58,
-    "title": "消息称荣耀 2027 年 15000mAh± 电池已启动量产可行性评估",
-    "url": "https://www.ithome.com/1/041/047.htm",
-    "date": "2026-12-12",
-    "summary": "IT之家 12 月 12 日消息，据博主 @数码闲聊站 今日爆料，荣耀 Power3 搭载 14000mAh 电池并非终点，2027 年 15000mAh± 已启动量产可行性评估。 据其透露，春节前预计有四家推出 6 台万级大电池，其中性能最强是天玑 9500S 增强版，电池最大是 14000mAh±。 IT之家注意到，此前爆料显示荣耀 Power3 手机疑似备案，新机代号 Krupp，搭载天玑 8500 系增强芯、拥有 14000m…",
-    "categories": [],
-    "score": 51
+    "score": 52
    }
   ],
-  "total": 7,
+  "total": 9,
   "note": ""
  },
  "consensus": {
   "available": true,
   "intlSourcesUp": 8,
   "cnSourcesUp": 7,
-  "topics": [],
+  "topics": [
+   {
+    "id": "geopol",
+    "label": "地缘冲突",
+    "zhCount": 2,
+    "enCount": 2,
+    "zh": {
+     "key": "huanqiu:https://world.huanqiu.com/article/4UPF7xSAQUf",
+     "sourceId": "huanqiu",
+     "sourceName": "环球网",
+     "short": "环球",
+     "region": "cn",
+     "kind": "media",
+     "weight": 56,
+     "title": "以色列总理任命新任驻美大使",
+     "url": "https://world.huanqiu.com/article/4UPF7xSAQUf",
+     "date": "2026-12-13",
+     "summary": "",
+     "categories": []
+    },
+    "intl": {
+     "key": "zaobao:https://www.zaobao.com.sg/news/world/story20261213-10146313?ref=today-news-section-card-3",
+     "sourceId": "zaobao",
+     "sourceName": "联合早报",
+     "short": "早报",
+     "region": "intl",
+     "kind": "media",
+     "weight": 64,
+     "title": "以色列新政府上台引发两派示威 内坦亚胡号召支持者发声",
+     "url": "https://www.zaobao.com.sg/news/world/story20261213-10146313?ref=today-news-section-card-3",
+     "date": "2026-12-13",
+     "summary": "",
+     "categories": []
+    },
+    "shared": [
+     "以色列"
+    ],
+    "zt": 0,
+    "et": 0,
+    "agree": true,
+    "strength": 76
+   }
+  ],
   "note": "境外 8 个源、境内 7 个源同时覆盖；配对规则 = 同一议题 + 共享实体，语气按标题情绪词估算。",
   "cnOnly": []
  },
@@ -602,7 +586,7 @@
    "kind": "tech",
    "ok": true,
    "count": 15,
-   "ms": 2899
+   "ms": 3191
   },
   {
    "id": "gov-gwy",
@@ -611,7 +595,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1721
+   "ms": 1373
   },
   {
    "id": "gov-yaowen",
@@ -620,7 +604,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1782
+   "ms": 1422
   },
   {
    "id": "gov-zuixin",
@@ -629,7 +613,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1845
+   "ms": 1363
   },
   {
    "id": "guancha",
@@ -638,7 +622,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 2444
+   "ms": 2862
   },
   {
    "id": "huanqiu",
@@ -647,7 +631,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 2658
+   "ms": 763
   },
   {
    "id": "ithome",
@@ -656,7 +640,7 @@
    "kind": "tech",
    "ok": true,
    "count": 40,
-   "ms": 2065
+   "ms": 1911
   },
   {
    "id": "qbitai",
@@ -665,7 +649,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 3226
+   "ms": 3077
   },
   {
    "id": "sspai",
@@ -674,7 +658,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 1630
+   "ms": 1889
   },
   {
    "id": "arxiv",
@@ -683,7 +667,7 @@
    "kind": "academic",
    "ok": true,
    "count": 15,
-   "ms": 130
+   "ms": 317
   },
   {
    "id": "bbc",
@@ -691,8 +675,8 @@
    "region": "intl",
    "kind": "media",
    "ok": true,
-   "count": 29,
-   "ms": 312
+   "count": 31,
+   "ms": 458
   },
   {
    "id": "bbc-tech",
@@ -701,7 +685,7 @@
    "kind": "tech",
    "ok": true,
    "count": 21,
-   "ms": 148
+   "ms": 280
   },
   {
    "id": "eetimes",
@@ -710,7 +694,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 335
+   "ms": 127
   },
   {
    "id": "hn",
@@ -719,7 +703,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 1264
+   "ms": 3337
   },
   {
    "id": "reuters",
@@ -728,7 +712,7 @@
    "kind": "media",
    "ok": false,
    "count": 0,
-   "ms": 2789,
+   "ms": 2576,
    "error": "HTTP 404"
   },
   {
@@ -738,7 +722,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 108
+   "ms": 83
   },
   {
    "id": "theverge",
@@ -747,7 +731,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 121
+   "ms": 145
   },
   {
    "id": "un-news",
@@ -756,7 +740,7 @@
    "kind": "official",
    "ok": true,
    "count": 30,
-   "ms": 113
+   "ms": 41
   },
   {
    "id": "zaobao",
@@ -764,8 +748,8 @@
    "region": "intl",
    "kind": "media",
    "ok": true,
-   "count": 18,
-   "ms": 350
+   "count": 19,
+   "ms": 162
   }
  ]
 }
