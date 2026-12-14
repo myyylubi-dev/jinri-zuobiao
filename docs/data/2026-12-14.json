@@ -2,9 +2,9 @@
  "meta": {
   "date": "2026-12-14",
   "weekday": "周一",
-  "generatedAt": "2026-12-14T02:02:36.912Z",
+  "generatedAt": "2026-12-14T10:38:51.900Z",
   "mode": "ci",
-  "totalItems": 430,
+  "totalItems": 424,
   "cnSources": 9,
   "cnSourceTotal": 9,
   "intlSources": 9,
@@ -14,23 +14,17 @@
  "day": {
   "type": "正常一天",
   "dist": {
-   "normal": 60,
-   "possibility": 22,
-   "foresight": 17
+   "normal": 80,
+   "possibility": 0,
+   "foresight": 20
   },
   "score": {
    "sF": 14,
-   "sP": 18,
-   "sN": 49
+   "sP": 0,
+   "sN": 55
   },
   "oneLine": "今天没有新的国务院文件，科技面是产业与产品消息，内外共识落在既有议题上。对普通人来说，是照常过的一天。",
   "signals": [
-   {
-    "bucket": "possibility",
-    "w": 9,
-    "text": "市场异动 1 条：小米卢伟冰：过去一年内存成本暴涨近四倍",
-    "tag": "market"
-   },
    {
     "bucket": "foresight",
     "w": 7.040000000000001,
@@ -45,16 +39,16 @@
    },
    {
     "label": "科技",
-    "text": "值得记一笔：特锐德全资公司川开电气签订5.5亿至5.8亿元算力中心合同（集邦）。"
+    "text": "值得记一笔：Anthropic boss says 'we don't kno…（BBC Tech）。"
    },
    {
     "label": "内外",
-    "text": "同一件事两边都在说：人工智能。境内 10 条、境外 1 条，语气基本同向。"
+    "text": "今天没有一个议题被两侧同时提及，属于信息上比较「各说各话」的一天。"
    }
   ],
   "actions": [
    "1月1日（18 天后）起《跨境赌博防治条例》施行，涉及你的部分提前看原文。",
-   "科技面值得跟进：特锐德全资公司川开电气签订5.5亿至5.8亿元算力中心…。"
+   "科技面值得跟进：Anthropic boss says 'we don…。"
   ],
   "upcoming": [
    {
@@ -73,37 +67,33 @@
   },
   {
    "label": "科技",
-   "text": "特锐德全资公司川开电气签订5.5亿至5.8亿元算力中心合同（集邦）"
+   "text": "Anthropic boss says 'we don't know ho…（BBC Tech）"
   },
   {
    "label": "合作",
-   "text": "特斯拉 FSD 落地南美四国，全球覆盖增至 23 国（IT之家）"
+   "text": "CUMI与英飞凌达成合作，将在印度生产化合物半导体用碳化硅衬底晶圆（集邦）"
   },
   {
    "label": "产业",
-   "text": "法拉第未来宣布退出整车制造业务！贾跃亭：辜负投资人信任，AI 递归时代重新…（IT之家）"
-  },
-  {
-   "label": "内外",
-   "text": "人工智能：境内 10 条 / 境外 1 条，语气同向"
+   "text": "美团创始人王兴连续 8 个交易日减持理想汽车股票，套现超 8 亿港元（IT之家）"
   }
  ],
  "impact": [
   {
    "title": "跨境赌博防治条例",
    "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
-   "short": "最新政策",
+   "short": "国务院文件",
    "affects": "行业",
    "horizon": "1 个月内",
    "text": "1月1日 起施行，主要约束机构与企业，个人短期影响有限。"
   },
   {
-   "title": "特斯拉 FSD 落地南美四国，全球覆盖增至 23 国",
-   "url": "https://www.ithome.com/1/041/295.htm",
-   "short": "IT之家",
+   "title": "CUMI与英飞凌达成合作，将在印度生产化合物半导体用碳化硅衬底晶圆",
+   "url": "https://www.dramx.com/News/igbt/20261214-41612.html",
+   "short": "集邦",
    "affects": "行业",
    "horizon": "1-3 个月",
-   "text": "合作框架先动，价格和供给要过一段才传到终端。"
+   "text": "规则与机制先动，价格和供给要过一段才传到终端。"
   },
   {
    "title": "HBM、SSD、GPU、MLCC产能告急",
@@ -132,54 +122,54 @@
   "pro": [
    {
     "label": "产业面",
-    "text": "法拉第未来宣布退出整车制造业务！贾跃亭：辜负投资人信任，AI …（IT之家）"
+    "text": "美团创始人王兴连续 8 个交易日减持理想汽车股票，套现超 8 …（IT之家）"
    },
    {
     "label": "对外",
-    "text": "特斯拉 FSD 落地南美四国，全球覆盖增至 23 国｜合作类 · 阿根廷、墨西哥、拉美"
+    "text": "CUMI与英飞凌达成合作，将在印度生产化合物半导体用碳化硅衬底…｜机制类 · 印度"
    },
    {
     "label": "技术面",
-    "text": "特锐德全资公司川开电气签订5.5亿至5.8亿元算力中心合同（AI）"
+    "text": "Anthropic boss says 'we don't k…（AI）"
    }
   ]
  },
  "gov": {
-  "headline": "今天国务院层面无新增文件，政府网要闻 6 条；最近一次文件是 12 天前（12月2日）",
+  "headline": "今天国务院层面无新增文件，政府网要闻 14 条；最近一次文件是 12 天前（12月2日）",
   "todayCount": 0,
-  "newsCount": 6,
+  "newsCount": 14,
   "weekCount": 0,
   "items": [
    {
-    "key": "gov-zuixin:https://www.gov.cn/zhengce/202612/content_7087837.htm",
-    "sourceId": "gov-zuixin",
-    "sourceName": "中国政府网 · 最新政策",
-    "short": "最新政策",
+    "key": "gov-gwy:https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
-    "url": "https://www.gov.cn/zhengce/202612/content_7087837.htm",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
     "date": "2026-12-02",
-    "summary": "",
+    "summary": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
     "categories": [],
     "docNumber": "",
     "effectiveAt": "",
     "excerpt": "为深入推进基础教育高质量发展，加快建设教育强国，经党中央、国务院同意，现提出如下意见。",
-    "org": "中共中央"
+    "org": "国务院文件"
    },
    {
-    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
-    "sourceId": "gov-zuixin",
-    "sourceName": "中国政府网 · 最新政策",
-    "short": "最新政策",
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "跨境赌博防治条例",
     "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
     "date": "2026-11-30",
-    "summary": "",
+    "summary": "跨境赌博防治条例",
     "categories": [],
     "docNumber": "国令第852号",
     "effectiveAt": "2027-01-01",
@@ -187,72 +177,72 @@
     "org": "国务院令"
    },
    {
-    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7088681.htm",
+    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7088742.htm",
     "sourceId": "gov-yaowen",
     "sourceName": "中国政府网 · 要闻",
     "short": "要闻",
     "region": "cn",
     "kind": "official",
     "weight": 90,
-    "title": "习近平会见欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩",
-    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088681.htm",
+    "title": "习近平主席特使谌贻琴将出席泰国诗丽吉王太后葬礼",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088742.htm",
     "date": "2026-12-14",
     "summary": "",
     "categories": [],
     "docNumber": "",
     "effectiveAt": "",
-    "excerpt": "当地时间12月13日晚，国家主席习近平在迈阿密出席二十国集团峰会期间会见欧洲理事会主席科斯塔和欧盟委员会主席冯德莱恩。",
+    "excerpt": "外交部发言人14日宣布：国家主席习近平特使、国务委员谌贻琴将于12月15日至17日赴泰国曼谷出席诗丽吉王太后葬礼。",
     "org": "要闻"
    },
    {
-    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7088676.htm",
+    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7088740.htm",
     "sourceId": "gov-yaowen",
     "sourceName": "中国政府网 · 要闻",
     "short": "要闻",
     "region": "cn",
     "kind": "official",
     "weight": 90,
-    "title": "从APEC到G20，全球经济治理的中国答卷",
-    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088676.htm",
+    "title": "习近平致电祝贺巴罗当选连任冈比亚总统",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088740.htm",
     "date": "2026-12-14",
     "summary": "",
     "categories": [],
     "docNumber": "",
     "effectiveAt": "",
-    "excerpt": "世界经济的潮水，总是在开放与合作中寻找航道。深圳APEC的回响未息，迈阿密G20的帷幕将启。两个大国、两场多边会议的接力和联动，承载着国际社会对确定性、稳定性和正能量的共同期待。",
+    "excerpt": "12月12日，国家主席习近平致电阿达马·巴罗，祝贺他当选连任冈比亚共和国总统。",
     "org": "要闻"
    }
   ],
   "recent": [
    {
-    "key": "gov-zuixin:https://www.gov.cn/zhengce/202612/content_7087837.htm",
-    "sourceId": "gov-zuixin",
-    "sourceName": "中国政府网 · 最新政策",
-    "short": "最新政策",
+    "key": "gov-gwy:https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
-    "url": "https://www.gov.cn/zhengce/202612/content_7087837.htm",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
     "date": "2026-12-02",
-    "summary": "",
+    "summary": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
     "categories": [],
     "docNumber": "",
     "effectiveAt": "",
     "excerpt": "为深入推进基础教育高质量发展，加快建设教育强国，经党中央、国务院同意，现提出如下意见。"
    },
    {
-    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
-    "sourceId": "gov-zuixin",
-    "sourceName": "中国政府网 · 最新政策",
-    "short": "最新政策",
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "跨境赌博防治条例",
     "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
     "date": "2026-11-30",
-    "summary": "",
+    "summary": "跨境赌博防治条例",
     "categories": [],
     "docNumber": "国令第852号",
     "effectiveAt": "2027-01-01",
@@ -264,6 +254,50 @@
  },
  "tech": {
   "items": [
+   {
+    "key": "bbc-tech:https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+    "sourceId": "bbc-tech",
+    "sourceName": "BBC Technology",
+    "short": "BBC Tech",
+    "region": "intl",
+    "kind": "tech",
+    "weight": 78,
+    "title": "Anthropic boss says 'we don't know how' AI models work",
+    "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-14",
+    "summary": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
+    "categories": [],
+    "tag": "AI",
+    "raw": 98.9,
+    "score": 138.46
+   },
+   {
+    "key": "eetimes:https://www.eetimes.com/volkswagen-to-design-in-house-chips-to-bolster-ai-sdv-platforms/",
+    "sourceId": "eetimes",
+    "sourceName": "EE Times",
+    "short": "EE Times",
+    "region": "intl",
+    "kind": "tech",
+    "weight": 74,
+    "title": "Volkswagen to Design In-house Chips to Bolster AI, SDV Platforms",
+    "url": "https://www.eetimes.com/volkswagen-to-design-in-house-chips-to-bolster-ai-sdv-platforms/",
+    "date": "2026-12-14",
+    "summary": "Lambda 51° chips for assisted driving, infotainment, and physical AI will be developed at Transparent Factory in Dresden. The post Volkswagen to Design In-house Chips to Bolster AI, SDV Platforms appeared first on EE Ti…",
+    "categories": [
+     "News",
+     "Uncategorized",
+     "ADAS",
+     "autonomous driving",
+     "Infotainment",
+     "Physical AI",
+     "Semiconductors",
+     "Silicon Saxony",
+     "Software-Defined Vehicles"
+    ],
+    "tag": "AI",
+    "raw": 96.7,
+    "score": 135.38
+   },
    {
     "key": "dramx:https://www.dramx.com/News/server/20261211-41605.html",
     "sourceId": "dramx",
@@ -282,151 +316,101 @@
     "score": 123.62
    },
    {
-    "key": "dramx:https://www.dramx.com/News/server/20261211-41604.html",
+    "key": "ithome:https://www.ithome.com/1/041/611.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "2027 北京亦庄人形机器人半马明年 4 月开跑：竞速组取消遥控操作，取消备用机器人",
+    "url": "https://www.ithome.com/1/041/611.htm",
+    "date": "2026-12-14",
+    "summary": "IT之家 12 月 14 日消息，据央视新闻报道，12 月 14 日，北京亦庄宣布将于 2027 年 4 月 18 日举办人形机器人半程马拉松和北京亦庄半程马拉松。 2027 年人形机器人半程马拉松将突出“更稳定、更安全、更自主、更拟人”四大技术导向。 竞速组取消遥控操作 ，感知、决策、执行须由机器人自己完成； 鼓励机器人跌倒后自主复位、起身 ，考验机器人动态平衡与运动控制能力；队伍可自选是否使用跟随车，选择跟随车保障将予以罚时，逐步…",
+    "categories": [],
+    "tag": "前沿",
+    "raw": 87.9,
+    "score": 101.085
+   },
+   {
+    "key": "dramx:https://www.dramx.com/News/Memory/20261214-41616.html",
     "sourceId": "dramx",
     "sourceName": "TrendForce 集邦咨询",
     "short": "集邦",
     "region": "cn",
     "kind": "tech",
     "weight": 66,
-    "title": "新华保险拟出资15亿元领投乌兰察布零碳算力基地项目",
-    "url": "https://www.dramx.com/News/server/20261211-41604.html",
+    "title": "押注浸没式液冷，建兴储存科技MTS2027谈AI存储落地",
+    "url": "https://www.dramx.com/News/Memory/20261214-41616.html",
     "date": "2026-12-14",
     "summary": "",
     "categories": [],
-    "tag": "AI",
+    "tag": "半导体",
     "raw": 88.30000000000001,
-    "score": 123.62
+    "score": 83.885
    },
    {
-    "key": "ithome:https://www.ithome.com/1/041/340.htm",
+    "key": "ithome:https://www.ithome.com/1/041/679.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "特斯拉 2026 假日更新北美推送：AI4 车型迎来 FSD V15.1.1",
-    "url": "https://www.ithome.com/1/041/340.htm",
+    "title": "内存飙涨冲击 AI 芯片成本：消息称韩企 HyperAccel 拟将加速器预期定价上调 50%",
+    "url": "https://www.ithome.com/1/041/679.htm",
     "date": "2026-12-14",
-    "summary": "IT之家 12 月 14 日消息，当地时间 12 月 13 日，特斯拉的 2026 年假日更新已正式开始向北美 AI4 车辆推送，并且附带 FSD V15.1.1 版本。 IT之家注意到，FSD V15.1.1 的更新说明中新增了“家庭车库”作为到达选项。 此次更新还允许 Grok 替驾驶员发送短信，并将 Grok 引入了搭载英特尔（Intel）芯片的 Model 3 和 Model Y 车型。 其他更新还包括：新的圣诞老人模式、超大…",
+    "summary": "IT之家 12 月 14 日消息，韩媒 THE ELEC 当地时间 11 日报道称，该国 AI ASIC 设计企业 HyperAccel 计划将其人工智能加速器新品 Bertha 的 PCIe AIC 预期定价从 5000 美元左右提升至最高 7500 美元， 涨幅达到 50% 。 Bertha 基于三星晶圆代工的 4nm 工艺，片外 LPDDR5X 缓存带宽 546GB/s，容量 128GB 或 256GB。这里提到的 5000 美…",
     "categories": [],
-    "tag": "AI",
+    "tag": "半导体",
     "raw": 87.9,
-    "score": 123.06
+    "score": 83.505
    },
    {
-    "key": "ithome:https://www.ithome.com/1/041/286.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 58,
-    "title": "微软曾在官方文件中提及 Win11 27H2，随后又悄然删除了该名称",
-    "url": "https://www.ithome.com/1/041/286.htm",
-    "date": "2026-12-13",
-    "summary": "IT之家 12 月 14 日消息，不到两周前，Windows Latest 发现了首份提及“27H2”的微软官方文档，那其实只是一份面向 PC 制造商、略显枯燥的“后量子安全启动（Secure Boot）”指导文件。但现在，微软已经删除了“27H2”的字眼，将其改称为“计划于 2027 年推出的下一次 Windows 年度功能更新”。目前没有任何迹象表明微软的计划发生了改变。 27H2 是 Windows 11 预计在 2027 年推…",
-    "categories": [],
-    "tag": "前沿",
-    "raw": 78.9,
-    "score": 90.735
-   },
-   {
-    "key": "bbc-tech:https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+    "key": "bbc-tech:https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
     "sourceId": "bbc-tech",
     "sourceName": "BBC Technology",
     "short": "BBC Tech",
     "region": "intl",
     "kind": "tech",
     "weight": 78,
-    "title": "Should India's bank customers be worried about their money?",
-    "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-13",
-    "summary": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
+    "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+    "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-14",
+    "summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
     "categories": [],
     "tag": "科技",
-    "raw": 63.900000000000006,
-    "score": 51.120000000000005
-   },
-   {
-    "key": "techcrunch:https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-    "sourceId": "techcrunch",
-    "sourceName": "TechCrunch",
-    "short": "TC",
-    "region": "intl",
-    "kind": "tech",
-    "weight": 68,
-    "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-    "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-    "date": "2026-12-13",
-    "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
-    "categories": [
-     "AI",
-     "Gadgets",
-     "Hardware",
-     "Apple"
-    ],
-    "tag": "科技",
-    "raw": 58.400000000000006,
-    "score": 46.720000000000006
-   },
-   {
-    "key": "techcrunch:https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
-    "sourceId": "techcrunch",
-    "sourceName": "TechCrunch",
-    "short": "TC",
-    "region": "intl",
-    "kind": "tech",
-    "weight": 68,
-    "title": "The best apps to make new friends right now",
-    "url": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
-    "date": "2026-12-13",
-    "summary": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.",
-    "categories": [
-     "Apps",
-     "Social",
-     "android apps",
-     "iOS apps",
-     "evergreens",
-     "Bumble BFF"
-    ],
-    "tag": "科技",
-    "raw": 58.400000000000006,
-    "score": 46.720000000000006
+    "raw": 72.9,
+    "score": 58.32000000000001
    }
   ],
   "counts": {
-   "total": 169,
-   "today": 38,
-   "semiconductor": 14,
-   "ai": 55
+   "total": 170,
+   "today": 67,
+   "semiconductor": 17,
+   "ai": 52
   }
  },
  "coop": {
   "items": [
    {
-    "key": "ithome:https://www.ithome.com/1/041/295.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
+    "key": "dramx:https://www.dramx.com/News/igbt/20261214-41612.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
     "region": "cn",
-    "kind": "合作",
-    "weight": 58,
-    "title": "特斯拉 FSD 落地南美四国，全球覆盖增至 23 国",
-    "url": "https://www.ithome.com/1/041/295.htm",
+    "kind": "机制",
+    "weight": 66,
+    "title": "CUMI与英飞凌达成合作，将在印度生产化合物半导体用碳化硅衬底晶圆",
+    "url": "https://www.dramx.com/News/igbt/20261214-41612.html",
     "date": "2026-12-14",
-    "summary": "IT之家 12 月 14 日消息，特斯拉已确认，将把 FSD 扩展至另外四个国家，阿根廷、智利、哥伦比亚和乌拉圭现已加入 FSD 可用市场的官方名单。这也是特斯拉在墨西哥推出 FSD 近两年后，首次在南美洲的四个国家开放该功能。 当地时间 12 月 10 日，特斯拉拉美地区官方账号宣布，该地区的员工现已可以使用 FSD v14 版本。次日，特斯拉正式宣布 FSD 将在这四个市场上线。 虽然特斯拉已宣布 FSD 即将登陆这四个国家，但目…",
+    "summary": "",
     "categories": [],
     "where": [
-     "阿根廷",
-     "墨西哥",
-     "拉美"
+     "印度"
     ],
-    "firms": [
-     "特斯拉"
-    ],
-    "score": 63
+    "firms": [],
+    "score": 41
    },
    {
     "key": "guancha:https://www.guancha.cn/ZhouXiaoMing/2026_12_11_911875.shtml",
@@ -448,25 +432,6 @@
     "score": 38
    },
    {
-    "key": "ithome:https://www.ithome.com/1/041/277.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "机制",
-    "weight": 58,
-    "title": "IT早报 1214：DeepSeek 等多家大模型与华为昇腾达成合作；11 月国内手机出货量同比降三成；日本相机对华出货量同比腰斩；曝魅族手机用 Flyme 一直需交钱...",
-    "url": "https://www.ithome.com/1/041/277.htm",
-    "date": "2026-12-13",
-    "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 14 日星期一，今天的重要科技资讯有： 1. DeepSeek、Kimi、MiniMax 等多家大模型厂商与华为昇腾达成合作 12 月 12 日，以“AI 新时代共建新生态”为主题的 2026 昇腾开源软件大会，在北京中关村国际创新中心成功举办。大会现场，华为副总裁、计算产品线总裁张熙伟发表致辞。IT之家注意到，除了 DeepSeek 外，其他大模型厂商也在围绕算子、推理、训练…",
-    "categories": [],
-    "where": [
-     "日本"
-    ],
-    "firms": [],
-    "score": 37
-   },
-   {
     "key": "huanqiu:https://world.huanqiu.com/article/4UPwqfnCxkd",
     "sourceId": "huanqiu",
     "sourceName": "环球网",
@@ -486,38 +451,38 @@
     "score": 36
    }
   ],
-  "total": 4,
+  "total": 3,
   "note": ""
  },
  "industry": {
   "items": [
    {
-    "key": "ithome:https://www.ithome.com/1/041/334.htm",
+    "key": "ithome:https://www.ithome.com/1/041/675.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "法拉第未来宣布退出整车制造业务！贾跃亭：辜负投资人信任，AI 递归时代重新出发",
-    "url": "https://www.ithome.com/1/041/334.htm",
+    "title": "美团创始人王兴连续 8 个交易日减持理想汽车股票，套现超 8 亿港元",
+    "url": "https://www.ithome.com/1/041/675.htm",
     "date": "2026-12-14",
-    "summary": "IT之家 12 月 14 日消息，法拉第未来（FaradayFuture，简称 FF）今日发文， 称计划整体出售整车业务及相关资产，正式退出 AI 整车制造业务 ，进一步聚焦机器人产业链 AI 技术和 AI 视舱平台应用及 Physical AI 投资控股业务。公司已正式签约某投行，面向全球发出公开竞争性出售邀请函，目前已有数家公司表达兴趣。 FF 创始人、全球 CEO 贾跃亭在投资者周报中承认辜负了投资人信任， 承诺公司回归正轨前只…",
+    "summary": "IT之家 12 月 14 日消息，据《每日经济新闻》今日报道，港交所披露的权益变动信息显示，12 月 1 日至 12 月 10 日，王兴连续 8 个交易日减持理想汽车 A 类普通股，累计减持 1,866.82 万股， 套现金额约 8.28 亿港元 （IT之家注：现汇率约合 7.07 亿元人民币） 。 其中，最近一次减持发生在 12 月 10 日，王兴以每股 41.6384 港元 （现汇率约合 35.6 元人民币） 的均价减持理想汽车 …",
     "categories": [],
     "score": 59
    },
    {
-    "key": "ithome:https://www.ithome.com/1/041/317.htm",
+    "key": "ithome:https://www.ithome.com/1/041/673.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "曝奥迪 A6L 汽车经销商端降至 26 万元起，月销不足 5000 辆",
-    "url": "https://www.ithome.com/1/041/317.htm",
+    "title": "三部门：小汽车等消费税征收环节后移后，企业不得借税收政策调整恶意调价、虚假宣传",
+    "url": "https://www.ithome.com/1/041/673.htm",
     "date": "2026-12-14",
-    "summary": "IT之家 12 月 14 日消息，据蓝鲸新闻 12 月 13 日报道， 目前经销商端 A6L 最低 26 万元起 。 懂车帝显示，2026 款奥迪 A6L 40 TFSI 豪华动感型补贴后 26.71 万元起，汽车之家同一车型报价 26.96 万元起，置换价格低至 25.66 万元。 IT之家注意到，该车型指导价为 42.79 万元， 报道中的价格较指导价优惠约 16 万元 。 奥迪经销商销售人员表示，上述 26 万元起的车型为第八代…",
+    "summary": "IT之家 12 月 14 日消息，财政部、海关总署、税务总局今日联合发布公告，自 2027 年 1 月 1 日起对小汽车、摩托车、游艇、其他贵重首饰和珠宝玉石、烟花爆竹 5 个品目的消费税征收环节进行调整。其中小汽车、摩托车、游艇、其他贵重首饰和珠宝玉石，征税环节从生产、进口环节后移至零售环节；烟花爆竹征税环节从生产环节调整为生产、批发双环节征收。 随后，财政部、海关总署、税务总局有关司负责人就调整消费税征收环节等有关事项答记者问。 …",
     "categories": [],
     "score": 59
    },
@@ -552,73 +517,30 @@
     "score": 57
    },
    {
-    "key": "guancha:https://www.guancha.cn/DiDongSheng/2026_12_14_911570.shtml",
-    "sourceId": "guancha",
-    "sourceName": "观察者网",
-    "short": "观察者",
-    "region": "cn",
+    "key": "zaobao:https://www.zaobao.com.sg/news/singapore/story20261214-10101659?ref=today-news-section-card-2",
+    "sourceId": "zaobao",
+    "sourceName": "联合早报",
+    "short": "早报",
+    "region": "intl",
     "kind": "media",
-    "weight": 60,
-    "title": "全球经济变局下，中国制造业如何通过“服务化”巩固优势？",
-    "url": "https://www.guancha.cn/DiDongSheng/2026_12_14_911570.shtml",
+    "weight": 64,
+    "title": "本地人手紧缺职业清单更新 能源化工首次入列金融退场",
+    "url": "https://www.zaobao.com.sg/news/singapore/story20261214-10101659?ref=today-news-section-card-2",
     "date": "2026-12-14",
     "summary": "",
     "categories": [],
-    "score": 54
+    "score": 56
    }
   ],
-  "total": 10,
+  "total": 16,
   "note": ""
  },
  "consensus": {
   "available": true,
-  "intlSourcesUp": 7,
+  "intlSourcesUp": 8,
   "cnSourcesUp": 7,
-  "topics": [
-   {
-    "id": "ai",
-    "label": "人工智能",
-    "zhCount": 10,
-    "enCount": 1,
-    "zh": {
-     "key": "ithome:https://www.ithome.com/1/041/338.htm",
-     "sourceId": "ithome",
-     "sourceName": "IT之家",
-     "short": "IT之家",
-     "region": "cn",
-     "kind": "tech",
-     "weight": 58,
-     "title": "Anthropic CEO 阿莫迪：研发 AI 模型时，我们并不清楚它们的运行机理",
-     "url": "https://www.ithome.com/1/041/338.htm",
-     "date": "2026-12-14",
-     "summary": "IT之家 12 月 14 日消息，Anthropic 首席执行官达里奥 · 阿莫迪（Dario Amodei）是全球最受关注的人工智能风险议题发声人之一。这家以 Claude 大模型闻名的企业，同时也在持续研发更强的 AI 系统，并在上个月跻身美国大型公开上市企业行列。 IT之家注意到，在当地时间 12 月 13 日播出的《60 分钟》节目中，阿莫迪接受了记者罗斯 · 杜萨（Ross Douthat）的专访，畅谈人工智能的机遇与隐患，…",
-     "categories": []
-    },
-    "intl": {
-     "key": "un-news:https://news.un.org/feed/view/zh/story/2026/12/1143351",
-     "sourceId": "un-news",
-     "sourceName": "联合国新闻（中文）",
-     "short": "联合国",
-     "region": "intl",
-     "kind": "official",
-     "weight": 80,
-     "title": "【专题报道 | 前方视野】人工智能介入核武器决策：人类能否守住核战争的最后防线？",
-     "url": "https://news.un.org/feed/view/zh/story/2026/12/1143351",
-     "date": "2026-12-12",
-     "summary": "据报道，2026年春季，美国与伊朗发生军事冲突期间，一名美国情报分析人员使用人工智能聊天机器人处理六份信号情报。人工智能随后给出了一个令人震惊的结论：一艘船正在通过霍尔木兹海峡，船上载有与伊朗核武器计划有关的部件。这一错误情报险些导致美国军方采取行动。当错误最终被发现时，美方的军事飞机已经升空。这一事件促使人们重新审视一个重要问题：如果人工智能在情报分析中出现错误，是否可能导致军事误判和冲突升级、甚至引发核战争？本期《前方视野》就让我…",
-     "categories": []
-    },
-    "shared": [
-     "美国",
-     "人工智能"
-    ],
-    "zt": 0,
-    "et": 0,
-    "agree": true,
-    "strength": 76
-   }
-  ],
-  "note": "境外 7 个源、境内 7 个源同时覆盖；配对规则 = 同一议题 + 共享实体，语气按标题情绪词估算。",
+  "topics": [],
+  "note": "境外 8 个源、境内 7 个源同时覆盖；配对规则 = 同一议题 + 共享实体，语气按标题情绪词估算。",
   "cnOnly": []
  },
  "health": [
@@ -628,8 +550,8 @@
    "region": "cn",
    "kind": "tech",
    "ok": true,
-   "count": 15,
-   "ms": 3283
+   "count": 16,
+   "ms": 2547
   },
   {
    "id": "gov-gwy",
@@ -638,7 +560,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 2109
+   "ms": 584
   },
   {
    "id": "gov-yaowen",
@@ -647,7 +569,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1381
+   "ms": 668
   },
   {
    "id": "gov-zuixin",
@@ -656,7 +578,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1440
+   "ms": 780
   },
   {
    "id": "guancha",
@@ -665,7 +587,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 2137
+   "ms": 1657
   },
   {
    "id": "huanqiu",
@@ -674,7 +596,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 432
+   "ms": 833
   },
   {
    "id": "ithome",
@@ -683,7 +605,7 @@
    "kind": "tech",
    "ok": true,
    "count": 40,
-   "ms": 1847
+   "ms": 809
   },
   {
    "id": "qbitai",
@@ -692,7 +614,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 4612
+   "ms": 1864
   },
   {
    "id": "sspai",
@@ -701,7 +623,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 1489
+   "ms": 1174
   },
   {
    "id": "arxiv",
@@ -710,7 +632,7 @@
    "kind": "academic",
    "ok": true,
    "count": 15,
-   "ms": 38
+   "ms": 131
   },
   {
    "id": "bbc",
@@ -718,8 +640,8 @@
    "region": "intl",
    "kind": "media",
    "ok": true,
-   "count": 29,
-   "ms": 178
+   "count": 22,
+   "ms": 196
   },
   {
    "id": "bbc-tech",
@@ -728,7 +650,7 @@
    "kind": "tech",
    "ok": true,
    "count": 21,
-   "ms": 41
+   "ms": 138
   },
   {
    "id": "eetimes",
@@ -737,7 +659,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 162
+   "ms": 275
   },
   {
    "id": "hn",
@@ -746,7 +668,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 1279
+   "ms": 388
   },
   {
    "id": "reuters",
@@ -755,7 +677,7 @@
    "kind": "media",
    "ok": false,
    "count": 0,
-   "ms": 2529,
+   "ms": 2481,
    "error": "HTTP 404"
   },
   {
@@ -765,7 +687,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 33
+   "ms": 50
   },
   {
    "id": "theverge",
@@ -774,7 +696,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 76
+   "ms": 41
   },
   {
    "id": "un-news",
@@ -783,7 +705,7 @@
    "kind": "official",
    "ok": true,
    "count": 30,
-   "ms": 32
+   "ms": 97
   },
   {
    "id": "zaobao",
@@ -792,7 +714,7 @@
    "kind": "media",
    "ok": true,
    "count": 20,
-   "ms": 143
+   "ms": 78
   }
  ]
 }
