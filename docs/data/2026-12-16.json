@@ -2,9 +2,9 @@
  "meta": {
   "date": "2026-12-16",
   "weekday": "周三",
-  "generatedAt": "2026-12-15T16:41:18.195Z",
+  "generatedAt": "2026-12-15T23:39:15.052Z",
   "mode": "ci",
-  "totalItems": 421,
+  "totalItems": 424,
   "cnSources": 9,
   "cnSourceTotal": 9,
   "intlSources": 9,
@@ -45,7 +45,7 @@
    },
    {
     "label": "科技",
-    "text": "值得记一笔：Dangerous AI incident could be we…（BBC Tech）。"
+    "text": "值得记一笔：Watch: Trying out South Korea's f…（BBC Tech）。"
    },
    {
     "label": "内外",
@@ -54,7 +54,7 @@
   ],
   "actions": [
    "1月1日（16 天后）起《生产安全事故隐患排查治理条例》施行，涉及你的部分提前看原文。",
-   "科技面值得跟进：Dangerous AI incident could…。"
+   "科技面值得跟进：Watch: Trying out South Kor…。"
   ],
   "upcoming": [
    {
@@ -80,7 +80,7 @@
   },
   {
    "label": "科技",
-   "text": "Dangerous AI incident could be weeks …（BBC Tech）"
+   "text": "Watch: Trying out South Korea's free …（BBC Tech）"
   },
   {
    "label": "合作",
@@ -95,7 +95,7 @@
   {
    "title": "生产安全事故隐患排查治理条例",
    "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
-   "short": "最新政策",
+   "short": "国务院文件",
    "affects": "行业",
    "horizon": "1 个月内",
    "text": "1月1日 起施行，主要约束机构与企业，个人短期影响有限。"
@@ -143,46 +143,46 @@
    },
    {
     "label": "技术面",
-    "text": "Dangerous AI incident could be …（AI）"
+    "text": "Watch: Trying out South Korea's…（AI）"
    }
   ]
  },
  "gov": {
-  "headline": "今天国务院层面无新增文件；最近一次文件是 昨天（12月15日）",
+  "headline": "今天国务院层面无新增文件，政府网要闻 3 条；最近一次文件是 昨天（12月15日）",
   "todayCount": 0,
-  "newsCount": 0,
+  "newsCount": 3,
   "weekCount": 2,
   "items": [
    {
-    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
-    "sourceId": "gov-zuixin",
-    "sourceName": "中国政府网 · 最新政策",
-    "short": "最新政策",
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
     "url": "https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
     "date": "2026-12-15",
-    "summary": "",
+    "summary": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
     "categories": [],
     "docNumber": "国函〔2026〕125号",
     "effectiveAt": "",
     "excerpt": "原则同意《国家重要江河（太湖）流域防洪规划》，请认真组织实施。",
-    "org": "国务院"
+    "org": "国务院文件"
    },
    {
-    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
-    "sourceId": "gov-zuixin",
-    "sourceName": "中国政府网 · 最新政策",
-    "short": "最新政策",
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "生产安全事故隐患排查治理条例",
     "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
     "date": "2026-12-15",
-    "summary": "",
+    "summary": "生产安全事故隐患排查治理条例",
     "categories": [],
     "docNumber": "国令第853号",
     "effectiveAt": "2027-01-01",
@@ -190,106 +190,124 @@
     "org": "国务院令"
    },
    {
-    "key": "gov-zuixin:https://www.gov.cn/zhengce/202612/content_7087837.htm",
-    "sourceId": "gov-zuixin",
-    "sourceName": "中国政府网 · 最新政策",
-    "short": "最新政策",
+    "key": "gov-gwy:https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
-    "url": "https://www.gov.cn/zhengce/202612/content_7087837.htm",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
     "date": "2026-12-02",
-    "summary": "",
+    "summary": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
     "categories": [],
     "docNumber": "",
     "effectiveAt": "",
     "excerpt": "为深入推进基础教育高质量发展，加快建设教育强国，经党中央、国务院同意，现提出如下意见。",
-    "org": "中共中央"
+    "org": "国务院文件"
    },
    {
-    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
-    "sourceId": "gov-zuixin",
-    "sourceName": "中国政府网 · 最新政策",
-    "short": "最新政策",
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "跨境赌博防治条例",
     "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
     "date": "2026-11-30",
-    "summary": "",
+    "summary": "跨境赌博防治条例",
     "categories": [],
     "docNumber": "国令第852号",
     "effectiveAt": "2027-01-01",
     "excerpt": "国务院第100次常务会议通过，现予公布，自2027年1月1日起施行。",
     "org": "国务院令"
+   },
+   {
+    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7089061.htm",
+    "sourceId": "gov-yaowen",
+    "sourceName": "中国政府网 · 要闻",
+    "short": "要闻",
+    "region": "cn",
+    "kind": "official",
+    "weight": 90,
+    "title": "习近平会见巴西总统卢拉",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089061.htm",
+    "date": "2026-12-16",
+    "summary": "",
+    "categories": [],
+    "docNumber": "",
+    "effectiveAt": "",
+    "excerpt": "当地时间12月15日下午，国家主席习近平在迈阿密出席二十国集团峰会期间会见巴西总统卢拉。",
+    "org": "要闻"
    }
   ],
   "recent": [
    {
-    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
-    "sourceId": "gov-zuixin",
-    "sourceName": "中国政府网 · 最新政策",
-    "short": "最新政策",
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
     "url": "https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
     "date": "2026-12-15",
-    "summary": "",
+    "summary": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
     "categories": [],
     "docNumber": "国函〔2026〕125号",
     "effectiveAt": "",
     "excerpt": "原则同意《国家重要江河（太湖）流域防洪规划》，请认真组织实施。"
    },
    {
-    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
-    "sourceId": "gov-zuixin",
-    "sourceName": "中国政府网 · 最新政策",
-    "short": "最新政策",
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "生产安全事故隐患排查治理条例",
     "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
     "date": "2026-12-15",
-    "summary": "",
+    "summary": "生产安全事故隐患排查治理条例",
     "categories": [],
     "docNumber": "国令第853号",
     "effectiveAt": "2027-01-01",
     "excerpt": "国务院第102次常务会议通过，现予公布，自2027年1月1日起施行。"
    },
    {
-    "key": "gov-zuixin:https://www.gov.cn/zhengce/202612/content_7087837.htm",
-    "sourceId": "gov-zuixin",
-    "sourceName": "中国政府网 · 最新政策",
-    "short": "最新政策",
+    "key": "gov-gwy:https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
-    "url": "https://www.gov.cn/zhengce/202612/content_7087837.htm",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
     "date": "2026-12-02",
-    "summary": "",
+    "summary": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
     "categories": [],
     "docNumber": "",
     "effectiveAt": "",
     "excerpt": "为深入推进基础教育高质量发展，加快建设教育强国，经党中央、国务院同意，现提出如下意见。"
    },
    {
-    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
-    "sourceId": "gov-zuixin",
-    "sourceName": "中国政府网 · 最新政策",
-    "short": "最新政策",
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "跨境赌博防治条例",
     "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
     "date": "2026-11-30",
-    "summary": "",
+    "summary": "跨境赌博防治条例",
     "categories": [],
     "docNumber": "国令第852号",
     "effectiveAt": "2027-01-01",
@@ -302,34 +320,34 @@
  "tech": {
   "items": [
    {
-    "key": "bbc-tech:https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
+    "key": "bbc-tech:https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
     "sourceId": "bbc-tech",
     "sourceName": "BBC Technology",
     "short": "BBC Tech",
     "region": "intl",
     "kind": "tech",
     "weight": 78,
-    "title": "Dangerous AI incident could be weeks away, warns PM",
-    "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
+    "title": "Watch: Trying out South Korea's free official AI chatbot",
+    "url": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-15",
-    "summary": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.",
+    "summary": "Seoul correspondent Jake Kwon gives the government-backed \"AI for All\" service a go.",
     "categories": [],
     "tag": "AI",
     "raw": 89.9,
     "score": 125.86
    },
    {
-    "key": "bbc-tech:https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss",
+    "key": "bbc-tech:https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
     "sourceId": "bbc-tech",
     "sourceName": "BBC Technology",
     "short": "BBC Tech",
     "region": "intl",
     "kind": "tech",
     "weight": 78,
-    "title": "Karan Johar on ending 'Koffee', single parenting and AI",
-    "url": "https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss",
+    "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+    "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-15",
-    "summary": "The BBC's Rajini Vaidyanathan sat down with the director-producer behind dozens of hit romance and drama films.",
+    "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
     "categories": [],
     "tag": "AI",
     "raw": 89.9,
@@ -351,40 +369,6 @@
     "tag": "AI",
     "raw": 88.30000000000001,
     "score": 123.62
-   },
-   {
-    "key": "ithome:https://www.ithome.com/1/042/468.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 58,
-    "title": "宇树科技拟使用不超 35 亿元闲置募集资金进行现金管理，可在 12 个月内循环滚动使用",
-    "url": "https://www.ithome.com/1/042/468.htm",
-    "date": "2026-12-15",
-    "summary": "IT之家 12 月 15 日消息，宇树科技今日发布公告，宣布将使用最高不超过 35 亿元的部分闲置募集资金（含超募资金）进行阶段性现金管理。该额度为阶段性现金管理上限，随着募投项目投入将相应减少。 公告称，公司募投项目拟分二至三年投入。四个项目合计拟投入募集资金 420,171.12 万元，涵盖智能机器人模型研发、机器人本体研发、新型智能机器人产品开发及制造基地建设。 IT之家注：宇树科技首次公开发行 4044.6434 万股，发行价…",
-    "categories": [],
-    "tag": "前沿",
-    "raw": 78.9,
-    "score": 90.735
-   },
-   {
-    "key": "ithome:https://www.ithome.com/1/042/465.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 58,
-    "title": "量子计算公司 Quantinuum 向 Monarch Quantum 投资 4000 万美元，加码美国光子技术供应链",
-    "url": "https://www.ithome.com/1/042/465.htm",
-    "date": "2026-12-15",
-    "summary": "IT之家 12 月 15 日消息，量子计算公司 Quantinuum 宣布向先进光子技术开发商及制造商 Monarch Quantum 战略投资 4,000 万美元 （IT之家注：现汇率约合 2.68 亿元人民币） 。此次投资采用优先有担保可转换票据的形式， 并可追加投资 2,000 万美元 （现汇率约合 1.34 亿元人民币） 。 IT之家了解到，此次深化合作建立在双方此前为 Apollo 开发激光光源引擎的基础之上。作为参考，Ap…",
-    "categories": [],
-    "tag": "前沿",
-    "raw": 78.9,
-    "score": 90.735
    },
    {
     "key": "dramx:https://www.dramx.com/News/Memory/20261215-41622.html",
@@ -417,19 +401,53 @@
     "summary": "Oracle confirmed on Monday that Microsoft wound down a large contract to use Oracle's cloud. But the database giant says it had the last, profitable laugh.",
     "categories": [
      "Enterprise",
-     "TC",
+     "Microsoft",
      "oracle"
     ],
     "tag": "半导体",
     "raw": 84.4,
     "score": 80.18
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/042/534.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "IT早报 1216：DeepSeek 用华为加速卡算子效率升至 3.57 倍；曝小米 SU7 加长版 SU9 现身北京通州；曝红果短剧试水付费免广告...",
+    "url": "https://www.ithome.com/1/042/534.htm",
+    "date": "2026-12-15",
+    "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 16 日星期三，今天的重要科技资讯有： 1. 国产 AI 算力新引擎：DeepSeek 携手华为开发评测集，昇腾效率暴涨 3.57 倍 在 12 月 14 日发布的公告中，深度求索（DeepSeek）公司首次明确在英伟达和华为加速卡上联合训练 DeepSeek-V4.1-Flash-1214 模型。>> 查看详情 2. 消息称小米 SU7 加长版（SU9）现身北京市通州区，支持…",
+    "categories": [],
+    "tag": "半导体",
+    "raw": 78.9,
+    "score": 74.955
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/042/530.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "谷歌发布 Gemini Decision 2 前沿决策模型：时延更低，定价不变",
+    "url": "https://www.ithome.com/1/042/530.htm",
+    "date": "2026-12-15",
+    "summary": "IT之家 12 月 16 日消息，谷歌 DeepMind 于当地时间 12 月 15 日发布了 Gemini Decision 2，这是其前沿决策模型的最新升级版本。目前，该模型已通过 Google AI Studio 中的 Gemini Decisions API 提供，并在“Gemini for business”中开放公开预览。 在 Artificial Analysis Decision Index（人工智能分析决策指数）基准…",
+    "categories": [],
+    "tag": "产品",
+    "raw": 78.9,
+    "score": 67.065
    }
   ],
   "counts": {
-   "total": 169,
-   "today": 15,
-   "semiconductor": 16,
-   "ai": 53
+   "total": 171,
+   "today": 16,
+   "semiconductor": 19,
+   "ai": 57
   }
  },
  "coop": {
@@ -473,28 +491,9 @@
     ],
     "firms": [],
     "score": 37
-   },
-   {
-    "key": "ithome:https://www.ithome.com/1/042/465.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "投资",
-    "weight": 58,
-    "title": "量子计算公司 Quantinuum 向 Monarch Quantum 投资 4000 万美元，加码美国光子技术供应链",
-    "url": "https://www.ithome.com/1/042/465.htm",
-    "date": "2026-12-15",
-    "summary": "IT之家 12 月 15 日消息，量子计算公司 Quantinuum 宣布向先进光子技术开发商及制造商 Monarch Quantum 战略投资 4,000 万美元 （IT之家注：现汇率约合 2.68 亿元人民币） 。此次投资采用优先有担保可转换票据的形式， 并可追加投资 2,000 万美元 （现汇率约合 1.34 亿元人民币） 。 IT之家了解到，此次深化合作建立在双方此前为 Apollo 开发激光光源引擎的基础之上。作为参考，Ap…",
-    "categories": [],
-    "where": [
-     "美国"
-    ],
-    "firms": [],
-    "score": 22
    }
   ],
-  "total": 3,
+  "total": 2,
   "note": ""
  },
  "industry": {
@@ -530,21 +529,6 @@
     "score": 57
    },
    {
-    "key": "zaobao:https://www.zaobao.com.sg/news/world/story20261215-10159682",
-    "sourceId": "zaobao",
-    "sourceName": "联合早报",
-    "short": "早报",
-    "region": "intl",
-    "kind": "media",
-    "weight": 64,
-    "title": "高市G20与习近平握手 但发言时对中方严控稀土出口暗表不满",
-    "url": "https://www.zaobao.com.sg/news/world/story20261215-10159682",
-    "date": "2026-12-16",
-    "summary": "",
-    "categories": [],
-    "score": 56
-   },
-   {
     "key": "ithome:https://www.ithome.com/1/042/512.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
@@ -560,22 +544,37 @@
     "score": 51
    },
    {
-    "key": "ithome:https://www.ithome.com/1/042/467.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
+    "key": "guancha:https://www.guancha.cn/DiDongSheng/2026_12_14_911570.shtml",
+    "sourceId": "guancha",
+    "sourceName": "观察者网",
+    "short": "观察者",
+    "region": "cn",
+    "kind": "media",
+    "weight": 60,
+    "title": "全球经济变局下，中国制造业如何通过“服务化”巩固优势？",
+    "url": "https://www.guancha.cn/DiDongSheng/2026_12_14_911570.shtml",
+    "date": "2026-12-14",
+    "summary": "",
+    "categories": [],
+    "score": 38
+   },
+   {
+    "key": "sspai:https://sspai.com/post/118271",
+    "sourceId": "sspai",
+    "sourceName": "少数派",
+    "short": "少数派",
     "region": "cn",
     "kind": "tech",
-    "weight": 58,
-    "title": "甘肃会宁发生 5.8 级地震，长城汽车宣布捐赠 20 辆皮卡驰援一线",
-    "url": "https://www.ithome.com/1/042/467.htm",
-    "date": "2026-12-15",
-    "summary": "IT之家 12 月 15 日消息，据中国地震台网正式测定，2026 年 12 月 14 日 5 时 13 分，在甘肃白银市会宁县（北纬 35.79 度，东经 105.38 度）发生 5.8 级地震，震源深度 10 公里。 长城汽车今日宣布， 通过中国红十字会总会捐赠 20 辆皮卡驰援一线 ，以可靠运力陪伴灾区同胞度过寒冬。同时， 也为奔赴灾区救援的长城汽车车主提供免费车辆检测服务 。 IT之家从央视新闻报道获悉，此次地震是一次逆冲型破…",
+    "weight": 42,
+    "title": "我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告",
+    "url": "https://sspai.com/post/118271",
+    "date": "2026-12-13",
+    "summary": "如果一台设备在物理上属于你，在软件和固件层面却始终由厂商决定你能做什么，那么你究竟拥有了这台设备的多少？ 查看全文",
     "categories": [],
-    "score": 51
+    "score": 27
    }
   ],
-  "total": 9,
+  "total": 7,
   "note": ""
  },
  "consensus": {
@@ -594,7 +593,7 @@
    "kind": "tech",
    "ok": true,
    "count": 16,
-   "ms": 4443
+   "ms": 2119
   },
   {
    "id": "gov-gwy",
@@ -603,7 +602,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1887
+   "ms": 818
   },
   {
    "id": "gov-yaowen",
@@ -612,7 +611,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1291
+   "ms": 1007
   },
   {
    "id": "gov-zuixin",
@@ -621,7 +620,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1343
+   "ms": 1047
   },
   {
    "id": "guancha",
@@ -630,7 +629,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 2414
+   "ms": 1289
   },
   {
    "id": "huanqiu",
@@ -639,7 +638,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 3036
+   "ms": 691
   },
   {
    "id": "ithome",
@@ -648,7 +647,7 @@
    "kind": "tech",
    "ok": true,
    "count": 40,
-   "ms": 1680
+   "ms": 1197
   },
   {
    "id": "qbitai",
@@ -657,7 +656,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 4163
+   "ms": 1876
   },
   {
    "id": "sspai",
@@ -666,7 +665,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 1718
+   "ms": 985
   },
   {
    "id": "arxiv",
@@ -675,7 +674,7 @@
    "kind": "academic",
    "ok": true,
    "count": 15,
-   "ms": 148
+   "ms": 143
   },
   {
    "id": "bbc",
@@ -683,8 +682,8 @@
    "region": "intl",
    "kind": "media",
    "ok": true,
-   "count": 24,
-   "ms": 207
+   "count": 25,
+   "ms": 217
   },
   {
    "id": "bbc-tech",
@@ -693,7 +692,7 @@
    "kind": "tech",
    "ok": true,
    "count": 21,
-   "ms": 214
+   "ms": 144
   },
   {
    "id": "eetimes",
@@ -702,7 +701,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 124
+   "ms": 308
   },
   {
    "id": "hn",
@@ -711,7 +710,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 1275
+   "ms": 1447
   },
   {
    "id": "reuters",
@@ -720,7 +719,7 @@
    "kind": "media",
    "ok": false,
    "count": 0,
-   "ms": 2596,
+   "ms": 2776,
    "error": "HTTP 404"
   },
   {
@@ -730,7 +729,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 1032
+   "ms": 42
   },
   {
    "id": "theverge",
@@ -739,7 +738,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 74
+   "ms": 112
   },
   {
    "id": "un-news",
@@ -748,7 +747,7 @@
    "kind": "official",
    "ok": true,
    "count": 30,
-   "ms": 40
+   "ms": 801
   },
   {
    "id": "zaobao",
@@ -756,8 +755,8 @@
    "region": "intl",
    "kind": "media",
    "ok": true,
-   "count": 15,
-   "ms": 158
+   "count": 17,
+   "ms": 202
   }
  ]
 }
