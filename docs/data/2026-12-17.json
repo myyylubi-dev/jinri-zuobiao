@@ -2,9 +2,9 @@
  "meta": {
   "date": "2026-12-17",
   "weekday": "周四",
-  "generatedAt": "2026-12-16T19:58:58.729Z",
+  "generatedAt": "2026-12-17T03:10:39.778Z",
   "mode": "ci",
-  "totalItems": 426,
+  "totalItems": 428,
   "cnSources": 9,
   "cnSourceTotal": 9,
   "intlSources": 9,
@@ -12,36 +12,24 @@
   "schema": 1
  },
  "day": {
-  "type": "前瞻性一天",
+  "type": "正常一天",
   "dist": {
-   "normal": 33,
+   "normal": 54,
    "possibility": 0,
-   "foresight": 67
+   "foresight": 46
   },
   "score": {
-   "sF": 72,
+   "sF": 40,
    "sP": 0,
-   "sN": 35
+   "sN": 46
   },
-  "oneLine": "今天的关键词是「倒计时」：有明确的未来时间点，现在就把日程往前排更划算。",
+  "oneLine": "今天没有新的国务院文件，科技面是产业与产品消息，内外共识落在既有议题上。对普通人来说，是照常过的一天。",
   "signals": [
    {
     "bucket": "foresight",
     "w": 12.8,
     "text": "1月1日（15 天后）起施行：生产安全事故隐患排查治理条例",
     "tag": "policy-effective"
-   },
-   {
-    "bucket": "foresight",
-    "w": 8,
-    "text": "技术节点：北汽 L3 级自动驾驶上路通行试点运营满一周年：累计订单里程破…",
-    "tag": "tech-anchor"
-   },
-   {
-    "bucket": "foresight",
-    "w": 8,
-    "text": "技术节点：山东大学成立全国首个工程机器人系，首届新工科实验班已招收 30…",
-    "tag": "tech-anchor"
    },
    {
     "bucket": "foresight",
@@ -57,16 +45,16 @@
    },
    {
     "label": "科技",
-    "text": "值得记一笔：Trump closes G20 summit saying Pu…（BBC）。"
+    "text": "值得记一笔：Microsoft and Amazon join Trump's…（BBC Tech）。"
    },
    {
     "label": "内外",
-    "text": "同一件事两边都在说：地缘冲突。境内 2 条、境外 2 条，语气基本同向。"
+    "text": "同一件事两边都在说：地缘冲突。境内 1 条、境外 2 条，语气基本同向。"
    }
   ],
   "actions": [
    "1月1日（15 天后）起《生产安全事故隐患排查治理条例》施行，涉及你的部分提前看原文。",
-   "科技面值得跟进：Trump closes G20 summit say…。"
+   "科技面值得跟进：Microsoft and Amazon join T…。"
   ],
   "upcoming": [
    {
@@ -92,19 +80,19 @@
   },
   {
    "label": "科技",
-   "text": "Trump closes G20 summit saying Putin …（BBC）"
+   "text": "Microsoft and Amazon join Trump's AI …（BBC Tech）"
   },
   {
    "label": "合作",
-   "text": "苹果与美光扩大合作：斥资约 85 亿美元采购首个美国制造 LPDDR5X …（IT之家）"
+   "text": "运筹帷幄谋大势 自信从容显担当——习近平主席赴美国出席二十国集团领导人第二…（要闻）"
   },
   {
    "label": "产业",
-   "text": "‌订单供不应求！MLCC龙头：1万亿日元扩产不是上限（集邦）"
+   "text": "宝马第六代电动汽车频繁高强度快充会被限制充电功率，歇几天才能恢复（IT之家）"
   },
   {
    "label": "内外",
-   "text": "地缘冲突：境内 2 条 / 境外 2 条，语气同向"
+   "text": "地缘冲突：境内 1 条 / 境外 2 条，语气同向"
   }
  ],
  "impact": [
@@ -117,9 +105,9 @@
    "text": "1月1日 起施行，主要约束机构与企业，个人短期影响有限。"
   },
   {
-   "title": "苹果与美光扩大合作：斥资约 85 亿美元采购首个美国制造 LPDDR5X 内存，用于其自研 5G 基带",
-   "url": "https://www.ithome.com/1/043/155.htm",
-   "short": "IT之家",
+   "title": "运筹帷幄谋大势 自信从容显担当——习近平主席赴美国出席二十国集团领导人第二十一次峰会把脉世界经济、促进大国互动、共商全球治理、共谋发展合作",
+   "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089199.htm",
+   "short": "要闻",
    "affects": "行业",
    "horizon": "1-3 个月",
    "text": "规则与机制先动，价格和供给要过一段才传到终端。"
@@ -151,22 +139,22 @@
   "pro": [
    {
     "label": "产业面",
-    "text": "‌订单供不应求！MLCC龙头：1万亿日元扩产不是上限（集邦）"
+    "text": "宝马第六代电动汽车频繁高强度快充会被限制充电功率，歇几天才能恢复（IT之家）"
    },
    {
     "label": "对外",
-    "text": "苹果与美光扩大合作：斥资约 85 亿美元采购首个美国制造 LP…｜机制类 · 美国、苹果"
+    "text": "运筹帷幄谋大势 自信从容显担当——习近平主席赴美国出席二十国集…｜机制类 · 美国"
    },
    {
     "label": "技术面",
-    "text": "Trump closes G20 summit saying …（AI）"
+    "text": "Microsoft and Amazon join Trump…（AI）"
    }
   ]
  },
  "gov": {
-  "headline": "今天国务院层面无新增文件；最近一次文件是 2 天前（12月15日）",
+  "headline": "今天国务院层面无新增文件，政府网要闻 5 条；最近一次文件是 2 天前（12月15日）",
   "todayCount": 0,
-  "newsCount": 0,
+  "newsCount": 5,
   "weekCount": 2,
   "items": [
    {
@@ -240,6 +228,24 @@
     "effectiveAt": "2027-01-01",
     "excerpt": "国务院第100次常务会议通过，现予公布，自2027年1月1日起施行。",
     "org": "国务院令"
+   },
+   {
+    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7089223.htm",
+    "sourceId": "gov-yaowen",
+    "sourceName": "中国政府网 · 要闻",
+    "short": "要闻",
+    "region": "cn",
+    "kind": "official",
+    "weight": 90,
+    "title": "《习近平谈治国理政》第五卷5种民族文字版出版发行",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089223.htm",
+    "date": "2026-12-17",
+    "summary": "",
+    "categories": [],
+    "docNumber": "",
+    "effectiveAt": "",
+    "excerpt": "《习近平谈治国理政》第五卷蒙古文、藏文、维吾尔文、哈萨克文、朝鲜文等5种民族文字版，近日由中国民族语文翻译中心（局）翻译，民族出版社出版，面向全国发行。",
+    "org": "要闻"
    }
   ],
   "recent": [
@@ -318,21 +324,21 @@
  "tech": {
   "items": [
    {
-    "key": "bbc:https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-    "sourceId": "bbc",
-    "sourceName": "BBC World",
-    "short": "BBC",
+    "key": "bbc-tech:https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+    "sourceId": "bbc-tech",
+    "sourceName": "BBC Technology",
+    "short": "BBC Tech",
     "region": "intl",
-    "kind": "media",
-    "weight": 82,
-    "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-    "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-16",
-    "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
+    "kind": "tech",
+    "weight": 78,
+    "title": "Microsoft and Amazon join Trump's AI accord as tech boss warns of mounting cyber-attacks",
+    "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-17",
+    "summary": "It comes as Microsoft boss Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
     "categories": [],
     "tag": "AI",
-    "raw": 92.1,
-    "score": 128.94
+    "raw": 98.9,
+    "score": 138.46
    },
    {
     "key": "bbc-tech:https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
@@ -344,74 +350,79 @@
     "weight": 78,
     "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
     "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
     "categories": [],
     "tag": "AI",
-    "raw": 89.9,
-    "score": 125.86
+    "raw": 98.9,
+    "score": 138.46
    },
    {
-    "key": "bbc-tech:https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
-    "sourceId": "bbc-tech",
-    "sourceName": "BBC Technology",
-    "short": "BBC Tech",
+    "key": "techcrunch:https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+    "sourceId": "techcrunch",
+    "sourceName": "TechCrunch",
+    "short": "TC",
     "region": "intl",
     "kind": "tech",
-    "weight": 78,
-    "title": "'Deepfake' among 100 new AI terms developed for BSL users",
-    "url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-16",
-    "summary": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
-    "categories": [],
+    "weight": 68,
+    "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+    "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+    "date": "2026-12-17",
+    "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+    "categories": [
+     "AI",
+     "agents",
+     "Meta",
+     "muse"
+    ],
     "tag": "AI",
-    "raw": 89.9,
-    "score": 125.86
+    "raw": 93.4,
+    "score": 130.76
    },
    {
-    "key": "ithome:https://www.ithome.com/1/043/159.htm",
+    "key": "ithome:https://www.ithome.com/1/043/220.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "北汽 L3 级自动驾驶上路通行试点运营满一周年：累计订单里程破 20.8 万公里，0 违章、0 事故",
-    "url": "https://www.ithome.com/1/043/159.htm",
-    "date": "2026-12-16",
-    "summary": "IT之家 12 月 16 日消息，北汽集团今日宣布， 北汽 L3 级自动驾驶上路通行试点运营满一周年 。 据介绍，截至 2026 年 12 月 15 日，北汽 L3 级自动驾驶累计订单里程突破 20.8 万公里，累计服务订单 7063 单， 实现 0 违章、0 事故 。 据IT之家此前报道，去年 12 月 23 日，首批 L3 级高速公路自动驾驶车辆专用号牌由北京市公安局交通管理局正式发放给北京出行汽车服务有限公司名下的三辆北汽极狐智…",
+    "title": "印度公布军用人形机器人",
+    "url": "https://www.ithome.com/1/043/220.htm",
+    "date": "2026-12-17",
+    "summary": "IT之家 12 月 17 日消息，据印度《经济时报》当地时间 12 月 16 日报道，在印度“胜利日”庆祝前夕，陆军参谋长 Dhiraj Seth（迪拉杰 · 塞思）将军的官邸内展出了一批武装机器人及先进军事技术。 总部位于印度班加罗尔的初创公司“通用自主”所研发的 人形机器人“塔拉”亮相 ，现场同时展出的还有机器骡、无人机及其他各类防务装备。 从视频可以看到，持枪的人形机器人在展览现场来回走动，还有一款背着枪的四足机器人，展品背后的…",
     "categories": [],
     "tag": "前沿",
-    "raw": 78.9,
-    "score": 90.735
+    "raw": 87.9,
+    "score": 101.085
    },
    {
-    "key": "ithome:https://www.ithome.com/1/043/145.htm",
+    "key": "ithome:https://www.ithome.com/1/043/219.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "山东大学成立全国首个工程机器人系，首届新工科实验班已招收 30 人",
-    "url": "https://www.ithome.com/1/043/145.htm",
-    "date": "2026-12-16",
-    "summary": "IT之家 12 月 16 日消息，山东大学齐鲁交通学院今日宣布，山东大学工程机器人系 12 月 6 日在济南正式揭牌成立。这是全国首个以“工程机器人”命名的院系，依托山东大学齐鲁交通学院建设。 工程机器人系将机器人技术、人工智能、感知控制与土木、机械等学科交叉融合，面向隧道掘进、桥梁架设、道路铺装、建筑建造等工程场景，承担勘探、施工、检测、运维等任务。IT之家注：工程机器人不同于通用工业机器人，其作业环境以施工现场为主，对极端环境适应…",
+    "title": "特斯拉申请加州无人驾驶路测许可，推进 Robotaxi 落地",
+    "url": "https://www.ithome.com/1/043/219.htm",
+    "date": "2026-12-17",
+    "summary": "IT之家 12 月 17 日消息，特斯拉已向加州申请无人驾驶车辆公共道路测试许可，这是该州推出商业化自动驾驶出租车（Robotaxi）服务漫长监管流程中的第二步。 该申请已提交给加州机动车管理局（DMV），该机构负责监管该州自动驾驶车辆的测试与部署。 DMV 向 TechCrunch 证实特斯拉已提交申请，并表示这是目前唯一正在审核的无人驾驶测试许可。 DMV 发言人乔纳森 · 格罗夫曼（Jonathan Groveman）在电子邮件…",
     "categories": [],
     "tag": "前沿",
-    "raw": 78.9,
-    "score": 90.735
+    "raw": 87.9,
+    "score": 101.085
    },
    {
-    "key": "dramx:https://www.dramx.com/News/made-sealing/20261216-41629.html",
+    "key": "dramx:https://www.dramx.com/News/AI/20261217-41634.html",
     "sourceId": "dramx",
     "sourceName": "TrendForce 集邦咨询",
     "short": "集邦",
     "region": "cn",
     "kind": "tech",
     "weight": 66,
-    "title": "国内晶圆厂，增资不超过22.5亿元",
-    "url": "https://www.dramx.com/News/made-sealing/20261216-41629.html",
+    "title": "国产GPU完成具身智能模型2万步零中断训练",
+    "url": "https://www.dramx.com/News/AI/20261217-41634.html",
     "date": "2026-12-17",
     "summary": "",
     "categories": [],
@@ -420,15 +431,15 @@
     "score": 83.885
    },
    {
-    "key": "dramx:https://www.dramx.com/News/AI/20261216-41628.html",
+    "key": "dramx:https://www.dramx.com/News/made-sealing/20261217-41633.html",
     "sourceId": "dramx",
     "sourceName": "TrendForce 集邦咨询",
     "short": "集邦",
     "region": "cn",
     "kind": "tech",
     "weight": 66,
-    "title": "MTS2027对话时创意：穿越周期，全链条切入企业级存储",
-    "url": "https://www.dramx.com/News/AI/20261216-41628.html",
+    "title": "三星将美国得州投资额提高至1330亿美元，计划新增3座先进芯片工厂",
+    "url": "https://www.dramx.com/News/made-sealing/20261217-41633.html",
     "date": "2026-12-17",
     "summary": "",
     "categories": [],
@@ -438,81 +449,148 @@
    }
   ],
   "counts": {
-   "total": 176,
-   "today": 17,
-   "semiconductor": 20,
-   "ai": 66
+   "total": 178,
+   "today": 62,
+   "semiconductor": 21,
+   "ai": 63
   }
  },
  "coop": {
   "items": [
    {
-    "key": "ithome:https://www.ithome.com/1/043/155.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
+    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7089199.htm",
+    "sourceId": "gov-yaowen",
+    "sourceName": "中国政府网 · 要闻",
+    "short": "要闻",
     "region": "cn",
     "kind": "机制",
-    "weight": 58,
-    "title": "苹果与美光扩大合作：斥资约 85 亿美元采购首个美国制造 LPDDR5X 内存，用于其自研 5G 基带",
-    "url": "https://www.ithome.com/1/043/155.htm",
-    "date": "2026-12-16",
-    "summary": "IT之家 12 月 16 日消息，苹果与美光科技今晚宣布达成一系列战略协议，扩大双方长期合作。 首先，双方将共同开发用于苹果自研 5G 蜂窝调制解调器的内存解决方案，并计划由美光位于美国弗吉尼亚州马纳萨斯的工厂负责生产。 根据苹果官方公告，此次合作涉及约 85 亿美元 （IT之家注：现汇率约合 570.12 亿元人民币） 的直接财务承诺，主要用于采购美光生产的内存产品。 此次合作的内存产品将采用美光 1α 制程技术，使用 LPDDR5…",
+    "weight": 90,
+    "title": "运筹帷幄谋大势 自信从容显担当——习近平主席赴美国出席二十国集团领导人第二十一次峰会把脉世界经济、促进大国互动、共商全球治理、共谋发展合作",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089199.htm",
+    "date": "2026-12-17",
+    "summary": "",
     "categories": [],
     "where": [
      "美国"
     ],
-    "firms": [
-     "苹果"
-    ],
-    "score": 47
+    "firms": [],
+    "score": 53
    },
    {
-    "key": "ithome:https://www.ithome.com/1/043/135.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "投资",
-    "weight": 58,
-    "title": "大众批准奥迪投资 40 亿美元在美国建厂，年产能预计约 20 万辆",
-    "url": "https://www.ithome.com/1/043/135.htm",
-    "date": "2026-12-16",
-    "summary": "IT之家 12 月 16 日消息，当地时间 12 月 16 日，奥迪宣布，大众汽车集团监事会已一致批准在美国佐治亚州建设一座奥迪制造工厂。 据介绍，奥迪的主要竞争对手在美国销售的车辆中，约有 50% 是在当地生产的；而奥迪目前在美国市场销售的所有车辆均依赖进口。这使得奥迪每年面临约 10 亿欧元 （IT之家注：现汇率约合 72.1 亿元人民币） 的关税负担。通过本土化生产，奥迪旨在降低贸易壁垒和汇率波动带来的风险。 奥迪计划向佐治亚州…",
-    "categories": [],
-    "where": [
-     "美国"
-    ],
-    "firms": [
-     "大众"
-    ],
-    "score": 47
-   },
-   {
-    "key": "zaobao:https://www.zaobao.com.sg/news/singapore/story20261216-10154885?ref=today-news-section-card-2",
+    "key": "zaobao:https://www.zaobao.com.sg/news/world/story20261217-10166737",
     "sourceId": "zaobao",
     "sourceName": "联合早报",
     "short": "早报",
     "region": "intl",
     "kind": "机制",
     "weight": 64,
-    "title": "黄循财总理访加拿大 两国交换经济伙伴框架深化合作",
-    "url": "https://www.zaobao.com.sg/news/singapore/story20261216-10154885?ref=today-news-section-card-2",
+    "title": "亚马逊微软将签署白宫超级智能协议 承诺加强AI安全监管",
+    "url": "https://www.zaobao.com.sg/news/world/story20261217-10166737",
     "date": "2026-12-17",
     "summary": "",
     "categories": [],
-    "where": [
-     "加拿大"
+    "where": [],
+    "firms": [
+     "微软",
+     "亚马逊"
     ],
-    "firms": [],
-    "score": 40
+    "score": 52
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/043/223.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "投资",
+    "weight": 58,
+    "title": "新增 3 座先进制程逻辑晶圆厂：三星电子追加 960 亿美元得州半导体投资",
+    "url": "https://www.ithome.com/1/043/223.htm",
+    "date": "2026-12-17",
+    "summary": "IT之家 12 月 17 日消息，三星电子当地时间 15 日宣布将向其美国得克萨斯州先进半导体制造项目 追加投资 960 亿美元 （IT之家注：现汇率约合 6,443.42 亿元人民币） ，使投资总额达到 1,330 亿美元 （现汇率约合 8,926.83 亿元人民币） 。 三星电子表示，此举是该公司持续致力于加强美国半导体生态系统、强化供应链，并将下一代制造工艺更贴近美国客户的承诺的一部分。 三星此次计划将 750 亿美元用于 在泰…",
+    "categories": [],
+    "where": [
+     "美国"
+    ],
+    "firms": [
+     "三星"
+    ],
+    "score": 47
+   },
+   {
+    "key": "dramx:https://www.dramx.com/News/Memory/20261217-41632.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
+    "kind": "机制",
+    "weight": 66,
+    "title": "苹果与美光达成约85亿美元内存合作，马纳萨斯工厂拟2028年投产",
+    "url": "https://www.dramx.com/News/Memory/20261217-41632.html",
+    "date": "2026-12-17",
+    "summary": "",
+    "categories": [],
+    "where": [],
+    "firms": [
+     "苹果"
+    ],
+    "score": 43
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/043/236.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "投资",
+    "weight": 58,
+    "title": "股神巴菲特生前为何没投英伟达？伯克希尔前投资经理揭秘“未达投资门槛”",
+    "url": "https://www.ithome.com/1/043/236.htm",
+    "date": "2026-12-17",
+    "summary": "IT之家 12 月 17 日消息，当地时间 15 日，曾在伯克希尔 · 哈撒韦任职投资经理 15 年、后转投摩根大通并执掌该行战略投资部门的托德 · 康布斯在播客节目《Invest Like the Best》中回忆，在巴菲特生前，有时一年要评估数百笔交易，用的方法却很简单，主要看三点， 业务好不好、管理层水平如何、估值高低 。 “95% 以上都是定性分析，所以很少看数字。要我用一句话来概括，那就是‘ 五年后，这家企业会是什么样子？ …",
+    "categories": [],
+    "where": [],
+    "firms": [
+     "英伟达"
+    ],
+    "score": 39
    }
   ],
-  "total": 3,
+  "total": 9,
   "note": ""
  },
  "industry": {
   "items": [
+   {
+    "key": "ithome:https://www.ithome.com/1/043/238.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "宝马第六代电动汽车频繁高强度快充会被限制充电功率，歇几天才能恢复",
+    "url": "https://www.ithome.com/1/043/238.htm",
+    "date": "2026-12-17",
+    "summary": "IT之家 12 月 17 日消息，宝马（BMW）已证实，其第六代（Gen6）电动汽车在电池频繁经历高强度快充时，会暂时降低直流（DC）充电功率。 IT之家注意到，宝马当地时间 12 月 16 日在对该系统的解释中表示，频繁使用大功率充电（HPC）会延长常规的 10% 至 80% 充电时间，而在经过几天的温和充电后，充电速度将完全恢复。宝马将 HPC 定义为快速直流充电，通常功率在 150 kW 到 400 kW 或更高。 第六代（Ge…",
+    "categories": [],
+    "score": 59
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/043/218.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "鸿海与波兰政府支持的 EMP 成立合资公司，打造该国首款自主研发电动汽车",
+    "url": "https://www.ithome.com/1/043/218.htm",
+    "date": "2026-12-17",
+    "summary": "IT之家 12 月 17 日消息，据台媒《经济日报》今天（17 日）上午报道，鸿海集团与波兰政府支持的 ElectroMobility Poland（EMP）宣布，双方将成立一家 资本总额达 18 亿欧元 （IT之家注：现汇率约合 129.28 亿元人民币） 的电动汽车合资公司 。波兰政府推动首款在本土完成设计、研发和生产的电动乘用车上市的计划由此迈出关键一步。 合资公司名为 EMP Auto，设在波兰南部， 鸿海和 EMP 分别持股…",
+    "categories": [],
+    "score": 59
+   },
    {
     "key": "dramx:https://www.dramx.com/News/cailiao-shebei/20261216-41630.html",
     "sourceId": "dramx",
@@ -529,67 +607,37 @@
     "score": 57
    },
    {
-    "key": "dramx:https://www.dramx.com/News/igbt/20261216-41624.html",
+    "key": "dramx:https://www.dramx.com/News/server/20261106-41404.html",
     "sourceId": "dramx",
     "sourceName": "TrendForce 集邦咨询",
     "short": "集邦",
     "region": "cn",
     "kind": "tech",
     "weight": 66,
-    "title": "源杰科技收到约17.8亿元大功率激光器芯片采购订单",
-    "url": "https://www.dramx.com/News/igbt/20261216-41624.html",
+    "title": "HBM、SSD、GPU、MLCC产能告急",
+    "url": "https://www.dramx.com/News/server/20261106-41404.html",
     "date": "2026-12-17",
     "summary": "",
     "categories": [],
     "score": 57
    },
    {
-    "key": "zaobao:https://www.zaobao.com.sg/news/singapore/story20261216-10163371?ref=today-news-section-card-1",
+    "key": "zaobao:https://www.zaobao.com.sg/news/china/story20261217-10166207?ref=today-news-section-card-6",
     "sourceId": "zaobao",
     "sourceName": "联合早报",
     "short": "早报",
     "region": "intl",
     "kind": "media",
     "weight": 64,
-    "title": "本地30天内拦截2200万次网安威胁 制造业漏洞多成攻击目标",
-    "url": "https://www.zaobao.com.sg/news/singapore/story20261216-10163371?ref=today-news-section-card-1",
+    "title": "中国晶片企业另辟技术路径 应对美国出口管制",
+    "url": "https://www.zaobao.com.sg/news/china/story20261217-10166207?ref=today-news-section-card-6",
     "date": "2026-12-17",
     "summary": "",
     "categories": [],
     "score": 56
-   },
-   {
-    "key": "zaobao:https://www.zaobao.com.sg/news/singapore/story20261216-10163015?ref=today-news-section-card-3",
-    "sourceId": "zaobao",
-    "sourceName": "联合早报",
-    "short": "早报",
-    "region": "intl",
-    "kind": "media",
-    "weight": 64,
-    "title": "BTS重返狮城掀消费热潮 料吸引逾10万海外旅客",
-    "url": "https://www.zaobao.com.sg/news/singapore/story20261216-10163015?ref=today-news-section-card-3",
-    "date": "2026-12-17",
-    "summary": "",
-    "categories": [],
-    "score": 56
-   },
-   {
-    "key": "ithome:https://www.ithome.com/1/043/165.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 58,
-    "title": "开源辅助驾驶系统 openpilot 发布十年后正式推出 1.0 版本，支持来自 26 个品牌的 335 款汽车",
-    "url": "https://www.ithome.com/1/043/165.htm",
-    "date": "2026-12-16",
-    "summary": "IT之家 12 月 16 日消息， Comma.ai 是由美国知名黑客 George Hotz 在 2016 年成立的自动驾驶初创公司，其旗下开源高级驾驶辅助系统 Openpilot 在发布十年后， 正式推出了 1.0 版本 （依旧开源免费）。 据介绍，openpilot 1.0 是迄今为止最重要的 openpilot 版本，也是为在 openpilot 中实现全端到端驾驶而开展的十年项目的结晶。 在 1.0 版本中， Autospe…",
-    "categories": [],
-    "score": 51
    }
   ],
-  "total": 11,
+  "total": 12,
   "note": ""
  },
  "consensus": {
@@ -600,43 +648,43 @@
    {
     "id": "geopol",
     "label": "地缘冲突",
-    "zhCount": 2,
+    "zhCount": 1,
     "enCount": 2,
     "zh": {
-     "key": "huanqiu:https://world.huanqiu.com/article/4URha8iWuA8",
-     "sourceId": "huanqiu",
-     "sourceName": "环球网",
-     "short": "环球",
+     "key": "ithome:https://www.ithome.com/1/043/203.htm",
+     "sourceId": "ithome",
+     "sourceName": "IT之家",
+     "short": "IT之家",
      "region": "cn",
-     "kind": "media",
-     "weight": 56,
-     "title": "俄乌在白俄罗斯启动迄今规模最大的换俘行动",
-     "url": "https://world.huanqiu.com/article/4URha8iWuA8",
-     "date": "2026-12-17",
-     "summary": "",
+     "kind": "tech",
+     "weight": 58,
+     "title": "美国司法部遭黑客入侵，“正逐步淘汰”的旧系统中招",
+     "url": "https://www.ithome.com/1/043/203.htm",
+     "date": "2026-12-16",
+     "summary": "IT之家 12 月 17 日消息，据路透社报道，美国司法部发言人及知情人士透露，该部门一套紧急警报系统 遭一名或多名黑客入侵 。 过去一周内，黑客入侵了联邦政府的一套危机通信系统，该系统专门用于向工作人员发送紧急警报。 当地时间 16 日，美国司法部发言人通过电子邮件中回应称：“此次受影响的是一套 原本就在逐步淘汰的旧系统 ，且已下线。调查仍在进行，迄今没有重大服务中断情况需要通报。” 以色列网络安全公司 Gambit Securit…",
      "categories": []
     },
     "intl": {
-     "key": "un-news:https://news.un.org/feed/view/zh/story/2026/12/1143364",
+     "key": "un-news:https://news.un.org/feed/view/zh/story/2026/12/1143373",
      "sourceId": "un-news",
      "sourceName": "联合国新闻（中文）",
      "short": "联合国",
      "region": "intl",
      "kind": "official",
      "weight": 80,
-     "title": "独立调查委员会：俄罗斯在乌克兰被占领区强行推行俄式教育，构成危害人类罪",
-     "url": "https://news.un.org/feed/view/zh/story/2026/12/1143364",
-     "date": "2026-12-15",
-     "summary": "联合国乌克兰问题独立国际调查委员会周二发布报告指出，俄罗斯当局在乌克兰被占领区强行推行俄罗斯教育体系，包括爱国主义和军事教育，严重剥夺乌克兰儿童接受尊重其文化认同、语言和民族价值观教育的基本权利。委员会认定，俄罗斯联邦犯下了“迫害”这一危害人类罪。",
+     "title": "以色列军方袭击戈兰高地联合国阵地，两名尼泊尔维和人员遇难",
+     "url": "https://news.un.org/feed/view/zh/story/2026/12/1143373",
+     "date": "2026-12-16",
+     "summary": "联合国秘书长古特雷斯在举行其最后一次正式记者会时向记者表示，周三凌晨，两名尼泊尔维和人员在位于以色列与叙利亚边境的一片非军事区戈兰高地的阵地遭到以色列国防军的炮击，不幸遇难。",
      "categories": []
     },
     "shared": [
-     "俄罗斯"
+     "以色列"
     ],
     "zt": 0,
-    "et": -1,
+    "et": 0,
     "agree": true,
-    "strength": 76
+    "strength": 70
    }
   ],
   "note": "境外 9 个源、境内 9 个源同时覆盖；配对规则 = 同一议题 + 共享实体，语气按标题情绪词估算。",
@@ -650,7 +698,7 @@
    "kind": "tech",
    "ok": true,
    "count": 16,
-   "ms": 2231
+   "ms": 3077
   },
   {
    "id": "gov-gwy",
@@ -659,7 +707,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 772
+   "ms": 1730
   },
   {
    "id": "gov-yaowen",
@@ -668,7 +716,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 868
+   "ms": 1895
   },
   {
    "id": "gov-zuixin",
@@ -677,7 +725,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 973
+   "ms": 2013
   },
   {
    "id": "guancha",
@@ -686,7 +734,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 1155
+   "ms": 1798
   },
   {
    "id": "huanqiu",
@@ -695,7 +743,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 608
+   "ms": 491
   },
   {
    "id": "ithome",
@@ -704,7 +752,7 @@
    "kind": "tech",
    "ok": true,
    "count": 40,
-   "ms": 994
+   "ms": 2105
   },
   {
    "id": "qbitai",
@@ -713,7 +761,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 1880
+   "ms": 3100
   },
   {
    "id": "sspai",
@@ -722,7 +770,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 1075
+   "ms": 1296
   },
   {
    "id": "arxiv",
@@ -731,7 +779,7 @@
    "kind": "academic",
    "ok": true,
    "count": 15,
-   "ms": 102
+   "ms": 171
   },
   {
    "id": "bbc",
@@ -739,8 +787,8 @@
    "region": "intl",
    "kind": "media",
    "ok": true,
-   "count": 27,
-   "ms": 222
+   "count": 28,
+   "ms": 138
   },
   {
    "id": "bbc-tech",
@@ -749,7 +797,7 @@
    "kind": "tech",
    "ok": true,
    "count": 21,
-   "ms": 285
+   "ms": 68
   },
   {
    "id": "eetimes",
@@ -758,7 +806,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 202
+   "ms": 318
   },
   {
    "id": "hn",
@@ -767,7 +815,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 406
+   "ms": 3338
   },
   {
    "id": "reuters",
@@ -776,7 +824,7 @@
    "kind": "media",
    "ok": false,
    "count": 0,
-   "ms": 2718,
+   "ms": 2948,
    "error": "HTTP 404"
   },
   {
@@ -786,7 +834,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 107
+   "ms": 120
   },
   {
    "id": "theverge",
@@ -795,7 +843,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 65
+   "ms": 176
   },
   {
    "id": "un-news",
@@ -804,7 +852,7 @@
    "kind": "official",
    "ok": true,
    "count": 30,
-   "ms": 113
+   "ms": 135
   },
   {
    "id": "zaobao",
@@ -812,8 +860,8 @@
    "region": "intl",
    "kind": "media",
    "ok": true,
-   "count": 17,
-   "ms": 194
+   "count": 18,
+   "ms": 425
   }
  ]
 }
