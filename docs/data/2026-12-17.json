@@ -2,9 +2,9 @@
  "meta": {
   "date": "2026-12-17",
   "weekday": "周四",
-  "generatedAt": "2026-12-17T03:10:39.778Z",
+  "generatedAt": "2026-12-17T10:20:00.097Z",
   "mode": "ci",
-  "totalItems": 428,
+  "totalItems": 431,
   "cnSources": 9,
   "cnSourceTotal": 9,
   "intlSources": 9,
@@ -12,19 +12,25 @@
   "schema": 1
  },
  "day": {
-  "type": "正常一天",
+  "type": "前瞻性一天",
   "dist": {
-   "normal": 54,
-   "possibility": 0,
-   "foresight": 46
+   "normal": 34,
+   "possibility": 28,
+   "foresight": 38
   },
   "score": {
    "sF": 40,
-   "sP": 0,
-   "sN": 46
+   "sP": 30,
+   "sN": 36
   },
-  "oneLine": "今天没有新的国务院文件，科技面是产业与产品消息，内外共识落在既有议题上。对普通人来说，是照常过的一天。",
+  "oneLine": "今天的关键词是「倒计时」：有明确的未来时间点，现在就把日程往前排更划算。",
   "signals": [
+   {
+    "bucket": "possibility",
+    "w": 15,
+    "text": "市场异动 3 条：高盛：明年三星 HBM 均价料大涨 163%，…",
+    "tag": "market"
+   },
    {
     "bucket": "foresight",
     "w": 12.8,
@@ -45,16 +51,16 @@
    },
    {
     "label": "科技",
-    "text": "值得记一笔：Microsoft and Amazon join Trump's…（BBC Tech）。"
+    "text": "值得记一笔：习近平主席以三个“始终有利于”标定人工智能发展前进方向（要闻）。"
    },
    {
     "label": "内外",
-    "text": "同一件事两边都在说：地缘冲突。境内 1 条、境外 2 条，语气基本同向。"
+    "text": "今天没有一个议题被两侧同时提及，属于信息上比较「各说各话」的一天。"
    }
   ],
   "actions": [
    "1月1日（15 天后）起《生产安全事故隐患排查治理条例》施行，涉及你的部分提前看原文。",
-   "科技面值得跟进：Microsoft and Amazon join T…。"
+   "科技面值得跟进：习近平主席以三个“始终有利于”标定人工智能发展前进方向。"
   ],
   "upcoming": [
    {
@@ -80,7 +86,7 @@
   },
   {
    "label": "科技",
-   "text": "Microsoft and Amazon join Trump's AI …（BBC Tech）"
+   "text": "习近平主席以三个“始终有利于”标定人工智能发展前进方向（要闻）"
   },
   {
    "label": "合作",
@@ -88,11 +94,7 @@
   },
   {
    "label": "产业",
-   "text": "宝马第六代电动汽车频繁高强度快充会被限制充电功率，歇几天才能恢复（IT之家）"
-  },
-  {
-   "label": "内外",
-   "text": "地缘冲突：境内 1 条 / 境外 2 条，语气同向"
+   "text": "中汽协会：11 月新能源汽车销量 205 万辆，同比增长 12.5%（IT之家）"
   }
  ],
  "impact": [
@@ -139,7 +141,7 @@
   "pro": [
    {
     "label": "产业面",
-    "text": "宝马第六代电动汽车频繁高强度快充会被限制充电功率，歇几天才能恢复（IT之家）"
+    "text": "中汽协会：11 月新能源汽车销量 205 万辆，同比增长 12…（IT之家）"
    },
    {
     "label": "对外",
@@ -147,14 +149,14 @@
    },
    {
     "label": "技术面",
-    "text": "Microsoft and Amazon join Trump…（AI）"
+    "text": "习近平主席以三个“始终有利于”标定人工智能发展前进方向（AI）"
    }
   ]
  },
  "gov": {
-  "headline": "今天国务院层面无新增文件，政府网要闻 5 条；最近一次文件是 2 天前（12月15日）",
+  "headline": "今天国务院层面无新增文件，政府网要闻 7 条；最近一次文件是 2 天前（12月15日）",
   "todayCount": 0,
-  "newsCount": 5,
+  "newsCount": 7,
   "weekCount": 2,
   "items": [
    {
@@ -230,21 +232,21 @@
     "org": "国务院令"
    },
    {
-    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7089223.htm",
+    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7089248.htm",
     "sourceId": "gov-yaowen",
     "sourceName": "中国政府网 · 要闻",
     "short": "要闻",
     "region": "cn",
     "kind": "official",
     "weight": 90,
-    "title": "《习近平谈治国理政》第五卷5种民族文字版出版发行",
-    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089223.htm",
+    "title": "习近平主席以三个“始终有利于”标定人工智能发展前进方向",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089248.htm",
     "date": "2026-12-17",
     "summary": "",
     "categories": [],
     "docNumber": "",
     "effectiveAt": "",
-    "excerpt": "《习近平谈治国理政》第五卷蒙古文、藏文、维吾尔文、哈萨克文、朝鲜文等5种民族文字版，近日由中国民族语文翻译中心（局）翻译，民族出版社出版，面向全国发行。",
+    "excerpt": "2026年12月13日至16日，国家主席习近平应邀赴美国出席二十国集团领导人第二十一次峰会。在围绕“创新”议题发表重要讲话时，习近平主席指出，中国主张人工智能应秉持以人为本、向上向善理念，确保其始终成为人类的可控可信工具，始终有利于生产力发展和社会进步，始终…",
     "org": "要闻"
    }
   ],
@@ -324,6 +326,43 @@
  "tech": {
   "items": [
    {
+    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7089248.htm",
+    "sourceId": "gov-yaowen",
+    "sourceName": "中国政府网 · 要闻",
+    "short": "要闻",
+    "region": "cn",
+    "kind": "official",
+    "weight": 90,
+    "title": "习近平主席以三个“始终有利于”标定人工智能发展前进方向",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089248.htm",
+    "date": "2026-12-17",
+    "summary": "",
+    "categories": [],
+    "docNumber": "",
+    "effectiveAt": "",
+    "excerpt": "2026年12月13日至16日，国家主席习近平应邀赴美国出席二十国集团领导人第二十一次峰会。在围绕“创新”议题发表重要讲话时，习近平主席指出，中国主张人工智能应秉持以人为本、向上向善理念，确保其始终成为人类的可控可信工具，始终有利于生产力发展和社会进步，始终…",
+    "tag": "AI",
+    "raw": 101.5,
+    "score": 142.1
+   },
+   {
+    "key": "bbc:https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+    "sourceId": "bbc",
+    "sourceName": "BBC World",
+    "short": "BBC",
+    "region": "intl",
+    "kind": "media",
+    "weight": 82,
+    "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+    "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-17",
+    "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+    "categories": [],
+    "tag": "AI",
+    "raw": 101.1,
+    "score": 141.54
+   },
+   {
     "key": "bbc-tech:https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
     "sourceId": "bbc-tech",
     "sourceName": "BBC Technology",
@@ -331,87 +370,70 @@
     "region": "intl",
     "kind": "tech",
     "weight": 78,
-    "title": "Microsoft and Amazon join Trump's AI accord as tech boss warns of mounting cyber-attacks",
+    "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
     "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-17",
-    "summary": "It comes as Microsoft boss Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+    "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
     "categories": [],
     "tag": "AI",
     "raw": 98.9,
     "score": 138.46
    },
    {
-    "key": "bbc-tech:https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-    "sourceId": "bbc-tech",
-    "sourceName": "BBC Technology",
-    "short": "BBC Tech",
-    "region": "intl",
+    "key": "ithome:https://www.ithome.com/1/043/628.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
     "kind": "tech",
-    "weight": 78,
-    "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-    "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+    "weight": 58,
+    "title": "韩国开发本土 L4 技术，明年将在 5 至 6 座城市投入 3000 辆汽车开展自动驾驶测试",
+    "url": "https://www.ithome.com/1/043/628.htm",
     "date": "2026-12-17",
-    "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+    "summary": "IT之家 12 月 17 日消息，据韩联社报道，韩国国土交通部 12 月 17 日在光州发布《自动驾驶 AI 实证及商业化路线图》，计划 2027 年将自动驾驶实证车辆扩充至 3000 辆，分布于全国 5~6 座城市，收集多种道路环境与气候条件下的行驶数据。 据路线图， 3000 辆测试车分为两部分 ：光州现有 5 个区集中投入 1000 辆，含 800 辆现代汽车 Ioniq 5 软件中心化汽车（SDV）；其余 2000 辆布置于新…",
     "categories": [],
-    "tag": "AI",
-    "raw": 98.9,
-    "score": 138.46
+    "tag": "前沿",
+    "raw": 87.9,
+    "score": 101.085
    },
    {
-    "key": "techcrunch:https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-    "sourceId": "techcrunch",
-    "sourceName": "TechCrunch",
-    "short": "TC",
-    "region": "intl",
+    "key": "qbitai:https://www.qbitai.com/2026/12/517636.html",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "short": "量子位",
+    "region": "cn",
     "kind": "tech",
-    "weight": 68,
-    "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-    "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-    "date": "2026-12-17",
-    "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+    "weight": 72,
+    "title": "机器人模型一夜跨越！PI祭出π₁，以Qwen打底，大睡理论又赢了",
+    "url": "https://www.qbitai.com/2026/12/517636.html",
+    "date": "2026-12-16",
+    "summary": "任务时间跨度提升10倍",
     "categories": [
-     "AI",
-     "agents",
-     "Meta",
-     "muse"
+     "资讯",
+     "PI",
+     "VLA",
+     "具身智能"
     ],
-    "tag": "AI",
-    "raw": 93.4,
-    "score": 130.76
+    "tag": "前沿",
+    "raw": 82.6,
+    "score": 94.98999999999998
    },
    {
-    "key": "ithome:https://www.ithome.com/1/043/220.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
+    "key": "dramx:https://www.dramx.com/News/ict/20261217-41640.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
     "region": "cn",
     "kind": "tech",
-    "weight": 58,
-    "title": "印度公布军用人形机器人",
-    "url": "https://www.ithome.com/1/043/220.htm",
+    "weight": 66,
+    "title": "数十亿美元级协议落地，半导体大厂光互连布局提速",
+    "url": "https://www.dramx.com/News/ict/20261217-41640.html",
     "date": "2026-12-17",
-    "summary": "IT之家 12 月 17 日消息，据印度《经济时报》当地时间 12 月 16 日报道，在印度“胜利日”庆祝前夕，陆军参谋长 Dhiraj Seth（迪拉杰 · 塞思）将军的官邸内展出了一批武装机器人及先进军事技术。 总部位于印度班加罗尔的初创公司“通用自主”所研发的 人形机器人“塔拉”亮相 ，现场同时展出的还有机器骡、无人机及其他各类防务装备。 从视频可以看到，持枪的人形机器人在展览现场来回走动，还有一款背着枪的四足机器人，展品背后的…",
+    "summary": "",
     "categories": [],
-    "tag": "前沿",
-    "raw": 87.9,
-    "score": 101.085
-   },
-   {
-    "key": "ithome:https://www.ithome.com/1/043/219.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 58,
-    "title": "特斯拉申请加州无人驾驶路测许可，推进 Robotaxi 落地",
-    "url": "https://www.ithome.com/1/043/219.htm",
-    "date": "2026-12-17",
-    "summary": "IT之家 12 月 17 日消息，特斯拉已向加州申请无人驾驶车辆公共道路测试许可，这是该州推出商业化自动驾驶出租车（Robotaxi）服务漫长监管流程中的第二步。 该申请已提交给加州机动车管理局（DMV），该机构负责监管该州自动驾驶车辆的测试与部署。 DMV 向 TechCrunch 证实特斯拉已提交申请，并表示这是目前唯一正在审核的无人驾驶测试许可。 DMV 发言人乔纳森 · 格罗夫曼（Jonathan Groveman）在电子邮件…",
-    "categories": [],
-    "tag": "前沿",
-    "raw": 87.9,
-    "score": 101.085
+    "tag": "半导体",
+    "raw": 88.30000000000001,
+    "score": 83.885
    },
    {
     "key": "dramx:https://www.dramx.com/News/AI/20261217-41634.html",
@@ -429,30 +451,13 @@
     "tag": "半导体",
     "raw": 88.30000000000001,
     "score": 83.885
-   },
-   {
-    "key": "dramx:https://www.dramx.com/News/made-sealing/20261217-41633.html",
-    "sourceId": "dramx",
-    "sourceName": "TrendForce 集邦咨询",
-    "short": "集邦",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 66,
-    "title": "三星将美国得州投资额提高至1330亿美元，计划新增3座先进芯片工厂",
-    "url": "https://www.dramx.com/News/made-sealing/20261217-41633.html",
-    "date": "2026-12-17",
-    "summary": "",
-    "categories": [],
-    "tag": "半导体",
-    "raw": 88.30000000000001,
-    "score": 83.885
    }
   ],
   "counts": {
-   "total": 178,
-   "today": 62,
-   "semiconductor": 21,
-   "ai": 63
+   "total": 176,
+   "today": 85,
+   "semiconductor": 15,
+   "ai": 58
   }
  },
  "coop": {
@@ -477,37 +482,17 @@
     "score": 53
    },
    {
-    "key": "zaobao:https://www.zaobao.com.sg/news/world/story20261217-10166737",
-    "sourceId": "zaobao",
-    "sourceName": "联合早报",
-    "short": "早报",
-    "region": "intl",
-    "kind": "机制",
-    "weight": 64,
-    "title": "亚马逊微软将签署白宫超级智能协议 承诺加强AI安全监管",
-    "url": "https://www.zaobao.com.sg/news/world/story20261217-10166737",
-    "date": "2026-12-17",
-    "summary": "",
-    "categories": [],
-    "where": [],
-    "firms": [
-     "微软",
-     "亚马逊"
-    ],
-    "score": 52
-   },
-   {
-    "key": "ithome:https://www.ithome.com/1/043/223.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
+    "key": "dramx:https://www.dramx.com/News/made-sealing/20261217-41633.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
     "region": "cn",
     "kind": "投资",
-    "weight": 58,
-    "title": "新增 3 座先进制程逻辑晶圆厂：三星电子追加 960 亿美元得州半导体投资",
-    "url": "https://www.ithome.com/1/043/223.htm",
+    "weight": 66,
+    "title": "三星将美国得州投资额提高至1330亿美元，计划新增3座先进芯片工厂",
+    "url": "https://www.dramx.com/News/made-sealing/20261217-41633.html",
     "date": "2026-12-17",
-    "summary": "IT之家 12 月 17 日消息，三星电子当地时间 15 日宣布将向其美国得克萨斯州先进半导体制造项目 追加投资 960 亿美元 （IT之家注：现汇率约合 6,443.42 亿元人民币） ，使投资总额达到 1,330 亿美元 （现汇率约合 8,926.83 亿元人民币） 。 三星电子表示，此举是该公司持续致力于加强美国半导体生态系统、强化供应链，并将下一代制造工艺更贴近美国客户的承诺的一部分。 三星此次计划将 750 亿美元用于 在泰…",
+    "summary": "",
     "categories": [],
     "where": [
      "美国"
@@ -515,7 +500,7 @@
     "firms": [
      "三星"
     ],
-    "score": 47
+    "score": 51
    },
    {
     "key": "dramx:https://www.dramx.com/News/Memory/20261217-41632.html",
@@ -535,59 +520,40 @@
      "苹果"
     ],
     "score": 43
-   },
-   {
-    "key": "ithome:https://www.ithome.com/1/043/236.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "投资",
-    "weight": 58,
-    "title": "股神巴菲特生前为何没投英伟达？伯克希尔前投资经理揭秘“未达投资门槛”",
-    "url": "https://www.ithome.com/1/043/236.htm",
-    "date": "2026-12-17",
-    "summary": "IT之家 12 月 17 日消息，当地时间 15 日，曾在伯克希尔 · 哈撒韦任职投资经理 15 年、后转投摩根大通并执掌该行战略投资部门的托德 · 康布斯在播客节目《Invest Like the Best》中回忆，在巴菲特生前，有时一年要评估数百笔交易，用的方法却很简单，主要看三点， 业务好不好、管理层水平如何、估值高低 。 “95% 以上都是定性分析，所以很少看数字。要我用一句话来概括，那就是‘ 五年后，这家企业会是什么样子？ …",
-    "categories": [],
-    "where": [],
-    "firms": [
-     "英伟达"
-    ],
-    "score": 39
    }
   ],
-  "total": 9,
+  "total": 3,
   "note": ""
  },
  "industry": {
   "items": [
    {
-    "key": "ithome:https://www.ithome.com/1/043/238.htm",
+    "key": "ithome:https://www.ithome.com/1/043/587.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "宝马第六代电动汽车频繁高强度快充会被限制充电功率，歇几天才能恢复",
-    "url": "https://www.ithome.com/1/043/238.htm",
+    "title": "中汽协会：11 月新能源汽车销量 205 万辆，同比增长 12.5%",
+    "url": "https://www.ithome.com/1/043/587.htm",
     "date": "2026-12-17",
-    "summary": "IT之家 12 月 17 日消息，宝马（BMW）已证实，其第六代（Gen6）电动汽车在电池频繁经历高强度快充时，会暂时降低直流（DC）充电功率。 IT之家注意到，宝马当地时间 12 月 16 日在对该系统的解释中表示，频繁使用大功率充电（HPC）会延长常规的 10% 至 80% 充电时间，而在经过几天的温和充电后，充电速度将完全恢复。宝马将 HPC 定义为快速直流充电，通常功率在 150 kW 到 400 kW 或更高。 第六代（Ge…",
+    "summary": "IT之家 12 月 17 日消息，据中国汽车工业协会今日公布数据，11 月，新能源汽车新车销量达到汽车新车总销量的 66.4%，新能源汽车国内销量占比逐月提升，新能源汽车出口占比连续六个月超过 50%。 IT之家附主要内容如下： 2026 年 11 月，新能源汽车产销分别完成 210.9 万辆和 205 万辆， 同比分别增长 12.2% 和 12.5% 。 2026 年 1-11 月，新能源汽车产销分别完成 1661.8 万辆和 16…",
     "categories": [],
     "score": 59
    },
    {
-    "key": "ithome:https://www.ithome.com/1/043/218.htm",
+    "key": "ithome:https://www.ithome.com/1/043/575.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "鸿海与波兰政府支持的 EMP 成立合资公司，打造该国首款自主研发电动汽车",
-    "url": "https://www.ithome.com/1/043/218.htm",
+    "title": "10.99 万元起一汽-大众 ID. AURA L5 纯电轿车上市：纯电续航 580km，顶配激光雷达 + 宁德时代电池",
+    "url": "https://www.ithome.com/1/043/575.htm",
     "date": "2026-12-17",
-    "summary": "IT之家 12 月 17 日消息，据台媒《经济日报》今天（17 日）上午报道，鸿海集团与波兰政府支持的 ElectroMobility Poland（EMP）宣布，双方将成立一家 资本总额达 18 亿欧元 （IT之家注：现汇率约合 129.28 亿元人民币） 的电动汽车合资公司 。波兰政府推动首款在本土完成设计、研发和生产的电动乘用车上市的计划由此迈出关键一步。 合资公司名为 EMP Auto，设在波兰南部， 鸿海和 EMP 分别持股…",
+    "summary": "IT之家 12 月 17 日消息，一汽-大众 ID. AURA 序列首款纯电家轿 ID. AURA L5 今日正式上市，提供单电机和双电机四驱版本，全系 CLTC 续航里程为 580 公里，限时权益价为 10.99 万至 12.99 万元。 新车定位中型纯电动轿车，共推出 580 Plus、580 Pro、580 Max 激光雷达版三款配置，基于大众 CMP 纯电平台打造，也是品牌首款搭载 CEA 1.4 电子电气架构的车型。 外观方…",
     "categories": [],
     "score": 59
    },
@@ -622,15 +588,15 @@
     "score": 57
    },
    {
-    "key": "zaobao:https://www.zaobao.com.sg/news/china/story20261217-10166207?ref=today-news-section-card-6",
+    "key": "zaobao:https://www.zaobao.com.sg/news/singapore/story20261217-10167358?ref=today-news-section-card-13",
     "sourceId": "zaobao",
     "sourceName": "联合早报",
     "short": "早报",
     "region": "intl",
     "kind": "media",
     "weight": 64,
-    "title": "中国晶片企业另辟技术路径 应对美国出口管制",
-    "url": "https://www.zaobao.com.sg/news/china/story20261217-10166207?ref=today-news-section-card-6",
+    "title": "新易通电子钱包新增海外QR扫码付款 赴日本韩国消费更便利",
+    "url": "https://www.zaobao.com.sg/news/singapore/story20261217-10167358?ref=today-news-section-card-13",
     "date": "2026-12-17",
     "summary": "",
     "categories": [],
@@ -644,49 +610,7 @@
   "available": true,
   "intlSourcesUp": 9,
   "cnSourcesUp": 9,
-  "topics": [
-   {
-    "id": "geopol",
-    "label": "地缘冲突",
-    "zhCount": 1,
-    "enCount": 2,
-    "zh": {
-     "key": "ithome:https://www.ithome.com/1/043/203.htm",
-     "sourceId": "ithome",
-     "sourceName": "IT之家",
-     "short": "IT之家",
-     "region": "cn",
-     "kind": "tech",
-     "weight": 58,
-     "title": "美国司法部遭黑客入侵，“正逐步淘汰”的旧系统中招",
-     "url": "https://www.ithome.com/1/043/203.htm",
-     "date": "2026-12-16",
-     "summary": "IT之家 12 月 17 日消息，据路透社报道，美国司法部发言人及知情人士透露，该部门一套紧急警报系统 遭一名或多名黑客入侵 。 过去一周内，黑客入侵了联邦政府的一套危机通信系统，该系统专门用于向工作人员发送紧急警报。 当地时间 16 日，美国司法部发言人通过电子邮件中回应称：“此次受影响的是一套 原本就在逐步淘汰的旧系统 ，且已下线。调查仍在进行，迄今没有重大服务中断情况需要通报。” 以色列网络安全公司 Gambit Securit…",
-     "categories": []
-    },
-    "intl": {
-     "key": "un-news:https://news.un.org/feed/view/zh/story/2026/12/1143373",
-     "sourceId": "un-news",
-     "sourceName": "联合国新闻（中文）",
-     "short": "联合国",
-     "region": "intl",
-     "kind": "official",
-     "weight": 80,
-     "title": "以色列军方袭击戈兰高地联合国阵地，两名尼泊尔维和人员遇难",
-     "url": "https://news.un.org/feed/view/zh/story/2026/12/1143373",
-     "date": "2026-12-16",
-     "summary": "联合国秘书长古特雷斯在举行其最后一次正式记者会时向记者表示，周三凌晨，两名尼泊尔维和人员在位于以色列与叙利亚边境的一片非军事区戈兰高地的阵地遭到以色列国防军的炮击，不幸遇难。",
-     "categories": []
-    },
-    "shared": [
-     "以色列"
-    ],
-    "zt": 0,
-    "et": 0,
-    "agree": true,
-    "strength": 70
-   }
-  ],
+  "topics": [],
   "note": "境外 9 个源、境内 9 个源同时覆盖；配对规则 = 同一议题 + 共享实体，语气按标题情绪词估算。",
   "cnOnly": []
  },
@@ -697,8 +621,8 @@
    "region": "cn",
    "kind": "tech",
    "ok": true,
-   "count": 16,
-   "ms": 3077
+   "count": 15,
+   "ms": 2248
   },
   {
    "id": "gov-gwy",
@@ -707,7 +631,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1730
+   "ms": 959
   },
   {
    "id": "gov-yaowen",
@@ -716,7 +640,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1895
+   "ms": 798
   },
   {
    "id": "gov-zuixin",
@@ -725,7 +649,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 2013
+   "ms": 1137
   },
   {
    "id": "guancha",
@@ -734,7 +658,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 1798
+   "ms": 1070
   },
   {
    "id": "huanqiu",
@@ -743,7 +667,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 491
+   "ms": 1238
   },
   {
    "id": "ithome",
@@ -752,7 +676,7 @@
    "kind": "tech",
    "ok": true,
    "count": 40,
-   "ms": 2105
+   "ms": 953
   },
   {
    "id": "qbitai",
@@ -761,7 +685,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 3100
+   "ms": 1697
   },
   {
    "id": "sspai",
@@ -770,7 +694,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 1296
+   "ms": 997
   },
   {
    "id": "arxiv",
@@ -779,7 +703,7 @@
    "kind": "academic",
    "ok": true,
    "count": 15,
-   "ms": 171
+   "ms": 152
   },
   {
    "id": "bbc",
@@ -787,8 +711,8 @@
    "region": "intl",
    "kind": "media",
    "ok": true,
-   "count": 28,
-   "ms": 138
+   "count": 32,
+   "ms": 126
   },
   {
    "id": "bbc-tech",
@@ -797,7 +721,7 @@
    "kind": "tech",
    "ok": true,
    "count": 21,
-   "ms": 68
+   "ms": 103
   },
   {
    "id": "eetimes",
@@ -806,7 +730,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 318
+   "ms": 1144
   },
   {
    "id": "hn",
@@ -815,7 +739,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 3338
+   "ms": 14422
   },
   {
    "id": "reuters",
@@ -824,7 +748,7 @@
    "kind": "media",
    "ok": false,
    "count": 0,
-   "ms": 2948,
+   "ms": 3113,
    "error": "HTTP 404"
   },
   {
@@ -834,7 +758,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 120
+   "ms": 77
   },
   {
    "id": "theverge",
@@ -843,7 +767,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 176
+   "ms": 78
   },
   {
    "id": "un-news",
@@ -852,7 +776,7 @@
    "kind": "official",
    "ok": true,
    "count": 30,
-   "ms": 135
+   "ms": 150
   },
   {
    "id": "zaobao",
@@ -861,7 +785,7 @@
    "kind": "media",
    "ok": true,
    "count": 18,
-   "ms": 425
+   "ms": 192
   }
  ]
 }
