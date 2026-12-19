@@ -2,9 +2,9 @@
  "meta": {
   "date": "2026-12-19",
   "weekday": "周六",
-  "generatedAt": "2026-12-19T01:59:13.569Z",
+  "generatedAt": "2026-12-19T09:32:55.026Z",
   "mode": "ci",
-  "totalItems": 420,
+  "totalItems": 419,
   "cnSources": 9,
   "cnSourceTotal": 9,
   "intlSources": 9,
@@ -12,18 +12,18 @@
   "schema": 1
  },
  "day": {
-  "type": "正常一天",
+  "type": "前瞻性一天",
   "dist": {
-   "normal": 44,
-   "possibility": 19,
-   "foresight": 37
+   "normal": 34,
+   "possibility": 17,
+   "foresight": 48
   },
   "score": {
-   "sF": 35,
+   "sF": 51,
    "sP": 18,
-   "sN": 42
+   "sN": 36
   },
-  "oneLine": "今天没有新的国务院文件，科技面是产业与产品消息，内外共识落在既有议题上。对普通人来说，是照常过的一天。",
+  "oneLine": "今天的关键词是「倒计时」：有明确的未来时间点，现在就把日程往前排更划算。",
   "signals": [
    {
     "bucket": "foresight",
@@ -36,6 +36,12 @@
     "w": 9,
     "text": "市场异动 1 条：首映日票房预测暴跌10亿元，《复联5》还能把粉…",
     "tag": "market"
+   },
+   {
+    "bucket": "foresight",
+    "w": 8,
+    "text": "技术节点：全球首例！众擎量产版人形机器人 T800 完成三周空翻特技",
+    "tag": "tech-anchor"
    },
    {
     "bucket": "foresight",
@@ -55,7 +61,7 @@
    },
    {
     "label": "内外",
-    "text": "今天没有一个议题被两侧同时提及，属于信息上比较「各说各话」的一天。"
+    "text": "同一件事两边都在说：地缘冲突。境内 1 条、境外 2 条，语气基本同向。"
    }
   ],
   "actions": [
@@ -94,14 +100,18 @@
   },
   {
    "label": "产业",
-   "text": "中汽协会回应尊界 V800 刹车踏板总成支架断裂调查结果：吸取经验教训，做…（IT之家）"
+   "text": "小米 REDMI Note 18 Pro Max 规格曝光：天玑 7550…（IT之家）"
+  },
+  {
+   "label": "内外",
+   "text": "地缘冲突：境内 1 条 / 境外 2 条，语气同向"
   }
  ],
  "impact": [
   {
    "title": "生产安全事故隐患排查治理条例",
    "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
-   "short": "最新政策",
+   "short": "国务院文件",
    "affects": "行业",
    "horizon": "1 个月内",
    "text": "1月1日 起施行，主要约束机构与企业，个人短期影响有限。"
@@ -115,9 +125,9 @@
    "text": "合作框架先动，价格和供给要过一段才传到终端。"
   },
   {
-   "title": "CoWoS产能告急，英特尔EMIB搅动风",
-   "url": "https://www.dramx.com/News/made-sealing/20260514-40422.html",
-   "short": "集邦",
+   "title": "顺丰同城回应“王自如团队同城急送订单遭掉包”：同一地点两单同时取件导致错送、物品已找回",
+   "url": "https://www.ithome.com/1/044/503.htm",
+   "short": "IT之家",
    "affects": "两者",
    "horizon": "1-3 个月",
    "text": "价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
@@ -131,7 +141,7 @@
    },
    {
     "label": "与你最近",
-    "text": "CoWoS产能告急，英特尔EMIB搅动风——价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
+    "text": "顺丰同城回应“王自如团队同城急送订单遭掉包”：同一地点两单…——价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
    },
    {
     "label": "下一个节点",
@@ -141,7 +151,7 @@
   "pro": [
    {
     "label": "产业面",
-    "text": "中汽协会回应尊界 V800 刹车踏板总成支架断裂调查结果：吸取…（IT之家）"
+    "text": "小米 REDMI Note 18 Pro Max 规格曝光：天…（IT之家）"
    },
    {
     "label": "对外",
@@ -154,41 +164,41 @@
   ]
  },
  "gov": {
-  "headline": "今天国务院层面无新增文件，政府网要闻 5 条；最近一次文件是 4 天前（12月15日）",
+  "headline": "今天国务院层面无新增文件，政府网要闻 6 条；最近一次文件是 4 天前（12月15日）",
   "todayCount": 0,
-  "newsCount": 5,
+  "newsCount": 6,
   "weekCount": 2,
   "items": [
    {
-    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
-    "sourceId": "gov-zuixin",
-    "sourceName": "中国政府网 · 最新政策",
-    "short": "最新政策",
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
     "url": "https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
     "date": "2026-12-15",
-    "summary": "",
+    "summary": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
     "categories": [],
     "docNumber": "国函〔2026〕125号",
     "effectiveAt": "",
     "excerpt": "原则同意《国家重要江河（太湖）流域防洪规划》，请认真组织实施。",
-    "org": "国务院"
+    "org": "国务院文件"
    },
    {
-    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
-    "sourceId": "gov-zuixin",
-    "sourceName": "中国政府网 · 最新政策",
-    "short": "最新政策",
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "生产安全事故隐患排查治理条例",
     "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
     "date": "2026-12-15",
-    "summary": "",
+    "summary": "生产安全事故隐患排查治理条例",
     "categories": [],
     "docNumber": "国令第853号",
     "effectiveAt": "2027-01-01",
@@ -196,35 +206,35 @@
     "org": "国务院令"
    },
    {
-    "key": "gov-zuixin:https://www.gov.cn/zhengce/202612/content_7087837.htm",
-    "sourceId": "gov-zuixin",
-    "sourceName": "中国政府网 · 最新政策",
-    "short": "最新政策",
+    "key": "gov-gwy:https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
-    "url": "https://www.gov.cn/zhengce/202612/content_7087837.htm",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
     "date": "2026-12-02",
-    "summary": "",
+    "summary": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
     "categories": [],
     "docNumber": "",
     "effectiveAt": "",
     "excerpt": "为深入推进基础教育高质量发展，加快建设教育强国，经党中央、国务院同意，现提出如下意见。",
-    "org": "中共中央"
+    "org": "国务院文件"
    },
    {
-    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
-    "sourceId": "gov-zuixin",
-    "sourceName": "中国政府网 · 最新政策",
-    "short": "最新政策",
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "跨境赌博防治条例",
     "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
     "date": "2026-11-30",
-    "summary": "",
+    "summary": "跨境赌博防治条例",
     "categories": [],
     "docNumber": "国令第852号",
     "effectiveAt": "2027-01-01",
@@ -252,68 +262,68 @@
   ],
   "recent": [
    {
-    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
-    "sourceId": "gov-zuixin",
-    "sourceName": "中国政府网 · 最新政策",
-    "short": "最新政策",
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
     "url": "https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
     "date": "2026-12-15",
-    "summary": "",
+    "summary": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
     "categories": [],
     "docNumber": "国函〔2026〕125号",
     "effectiveAt": "",
     "excerpt": "原则同意《国家重要江河（太湖）流域防洪规划》，请认真组织实施。"
    },
    {
-    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
-    "sourceId": "gov-zuixin",
-    "sourceName": "中国政府网 · 最新政策",
-    "short": "最新政策",
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "生产安全事故隐患排查治理条例",
     "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
     "date": "2026-12-15",
-    "summary": "",
+    "summary": "生产安全事故隐患排查治理条例",
     "categories": [],
     "docNumber": "国令第853号",
     "effectiveAt": "2027-01-01",
     "excerpt": "国务院第102次常务会议通过，现予公布，自2027年1月1日起施行。"
    },
    {
-    "key": "gov-zuixin:https://www.gov.cn/zhengce/202612/content_7087837.htm",
-    "sourceId": "gov-zuixin",
-    "sourceName": "中国政府网 · 最新政策",
-    "short": "最新政策",
+    "key": "gov-gwy:https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
-    "url": "https://www.gov.cn/zhengce/202612/content_7087837.htm",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
     "date": "2026-12-02",
-    "summary": "",
+    "summary": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
     "categories": [],
     "docNumber": "",
     "effectiveAt": "",
     "excerpt": "为深入推进基础教育高质量发展，加快建设教育强国，经党中央、国务院同意，现提出如下意见。"
    },
    {
-    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
-    "sourceId": "gov-zuixin",
-    "sourceName": "中国政府网 · 最新政策",
-    "short": "最新政策",
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "跨境赌博防治条例",
     "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
     "date": "2026-11-30",
-    "summary": "",
+    "summary": "跨境赌博防治条例",
     "categories": [],
     "docNumber": "国令第852号",
     "effectiveAt": "2027-01-01",
@@ -387,6 +397,40 @@
     "score": 129.5
    },
    {
+    "key": "ithome:https://www.ithome.com/1/044/529.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "高通宣布完成收购自动驾驶技术公司 aiMotive，扩充 Snapdragon Ride 技术组合",
+    "url": "https://www.ithome.com/1/044/529.htm",
+    "date": "2026-12-19",
+    "summary": "IT之家 12 月 19 日消息，高通于 12 月 15 日宣布，已完成对自动驾驶技术公司 aiMotive 的收购。此次交易将进一步扩充高通 Snapdragon Ride 高级驾驶辅助系统（ADAS）及自动驾驶技术组合，整合自动驾驶软件、仿真、数据处理和人工智能等技术能力。 IT之家注：aiMotive 此前由 Stellantis 集团持有，专注于人工智能驱动的自动驾驶、自动泊车、仿真及嵌入式解决方案。其技术产品包括自动驾驶仿真…",
+    "categories": [],
+    "tag": "前沿",
+    "raw": 87.9,
+    "score": 101.085
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/044/525.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "全球首例！众擎量产版人形机器人 T800 完成三周空翻特技",
+    "url": "https://www.ithome.com/1/044/525.htm",
+    "date": "2026-12-19",
+    "summary": "IT之家 12 月 19 日消息，众擎机器人今日宣布，量产版人形机器人 T800 成功完成全球首例三周空翻特技。 众擎机器人创始人兼 CEO 赵同阳也在朋友圈转发了这段视频，并配文称：“又一个记录哈，众擎 T800 1.73 米，75-80 公斤，原地空翻三圈！1080 度，全球无第二家。比液压强悍多了，人类是不可能做到滴，颤抖吧人类！” IT之家注意到，众擎 T800 人形机器人于 2025 年 12 月发布，定价 18 万元起。 …",
+    "categories": [],
+    "tag": "前沿",
+    "raw": 87.9,
+    "score": 101.085
+   },
+   {
     "key": "huanqiu:https://finance.huanqiu.com/article/4UUItNjTGGH",
     "sourceId": "huanqiu",
     "sourceName": "环球网",
@@ -421,47 +465,13 @@
     "tag": "前沿",
     "raw": 82.6,
     "score": 94.98999999999998
-   },
-   {
-    "key": "dramx:https://www.dramx.com/News/Memory/20261218-41651.html",
-    "sourceId": "dramx",
-    "sourceName": "TrendForce 集邦咨询",
-    "short": "集邦",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 66,
-    "title": "AI起势，存储产业链闻风而动：MTS2027释放新信号",
-    "url": "https://www.dramx.com/News/Memory/20261218-41651.html",
-    "date": "2026-12-19",
-    "summary": "",
-    "categories": [],
-    "tag": "半导体",
-    "raw": 88.30000000000001,
-    "score": 83.885
-   },
-   {
-    "key": "dramx:https://www.dramx.com/News/server/20261106-41404.html",
-    "sourceId": "dramx",
-    "sourceName": "TrendForce 集邦咨询",
-    "short": "集邦",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 66,
-    "title": "HBM、SSD、GPU、MLCC产能告急",
-    "url": "https://www.dramx.com/News/server/20261106-41404.html",
-    "date": "2026-12-19",
-    "summary": "",
-    "categories": [],
-    "tag": "半导体",
-    "raw": 88.30000000000001,
-    "score": 83.885
    }
   ],
   "counts": {
-   "total": 179,
-   "today": 51,
+   "total": 180,
+   "today": 73,
    "semiconductor": 16,
-   "ai": 50
+   "ai": 53
   }
  },
  "coop": {
@@ -505,103 +515,94 @@
     "score": 53
    },
    {
-    "key": "ithome:https://www.ithome.com/1/044/388.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "合作",
-    "weight": 58,
-    "title": "父女联手打响声誉保卫战：黄仁勋女儿现身英伟达 GTC 大会，宣告“黄氏家族回来了”",
-    "url": "https://www.ithome.com/1/044/388.htm",
+    "key": "zaobao:https://www.zaobao.com.sg/news/singapore/story20261219-10177646?ref=today-news-section-card-1",
+    "sourceId": "zaobao",
+    "sourceName": "联合早报",
+    "short": "早报",
+    "region": "intl",
+    "kind": "贸易",
+    "weight": 64,
+    "title": "新加坡首架F-35B战机交付 空军明年在美国展开飞行训练",
+    "url": "https://www.zaobao.com.sg/news/singapore/story20261219-10177646?ref=today-news-section-card-1",
     "date": "2026-12-19",
-    "summary": "IT之家 12 月 19 日消息，彭博社今天（12 月 19 日）发布博文，报道称在 12 月初在美国华盛顿召开的 GTC 大会上， 除了英伟达首席执行官黄仁勋“突袭”外 ， 其女儿黄敏珊（Madison Huang）逊同样成为现场焦点。 IT之家附上相关截图如下： 报道称黄仁勋在一场座谈会上临时露面后，黄敏珊带队走进展厅。她身边有安保人员、市场团队和多位公司高管，其中包括她的弟弟黄胜斌（Spencer Huang）。 巡场期间，她公…",
+    "summary": "",
     "categories": [],
     "where": [
-     "美国"
+     "美国",
+     "新加坡"
     ],
-    "firms": [
-     "英伟达"
-    ],
-    "score": 47
+    "firms": [],
+    "score": 48
    },
    {
-    "key": "ithome:https://www.ithome.com/1/044/384.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "合作",
-    "weight": 58,
-    "title": "全美首个末端配送新规落地：纽约通过《配送保护法案》保障工人权益，亚马逊警告市民运费将涨最高 5 美元",
-    "url": "https://www.ithome.com/1/044/384.htm",
-    "date": "2026-12-19",
-    "summary": "IT之家 12 月 19 日消息，美国纽约市议会在当地时间周四以 41 票赞成、8 票反对的结果通过《配送保护法案（Delivery Protection Act）》，令纽约成为了美国首个针对末端配送（Last-mile Delivery）业务实施专项监管的城市。 据报道，相应《法案》要求亚马逊等大型企业加强对末端配送业务的管理，包括为当地配送站点申请政府颁发的许可证，并为配送人员提供安全培训，同时直接承担配送过程中的道路安全责任。 …",
-    "categories": [],
-    "where": [
-     "美国"
-    ],
-    "firms": [
-     "亚马逊"
-    ],
-    "score": 47
-   },
-   {
-    "key": "ithome:https://www.ithome.com/1/044/369.htm",
+    "key": "ithome:https://www.ithome.com/1/044/522.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "机制",
     "weight": 58,
-    "title": "亚马逊与配送企业 Zipline 达成合作，2027 年起扩大美国市场无人机送货服务覆盖范围",
-    "url": "https://www.ithome.com/1/044/369.htm",
+    "title": "合作两年后告吹，曝现代、通用取消联合汽车开发计划",
+    "url": "https://www.ithome.com/1/044/522.htm",
     "date": "2026-12-19",
-    "summary": "IT之家 12 月 19 日消息，亚马逊宣布与无人机配送企业 Zipline 达成合作协议，计划从 2027 年起在美国扩大无人机配送服务覆盖范围。 此次合作可以看作是为亚马逊的物流网络增加一家外部配送合作伙伴。亚马逊目前采用自营物流与第三方配送服务相结合的模式，Zipline 将负责处理指定站点符合条件的订单，为商品配送提供更多选择，减少对传统道路运输的依赖。 根据协议，Zipline 将主要围绕 Amazon Now 配送站点开展…",
+    "summary": "IT之家 12 月 19 日消息，据韩媒每日经济新闻消息，原定 2028 年起年产 80 万辆的现代汽车与通用汽车联合新车平台开发计划告吹。 据汽车行业 15 日消息，现代汽车已终止了与通用汽车合作开发面向北美市场的电动商用货车项目，并终止了负责开发团队的相关工作。 据IT之家此前报道，2024 年 9 月，现代汽车集团会长郑义宣与通用汽车董事长玛丽 · 博拉（Mary Barra）签署谅解备忘录， 双方合作正式启动 。但由于迟迟未能…",
     "categories": [],
-    "where": [
-     "美国"
-    ],
+    "where": [],
     "firms": [
-     "亚马逊"
+     "现代"
     ],
-    "score": 47
+    "score": 39
    }
   ],
-  "total": 5,
+  "total": 4,
   "note": ""
  },
  "industry": {
   "items": [
    {
-    "key": "ithome:https://www.ithome.com/1/044/383.htm",
+    "key": "ithome:https://www.ithome.com/1/044/505.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "中汽协会回应尊界 V800 刹车踏板总成支架断裂调查结果：吸取经验教训，做好消费者权益保障",
-    "url": "https://www.ithome.com/1/044/383.htm",
+    "title": "小米 REDMI Note 18 Pro Max 规格曝光：天玑 7550-Ultra 处理器、10080mAh 大电池",
+    "url": "https://www.ithome.com/1/044/505.htm",
     "date": "2026-12-19",
-    "summary": "IT之家 12 月 19 日消息，工业和信息化部、中央网信办、市场监管总局联合调查组 19 日通报关于尊界 V800 汽车制动踏板总成支架断裂问题调查情况。 据央视新闻报道，对此，中国汽车工业协会相关负责人表示，汽车制动系统是行驶安全的重要保证，尊界事件社会反响巨大，说明今天的消费者 对汽车的安全性能高度关注 ，建议企业积极解决问题、吸取经验教训、做好消费者权益保障。 中国汽车工业协会方面称，作为一个技术问题，汽车安全设计是 有严谨的…",
+    "summary": "IT之家 12 月 19 日消息，博主 @数码闲聊站 今日曝光小米 REDMI Note 18 Pro Max 主要规格，主打万级大电池。 据其爆料，该机正面配备一块 6.83 英寸 1.5K+120Hz OLED 直屏，搭载 天玑 7550-Ultra 处理器，内置 10080mAh 大电池并支持 67W 快充，提供 IP66/IP68/IP69/IP69K 防尘防水。 REDMI Note 18 系列手机将在 12 月 22 日正…",
     "categories": [],
     "score": 59
    },
    {
-    "key": "ithome:https://www.ithome.com/1/044/381.htm",
+    "key": "ithome:https://www.ithome.com/1/044/503.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "极端情况可能造成制动踏板功能失效：江淮召回 25321 辆尊界汽车，涉 S800、V800、V680",
-    "url": "https://www.ithome.com/1/044/381.htm",
+    "title": "顺丰同城回应“王自如团队同城急送订单遭掉包”：同一地点两单同时取件导致错送、物品已找回",
+    "url": "https://www.ithome.com/1/044/503.htm",
     "date": "2026-12-19",
-    "summary": "IT之家 12 月 19 日消息，IT之家从国家市场监督管理总局获悉，日前，安徽江淮汽车集团股份有限公司根据《缺陷汽车产品召回管理条例》、《缺陷汽车产品召回管理条例实施办法》的要求，向国家市场监督管理总局备案了召回计划。 召回编号 S2026M0153I：自即日起，召回 2025 年 4 月 21 日至 2026 年 9 月 27 日生产的尊界 S800 汽车， 共计 21161 辆 ；2026 年 7 月 3 日至 2026 年 1…",
+    "summary": "IT之家 12 月 19 日消息，王自如今天（12 月 19 日）凌晨在微博发文，称自家团队人员通过“同城急送”寄出两台云台相机、一部手机、一张车钥匙等工作物品，收件人 收到的却是一根台式机电源线 ，后续报警，相应消息引发网友讨论。 对此，顺丰集团在其博文评论区回应称“深表歉意”，要求其通过私信提供相关单号及联系方式。不过王自如直接公开回复了订单号，并询问对方“是机器人客服还是人工客服”，随后顺丰集团回复称“是人工客服，已有反馈同城跟…",
     "categories": [],
     "score": 59
+   },
+   {
+    "key": "dramx:https://www.dramx.com/News/server/20261106-41404.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 66,
+    "title": "HBM、SSD、GPU、MLCC产能告急",
+    "url": "https://www.dramx.com/News/server/20261106-41404.html",
+    "date": "2026-12-19",
+    "summary": "",
+    "categories": [],
+    "score": 57
    },
    {
     "key": "dramx:https://www.dramx.com/News/made-sealing/20260514-40422.html",
@@ -619,44 +620,71 @@
     "score": 57
    },
    {
-    "key": "dramx:https://www.dramx.com/News/Memory/20260126-39846.html",
-    "sourceId": "dramx",
-    "sourceName": "TrendForce 集邦咨询",
-    "short": "集邦",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 66,
-    "title": "原厂预警、终端涨价不休，存储器连锁效应持",
-    "url": "https://www.dramx.com/News/Memory/20260126-39846.html",
-    "date": "2026-12-19",
-    "summary": "",
-    "categories": [],
-    "score": 57
-   },
-   {
-    "key": "zaobao:https://www.zaobao.com.sg/news/china/story20261219-10177354?ref=today-news-section-card-2",
+    "key": "zaobao:https://www.zaobao.com.sg/news/world/story20261219-10177540?ref=today-news-section-card-8",
     "sourceId": "zaobao",
     "sourceName": "联合早报",
     "short": "早报",
     "region": "intl",
     "kind": "media",
     "weight": 64,
-    "title": "特朗普将台湾制造晶片称为“中国制造”",
-    "url": "https://www.zaobao.com.sg/news/china/story20261219-10177354?ref=today-news-section-card-2",
+    "title": "特朗普：卢特尼克与贝森特已解决对华晶片出口分歧",
+    "url": "https://www.zaobao.com.sg/news/world/story20261219-10177540?ref=today-news-section-card-8",
     "date": "2026-12-19",
     "summary": "",
     "categories": [],
     "score": 56
    }
   ],
-  "total": 14,
+  "total": 10,
   "note": ""
  },
  "consensus": {
   "available": true,
   "intlSourcesUp": 9,
   "cnSourcesUp": 7,
-  "topics": [],
+  "topics": [
+   {
+    "id": "geopol",
+    "label": "地缘冲突",
+    "zhCount": 1,
+    "enCount": 2,
+    "zh": {
+     "key": "guancha:https://www.guancha.cn/MiErSiHaiMo/2026_12_18_912727.shtml",
+     "sourceId": "guancha",
+     "sourceName": "观察者网",
+     "short": "观察者",
+     "region": "cn",
+     "kind": "media",
+     "weight": 60,
+     "title": "乌克兰想当“永久前线国”，还是以反西方姿态走出战争？",
+     "url": "https://www.guancha.cn/MiErSiHaiMo/2026_12_18_912727.shtml",
+     "date": "2026-12-18",
+     "summary": "",
+     "categories": []
+    },
+    "intl": {
+     "key": "un-news:https://news.un.org/feed/view/zh/story/2026/12/1143388",
+     "sourceId": "un-news",
+     "sourceName": "联合国新闻（中文）",
+     "short": "联合国",
+     "region": "intl",
+     "kind": "official",
+     "weight": 80,
+     "title": "【世界进行时】2026年12月18日",
+     "url": "https://news.un.org/feed/view/zh/story/2026/12/1143388",
+     "date": "2026-12-18",
+     "summary": "本期要点：联大和安理会向即将离任的秘书长古特雷斯致敬；安理会通过决议：维和部队将于年底结束任务并开始撤离黎巴嫩；安理会呼吁加强追究侵害维和人员罪行责任；也门：人权高专警告塔伊兹被围困平民面临灾难性困境；古巴面临数十年来“最艰难的一年”；独立调查委员会：俄罗斯在乌克兰被占领区强行推行俄式教育，构成危害人类罪；禁化武组织：叙利亚又发现两枚疑似化学炸弹；儿基会：拉美和加勒比地区儿童凶杀率是全球平均水平的3倍多。",
+     "categories": []
+    },
+    "shared": [
+     "乌克兰"
+    ],
+    "zt": 0,
+    "et": 0,
+    "agree": true,
+    "strength": 70
+   }
+  ],
   "note": "境外 9 个源、境内 7 个源同时覆盖；配对规则 = 同一议题 + 共享实体，语气按标题情绪词估算。",
   "cnOnly": []
  },
@@ -668,7 +696,7 @@
    "kind": "tech",
    "ok": true,
    "count": 14,
-   "ms": 6417
+   "ms": 2854
   },
   {
    "id": "gov-gwy",
@@ -677,7 +705,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1484
+   "ms": 1388
   },
   {
    "id": "gov-yaowen",
@@ -686,7 +714,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1526
+   "ms": 1685
   },
   {
    "id": "gov-zuixin",
@@ -695,7 +723,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1443
+   "ms": 1775
   },
   {
    "id": "guancha",
@@ -704,7 +732,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 2344
+   "ms": 1305
   },
   {
    "id": "huanqiu",
@@ -713,7 +741,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 839
+   "ms": 2914
   },
   {
    "id": "ithome",
@@ -722,7 +750,7 @@
    "kind": "tech",
    "ok": true,
    "count": 40,
-   "ms": 1776
+   "ms": 1702
   },
   {
    "id": "qbitai",
@@ -731,7 +759,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 3161
+   "ms": 2940
   },
   {
    "id": "sspai",
@@ -740,7 +768,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 1705
+   "ms": 924
   },
   {
    "id": "arxiv",
@@ -749,7 +777,7 @@
    "kind": "academic",
    "ok": true,
    "count": 15,
-   "ms": 104
+   "ms": 344
   },
   {
    "id": "bbc",
@@ -758,7 +786,7 @@
    "kind": "media",
    "ok": true,
    "count": 22,
-   "ms": 229
+   "ms": 63
   },
   {
    "id": "bbc-tech",
@@ -767,7 +795,7 @@
    "kind": "tech",
    "ok": true,
    "count": 21,
-   "ms": 176
+   "ms": 235
   },
   {
    "id": "eetimes",
@@ -776,7 +804,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 147
+   "ms": 178
   },
   {
    "id": "hn",
@@ -785,7 +813,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 1261
+   "ms": 441
   },
   {
    "id": "reuters",
@@ -794,7 +822,7 @@
    "kind": "media",
    "ok": false,
    "count": 0,
-   "ms": 2513,
+   "ms": 2367,
    "error": "HTTP 404"
   },
   {
@@ -804,7 +832,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 66
+   "ms": 38
   },
   {
    "id": "theverge",
@@ -813,7 +841,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 82
+   "ms": 30
   },
   {
    "id": "un-news",
@@ -822,7 +850,7 @@
    "kind": "official",
    "ok": true,
    "count": 30,
-   "ms": 33
+   "ms": 108
   },
   {
    "id": "zaobao",
@@ -830,8 +858,8 @@
    "region": "intl",
    "kind": "media",
    "ok": true,
-   "count": 18,
-   "ms": 108
+   "count": 17,
+   "ms": 130
   }
  ]
 }
