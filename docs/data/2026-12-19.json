@@ -2,9 +2,9 @@
  "meta": {
   "date": "2026-12-19",
   "weekday": "周六",
-  "generatedAt": "2026-12-19T09:32:55.026Z",
+  "generatedAt": "2026-12-19T15:31:33.882Z",
   "mode": "ci",
-  "totalItems": 419,
+  "totalItems": 424,
   "cnSources": 9,
   "cnSourceTotal": 9,
   "intlSources": 9,
@@ -12,36 +12,30 @@
   "schema": 1
  },
  "day": {
-  "type": "前瞻性一天",
+  "type": "正常一天",
   "dist": {
-   "normal": 34,
-   "possibility": 17,
-   "foresight": 48
+   "normal": 40,
+   "possibility": 24,
+   "foresight": 35
   },
   "score": {
-   "sF": 51,
-   "sP": 18,
-   "sN": 36
+   "sF": 35,
+   "sP": 24,
+   "sN": 40
   },
-  "oneLine": "今天的关键词是「倒计时」：有明确的未来时间点，现在就把日程往前排更划算。",
+  "oneLine": "今天没有新的国务院文件，科技面是产业与产品消息，内外共识落在既有议题上。对普通人来说，是照常过的一天。",
   "signals": [
+   {
+    "bucket": "possibility",
+    "w": 12,
+    "text": "市场异动 2 条：国家能源局：全年用电量预计达 10.8 万亿千…",
+    "tag": "market"
+   },
    {
     "bucket": "foresight",
     "w": 10.240000000000002,
     "text": "1月1日（13 天后）起施行：生产安全事故隐患排查治理条例",
     "tag": "policy-effective"
-   },
-   {
-    "bucket": "possibility",
-    "w": 9,
-    "text": "市场异动 1 条：首映日票房预测暴跌10亿元，《复联5》还能把粉…",
-    "tag": "market"
-   },
-   {
-    "bucket": "foresight",
-    "w": 8,
-    "text": "技术节点：全球首例！众擎量产版人形机器人 T800 完成三周空翻特技",
-    "tag": "tech-anchor"
    },
    {
     "bucket": "foresight",
@@ -61,7 +55,7 @@
    },
    {
     "label": "内外",
-    "text": "同一件事两边都在说：地缘冲突。境内 1 条、境外 2 条，语气基本同向。"
+    "text": "同一件事两边都在说：地缘冲突。境内 2 条、境外 3 条，语气基本同向。"
    }
   ],
   "actions": [
@@ -100,11 +94,11 @@
   },
   {
    "label": "产业",
-   "text": "小米 REDMI Note 18 Pro Max 规格曝光：天玑 7550…（IT之家）"
+   "text": "马斯克：二手特斯拉价格正上涨，已停产的 Model S/X 未来或比新车还贵（IT之家）"
   },
   {
    "label": "内外",
-   "text": "地缘冲突：境内 1 条 / 境外 2 条，语气同向"
+   "text": "地缘冲突：境内 2 条 / 境外 3 条，语气同向"
   }
  ],
  "impact": [
@@ -125,8 +119,8 @@
    "text": "合作框架先动，价格和供给要过一段才传到终端。"
   },
   {
-   "title": "顺丰同城回应“王自如团队同城急送订单遭掉包”：同一地点两单同时取件导致错送、物品已找回",
-   "url": "https://www.ithome.com/1/044/503.htm",
+   "title": "马斯克：二手特斯拉价格正上涨，已停产的 Model S/X 未来或比新车还贵",
+   "url": "https://www.ithome.com/1/044/629.htm",
    "short": "IT之家",
    "affects": "两者",
    "horizon": "1-3 个月",
@@ -141,7 +135,7 @@
    },
    {
     "label": "与你最近",
-    "text": "顺丰同城回应“王自如团队同城急送订单遭掉包”：同一地点两单…——价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
+    "text": "马斯克：二手特斯拉价格正上涨，已停产的 Model S/X…——价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
    },
    {
     "label": "下一个节点",
@@ -151,7 +145,7 @@
   "pro": [
    {
     "label": "产业面",
-    "text": "小米 REDMI Note 18 Pro Max 规格曝光：天…（IT之家）"
+    "text": "马斯克：二手特斯拉价格正上涨，已停产的 Model S/X 未…（IT之家）"
    },
    {
     "label": "对外",
@@ -397,34 +391,17 @@
     "score": 129.5
    },
    {
-    "key": "ithome:https://www.ithome.com/1/044/529.htm",
+    "key": "ithome:https://www.ithome.com/1/044/595.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "高通宣布完成收购自动驾驶技术公司 aiMotive，扩充 Snapdragon Ride 技术组合",
-    "url": "https://www.ithome.com/1/044/529.htm",
+    "title": "北京人形发布最新款轮式人形机器人天轶 3.0，平均无故障工作时间达千小时级",
+    "url": "https://www.ithome.com/1/044/595.htm",
     "date": "2026-12-19",
-    "summary": "IT之家 12 月 19 日消息，高通于 12 月 15 日宣布，已完成对自动驾驶技术公司 aiMotive 的收购。此次交易将进一步扩充高通 Snapdragon Ride 高级驾驶辅助系统（ADAS）及自动驾驶技术组合，整合自动驾驶软件、仿真、数据处理和人工智能等技术能力。 IT之家注：aiMotive 此前由 Stellantis 集团持有，专注于人工智能驱动的自动驾驶、自动泊车、仿真及嵌入式解决方案。其技术产品包括自动驾驶仿真…",
-    "categories": [],
-    "tag": "前沿",
-    "raw": 87.9,
-    "score": 101.085
-   },
-   {
-    "key": "ithome:https://www.ithome.com/1/044/525.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 58,
-    "title": "全球首例！众擎量产版人形机器人 T800 完成三周空翻特技",
-    "url": "https://www.ithome.com/1/044/525.htm",
-    "date": "2026-12-19",
-    "summary": "IT之家 12 月 19 日消息，众擎机器人今日宣布，量产版人形机器人 T800 成功完成全球首例三周空翻特技。 众擎机器人创始人兼 CEO 赵同阳也在朋友圈转发了这段视频，并配文称：“又一个记录哈，众擎 T800 1.73 米，75-80 公斤，原地空翻三圈！1080 度，全球无第二家。比液压强悍多了，人类是不可能做到滴，颤抖吧人类！” IT之家注意到，众擎 T800 人形机器人于 2025 年 12 月发布，定价 18 万元起。 …",
+    "summary": "IT之家 12 月 19 日消息，12 月 19 日，以 “ 万物生 ” 为主题的北京人形全球生态伙伴大会暨品牌焕新发布在北京北人亦创国际会展中心开幕，最新款轮式人形机器人天轶 3.0 发布。 产品定位上，天轶 3.0 面向工业制造、物流仓储、电力运检、科研实验等真实产业场景，主打高可靠性、强操作能力、低部署门槛与规模化交付能力，被定位为支撑具身智能从演示验证走向常态化产业作业的核心本体产品。 IT之家查询获悉，该机单臂最高负载 11…",
     "categories": [],
     "tag": "前沿",
     "raw": 87.9,
@@ -465,13 +442,30 @@
     "tag": "前沿",
     "raw": 82.6,
     "score": 94.98999999999998
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/044/618.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "我国建成世界最大规模强流质子超导直线加速器，CiADS 超导直线加速器全线真空贯通",
+    "url": "https://www.ithome.com/1/044/618.htm",
+    "date": "2026-12-19",
+    "summary": "IT之家 12 月 19 日消息，中国科学院近代物理研究所今日宣布，近日，国家重大科技基础设施加速器驱动嬗变研究装置（CiADS）建设迎来里程碑节点， 超导直线加速器顺利实现全线真空贯通 。 IT之家获悉，本次全线真空贯通， 标志着世界上最大规模的强流质子超导直线加速器建成 ，加速器所有超导加速单元、束流管道、配套泵组与测量设备完成精准对接，整体达到超高真空低温运行指标，是我国在大型超导加速器研制领域自主创新的又一标志性成果。 延伸阅…",
+    "categories": [],
+    "tag": "前沿",
+    "raw": 81.9,
+    "score": 94.185
    }
   ],
   "counts": {
    "total": 180,
-   "today": 73,
-   "semiconductor": 16,
-   "ai": 53
+   "today": 79,
+   "semiconductor": 17,
+   "ai": 56
   }
  },
  "coop": {
@@ -513,79 +507,40 @@
     ],
     "firms": [],
     "score": 53
-   },
-   {
-    "key": "zaobao:https://www.zaobao.com.sg/news/singapore/story20261219-10177646?ref=today-news-section-card-1",
-    "sourceId": "zaobao",
-    "sourceName": "联合早报",
-    "short": "早报",
-    "region": "intl",
-    "kind": "贸易",
-    "weight": 64,
-    "title": "新加坡首架F-35B战机交付 空军明年在美国展开飞行训练",
-    "url": "https://www.zaobao.com.sg/news/singapore/story20261219-10177646?ref=today-news-section-card-1",
-    "date": "2026-12-19",
-    "summary": "",
-    "categories": [],
-    "where": [
-     "美国",
-     "新加坡"
-    ],
-    "firms": [],
-    "score": 48
-   },
-   {
-    "key": "ithome:https://www.ithome.com/1/044/522.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "机制",
-    "weight": 58,
-    "title": "合作两年后告吹，曝现代、通用取消联合汽车开发计划",
-    "url": "https://www.ithome.com/1/044/522.htm",
-    "date": "2026-12-19",
-    "summary": "IT之家 12 月 19 日消息，据韩媒每日经济新闻消息，原定 2028 年起年产 80 万辆的现代汽车与通用汽车联合新车平台开发计划告吹。 据汽车行业 15 日消息，现代汽车已终止了与通用汽车合作开发面向北美市场的电动商用货车项目，并终止了负责开发团队的相关工作。 据IT之家此前报道，2024 年 9 月，现代汽车集团会长郑义宣与通用汽车董事长玛丽 · 博拉（Mary Barra）签署谅解备忘录， 双方合作正式启动 。但由于迟迟未能…",
-    "categories": [],
-    "where": [],
-    "firms": [
-     "现代"
-    ],
-    "score": 39
    }
   ],
-  "total": 4,
+  "total": 2,
   "note": ""
  },
  "industry": {
   "items": [
    {
-    "key": "ithome:https://www.ithome.com/1/044/505.htm",
+    "key": "ithome:https://www.ithome.com/1/044/629.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "小米 REDMI Note 18 Pro Max 规格曝光：天玑 7550-Ultra 处理器、10080mAh 大电池",
-    "url": "https://www.ithome.com/1/044/505.htm",
+    "title": "马斯克：二手特斯拉价格正上涨，已停产的 Model S/X 未来或比新车还贵",
+    "url": "https://www.ithome.com/1/044/629.htm",
     "date": "2026-12-19",
-    "summary": "IT之家 12 月 19 日消息，博主 @数码闲聊站 今日曝光小米 REDMI Note 18 Pro Max 主要规格，主打万级大电池。 据其爆料，该机正面配备一块 6.83 英寸 1.5K+120Hz OLED 直屏，搭载 天玑 7550-Ultra 处理器，内置 10080mAh 大电池并支持 67W 快充，提供 IP66/IP68/IP69/IP69K 防尘防水。 REDMI Note 18 系列手机将在 12 月 22 日正…",
+    "summary": "IT之家 12 月 19 日消息，特斯拉 CEO 马斯克今日发文称，二手特斯拉的价格正在快速上涨。其猜测，搭载 AI4 系统的 Model S 或 X 最终会超过其新车时的原价，因为它们已不再生产。一辆状况良好的原版特斯拉 Roadster 价格高于其新车价格。 今年 5 月，特斯拉确认将在 2026 年第二季度结束 Model S 与 Model X 生产，这 2 款自 2012 年以来的旗舰车型正式退场。 上市十余载后，这两款初代…",
     "categories": [],
     "score": 59
    },
    {
-    "key": "ithome:https://www.ithome.com/1/044/503.htm",
+    "key": "ithome:https://www.ithome.com/1/044/596.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "顺丰同城回应“王自如团队同城急送订单遭掉包”：同一地点两单同时取件导致错送、物品已找回",
-    "url": "https://www.ithome.com/1/044/503.htm",
+    "title": "复旦大学把电池做成“面条”：吃下去就能给体内医疗设备供电，成果登 Science",
+    "url": "https://www.ithome.com/1/044/596.htm",
     "date": "2026-12-19",
-    "summary": "IT之家 12 月 19 日消息，王自如今天（12 月 19 日）凌晨在微博发文，称自家团队人员通过“同城急送”寄出两台云台相机、一部手机、一张车钥匙等工作物品，收件人 收到的却是一根台式机电源线 ，后续报警，相应消息引发网友讨论。 对此，顺丰集团在其博文评论区回应称“深表歉意”，要求其通过私信提供相关单号及联系方式。不过王自如直接公开回复了订单号，并询问对方“是机器人客服还是人工客服”，随后顺丰集团回复称“是人工客服，已有反馈同城跟…",
+    "summary": "IT之家 12 月 19 日消息，复旦大学彭慧胜院士、孙雪梅教授团队提出了一种“以吃供电”（eat-to-power）的全新体内供电策略，开发出一种柔性、可吞服、可降解的锌–金“电池面条”（B-noodle）。相关成果于 12 月 17 日发表在 Science 上。 这种电池直径仅为 1 mm，长度为 5 cm，每天可提供超过 11 mWh 的电能，最高可达主要临床植入式电子器件能量需求的 18 倍。 通过磁性靶向连接、稳定放电以及…",
     "categories": [],
     "score": 59
    },
@@ -620,22 +575,22 @@
     "score": 57
    },
    {
-    "key": "zaobao:https://www.zaobao.com.sg/news/world/story20261219-10177540?ref=today-news-section-card-8",
+    "key": "zaobao:https://www.zaobao.com.sg/news/singapore/story20261219-10179585?ref=today-news-section-card-6",
     "sourceId": "zaobao",
     "sourceName": "联合早报",
     "short": "早报",
     "region": "intl",
     "kind": "media",
     "weight": 64,
-    "title": "特朗普：卢特尼克与贝森特已解决对华晶片出口分歧",
-    "url": "https://www.zaobao.com.sg/news/world/story20261219-10177540?ref=today-news-section-card-8",
+    "title": "BTS演唱会掀人潮嘉龙威餐饮一位难求 歌迷热情不减席地用餐换纪念品",
+    "url": "https://www.zaobao.com.sg/news/singapore/story20261219-10179585?ref=today-news-section-card-6",
     "date": "2026-12-19",
     "summary": "",
     "categories": [],
     "score": 56
    }
   ],
-  "total": 10,
+  "total": 9,
   "note": ""
  },
  "consensus": {
@@ -646,8 +601,8 @@
    {
     "id": "geopol",
     "label": "地缘冲突",
-    "zhCount": 1,
-    "enCount": 2,
+    "zhCount": 2,
+    "enCount": 3,
     "zh": {
      "key": "guancha:https://www.guancha.cn/MiErSiHaiMo/2026_12_18_912727.shtml",
      "sourceId": "guancha",
@@ -682,7 +637,7 @@
     "zt": 0,
     "et": 0,
     "agree": true,
-    "strength": 70
+    "strength": 82
    }
   ],
   "note": "境外 9 个源、境内 7 个源同时覆盖；配对规则 = 同一议题 + 共享实体，语气按标题情绪词估算。",
@@ -695,8 +650,8 @@
    "region": "cn",
    "kind": "tech",
    "ok": true,
-   "count": 14,
-   "ms": 2854
+   "count": 15,
+   "ms": 3127
   },
   {
    "id": "gov-gwy",
@@ -705,7 +660,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1388
+   "ms": 1288
   },
   {
    "id": "gov-yaowen",
@@ -714,7 +669,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1685
+   "ms": 1520
   },
   {
    "id": "gov-zuixin",
@@ -723,7 +678,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1775
+   "ms": 1637
   },
   {
    "id": "guancha",
@@ -732,7 +687,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 1305
+   "ms": 1392
   },
   {
    "id": "huanqiu",
@@ -741,7 +696,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 2914
+   "ms": 530
   },
   {
    "id": "ithome",
@@ -750,7 +705,7 @@
    "kind": "tech",
    "ok": true,
    "count": 40,
-   "ms": 1702
+   "ms": 1803
   },
   {
    "id": "qbitai",
@@ -759,7 +714,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 2940
+   "ms": 2769
   },
   {
    "id": "sspai",
@@ -768,7 +723,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 924
+   "ms": 1291
   },
   {
    "id": "arxiv",
@@ -777,7 +732,7 @@
    "kind": "academic",
    "ok": true,
    "count": 15,
-   "ms": 344
+   "ms": 98
   },
   {
    "id": "bbc",
@@ -785,8 +740,8 @@
    "region": "intl",
    "kind": "media",
    "ok": true,
-   "count": 22,
-   "ms": 63
+   "count": 25,
+   "ms": 145
   },
   {
    "id": "bbc-tech",
@@ -795,7 +750,7 @@
    "kind": "tech",
    "ok": true,
    "count": 21,
-   "ms": 235
+   "ms": 29
   },
   {
    "id": "eetimes",
@@ -804,7 +759,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 178
+   "ms": 150
   },
   {
    "id": "hn",
@@ -813,7 +768,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 441
+   "ms": 1466
   },
   {
    "id": "reuters",
@@ -822,7 +777,7 @@
    "kind": "media",
    "ok": false,
    "count": 0,
-   "ms": 2367,
+   "ms": 2636,
    "error": "HTTP 404"
   },
   {
@@ -832,7 +787,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 38
+   "ms": 42
   },
   {
    "id": "theverge",
@@ -841,7 +796,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 30
+   "ms": 35
   },
   {
    "id": "un-news",
@@ -850,7 +805,7 @@
    "kind": "official",
    "ok": true,
    "count": 30,
-   "ms": 108
+   "ms": 111
   },
   {
    "id": "zaobao",
@@ -858,8 +813,8 @@
    "region": "intl",
    "kind": "media",
    "ok": true,
-   "count": 17,
-   "ms": 130
+   "count": 18,
+   "ms": 98
   }
  ]
 }
