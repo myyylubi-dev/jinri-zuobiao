@@ -2,9 +2,9 @@
  "meta": {
   "date": "2026-12-19",
   "weekday": "周六",
-  "generatedAt": "2026-12-18T16:24:23.729Z",
+  "generatedAt": "2026-12-19T01:59:13.569Z",
   "mode": "ci",
-  "totalItems": 417,
+  "totalItems": 420,
   "cnSources": 9,
   "cnSourceTotal": 9,
   "intlSources": 9,
@@ -12,25 +12,19 @@
   "schema": 1
  },
  "day": {
-  "type": "可能性一天",
+  "type": "正常一天",
   "dist": {
-   "normal": 28,
-   "possibility": 41,
-   "foresight": 31
+   "normal": 44,
+   "possibility": 19,
+   "foresight": 37
   },
   "score": {
    "sF": 35,
-   "sP": 46,
-   "sN": 32
+   "sP": 18,
+   "sN": 42
   },
-  "oneLine": "今天出现了可能改变你近期选择的信息，值得花两分钟看完下面三条再决定要不要行动。",
+  "oneLine": "今天没有新的国务院文件，科技面是产业与产品消息，内外共识落在既有议题上。对普通人来说，是照常过的一天。",
   "signals": [
-   {
-    "bucket": "possibility",
-    "w": 15,
-    "text": "市场异动 3 条：首映日票房预测暴跌10亿元，《复联5》还能把粉…",
-    "tag": "market"
-   },
    {
     "bucket": "foresight",
     "w": 10.240000000000002,
@@ -39,9 +33,9 @@
    },
    {
     "bucket": "possibility",
-    "w": 8,
-    "text": "宏观口径变化：美联储本轮最后一次加息预期提前至明年1月",
-    "tag": "macro"
+    "w": 9,
+    "text": "市场异动 1 条：首映日票房预测暴跌10亿元，《复联5》还能把粉…",
+    "tag": "market"
    },
    {
     "bucket": "foresight",
@@ -57,7 +51,7 @@
    },
    {
     "label": "科技",
-    "text": "值得记一笔：中央军委主席习近平签署命令 发布《中外联合军事训练条例》（要闻）。"
+    "text": "值得记一笔：王毅将出席世界人工智能合作组织理事会全体会议（要闻）。"
    },
    {
     "label": "内外",
@@ -66,7 +60,7 @@
   ],
   "actions": [
    "1月1日（13 天后）起《生产安全事故隐患排查治理条例》施行，涉及你的部分提前看原文。",
-   "科技面值得跟进：中央军委主席习近平签署命令 发布《中外联合军事训练条例》。"
+   "科技面值得跟进：王毅将出席世界人工智能合作组织理事会全体会议。"
   ],
   "upcoming": [
    {
@@ -92,33 +86,33 @@
   },
   {
    "label": "科技",
-   "text": "中央军委主席习近平签署命令 发布《中外联合军事训练条例》（要闻）"
+   "text": "王毅将出席世界人工智能合作组织理事会全体会议（要闻）"
   },
   {
    "label": "合作",
-   "text": "运筹帷幄谋大势 自信从容显担当——习近平主席赴美国出席二十国集团领导人第二…（要闻）"
+   "text": "“一个践行人类命运共同体理念、同世界各国携手发展的中国”——习近平主席赴美…（要闻）"
   },
   {
    "label": "产业",
-   "text": "CoWoS产能告急，英特尔EMIB搅动风（集邦）"
+   "text": "中汽协会回应尊界 V800 刹车踏板总成支架断裂调查结果：吸取经验教训，做…（IT之家）"
   }
  ],
  "impact": [
   {
    "title": "生产安全事故隐患排查治理条例",
    "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
-   "short": "国务院文件",
+   "short": "最新政策",
    "affects": "行业",
    "horizon": "1 个月内",
    "text": "1月1日 起施行，主要约束机构与企业，个人短期影响有限。"
   },
   {
-   "title": "运筹帷幄谋大势 自信从容显担当——习近平主席赴美国出席二十国集团领导人第二十一次峰会把脉世界经济、促进大国互动、共商全球治理、共谋发展合作",
-   "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089199.htm",
+   "title": "“一个践行人类命运共同体理念、同世界各国携手发展的中国”——习近平主席赴美国出席二十国集团领导人第二十一次峰会纪实",
+   "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089345.htm",
    "short": "要闻",
    "affects": "行业",
    "horizon": "1-3 个月",
-   "text": "规则与机制先动，价格和供给要过一段才传到终端。"
+   "text": "合作框架先动，价格和供给要过一段才传到终端。"
   },
   {
    "title": "CoWoS产能告急，英特尔EMIB搅动风",
@@ -147,54 +141,54 @@
   "pro": [
    {
     "label": "产业面",
-    "text": "CoWoS产能告急，英特尔EMIB搅动风（集邦）"
+    "text": "中汽协会回应尊界 V800 刹车踏板总成支架断裂调查结果：吸取…（IT之家）"
    },
    {
     "label": "对外",
-    "text": "运筹帷幄谋大势 自信从容显担当——习近平主席赴美国出席二十国集…｜机制类 · 美国"
+    "text": "“一个践行人类命运共同体理念、同世界各国携手发展的中国”——习…｜合作类 · 美国"
    },
    {
     "label": "技术面",
-    "text": "中央军委主席习近平签署命令 发布《中外联合军事训练条例》（AI）"
+    "text": "王毅将出席世界人工智能合作组织理事会全体会议（AI）"
    }
   ]
  },
  "gov": {
-  "headline": "今天国务院层面无新增文件；最近一次文件是 4 天前（12月15日）",
+  "headline": "今天国务院层面无新增文件，政府网要闻 5 条；最近一次文件是 4 天前（12月15日）",
   "todayCount": 0,
-  "newsCount": 0,
+  "newsCount": 5,
   "weekCount": 2,
   "items": [
    {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
     "url": "https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
     "date": "2026-12-15",
-    "summary": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
+    "summary": "",
     "categories": [],
     "docNumber": "国函〔2026〕125号",
     "effectiveAt": "",
     "excerpt": "原则同意《国家重要江河（太湖）流域防洪规划》，请认真组织实施。",
-    "org": "国务院文件"
+    "org": "国务院"
    },
    {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "生产安全事故隐患排查治理条例",
     "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
     "date": "2026-12-15",
-    "summary": "生产安全事故隐患排查治理条例",
+    "summary": "",
     "categories": [],
     "docNumber": "国令第853号",
     "effectiveAt": "2027-01-01",
@@ -202,106 +196,124 @@
     "org": "国务院令"
    },
    {
-    "key": "gov-gwy:https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/202612/content_7087837.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
-    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
+    "url": "https://www.gov.cn/zhengce/202612/content_7087837.htm",
     "date": "2026-12-02",
-    "summary": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
+    "summary": "",
     "categories": [],
     "docNumber": "",
     "effectiveAt": "",
     "excerpt": "为深入推进基础教育高质量发展，加快建设教育强国，经党中央、国务院同意，现提出如下意见。",
-    "org": "国务院文件"
+    "org": "中共中央"
    },
    {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "跨境赌博防治条例",
     "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
     "date": "2026-11-30",
-    "summary": "跨境赌博防治条例",
+    "summary": "",
     "categories": [],
     "docNumber": "国令第852号",
     "effectiveAt": "2027-01-01",
     "excerpt": "国务院第100次常务会议通过，现予公布，自2027年1月1日起施行。",
     "org": "国务院令"
+   },
+   {
+    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7089361.htm",
+    "sourceId": "gov-yaowen",
+    "sourceName": "中国政府网 · 要闻",
+    "short": "要闻",
+    "region": "cn",
+    "kind": "official",
+    "weight": 90,
+    "title": "王毅将出席世界人工智能合作组织理事会全体会议",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089361.htm",
+    "date": "2026-12-19",
+    "summary": "",
+    "categories": [],
+    "docNumber": "",
+    "effectiveAt": "",
+    "excerpt": "外交部发言人12月18日宣布：中共中央政治局委员、外交部长王毅将于12月19日在上海出席世界人工智能合作组织理事会全体会议。",
+    "org": "要闻"
    }
   ],
   "recent": [
    {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
     "url": "https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
     "date": "2026-12-15",
-    "summary": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
+    "summary": "",
     "categories": [],
     "docNumber": "国函〔2026〕125号",
     "effectiveAt": "",
     "excerpt": "原则同意《国家重要江河（太湖）流域防洪规划》，请认真组织实施。"
    },
    {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "生产安全事故隐患排查治理条例",
     "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
     "date": "2026-12-15",
-    "summary": "生产安全事故隐患排查治理条例",
+    "summary": "",
     "categories": [],
     "docNumber": "国令第853号",
     "effectiveAt": "2027-01-01",
     "excerpt": "国务院第102次常务会议通过，现予公布，自2027年1月1日起施行。"
    },
    {
-    "key": "gov-gwy:https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/202612/content_7087837.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
-    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
+    "url": "https://www.gov.cn/zhengce/202612/content_7087837.htm",
     "date": "2026-12-02",
-    "summary": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
+    "summary": "",
     "categories": [],
     "docNumber": "",
     "effectiveAt": "",
     "excerpt": "为深入推进基础教育高质量发展，加快建设教育强国，经党中央、国务院同意，现提出如下意见。"
    },
    {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "跨境赌博防治条例",
     "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
     "date": "2026-11-30",
-    "summary": "跨境赌博防治条例",
+    "summary": "",
     "categories": [],
     "docNumber": "国令第852号",
     "effectiveAt": "2027-01-01",
@@ -314,15 +326,59 @@
  "tech": {
   "items": [
    {
-    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7089321.htm",
+    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7089361.htm",
     "sourceId": "gov-yaowen",
     "sourceName": "中国政府网 · 要闻",
     "short": "要闻",
     "region": "cn",
     "kind": "official",
     "weight": 90,
-    "title": "中央军委主席习近平签署命令 发布《中外联合军事训练条例》",
-    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089321.htm",
+    "title": "王毅将出席世界人工智能合作组织理事会全体会议",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089361.htm",
+    "date": "2026-12-19",
+    "summary": "",
+    "categories": [],
+    "docNumber": "",
+    "effectiveAt": "",
+    "excerpt": "外交部发言人12月18日宣布：中共中央政治局委员、外交部长王毅将于12月19日在上海出席世界人工智能合作组织理事会全体会议。",
+    "tag": "AI",
+    "raw": 101.5,
+    "score": 142.1
+   },
+   {
+    "key": "eetimes:https://www.eetimes.com/the-post-quantum-era-arrived-early-is-your-silicon-ready/",
+    "sourceId": "eetimes",
+    "sourceName": "EE Times",
+    "short": "EE Times",
+    "region": "intl",
+    "kind": "tech",
+    "weight": 74,
+    "title": "The Post-Quantum Era Arrived Early. Is Your Silicon Ready?",
+    "url": "https://www.eetimes.com/the-post-quantum-era-arrived-early-is-your-silicon-ready/",
+    "date": "2026-12-19",
+    "summary": "AI-driven crypto warnings make PQC hardware urgent; audit roots of trust, secure boot, and crypto agility before deadlines hit. The post The Post-Quantum Era Arrived Early. Is Your Silicon Ready? appeared first on EE Ti…",
+    "categories": [
+     "Advanced Notes",
+     "Blog",
+     "post-quantum cryptography",
+     "PQC",
+     "Quantum",
+     "Semiconductors"
+    ],
+    "tag": "AI",
+    "raw": 96.7,
+    "score": 135.38
+   },
+   {
+    "key": "gov-yaowen:https://tv.cctv.com/2026/12/18/VIDEIVna2fMollMpKp2Hi22R261218.shtml",
+    "sourceId": "gov-yaowen",
+    "sourceName": "中国政府网 · 要闻",
+    "short": "要闻",
+    "region": "cn",
+    "kind": "official",
+    "weight": 90,
+    "title": "【视频】中央军委主席习近平签署命令 发布《中外联合军事训练条例》",
+    "url": "https://tv.cctv.com/2026/12/18/VIDEIVna2fMollMpKp2Hi22R261218.shtml",
     "date": "2026-12-18",
     "summary": "",
     "categories": [],
@@ -331,43 +387,40 @@
     "score": 129.5
    },
    {
-    "key": "bbc-tech:https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
-    "sourceId": "bbc-tech",
-    "sourceName": "BBC Technology",
-    "short": "BBC Tech",
-    "region": "intl",
-    "kind": "tech",
-    "weight": 78,
-    "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-    "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-18",
-    "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+    "key": "huanqiu:https://finance.huanqiu.com/article/4UUItNjTGGH",
+    "sourceId": "huanqiu",
+    "sourceName": "环球网",
+    "short": "环球",
+    "region": "cn",
+    "kind": "media",
+    "weight": 56,
+    "title": "标准先行，推动人形机器人从“能走”走向“能上岗”",
+    "url": "https://finance.huanqiu.com/article/4UUItNjTGGH",
+    "date": "2026-12-19",
+    "summary": "",
     "categories": [],
-    "tag": "AI",
-    "raw": 89.9,
-    "score": 125.86
+    "tag": "前沿",
+    "raw": 82.80000000000001,
+    "score": 95.22
    },
    {
-    "key": "techcrunch:https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-    "sourceId": "techcrunch",
-    "sourceName": "TechCrunch",
-    "short": "TC",
-    "region": "intl",
+    "key": "qbitai:https://www.qbitai.com/2026/12/517873.html",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "short": "量子位",
+    "region": "cn",
     "kind": "tech",
-    "weight": 68,
-    "title": "OpenAI adds live video chat to ChatGPT",
-    "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+    "weight": 72,
+    "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
+    "url": "https://www.qbitai.com/2026/12/517873.html",
     "date": "2026-12-18",
-    "summary": "The feature is powered by a new model called GPT-Live-1.2",
+    "summary": "",
     "categories": [
-     "AI",
-     "gemini",
-     "OpenAI",
-     "ChatGPT"
+     "资讯"
     ],
-    "tag": "AI",
-    "raw": 84.4,
-    "score": 118.16
+    "tag": "前沿",
+    "raw": 82.6,
+    "score": 94.98999999999998
    },
    {
     "key": "dramx:https://www.dramx.com/News/Memory/20261218-41651.html",
@@ -402,51 +455,36 @@
     "tag": "半导体",
     "raw": 88.30000000000001,
     "score": 83.885
-   },
-   {
-    "key": "ithome:https://www.ithome.com/1/044/341.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 58,
-    "title": "B站基于华为昇腾 NPU，完成 IndexTTS 2.5 语音模型原生训练",
-    "url": "https://www.ithome.com/1/044/341.htm",
-    "date": "2026-12-18",
-    "summary": "IT之家 12 月 18 日消息，哔哩哔哩今日介绍了此前已发布的多语言情感语音模型 IndexTTS 2.5，该模型的训练基于华为昇腾 NPU 实现。 该模型在 IndexTTS 2 的基础上，通过语义 codec 压缩、S2M 骨干升级、多语言建模和 GRPO 后训练，进一步兼顾多语言覆盖、情感表达与生成效率。 围绕这一模型，B站设计了 面向昇腾 Atlas 800T A2 的原生训练技术方案 ，其自回归基座模型的训练链路覆盖前期数…",
-    "categories": [],
-    "tag": "半导体",
-    "raw": 78.9,
-    "score": 74.955
-   },
-   {
-    "key": "ithome:https://www.ithome.com/1/044/343.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 58,
-    "title": "华为鸿蒙 HarmonyOS 7.0.0（API 26.0.0/1）设备量占比突破 90%",
-    "url": "https://www.ithome.com/1/044/343.htm",
-    "date": "2026-12-18",
-    "summary": "IT之家 12 月 19 日消息，华为开发者官网昨日更新了存量设备 API 版本使用数量参考（数据约 15 天进行一次更新，开发者可根据占比来为应用合理定义需要兼容的 API 版本）。 截至 2026 年 12 月 16 日，HarmonyOS 设备各 API 版本使用量占比如下： HarmonyOS 版本 API 版本 设备量占比 7.0.0 包含 26.0.0 及 26.0.1 90.19% 6.1.0 6.1.1(24) 5.6…",
-    "categories": [],
-    "tag": "产品",
-    "raw": 78.9,
-    "score": 67.065
    }
   ],
   "counts": {
-   "total": 174,
-   "today": 14,
-   "semiconductor": 19,
-   "ai": 51
+   "total": 179,
+   "today": 51,
+   "semiconductor": 16,
+   "ai": 50
   }
  },
  "coop": {
   "items": [
+   {
+    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7089345.htm",
+    "sourceId": "gov-yaowen",
+    "sourceName": "中国政府网 · 要闻",
+    "short": "要闻",
+    "region": "cn",
+    "kind": "合作",
+    "weight": 90,
+    "title": "“一个践行人类命运共同体理念、同世界各国携手发展的中国”——习近平主席赴美国出席二十国集团领导人第二十一次峰会纪实",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089345.htm",
+    "date": "2026-12-19",
+    "summary": "",
+    "categories": [],
+    "where": [
+     "美国"
+    ],
+    "firms": [],
+    "score": 53
+   },
    {
     "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7089199.htm",
     "sourceId": "gov-yaowen",
@@ -465,13 +503,106 @@
     ],
     "firms": [],
     "score": 53
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/044/388.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "合作",
+    "weight": 58,
+    "title": "父女联手打响声誉保卫战：黄仁勋女儿现身英伟达 GTC 大会，宣告“黄氏家族回来了”",
+    "url": "https://www.ithome.com/1/044/388.htm",
+    "date": "2026-12-19",
+    "summary": "IT之家 12 月 19 日消息，彭博社今天（12 月 19 日）发布博文，报道称在 12 月初在美国华盛顿召开的 GTC 大会上， 除了英伟达首席执行官黄仁勋“突袭”外 ， 其女儿黄敏珊（Madison Huang）逊同样成为现场焦点。 IT之家附上相关截图如下： 报道称黄仁勋在一场座谈会上临时露面后，黄敏珊带队走进展厅。她身边有安保人员、市场团队和多位公司高管，其中包括她的弟弟黄胜斌（Spencer Huang）。 巡场期间，她公…",
+    "categories": [],
+    "where": [
+     "美国"
+    ],
+    "firms": [
+     "英伟达"
+    ],
+    "score": 47
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/044/384.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "合作",
+    "weight": 58,
+    "title": "全美首个末端配送新规落地：纽约通过《配送保护法案》保障工人权益，亚马逊警告市民运费将涨最高 5 美元",
+    "url": "https://www.ithome.com/1/044/384.htm",
+    "date": "2026-12-19",
+    "summary": "IT之家 12 月 19 日消息，美国纽约市议会在当地时间周四以 41 票赞成、8 票反对的结果通过《配送保护法案（Delivery Protection Act）》，令纽约成为了美国首个针对末端配送（Last-mile Delivery）业务实施专项监管的城市。 据报道，相应《法案》要求亚马逊等大型企业加强对末端配送业务的管理，包括为当地配送站点申请政府颁发的许可证，并为配送人员提供安全培训，同时直接承担配送过程中的道路安全责任。 …",
+    "categories": [],
+    "where": [
+     "美国"
+    ],
+    "firms": [
+     "亚马逊"
+    ],
+    "score": 47
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/044/369.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "机制",
+    "weight": 58,
+    "title": "亚马逊与配送企业 Zipline 达成合作，2027 年起扩大美国市场无人机送货服务覆盖范围",
+    "url": "https://www.ithome.com/1/044/369.htm",
+    "date": "2026-12-19",
+    "summary": "IT之家 12 月 19 日消息，亚马逊宣布与无人机配送企业 Zipline 达成合作协议，计划从 2027 年起在美国扩大无人机配送服务覆盖范围。 此次合作可以看作是为亚马逊的物流网络增加一家外部配送合作伙伴。亚马逊目前采用自营物流与第三方配送服务相结合的模式，Zipline 将负责处理指定站点符合条件的订单，为商品配送提供更多选择，减少对传统道路运输的依赖。 根据协议，Zipline 将主要围绕 Amazon Now 配送站点开展…",
+    "categories": [],
+    "where": [
+     "美国"
+    ],
+    "firms": [
+     "亚马逊"
+    ],
+    "score": 47
    }
   ],
-  "total": 1,
+  "total": 5,
   "note": ""
  },
  "industry": {
   "items": [
+   {
+    "key": "ithome:https://www.ithome.com/1/044/383.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "中汽协会回应尊界 V800 刹车踏板总成支架断裂调查结果：吸取经验教训，做好消费者权益保障",
+    "url": "https://www.ithome.com/1/044/383.htm",
+    "date": "2026-12-19",
+    "summary": "IT之家 12 月 19 日消息，工业和信息化部、中央网信办、市场监管总局联合调查组 19 日通报关于尊界 V800 汽车制动踏板总成支架断裂问题调查情况。 据央视新闻报道，对此，中国汽车工业协会相关负责人表示，汽车制动系统是行驶安全的重要保证，尊界事件社会反响巨大，说明今天的消费者 对汽车的安全性能高度关注 ，建议企业积极解决问题、吸取经验教训、做好消费者权益保障。 中国汽车工业协会方面称，作为一个技术问题，汽车安全设计是 有严谨的…",
+    "categories": [],
+    "score": 59
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/044/381.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "极端情况可能造成制动踏板功能失效：江淮召回 25321 辆尊界汽车，涉 S800、V800、V680",
+    "url": "https://www.ithome.com/1/044/381.htm",
+    "date": "2026-12-19",
+    "summary": "IT之家 12 月 19 日消息，IT之家从国家市场监督管理总局获悉，日前，安徽江淮汽车集团股份有限公司根据《缺陷汽车产品召回管理条例》、《缺陷汽车产品召回管理条例实施办法》的要求，向国家市场监督管理总局备案了召回计划。 召回编号 S2026M0153I：自即日起，召回 2025 年 4 月 21 日至 2026 年 9 月 27 日生产的尊界 S800 汽车， 共计 21161 辆 ；2026 年 7 月 3 日至 2026 年 1…",
+    "categories": [],
+    "score": 59
+   },
    {
     "key": "dramx:https://www.dramx.com/News/made-sealing/20260514-40422.html",
     "sourceId": "dramx",
@@ -503,49 +634,19 @@
     "score": 57
    },
    {
-    "key": "zaobao:https://www.zaobao.com.sg/news/world/story20261218-10176844",
+    "key": "zaobao:https://www.zaobao.com.sg/news/china/story20261219-10177354?ref=today-news-section-card-2",
     "sourceId": "zaobao",
     "sourceName": "联合早报",
     "short": "早报",
     "region": "intl",
     "kind": "media",
     "weight": 64,
-    "title": "法国骚乱冲击旅游业 巴黎高档酒店年底预订率下滑",
-    "url": "https://www.zaobao.com.sg/news/world/story20261218-10176844",
+    "title": "特朗普将台湾制造晶片称为“中国制造”",
+    "url": "https://www.zaobao.com.sg/news/china/story20261219-10177354?ref=today-news-section-card-2",
     "date": "2026-12-19",
     "summary": "",
     "categories": [],
     "score": 56
-   },
-   {
-    "key": "huanqiu:https://world.huanqiu.com/article/4UTIiEsheoB",
-    "sourceId": "huanqiu",
-    "sourceName": "环球网",
-    "short": "环球",
-    "region": "cn",
-    "kind": "media",
-    "weight": 56,
-    "title": "减排目标松动，保护主义掣肘，给燃油车“续命”能救欧洲汽车业？",
-    "url": "https://world.huanqiu.com/article/4UTIiEsheoB",
-    "date": "2026-12-19",
-    "summary": "",
-    "categories": [],
-    "score": 52
-   },
-   {
-    "key": "huanqiu:https://china.huanqiu.com/article/4UTR1usIsEU",
-    "sourceId": "huanqiu",
-    "sourceName": "环球网",
-    "short": "环球",
-    "region": "cn",
-    "kind": "media",
-    "weight": 56,
-    "title": "新疆沙湾冬季旅游不“歇冬”",
-    "url": "https://china.huanqiu.com/article/4UTR1usIsEU",
-    "date": "2026-12-19",
-    "summary": "",
-    "categories": [],
-    "score": 52
    }
   ],
   "total": 14,
@@ -567,7 +668,7 @@
    "kind": "tech",
    "ok": true,
    "count": 14,
-   "ms": 2462
+   "ms": 6417
   },
   {
    "id": "gov-gwy",
@@ -576,7 +677,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 727
+   "ms": 1484
   },
   {
    "id": "gov-yaowen",
@@ -585,7 +686,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 784
+   "ms": 1526
   },
   {
    "id": "gov-zuixin",
@@ -594,7 +695,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 897
+   "ms": 1443
   },
   {
    "id": "guancha",
@@ -603,7 +704,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 2182
+   "ms": 2344
   },
   {
    "id": "huanqiu",
@@ -612,7 +713,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 3759
+   "ms": 839
   },
   {
    "id": "ithome",
@@ -621,7 +722,7 @@
    "kind": "tech",
    "ok": true,
    "count": 40,
-   "ms": 995
+   "ms": 1776
   },
   {
    "id": "qbitai",
@@ -630,7 +731,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 3785
+   "ms": 3161
   },
   {
    "id": "sspai",
@@ -639,7 +740,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 1130
+   "ms": 1705
   },
   {
    "id": "arxiv",
@@ -648,7 +749,7 @@
    "kind": "academic",
    "ok": true,
    "count": 15,
-   "ms": 344
+   "ms": 104
   },
   {
    "id": "bbc",
@@ -656,8 +757,8 @@
    "region": "intl",
    "kind": "media",
    "ok": true,
-   "count": 21,
-   "ms": 205
+   "count": 22,
+   "ms": 229
   },
   {
    "id": "bbc-tech",
@@ -666,7 +767,7 @@
    "kind": "tech",
    "ok": true,
    "count": 21,
-   "ms": 164
+   "ms": 176
   },
   {
    "id": "eetimes",
@@ -675,7 +776,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 217
+   "ms": 147
   },
   {
    "id": "hn",
@@ -684,7 +785,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 1354
+   "ms": 1261
   },
   {
    "id": "reuters",
@@ -693,7 +794,7 @@
    "kind": "media",
    "ok": false,
    "count": 0,
-   "ms": 2834,
+   "ms": 2513,
    "error": "HTTP 404"
   },
   {
@@ -703,7 +804,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 126
+   "ms": 66
   },
   {
    "id": "theverge",
@@ -712,7 +813,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 120
+   "ms": 82
   },
   {
    "id": "un-news",
@@ -721,7 +822,7 @@
    "kind": "official",
    "ok": true,
    "count": 30,
-   "ms": 232
+   "ms": 33
   },
   {
    "id": "zaobao",
@@ -729,8 +830,8 @@
    "region": "intl",
    "kind": "media",
    "ok": true,
-   "count": 16,
-   "ms": 1054
+   "count": 18,
+   "ms": 108
   }
  ]
 }
