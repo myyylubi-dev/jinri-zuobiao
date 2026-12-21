@@ -2,9 +2,9 @@
  "meta": {
   "date": "2026-12-21",
   "weekday": "周一",
-  "generatedAt": "2026-12-21T01:58:12.212Z",
+  "generatedAt": "2026-12-21T11:01:41.982Z",
   "mode": "ci",
-  "totalItems": 420,
+  "totalItems": 425,
   "cnSources": 9,
   "cnSourceTotal": 9,
   "intlSources": 9,
@@ -51,7 +51,7 @@
    },
    {
     "label": "科技",
-    "text": "值得记一笔：In India, astrology apps have ove…（TC）。"
+    "text": "值得记一笔：OpenAI shuts down AI model after …（BBC Tech）。"
    },
    {
     "label": "内外",
@@ -60,7 +60,7 @@
   ],
   "actions": [
    "1月1日（11 天后）起《生产安全事故隐患排查治理条例》施行，涉及你的部分提前看原文。",
-   "科技面值得跟进：In India, astrology apps ha…。"
+   "科技面值得跟进：OpenAI shuts down AI model …。"
   ],
   "upcoming": [
    {
@@ -86,7 +86,7 @@
   },
   {
    "label": "科技",
-   "text": "In India, astrology apps have overtak…（TC）"
+   "text": "OpenAI shuts down AI model after it c…（BBC Tech）"
   },
   {
    "label": "合作",
@@ -94,7 +94,7 @@
   },
   {
    "label": "产业",
-   "text": "OPPO A7 Ultra 外观公布：12000mAh 级大电池，新机 1…（IT之家）"
+   "text": "世界第三大晶圆制造商环球晶圆：2027 年 12\"、8\"、6\" 等产能全数…（IT之家）"
   }
  ],
  "impact": [
@@ -115,9 +115,9 @@
    "text": "合作框架先动，价格和供给要过一段才传到终端。"
   },
   {
-   "title": "CoWoS产能告急，英特尔EMIB搅动风",
-   "url": "https://www.dramx.com/News/made-sealing/20260514-40422.html",
-   "short": "集邦",
+   "title": "世界第三大晶圆制造商环球晶圆：2027 年 12\"、8\"、6\" 等产能全数售罄",
+   "url": "https://www.ithome.com/1/045/200.htm",
+   "short": "IT之家",
    "affects": "两者",
    "horizon": "1-3 个月",
    "text": "价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
@@ -131,7 +131,7 @@
    },
    {
     "label": "与你最近",
-    "text": "CoWoS产能告急，英特尔EMIB搅动风——价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
+    "text": "世界第三大晶圆制造商环球晶圆：2027 年 12\"、8\"、…——价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
    },
    {
     "label": "下一个节点",
@@ -141,7 +141,7 @@
   "pro": [
    {
     "label": "产业面",
-    "text": "OPPO A7 Ultra 外观公布：12000mAh 级大电…（IT之家）"
+    "text": "世界第三大晶圆制造商环球晶圆：2027 年 12\"、8\"、6\"…（IT之家）"
    },
    {
     "label": "对外",
@@ -149,14 +149,14 @@
    },
    {
     "label": "技术面",
-    "text": "In India, astrology apps have o…（AI）"
+    "text": "OpenAI shuts down AI model afte…（AI）"
    }
   ]
  },
  "gov": {
-  "headline": "今天国务院层面无新增文件，政府网要闻 2 条；最近一次文件是 6 天前（12月15日）",
+  "headline": "今天国务院层面无新增文件，政府网要闻 5 条；最近一次文件是 6 天前（12月15日）",
   "todayCount": 0,
-  "newsCount": 2,
+  "newsCount": 5,
   "weekCount": 2,
   "items": [
    {
@@ -232,21 +232,21 @@
     "org": "国务院令"
    },
    {
-    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7089428.htm",
+    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7089449.htm",
     "sourceId": "gov-yaowen",
     "sourceName": "中国政府网 · 要闻",
     "short": "要闻",
     "region": "cn",
     "kind": "official",
     "weight": 90,
-    "title": "王毅分别会见乌兹别克斯坦、哈萨克斯坦、吉尔吉斯斯坦外长",
-    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089428.htm",
+    "title": "习近平听取岑浩辉述职报告",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089449.htm",
     "date": "2026-12-21",
     "summary": "",
     "categories": [],
     "docNumber": "",
     "effectiveAt": "",
-    "excerpt": "中共中央政治局委员、外交部长王毅20日在福建泉州分别会见来华出席中国－中亚外长第七次会晤的乌兹别克斯坦外长赛义多夫、哈萨克斯坦外长特列乌别尔季、吉尔吉斯斯坦外长库鲁巴耶夫。",
+    "excerpt": "国家主席习近平21日下午在中南海瀛台会见来京述职的澳门特别行政区行政长官岑浩辉，听取他对澳门当前形势和特别行政区政府工作情况的汇报。",
     "org": "要闻"
    }
   ],
@@ -326,6 +326,23 @@
  "tech": {
   "items": [
    {
+    "key": "bbc-tech:https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+    "sourceId": "bbc-tech",
+    "sourceName": "BBC Technology",
+    "short": "BBC Tech",
+    "region": "intl",
+    "kind": "tech",
+    "weight": 78,
+    "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+    "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-21",
+    "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+    "categories": [],
+    "tag": "AI",
+    "raw": 98.9,
+    "score": 138.46
+   },
+   {
     "key": "techcrunch:https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
     "sourceId": "techcrunch",
     "sourceName": "TechCrunch",
@@ -367,23 +384,6 @@
     "score": 129.5
    },
    {
-    "key": "bbc-tech:https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-    "sourceId": "bbc-tech",
-    "sourceName": "BBC Technology",
-    "short": "BBC Tech",
-    "region": "intl",
-    "kind": "tech",
-    "weight": 78,
-    "title": "I asked an AI bot to make my phone calls. Here's what happened",
-    "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-20",
-    "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
-    "categories": [],
-    "tag": "AI",
-    "raw": 89.9,
-    "score": 125.86
-   },
-   {
     "key": "qbitai:https://www.qbitai.com/2026/12/518015.html",
     "sourceId": "qbitai",
     "sourceName": "量子位",
@@ -404,21 +404,21 @@
     "score": 94.98999999999998
    },
    {
-    "key": "ithome:https://www.ithome.com/1/044/867.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
+    "key": "dramx:https://www.dramx.com/News/AI/20261221-41655.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
     "region": "cn",
     "kind": "tech",
-    "weight": 58,
-    "title": "逼近水的冰点：我国刷新超导温度纪录",
-    "url": "https://www.ithome.com/1/044/867.htm",
+    "weight": 66,
+    "title": "AI芯片制造商曦华科技启动港股招股",
+    "url": "https://www.dramx.com/News/AI/20261221-41655.html",
     "date": "2026-12-21",
-    "summary": "IT之家 12 月 21 日消息，据央视新闻报道，近日，国际学术期刊《自然》同期发表了我国吉林大学两个科研团队的研究成果。科研人员在超高压条件下， 将此前保持了七年的超导转变温度纪录，从约零下 23℃ 提高到零下 3℃ 左右 ，逼近水的冰点。 此次，吉林大学刘广韬教授团队和黄晓丽教授团队分别在由镧、钪、氢三种元素组成的材料中， 独立观测到了 270 开尔文及以上的超导转变 。 IT之家注：在日常生活中，电流通过电线时会受到电阻的阻碍，…",
+    "summary": "",
     "categories": [],
-    "tag": "前沿",
-    "raw": 81.9,
-    "score": 94.185
+    "tag": "半导体",
+    "raw": 88.30000000000001,
+    "score": 83.885
    },
    {
     "key": "dramx:https://www.dramx.com/News/Memory/20261218-41651.html",
@@ -438,27 +438,27 @@
     "score": 83.885
    },
    {
-    "key": "dramx:https://www.dramx.com/News/server/20261106-41404.html",
-    "sourceId": "dramx",
-    "sourceName": "TrendForce 集邦咨询",
-    "short": "集邦",
+    "key": "ithome:https://www.ithome.com/1/045/230.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
     "region": "cn",
     "kind": "tech",
-    "weight": 66,
-    "title": "HBM、SSD、GPU、MLCC产能告急",
-    "url": "https://www.dramx.com/News/server/20261106-41404.html",
+    "weight": 58,
+    "title": "Z990 高阶 ATX 主板：微星、华擎分别预热 MEG ACE、Taichi Creator",
+    "url": "https://www.ithome.com/1/045/230.htm",
     "date": "2026-12-21",
-    "summary": "",
+    "summary": "IT之家 12 月 21 日消息，主板制造商微星 (MSI)、华擎 (ASRock) 近日分别对自家英特尔 Z990 芯片组高阶 ATX 主板 MEG ACE、Taichi Creator 进行了预热，从中可以发现不少产品细节。 微星 MEG Z990 ACE 作为微星全产品线次旗舰和定位最高的 ATX 主板， MEG Z990 ACE 延续了系列传统的“黑金战神”设计语言 ，整体风格更显低调内敛。 可以看到该主板采用 2L-ILM …",
     "categories": [],
     "tag": "半导体",
-    "raw": 88.30000000000001,
-    "score": 83.885
+    "raw": 87.9,
+    "score": 83.505
    }
   ],
   "counts": {
-   "total": 180,
-   "today": 53,
-   "semiconductor": 22,
+   "total": 179,
+   "today": 76,
+   "semiconductor": 18,
    "ai": 63
   }
  },
@@ -484,23 +484,25 @@
     "score": 53
    },
    {
-    "key": "zaobao:https://www.zaobao.com.sg/news/china/story20261221-10183494",
-    "sourceId": "zaobao",
-    "sourceName": "联合早报",
-    "short": "早报",
-    "region": "intl",
-    "kind": "机制",
-    "weight": 64,
-    "title": "王毅会中亚三国外长 希望强化双边合作",
-    "url": "https://www.zaobao.com.sg/news/china/story20261221-10183494",
+    "key": "ithome:https://www.ithome.com/1/045/196.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "投资",
+    "weight": 58,
+    "title": "创同类投资规模之最，消息称三星将投超 20 万亿韩元用于 HBM4E 产线",
+    "url": "https://www.ithome.com/1/045/196.htm",
     "date": "2026-12-21",
-    "summary": "",
+    "summary": "IT之家 12 月 21 日消息，据韩国经济新闻今日报道，三星电子计划投入超过 20 万亿韩元 （IT之家注：现汇率约合 1,001.4 亿元人民币） ，用于建设第七代高带宽内存（HBM4E）的生产线，该产品预计将于明年上半年正式问世。此项投资规模巨大，月产能可达 16 万片晶圆， 创下同类投资之最 （按单一工艺标准计算的最大规模投资）。 报道称三星的战略意图在于，依托今年凭借第六代（HBM4）产品所重获的技术竞争优势，结合超大规模的…",
     "categories": [],
     "where": [
-     "中亚"
+     "韩国"
     ],
-    "firms": [],
-    "score": 40
+    "firms": [
+     "三星"
+    ],
+    "score": 47
    }
   ],
   "total": 2,
@@ -509,82 +511,82 @@
  "industry": {
   "items": [
    {
-    "key": "ithome:https://www.ithome.com/1/044/880.htm",
+    "key": "ithome:https://www.ithome.com/1/045/200.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "OPPO A7 Ultra 外观公布：12000mAh 级大电池，新机 12 月 24 日发布",
-    "url": "https://www.ithome.com/1/044/880.htm",
+    "title": "世界第三大晶圆制造商环球晶圆：2027 年 12\"、8\"、6\" 等产能全数售罄",
+    "url": "https://www.ithome.com/1/045/200.htm",
     "date": "2026-12-21",
-    "summary": "IT之家 12 月 21 日消息，OPPO 官方今日公开了新机 A7 Ultra 的外观。根据规划， 新机将于 12 月 24 日发布 。 视频显示，OPPO A7 Ultra 采用横向大矩阵摄像模组设计， 提供白、红、黑三款配色可选 。其中，白色款的背板印有雪花元素，预计是这次的主打色。 而在视频的结尾，OPPO 官方也正式宣布， OPPO A7 Ultra 将搭载 12000mAh 电池 。 据IT之家此前报道， 这款新机主打万次…",
+    "summary": "IT之家 12 月 21 日消息，世界第三大晶圆制造商环球晶圆 (GlobalWafers) 董事长徐秀兰今天表示， 市场对晶圆的需求强于预期 ，2027 年的 12 英寸、8 英寸、6 英寸等产能已全数售罄。 作为半导体制造的关键原材料，晶圆投片量在很大程度上影响着最终芯片的产出规模。 提前售罄的晶圆产能意味着市场整体仍处于供小于求态势 。8 英寸、6 英寸晶圆的良好行情也得益于核心 AI 芯片扩产引发的外溢效应。 徐秀兰提到，尽管…",
     "categories": [],
     "score": 59
    },
    {
-    "key": "ithome:https://www.ithome.com/1/044/870.htm",
+    "key": "ithome:https://www.ithome.com/1/045/199.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "贾跃亭透露汽车业务及资产出售进展良好，宣布 FFR 将参展 CES 发布教育大脑、ProToken 等",
-    "url": "https://www.ithome.com/1/044/870.htm",
+    "title": "把燃气电站“搬”到海上：我国自主设计建造新发电船启航，赴西非科特迪瓦提供电力支撑",
+    "url": "https://www.ithome.com/1/045/199.htm",
     "date": "2026-12-21",
-    "summary": "IT之家 12 月 21 日消息，贾跃亭刚刚发文宣布，将携机器人世界 3.0 重返 CES。FFR（FF EAI Robotics Ecosystem）将参展 CES 发布教育大脑、ProToken 等，并向全美顶级学区交付机器人。 根据规划，FFR 将在明年 1 月 4 日 CES 媒体日上战略发布 教育大脑、Physical AI ProToken 机器人生产力计量标准、物理 AI 共享云、和机器人世界 3.0 ，初步分享 FFR…",
+    "summary": "IT之家 12 月 21 日消息，据央视新闻报道，今日 7 时，由我国装备制造企业自主研发、设计建造的重型燃气轮机联合循环浮式发电船“ PROMAN POWER I ”，从江苏启东顺利启航。 该船总长 167.5 米、型宽 52 米，发电能力约 23.41 万千瓦， 相当于将一座中型区域级燃气电站整体“搬”至海上 ，后续将赴西非科特迪瓦投入运营，为当地提供稳定电力支撑。 据技术人员介绍，其核心联合循环系统可实现“一份气、两级发电”：天…",
     "categories": [],
     "score": 59
    },
    {
-    "key": "dramx:https://www.dramx.com/News/made-sealing/20260514-40422.html",
+    "key": "dramx:https://www.dramx.com/News/Memory/20261221-41653.html",
     "sourceId": "dramx",
     "sourceName": "TrendForce 集邦咨询",
     "short": "集邦",
     "region": "cn",
     "kind": "tech",
     "weight": 66,
-    "title": "CoWoS产能告急，英特尔EMIB搅动风",
-    "url": "https://www.dramx.com/News/made-sealing/20260514-40422.html",
+    "title": "铠侠拟收购新设公司，承接菲律宾SSD制造业务",
+    "url": "https://www.dramx.com/News/Memory/20261221-41653.html",
     "date": "2026-12-21",
     "summary": "",
     "categories": [],
     "score": 57
    },
    {
-    "key": "dramx:https://www.dramx.com/News/Memory/20260126-39846.html",
+    "key": "dramx:https://www.dramx.com/News/server/20261106-41404.html",
     "sourceId": "dramx",
     "sourceName": "TrendForce 集邦咨询",
     "short": "集邦",
     "region": "cn",
     "kind": "tech",
     "weight": 66,
-    "title": "原厂预警、终端涨价不休，存储器连锁效应持",
-    "url": "https://www.dramx.com/News/Memory/20260126-39846.html",
+    "title": "HBM、SSD、GPU、MLCC产能告急",
+    "url": "https://www.dramx.com/News/server/20261106-41404.html",
     "date": "2026-12-21",
     "summary": "",
     "categories": [],
     "score": 57
    },
    {
-    "key": "huanqiu:https://mil.huanqiu.com/article/4UVrhAHQuIh",
-    "sourceId": "huanqiu",
-    "sourceName": "环球网",
-    "short": "环球",
-    "region": "cn",
+    "key": "zaobao:https://www.zaobao.com.sg/news/singapore/story20261221-10176678?ref=today-news-section-card-2",
+    "sourceId": "zaobao",
+    "sourceName": "联合早报",
+    "short": "早报",
+    "region": "intl",
     "kind": "media",
-    "weight": 56,
-    "title": "也门胡塞武装称袭击沙特天然气公司、港口及输油泵站",
-    "url": "https://mil.huanqiu.com/article/4UVrhAHQuIh",
+    "weight": 64,
+    "title": "七旬伯疑遭强卖天价护肤品 记者暗访亲历降价加码推销",
+    "url": "https://www.zaobao.com.sg/news/singapore/story20261221-10176678?ref=today-news-section-card-2",
     "date": "2026-12-21",
     "summary": "",
     "categories": [],
-    "score": 52
+    "score": 56
    }
   ],
-  "total": 8,
+  "total": 10,
   "note": ""
  },
  "consensus": {
@@ -602,8 +604,8 @@
    "region": "cn",
    "kind": "tech",
    "ok": true,
-   "count": 15,
-   "ms": 2284
+   "count": 16,
+   "ms": 2682
   },
   {
    "id": "gov-gwy",
@@ -612,7 +614,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 632
+   "ms": 672
   },
   {
    "id": "gov-yaowen",
@@ -621,7 +623,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 835
+   "ms": 739
   },
   {
    "id": "gov-zuixin",
@@ -630,7 +632,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 983
+   "ms": 886
   },
   {
    "id": "guancha",
@@ -639,7 +641,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 1584
+   "ms": 2177
   },
   {
    "id": "huanqiu",
@@ -648,7 +650,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 689
+   "ms": 719
   },
   {
    "id": "ithome",
@@ -657,7 +659,7 @@
    "kind": "tech",
    "ok": true,
    "count": 40,
-   "ms": 685
+   "ms": 974
   },
   {
    "id": "qbitai",
@@ -666,7 +668,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 1747
+   "ms": 3199
   },
   {
    "id": "sspai",
@@ -675,7 +677,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 1069
+   "ms": 1286
   },
   {
    "id": "arxiv",
@@ -684,7 +686,7 @@
    "kind": "academic",
    "ok": true,
    "count": 15,
-   "ms": 96
+   "ms": 66
   },
   {
    "id": "bbc",
@@ -692,8 +694,8 @@
    "region": "intl",
    "kind": "media",
    "ok": true,
-   "count": 22,
-   "ms": 87
+   "count": 25,
+   "ms": 148
   },
   {
    "id": "bbc-tech",
@@ -702,7 +704,7 @@
    "kind": "tech",
    "ok": true,
    "count": 21,
-   "ms": 63
+   "ms": 12
   },
   {
    "id": "eetimes",
@@ -711,7 +713,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 126
+   "ms": 207
   },
   {
    "id": "hn",
@@ -720,7 +722,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 1551
+   "ms": 83
   },
   {
    "id": "reuters",
@@ -729,7 +731,7 @@
    "kind": "media",
    "ok": false,
    "count": 0,
-   "ms": 2546,
+   "ms": 2565,
    "error": "HTTP 404"
   },
   {
@@ -739,7 +741,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 28
+   "ms": 62
   },
   {
    "id": "theverge",
@@ -748,7 +750,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 78
+   "ms": 55
   },
   {
    "id": "un-news",
@@ -757,7 +759,7 @@
    "kind": "official",
    "ok": true,
    "count": 30,
-   "ms": 88
+   "ms": 220
   },
   {
    "id": "zaobao",
@@ -765,8 +767,8 @@
    "region": "intl",
    "kind": "media",
    "ok": true,
-   "count": 17,
-   "ms": 76
+   "count": 18,
+   "ms": 130
   }
  ]
 }
