@@ -2,28 +2,28 @@
  "meta": {
   "date": "2026-12-22",
   "weekday": "周二",
-  "generatedAt": "2026-12-22T03:49:40.355Z",
+  "generatedAt": "2026-12-22T10:39:07.518Z",
   "mode": "ci",
-  "totalItems": 438,
-  "cnSources": 9,
+  "totalItems": 391,
+  "cnSources": 7,
   "cnSourceTotal": 9,
   "intlSources": 9,
   "intlSourceTotal": 10,
   "schema": 1
  },
  "day": {
-  "type": "前瞻性一天",
+  "type": "正常一天",
   "dist": {
-   "normal": 34,
-   "possibility": 17,
-   "foresight": 48
+   "normal": 44,
+   "possibility": 19,
+   "foresight": 37
   },
   "score": {
-   "sF": 51,
+   "sF": 35,
    "sP": 18,
-   "sN": 36
+   "sN": 42
   },
-  "oneLine": "今天的关键词是「倒计时」：有明确的未来时间点，现在就把日程往前排更划算。",
+  "oneLine": "今天没有新的国务院文件，科技面是产业与产品消息，内外共识落在既有议题上。对普通人来说，是照常过的一天。",
   "signals": [
    {
     "bucket": "foresight",
@@ -34,14 +34,8 @@
    {
     "bucket": "possibility",
     "w": 9,
-    "text": "市场异动 1 条：首映日票房预测暴跌10亿元，《复联5》还能把粉…",
+    "text": "市场异动 1 条：CounterPoint：2026 年 Q3 …",
     "tag": "market"
-   },
-   {
-    "bucket": "foresight",
-    "w": 8,
-    "text": "技术节点：元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展…",
-    "tag": "tech-anchor"
    },
    {
     "bucket": "foresight",
@@ -100,7 +94,7 @@
   },
   {
    "label": "产业",
-   "text": "魏牌混合固液超充电池上车，26.98万元起！自燃报废赔新车（量子位）"
+   "text": "消息称追觅至少从上月起就在接触京东，后者“以折扣价回收追觅国内库存”（IT之家）"
   }
  ],
  "impact": [
@@ -121,9 +115,9 @@
    "text": "规则与机制先动，价格和供给要过一段才传到终端。"
   },
   {
-   "title": "环球晶：2027年各尺寸产能已卖完，年底锁完隔年产能“相当罕见”",
-   "url": "https://www.dramx.com/News/cailiao-shebei/20261222-41660.html",
-   "short": "集邦",
+   "title": "消息称追觅至少从上月起就在接触京东，后者“以折扣价回收追觅国内库存”",
+   "url": "https://www.ithome.com/1/045/866.htm",
+   "short": "IT之家",
    "affects": "两者",
    "horizon": "1-3 个月",
    "text": "价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
@@ -137,7 +131,7 @@
    },
    {
     "label": "与你最近",
-    "text": "环球晶：2027年各尺寸产能已卖完，年底锁完隔年产能“相当…——价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
+    "text": "消息称追觅至少从上月起就在接触京东，后者“以折扣价回收追觅…——价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
    },
    {
     "label": "下一个节点",
@@ -147,7 +141,7 @@
   "pro": [
    {
     "label": "产业面",
-    "text": "魏牌混合固液超充电池上车，26.98万元起！自燃报废赔新车（量子位）"
+    "text": "消息称追觅至少从上月起就在接触京东，后者“以折扣价回收追觅国内…（IT之家）"
    },
    {
     "label": "对外",
@@ -160,9 +154,9 @@
   ]
  },
  "gov": {
-  "headline": "今天国务院层面无新增文件，政府网要闻 4 条；最近一次文件是 7 天前（12月15日）",
+  "headline": "今天国务院层面无新增文件，政府网要闻 5 条；最近一次文件是 7 天前（12月15日）",
   "todayCount": 0,
-  "newsCount": 4,
+  "newsCount": 5,
   "weekCount": 2,
   "items": [
    {
@@ -238,21 +232,21 @@
     "org": "国务院令"
    },
    {
-    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7089479.htm",
+    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7089495.htm",
     "sourceId": "gov-yaowen",
     "sourceName": "中国政府网 · 要闻",
     "short": "要闻",
     "region": "cn",
     "kind": "official",
     "weight": 90,
-    "title": "中国－中亚外长第七次会晤联合声明",
-    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089479.htm",
+    "title": "中共中央政治局常务委员会召开会议 研究部署甘肃会宁抗震救灾工作 中共中央总书记习近平主持会议",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089495.htm",
     "date": "2026-12-22",
     "summary": "",
     "categories": [],
     "docNumber": "",
     "effectiveAt": "",
-    "excerpt": "2026年12月21日，中共中央政治局委员、中华人民共和国外交部长王毅，哈萨克斯坦共和国外交部长特列乌别尔季，吉尔吉斯共和国外交部长库鲁巴耶夫，塔吉克斯坦共和国外交部长穆赫里丁，乌兹别克斯坦共和国外交部长赛义多夫，土库曼斯坦外交部副部长库尔班诺夫在中国福建省…",
+    "excerpt": "中共中央政治局常务委员会12月22日召开会议，研究部署甘肃会宁抗震救灾工作。中共中央总书记习近平主持会议并发表重要讲话。",
     "org": "要闻"
    }
   ],
@@ -342,24 +336,24 @@
     "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
     "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-22",
-    "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+    "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
     "categories": [],
     "tag": "AI",
     "raw": 101.1,
     "score": 141.54
    },
    {
-    "key": "bbc:https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
+    "key": "bbc:https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
     "sourceId": "bbc",
     "sourceName": "BBC World",
     "short": "BBC",
     "region": "intl",
     "kind": "media",
     "weight": 82,
-    "title": "Why Canada is asking citizens to keep cash on hand",
-    "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
+    "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+    "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-21",
-    "summary": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks.",
+    "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
     "categories": [],
     "tag": "AI",
     "raw": 92.1,
@@ -383,88 +377,88 @@
     "score": 127.39999999999999
    },
    {
-    "key": "qbitai:https://www.qbitai.com/2026/12/518584.html",
-    "sourceId": "qbitai",
-    "sourceName": "量子位",
-    "short": "量子位",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 72,
-    "title": "元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场",
-    "url": "https://www.qbitai.com/2026/12/518584.html",
-    "date": "2026-12-22",
-    "summary": "近日，元戎启行基于量产车辆打造的新一代自动驾驶出租车（Robotaxi）在深圳开启示范运营。",
-    "categories": [
-     "资讯",
-     "元戎启行"
-    ],
-    "tag": "前沿",
-    "raw": 95.6,
-    "score": 109.93999999999998
-   },
-   {
-    "key": "ithome:https://www.ithome.com/1/045/474.htm",
+    "key": "ithome:https://www.ithome.com/1/045/774.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "小鹏 L4 级无人驾驶出租车面向公众开放，将在广州天河、黄埔部分区域开门迎客",
-    "url": "https://www.ithome.com/1/045/474.htm",
+    "title": "挪威人形机器人 Proppy 创始人亲测翻车，演示秒变「拆家现场」",
+    "url": "https://www.ithome.com/1/045/774.htm",
     "date": "2026-12-22",
-    "summary": "IT之家 12 月 22 日消息，今天（22 日）上午，小鹏创始人何小鹏宣布：小鹏 Robotaxi 正式面向公众开放。 何小鹏表示：“从去年 11 月官宣 Robotaxi 计划，到今年量产车下线、开启内测、获得 L4 级示范运营资质，再到今天正式对公众开放，刚过去一年多的时间。这也是因为整个产业，包括自动驾驶的技术进步和道路验证的速度都在加快。感谢 5000 多位参与内测的同学，和上万次出行背后的每一条建议，帮助我们从做好每一辆车…",
+    "summary": "IT之家 12 月 22 日消息，欧洲科技媒体 Cybernews 今日报道称，挪威初创公司 Proptonomy 的人形机器人在家庭测试中失控，原本计划执行的清洁任务遂演变为“拆家”。 该机器人名为 Proppy，身高约 1.68 米，事发地点位于公司联合创始人尼尔 · 埃利亚松（Njål Eliasson）自家的客厅。 埃利亚松自己在 ins 上放出的视频画面显示，他当时正在测试 Proppy 的吸尘功能，这款机器人在客厅内突然失…",
     "categories": [],
     "tag": "前沿",
     "raw": 87.9,
     "score": 101.085
    },
    {
-    "key": "ithome:https://www.ithome.com/1/045/450.htm",
+    "key": "ithome:https://www.ithome.com/1/045/876.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "曝魔法原子 CTO 陈春玉已离职，回应称正常经营变更、转为技术顾问",
-    "url": "https://www.ithome.com/1/045/450.htm",
+    "title": "峰飞航空 eVTOL 智造基地动工，建成后将具备年产 2000 架航空器的能力",
+    "url": "https://www.ithome.com/1/045/876.htm",
     "date": "2026-12-22",
-    "summary": "IT之家 12 月 22 日消息，据雷峰网 12 月 21 日报道， 魔法原子 CTO 陈春玉于近期卸任 CTO 。与此同时，陈春玉卸任了魔法原子的法定代表人、董事、经理，相关职位由魔法原子总裁顾诗韬接任。 魔法原子回应表示， 这是公司正常经营变更，顾诗韬一直担任公司总裁职务，目前陈春玉担任魔法原子技术顾问 。 报道称，陈春玉师从国内第一代人形机器人科研人员，曾任职于优必选，2025 年 1 月加入魔法原子后，一直担任 CTO 一职，…",
+    "summary": "IT之家 12 月 22 日消息，峰飞绿色航空产业园昨日在昆山市淀山湖镇正式开工。 IT之家从“Autoflight 峰飞航空科技”公众号获悉，该产业园聚焦大型 eVTOL（电动垂直起降航空器）的研发制造、适航取证与规模化生产，园区占地约 154 亩，建筑面积 10.4 万平方米， 全部建成后将具备年产 2000 架航空器的能力 。 同时，该园区采用“一核两区”布局，以生产研发区为核心，配套办公区和生活配套区。研发区域规划建设专业实验…",
     "categories": [],
     "tag": "前沿",
-    "raw": 87.9,
-    "score": 101.085
+    "raw": 81.9,
+    "score": 94.185
    },
    {
-    "key": "qbitai:https://www.qbitai.com/2026/12/518311.html",
-    "sourceId": "qbitai",
-    "sourceName": "量子位",
-    "short": "量子位",
+    "key": "eetimes:https://www.eetimes.com/pcim-asia-new-delhi-ai-data-centers-spur-changes-in-rack-level-and-gpu-power-delivery/",
+    "sourceId": "eetimes",
+    "sourceName": "EE Times",
+    "short": "EE Times",
+    "region": "intl",
+    "kind": "tech",
+    "weight": 74,
+    "title": "PCIM Asia New Delhi: AI Data Centers Spur Changes in Rack-Level and GPU Power Delivery",
+    "url": "https://www.eetimes.com/pcim-asia-new-delhi-ai-data-centers-spur-changes-in-rack-level-and-gpu-power-delivery/",
+    "date": "2026-12-22",
+    "summary": "Infineon's Gerald Deboy explains how AI data centers are shifting from 48 V to 800 V DC and pushing power delivery closer to GPUs as rack loads near 1 MW. The post PCIM Asia New Delhi: AI Data Centers Spur Changes in Ra…",
+    "categories": [
+     "News",
+     "800V DC power distribution",
+     "AI Data Center Infrastructure",
+     "Energy Storage",
+     "Power Conversion",
+     "Power Management",
+     "power supply",
+     "Semiconductors"
+    ],
+    "tag": "半导体",
+    "raw": 96.7,
+    "score": 91.865
+   },
+   {
+    "key": "dramx:https://www.dramx.com/News/Memory/20261222-41661.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
     "region": "cn",
     "kind": "tech",
-    "weight": 72,
-    "title": "清华团队等20余家机构开源RUABench，覆盖73项动态任务与四类机器人本体",
-    "url": "https://www.qbitai.com/2026/12/518311.html",
-    "date": "2026-12-21",
-    "summary": "行业首个RUA实时动态操作评测基准",
-    "categories": [
-     "资讯",
-     "RUABench",
-     "具身智能",
-     "正行创新",
-     "清华"
-    ],
-    "tag": "前沿",
-    "raw": 82.6,
-    "score": 94.98999999999998
+    "weight": 66,
+    "title": "三星20万亿韩元押注HBM4E",
+    "url": "https://www.dramx.com/News/Memory/20261222-41661.html",
+    "date": "2026-12-22",
+    "summary": "",
+    "categories": [],
+    "tag": "半导体",
+    "raw": 88.30000000000001,
+    "score": 83.885
    }
   ],
   "counts": {
-   "total": 183,
-   "today": 71,
-   "semiconductor": 19,
-   "ai": 64
+   "total": 168,
+   "today": 79,
+   "semiconductor": 21,
+   "ai": 51
   }
  },
  "coop": {
@@ -482,9 +476,6 @@
     "date": "2026-12-22",
     "summary": "",
     "categories": [],
-    "docNumber": "",
-    "effectiveAt": "",
-    "excerpt": "2026年12月21日，中共中央政治局委员、中华人民共和国外交部长王毅，哈萨克斯坦共和国外交部长特列乌别尔季，吉尔吉斯共和国外交部长库鲁巴耶夫，塔吉克斯坦共和国外交部长穆赫里丁，乌兹别克斯坦共和国外交部长赛义多夫，土库曼斯坦外交部副部长库尔班诺夫在中国福建省…",
     "where": [
      "中亚"
     ],
@@ -511,6 +502,25 @@
     "score": 53
    },
    {
+    "key": "zaobao:https://www.zaobao.com.sg/news/china/story20261222-10190794?ref=today-news-section-card-7",
+    "sourceId": "zaobao",
+    "sourceName": "联合早报",
+    "short": "早报",
+    "region": "intl",
+    "kind": "贸易",
+    "weight": 64,
+    "title": "英伟达在华受挫 英特尔据报获逾200万颗AI晶片采购承诺",
+    "url": "https://www.zaobao.com.sg/news/china/story20261222-10190794?ref=today-news-section-card-7",
+    "date": "2026-12-22",
+    "summary": "",
+    "categories": [],
+    "where": [],
+    "firms": [
+     "英伟达"
+    ],
+    "score": 42
+   },
+   {
     "key": "huanqiu:https://mil.huanqiu.com/article/4UWbpdlRoXq",
     "sourceId": "huanqiu",
     "sourceName": "环球网",
@@ -530,55 +540,38 @@
     "score": 36
    }
   ],
-  "total": 3,
+  "total": 4,
   "note": ""
  },
  "industry": {
   "items": [
    {
-    "key": "qbitai:https://www.qbitai.com/2026/12/518576.html",
-    "sourceId": "qbitai",
-    "sourceName": "量子位",
-    "short": "量子位",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 72,
-    "title": "魏牌混合固液超充电池上车，26.98万元起！自燃报废赔新车",
-    "url": "https://www.qbitai.com/2026/12/518576.html",
-    "date": "2026-12-22",
-    "summary": "座舱和辅助驾驶，各配一套VLA",
-    "categories": [
-     "智能车参考"
-    ],
-    "score": 60
-   },
-   {
-    "key": "ithome:https://www.ithome.com/1/045/537.htm",
+    "key": "ithome:https://www.ithome.com/1/045/866.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "国家能源局：截至 11 月底，我国电动汽车充电基础设施（枪）总数达 2606.6 万个",
-    "url": "https://www.ithome.com/1/045/537.htm",
+    "title": "消息称追觅至少从上月起就在接触京东，后者“以折扣价回收追觅国内库存”",
+    "url": "https://www.ithome.com/1/045/866.htm",
     "date": "2026-12-22",
-    "summary": "IT之家 12 月 22 日消息，今天（22 日）上午，国家能源局发布 2026 年 11 月全国电动汽车充电设施数据。 IT之家从国家充电设施监测服务平台数据获悉，截至 2026 年 11 月底，我国电动汽车充电基础设施（枪）总数达到 2606.6 万个， 同比增长 34.9% 。 其中， 公共充电设施（枪）534.1 万个 ，同比增长 15.5%，额定总功率达到 2.81 亿千瓦，单枪平均功率约为 52.64 千瓦； 私人充电设施…",
+    "summary": "IT之家 12 月 22 日消息，今天京东集团发布声明称， 决定向追觅科技注资，帮助其缓解阶段性资金压力、恢复经营连续性 。 据《财经》杂志报道，追觅至少从 11 月（上月）起就在接触京东，不过交易方案复杂，因此花了一段时间谈判。有追觅人士透露， 此前京东以折扣价回收了追觅在国内的库存，包括扫地机和洗地机在内的智能清洁家电 。 目前，在京东商城购买的追觅洗地机价格低至 799 元，此前追觅洗地机价格大多超过千元。该人士称， 京东已经支…",
     "categories": [],
     "score": 59
    },
    {
-    "key": "ithome:https://www.ithome.com/1/045/492.htm",
+    "key": "ithome:https://www.ithome.com/1/045/849.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "AMD EPYC 9006 SP8 服务器处理器投产，SP7 版本此前已发货",
-    "url": "https://www.ithome.com/1/045/492.htm",
+    "title": "我国海拔最高超超临界火电项目全容量投产",
+    "url": "https://www.ithome.com/1/045/849.htm",
     "date": "2026-12-22",
-    "summary": "IT之家 12 月 22 日消息，AMD 当地时间 21 日宣布， SP8 平台的 EPYC 9006 服务器 CPU 处理器现已投入生产 ，主打的 128 核型号已达到量产就绪状态，合作伙伴平台预计将于 2027 年上半年开始出货。 AMD 在 \"Zen 6\" EPYC 上采用了差异化的平台策略，SP8 和此前已发货的 SP7 各有特色，面向不同的细分市场。 最大核心数量 内存 PCIe Gen6 通道 最大功耗 SP7 256 核…",
+    "summary": "IT之家 12 月 22 日消息，据央视新闻报道，今天（22 日），我国海拔最高超超临界火电项目 —— 华电格尔木火电项目一期 2 号机组顺利完成 168 小时试运行， 实现全容量投产发电 。 据介绍，项目平均海拔约 2850 米，建设 2 台 660 兆瓦超超临界间接空冷火电机组。其中， 1 号机组是国内首台适配高海拔、全燃高碱煤的 660 兆瓦高效超超临界深度调峰机组 。 IT之家注：所谓“超超临界”是指在火电项目中， 主蒸汽压力…",
     "categories": [],
     "score": 59
    },
@@ -613,15 +606,15 @@
     "score": 57
    }
   ],
-  "total": 13,
+  "total": 11,
   "note": ""
  },
  "consensus": {
   "available": true,
   "intlSourcesUp": 9,
-  "cnSourcesUp": 7,
+  "cnSourcesUp": 5,
   "topics": [],
-  "note": "境外 9 个源、境内 7 个源同时覆盖；配对规则 = 同一议题 + 共享实体，语气按标题情绪词估算。",
+  "note": "境外 9 个源、境内 5 个源同时覆盖；配对规则 = 同一议题 + 共享实体，语气按标题情绪词估算。",
   "cnOnly": []
  },
  "health": [
@@ -632,7 +625,7 @@
    "kind": "tech",
    "ok": true,
    "count": 16,
-   "ms": 2772
+   "ms": 2706
   },
   {
    "id": "gov-gwy",
@@ -641,7 +634,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 639
+   "ms": 849
   },
   {
    "id": "gov-yaowen",
@@ -650,7 +643,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 699
+   "ms": 633
   },
   {
    "id": "gov-zuixin",
@@ -659,16 +652,17 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 601
+   "ms": 688
   },
   {
    "id": "guancha",
    "name": "观察者网",
    "region": "cn",
    "kind": "media",
-   "ok": true,
-   "count": 30,
-   "ms": 2634
+   "ok": false,
+   "count": 0,
+   "ms": 20943,
+   "error": "fetch failed"
   },
   {
    "id": "huanqiu",
@@ -677,7 +671,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 542
+   "ms": 3074
   },
   {
    "id": "ithome",
@@ -686,16 +680,17 @@
    "kind": "tech",
    "ok": true,
    "count": 40,
-   "ms": 880
+   "ms": 695
   },
   {
    "id": "qbitai",
    "name": "量子位",
    "region": "cn",
    "kind": "tech",
-   "ok": true,
-   "count": 10,
-   "ms": 3400
+   "ok": false,
+   "count": 0,
+   "ms": 30001,
+   "error": "硬超时 30s"
   },
   {
    "id": "sspai",
@@ -704,7 +699,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 1504
+   "ms": 1286
   },
   {
    "id": "arxiv",
@@ -713,7 +708,7 @@
    "kind": "academic",
    "ok": true,
    "count": 15,
-   "ms": 125
+   "ms": 78
   },
   {
    "id": "bbc",
@@ -721,8 +716,8 @@
    "region": "intl",
    "kind": "media",
    "ok": true,
-   "count": 37,
-   "ms": 211
+   "count": 28,
+   "ms": 65
   },
   {
    "id": "bbc-tech",
@@ -731,7 +726,7 @@
    "kind": "tech",
    "ok": true,
    "count": 21,
-   "ms": 291
+   "ms": 15
   },
   {
    "id": "eetimes",
@@ -740,7 +735,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 102
+   "ms": 188
   },
   {
    "id": "hn",
@@ -749,7 +744,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 131
+   "ms": 2151
   },
   {
    "id": "reuters",
@@ -758,7 +753,7 @@
    "kind": "media",
    "ok": false,
    "count": 0,
-   "ms": 2498,
+   "ms": 2524,
    "error": "HTTP 404"
   },
   {
@@ -768,7 +763,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 74
+   "ms": 93
   },
   {
    "id": "theverge",
@@ -777,7 +772,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 88
+   "ms": 63
   },
   {
    "id": "un-news",
@@ -786,7 +781,7 @@
    "kind": "official",
    "ok": true,
    "count": 30,
-   "ms": 45
+   "ms": 42
   },
   {
    "id": "zaobao",
@@ -794,8 +789,8 @@
    "region": "intl",
    "kind": "media",
    "ok": true,
-   "count": 19,
-   "ms": 95
+   "count": 21,
+   "ms": 181
   }
  ]
 }
