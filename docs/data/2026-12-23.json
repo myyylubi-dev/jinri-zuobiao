@@ -2,9 +2,9 @@
  "meta": {
   "date": "2026-12-23",
   "weekday": "周三",
-  "generatedAt": "2026-12-23T03:15:33.808Z",
+  "generatedAt": "2026-12-23T10:40:21.248Z",
   "mode": "ci",
-  "totalItems": 430,
+  "totalItems": 437,
   "cnSources": 9,
   "cnSourceTotal": 9,
   "intlSources": 9,
@@ -14,106 +14,70 @@
  "day": {
   "type": "正常一天",
   "dist": {
-   "normal": 44,
-   "possibility": 26,
-   "foresight": 30
+   "normal": 62,
+   "possibility": 38,
+   "foresight": 0
   },
   "score": {
-   "sF": 28,
-   "sP": 24,
-   "sN": 42
+   "sF": 0,
+   "sP": 30,
+   "sN": 50
   },
-  "oneLine": "今天没有新的国务院文件，科技面是产业与产品消息，内外共识落在既有议题上。对普通人来说，是照常过的一天。",
+  "oneLine": "今天有官方发布，但落在行业与治理层面，没有直接改动你的日常成本。",
   "signals": [
    {
     "bucket": "possibility",
-    "w": 12,
-    "text": "市场异动 2 条：三个月紧急熔断至少 41 次：OpenAI 罕…",
+    "w": 15,
+    "text": "市场异动 3 条：消息称三星电子预测 2027 年营业利润约 5…",
     "tag": "market"
-   },
-   {
-    "bucket": "foresight",
-    "w": 7.040000000000001,
-    "text": "1月1日（9 天后）起施行：生产安全事故隐患排查治理条例",
-    "tag": "policy-effective"
-   },
-   {
-    "bucket": "foresight",
-    "w": 7.040000000000001,
-    "text": "1月1日（9 天后）起施行：跨境赌博防治条例",
-    "tag": "policy-effective"
    }
   ],
   "takeaways": [
    {
     "label": "政策",
-    "text": "今天没有新增，最近一次是 8 天前的《国务院关于《国家重要江河（太湖）流域防洪规划》…》，最近一个施行节点在 1月1日。"
+    "text": "今天新增 1 条官方发布，以行业、治理和程序性内容为主。"
    },
    {
     "label": "科技",
-    "text": "值得记一笔：China and EU criticise US move to…（BBC）。"
+    "text": "值得记一笔：WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点（量子位）。"
    },
    {
     "label": "内外",
-    "text": "同一件事两边都在说：地缘冲突。境内 2 条、境外 2 条，语气基本同向。"
+    "text": "同一件事两边都在说：地缘冲突。境内 2 条、境外 3 条，语气基本同向。"
    }
   ],
   "actions": [
-   "1月1日（9 天后）起《生产安全事故隐患排查治理条例》施行，涉及你的部分提前看原文。",
-   "科技面值得跟进：China and EU criticise US m…。"
+   "科技面值得跟进：WAIC香港大会聚焦AI下一程，科研、算力与产业落地成…。"
   ],
-  "upcoming": [
-   {
-    "date": "2027-01-01",
-    "title": "生产安全事故隐患排查治理条例",
-    "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
-    "days": 9,
-    "docNumber": "国令第853号"
-   },
-   {
-    "date": "2027-01-01",
-    "title": "跨境赌博防治条例",
-    "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
-    "days": 9,
-    "docNumber": "国令第852号"
-   }
-  ]
+  "upcoming": []
  },
  "overview": [
   {
    "label": "政策",
-   "text": "今天没有新增，最近一次是 8 天前的《国务院关于《国家重要江河（太湖）流域防洪规划》…》，最近一个施行节点在 1月1日。"
+   "text": "今天新增 1 条官方发布，以行业、治理和程序性内容为主。"
   },
   {
    "label": "科技",
-   "text": "China and EU criticise US move to res…（BBC）"
+   "text": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点（量子位）"
   },
   {
    "label": "合作",
-   "text": "中国－中亚外长第七次会晤联合声明（要闻）"
+   "text": "面对中国车企竞争：丰田与日产洽谈发动机采购合作，双方还考虑资本联盟（IT之家）"
   },
   {
    "label": "产业",
-   "text": "商务部：1-11 月消费品以旧换新带动相关商品销售超 2.2 万亿元，惠及…（IT之家）"
+   "text": "消息称维信诺获 8.6 代 OLED 首个客户，为机械革命供应笔记本面板（IT之家）"
   },
   {
    "label": "内外",
-   "text": "地缘冲突：境内 2 条 / 境外 2 条，语气同向"
+   "text": "地缘冲突：境内 2 条 / 境外 3 条，语气同向"
   }
  ],
  "impact": [
   {
-   "title": "生产安全事故隐患排查治理条例",
-   "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
-   "short": "国务院文件",
-   "affects": "行业",
-   "horizon": "1 个月内",
-   "text": "1月1日 起施行，主要约束机构与企业，个人短期影响有限。"
-  },
-  {
-   "title": "中国－中亚外长第七次会晤联合声明",
-   "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089479.htm",
-   "short": "要闻",
+   "title": "面对中国车企竞争：丰田与日产洽谈发动机采购合作，双方还考虑资本联盟",
+   "url": "https://www.ithome.com/1/046/361.htm",
+   "short": "IT之家",
    "affects": "行业",
    "horizon": "1-3 个月",
    "text": "规则与机制先动，价格和供给要过一段才传到终端。"
@@ -125,136 +89,121 @@
    "affects": "两者",
    "horizon": "1-3 个月",
    "text": "价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
+  },
+  {
+   "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
+   "url": "https://www.qbitai.com/2026/12/519046.html",
+   "short": "量子位",
+   "affects": "行业",
+   "horizon": "明年",
+   "text": "技术侧的变化不会立刻改变你的选择，但会影响明年的价格与供给。"
   }
  ],
  "summary": {
   "people": [
    {
     "label": "要不要动",
-    "text": "1月1日（9 天后）起《生产安全事故隐患排查治理条例》施行，涉及你的部分提前看原文。"
+    "text": "今天没有必须立刻处理的事，可以把注意力留给长期的事。"
    },
    {
     "label": "与你最近",
     "text": "半导体封装基板制造商IBIDEN：近十年产能已基本售罄——价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
-   },
-   {
-    "label": "下一个节点",
-    "text": "1月1日（9 天后）起《生产安全事故隐患排查治理条例》施行。"
    }
   ],
   "pro": [
    {
     "label": "产业面",
-    "text": "商务部：1-11 月消费品以旧换新带动相关商品销售超 2.2 …（IT之家）"
+    "text": "消息称维信诺获 8.6 代 OLED 首个客户，为机械革命供应…（IT之家）"
    },
    {
     "label": "对外",
-    "text": "中国－中亚外长第七次会晤联合声明｜机制类 · 中亚"
+    "text": "面对中国车企竞争：丰田与日产洽谈发动机采购合作，双方还考虑资本…｜机制类 · 日本、丰田、本田"
    },
    {
     "label": "技术面",
-    "text": "China and EU criticise US move …（AI）"
+    "text": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点（AI）"
    }
   ]
  },
  "gov": {
-  "headline": "今天国务院层面无新增文件，政府网要闻 1 条；最近一次文件是 8 天前（12月15日）",
-  "todayCount": 0,
-  "newsCount": 1,
-  "weekCount": 0,
+  "headline": "今天国务院层面新增 1 条文件",
+  "todayCount": 1,
+  "newsCount": 4,
+  "weekCount": 1,
   "items": [
    {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7089568.htm",
     "sourceId": "gov-gwy",
     "sourceName": "中国政府网 · 国务院文件",
     "short": "国务院文件",
     "region": "cn",
     "kind": "official",
     "weight": 100,
-    "title": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
-    "url": "https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
-    "date": "2026-12-15",
-    "summary": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
+    "title": "国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7089568.htm",
+    "date": "2026-12-23",
+    "summary": "国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复",
     "categories": [],
-    "docNumber": "国函〔2026〕125号",
+    "docNumber": "国函〔2026〕129号",
     "effectiveAt": "",
-    "excerpt": "原则同意《国家重要江河（太湖）流域防洪规划》，请认真组织实施。",
+    "excerpt": "原则同意河北、山西、安徽、江西、湖北、广西、海南、重庆、陕西等9省区市国家级自然保护区和国家级风景名胜区整合优化方案，请认真组织实施。",
     "org": "国务院文件"
    },
    {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
-    "region": "cn",
-    "kind": "official",
-    "weight": 100,
-    "title": "生产安全事故隐患排查治理条例",
-    "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
-    "date": "2026-12-15",
-    "summary": "生产安全事故隐患排查治理条例",
-    "categories": [],
-    "docNumber": "国令第853号",
-    "effectiveAt": "2027-01-01",
-    "excerpt": "国务院第102次常务会议通过，现予公布，自2027年1月1日起施行。",
-    "org": "国务院令"
-   },
-   {
-    "key": "gov-gwy:https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
-    "region": "cn",
-    "kind": "official",
-    "weight": 100,
-    "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
-    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
-    "date": "2026-12-02",
-    "summary": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
-    "categories": [],
-    "docNumber": "",
-    "effectiveAt": "",
-    "excerpt": "为深入推进基础教育高质量发展，加快建设教育强国，经党中央、国务院同意，现提出如下意见。",
-    "org": "国务院文件"
-   },
-   {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
-    "region": "cn",
-    "kind": "official",
-    "weight": 100,
-    "title": "跨境赌博防治条例",
-    "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
-    "date": "2026-11-30",
-    "summary": "跨境赌博防治条例",
-    "categories": [],
-    "docNumber": "国令第852号",
-    "effectiveAt": "2027-01-01",
-    "excerpt": "国务院第100次常务会议通过，现予公布，自2027年1月1日起施行。",
-    "org": "国务院令"
-   },
-   {
-    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7089542.htm",
+    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7089575.htm",
     "sourceId": "gov-yaowen",
     "sourceName": "中国政府网 · 要闻",
     "short": "要闻",
     "region": "cn",
     "kind": "official",
     "weight": 90,
-    "title": "王毅同欧盟外交与安全政策高级代表卡拉斯通电话",
-    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089542.htm",
+    "title": "2026年全国杰出专业技术人才和中华技能大奖表彰会在京举行 蔡奇分别会见受表彰代表和第48届世界技能大赛中国代表团成员",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089575.htm",
     "date": "2026-12-23",
     "summary": "",
     "categories": [],
     "docNumber": "",
     "effectiveAt": "",
-    "excerpt": "中共中央政治局委员、外交部长王毅22日应约同欧盟外交与安全政策高级代表卡拉斯通电话。",
+    "excerpt": "2026年全国杰出专业技术人才和中华技能大奖表彰会23日上午在京举行。会前，中共中央政治局常委、中央书记处书记蔡奇分别会见受表彰代表和第48届世界技能大赛中国代表团成员并合影，向他们表示祝贺。",
+    "org": "要闻"
+   },
+   {
+    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7089564.htm",
+    "sourceId": "gov-yaowen",
+    "sourceName": "中国政府网 · 要闻",
+    "short": "要闻",
+    "region": "cn",
+    "kind": "official",
+    "weight": 90,
+    "title": "李强将出席澜沧江－湄公河合作第五次领导人会议",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089564.htm",
+    "date": "2026-12-23",
+    "summary": "",
+    "categories": [],
+    "docNumber": "",
+    "effectiveAt": "",
+    "excerpt": "外交部发言人12月23日宣布：澜沧江－湄公河合作第五次领导人会议将于12月27日至29日在广西桂林举行。",
     "org": "要闻"
    }
   ],
   "recent": [
+   {
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7089568.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7089568.htm",
+    "date": "2026-12-23",
+    "summary": "国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复",
+    "categories": [],
+    "docNumber": "国函〔2026〕129号",
+    "effectiveAt": "",
+    "excerpt": "原则同意河北、山西、安徽、江西、湖北、广西、海南、重庆、陕西等9省区市国家级自然保护区和国家级风景名胜区整合优化方案，请认真组织实施。"
+   },
    {
     "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
     "sourceId": "gov-gwy",
@@ -267,10 +216,7 @@
     "url": "https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
     "date": "2026-12-15",
     "summary": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
-    "categories": [],
-    "docNumber": "国函〔2026〕125号",
-    "effectiveAt": "",
-    "excerpt": "原则同意《国家重要江河（太湖）流域防洪规划》，请认真组织实施。"
+    "categories": []
    },
    {
     "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
@@ -284,10 +230,7 @@
     "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
     "date": "2026-12-15",
     "summary": "生产安全事故隐患排查治理条例",
-    "categories": [],
-    "docNumber": "国令第853号",
-    "effectiveAt": "2027-01-01",
-    "excerpt": "国务院第102次常务会议通过，现予公布，自2027年1月1日起施行。"
+    "categories": []
    },
    {
     "key": "gov-gwy:https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
@@ -301,10 +244,7 @@
     "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
     "date": "2026-12-02",
     "summary": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
-    "categories": [],
-    "docNumber": "",
-    "effectiveAt": "",
-    "excerpt": "为深入推进基础教育高质量发展，加快建设教育强国，经党中央、国务院同意，现提出如下意见。"
+    "categories": []
    },
    {
     "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
@@ -318,104 +258,72 @@
     "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
     "date": "2026-11-30",
     "summary": "跨境赌博防治条例",
-    "categories": [],
-    "docNumber": "国令第852号",
-    "effectiveAt": "2027-01-01",
-    "excerpt": "国务院第100次常务会议通过，现予公布，自2027年1月1日起施行。"
+    "categories": []
    }
   ],
-  "latestDate": "2026-12-15",
-  "latestTitle": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复"
+  "latestDate": "2026-12-23",
+  "latestTitle": "国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复"
  },
  "tech": {
   "items": [
    {
-    "key": "bbc:https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-    "sourceId": "bbc",
-    "sourceName": "BBC World",
-    "short": "BBC",
-    "region": "intl",
-    "kind": "media",
-    "weight": 82,
-    "title": "China and EU criticise US move to restrict AI chip exports",
-    "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-22",
-    "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-    "categories": [],
-    "tag": "AI",
-    "raw": 92.1,
-    "score": 128.94
-   },
-   {
-    "key": "bbc-tech:https://www.bbc.co.uk/sounds/play/w3ct8jz1?at_medium=RSS&at_campaign=rss",
-    "sourceId": "bbc-tech",
-    "sourceName": "BBC Technology",
-    "short": "BBC Tech",
-    "region": "intl",
-    "kind": "tech",
-    "weight": 78,
-    "title": "Tech Life",
-    "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz1?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-22",
-    "summary": "A fictional scenario tests international experts on how to handle an AI emergency.",
-    "categories": [],
-    "tag": "AI",
-    "raw": 89.9,
-    "score": 125.86
-   },
-   {
-    "key": "ithome:https://www.ithome.com/1/046/083.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 58,
-    "title": "三星 Galaxy 手机测试新 AI 技能：读懂聊天记录，自动完成订餐厅全流程",
-    "url": "https://www.ithome.com/1/046/083.htm",
-    "date": "2026-12-23",
-    "summary": "IT之家 12 月 23 日消息，科技媒体 SamMobile 昨日（12 月 22 日）发布博文，通过挖掘 One UI 9.5 Beta 测试版，发现三星酝酿升级 Galaxy AI 技能，强化主动协助体验， 有望从“给出下一步建议”升级为“轻点一下，直接替用户完成操作”。 IT之家援引博文介绍，根据挖掘代码信息，三星计划升级情境感知功能 Now Nudge，该功能根据用户正在做的事给出快捷操作建议，帮用户更快完成任务。 在最新 …",
-    "categories": [],
-    "tag": "AI",
-    "raw": 87.9,
-    "score": 123.06
-   },
-   {
-    "key": "ithome:https://www.ithome.com/1/046/038.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 58,
-    "title": "软银与大和房屋联手测试人形机器人：从铺设地板做起，缓解日本建筑业用工荒",
-    "url": "https://www.ithome.com/1/046/038.htm",
-    "date": "2026-12-23",
-    "summary": "IT之家 12 月 23 日消息，软银与日本建筑企业大和房屋工业（Daiwa House Industry）已启动联合测试，尝试让日本本土制造的人形机器人承担传统上需要人工完成的建筑施工任务，首项任务是为地板支撑柱涂抹黏合剂并完成安装。 两家公司于当地时间 12 月 22 日正式启动了该项目，计划结合计算机仿真和人工远程操控收集作业数据，以此训练 AI 模型。 初期测试主要针对办公楼、商店、仓库及酒店等建筑的室内地板施工，在尝试更复杂…",
-    "categories": [],
-    "tag": "前沿",
-    "raw": 87.9,
-    "score": 101.085
-   },
-   {
-    "key": "qbitai:https://www.qbitai.com/2026/12/518834.html",
+    "key": "qbitai:https://www.qbitai.com/2026/12/519046.html",
     "sourceId": "qbitai",
     "sourceName": "量子位",
     "short": "量子位",
     "region": "cn",
     "kind": "tech",
     "weight": 72,
-    "title": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
-    "url": "https://www.qbitai.com/2026/12/518834.html",
-    "date": "2026-12-22",
-    "summary": "WALL-B具身通用模型撑起复杂任务",
+    "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
+    "url": "https://www.qbitai.com/2026/12/519046.html",
+    "date": "2026-12-23",
+    "summary": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
     "categories": [
      "资讯",
-     "自变量"
+     "WAIC",
+     "香港"
     ],
-    "tag": "前沿",
-    "raw": 82.6,
-    "score": 94.98999999999998
+    "tag": "AI",
+    "raw": 91.6,
+    "score": 128.23999999999998
+   },
+   {
+    "key": "qbitai:https://www.qbitai.com/2026/12/519021.html",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "short": "量子位",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 72,
+    "title": "李开复被问到「大睡理论」：有些公司睡一觉确实没了",
+    "url": "https://www.qbitai.com/2026/12/519021.html",
+    "date": "2026-12-23",
+    "summary": "李开复2027最新AI认知分享。",
+    "categories": [
+     "资讯",
+     "大睡理论",
+     "李开复"
+    ],
+    "tag": "AI",
+    "raw": 91.6,
+    "score": 128.23999999999998
+   },
+   {
+    "key": "theverge:https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+    "sourceId": "theverge",
+    "sourceName": "The Verge",
+    "short": "Verge",
+    "region": "intl",
+    "kind": "tech",
+    "weight": 64,
+    "title": "This $99 phone has a vibe-codable OS",
+    "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+    "date": "2026-12-23",
+    "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to…",
+    "categories": [],
+    "tag": "AI",
+    "raw": 91.2,
+    "score": 127.67999999999999
    },
    {
     "key": "eetimes:https://www.eetimes.com/four-giants-and-a-wedding/",
@@ -441,32 +349,133 @@
     "score": 91.865
    },
    {
-    "key": "dramx:https://www.dramx.com/News/cailiao-shebei/20261223-41669.html",
+    "key": "dramx:https://www.dramx.com/News/Memory/20261223-41672.html",
     "sourceId": "dramx",
     "sourceName": "TrendForce 集邦咨询",
     "short": "集邦",
     "region": "cn",
     "kind": "tech",
     "weight": 66,
-    "title": "这家半导体设备厂商完成科创板 IPO 辅导，进入验收阶段",
-    "url": "https://www.dramx.com/News/cailiao-shebei/20261223-41669.html",
+    "title": "大数据块≠顺序写！探索AI时代存储提效降本新路径",
+    "url": "https://www.dramx.com/News/Memory/20261223-41672.html",
     "date": "2026-12-23",
     "summary": "",
     "categories": [],
     "tag": "半导体",
     "raw": 88.30000000000001,
     "score": 83.885
+   },
+   {
+    "key": "dramx:https://www.dramx.com/News/made-sealing/20261223-41670.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 66,
+    "title": "三星携手博通验证面板级封装，AI芯片封装“化圆为方”提速",
+    "url": "https://www.dramx.com/News/made-sealing/20261223-41670.html",
+    "date": "2026-12-23",
+    "summary": "",
+    "categories": [],
+    "tag": "半导体",
+    "raw": 88.30000000000001,
+    "score": 83.885
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/046/446.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "高通为骁龙 X 发布 2026.12.1 显卡驱动，修正 X2 系列部分 LLM 模型性能过低问题",
+    "url": "https://www.ithome.com/1/046/446.htm",
+    "date": "2026-12-23",
+    "summary": "IT之家 12 月 23 日消息，Qualcomm（高通）当地时间本月 22 日为骁龙 X 平台发布了 Windows 平台的 2026.12.1 版本 Adreno GPU 驱动程序。 这一版本除日常的优化游戏和其它应用表现外，还单独 修正了高通骁龙 X2 系列平台在部分 LLM 模型上性能过低的问题 。高通表示后续还将进一步改进其 GPU 在 AI 上的表现。 2026.12.1 驱动完整更新内容如下： 骁龙 X 系列平台 游戏稳…",
+    "categories": [],
+    "tag": "产品",
+    "raw": 87.9,
+    "score": 74.715
    }
   ],
   "counts": {
-   "total": 181,
-   "today": 71,
-   "semiconductor": 25,
-   "ai": 61
+   "total": 177,
+   "today": 90,
+   "semiconductor": 22,
+   "ai": 60
   }
  },
  "coop": {
   "items": [
+   {
+    "key": "ithome:https://www.ithome.com/1/046/361.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "机制",
+    "weight": 58,
+    "title": "面对中国车企竞争：丰田与日产洽谈发动机采购合作，双方还考虑资本联盟",
+    "url": "https://www.ithome.com/1/046/361.htm",
+    "date": "2026-12-23",
+    "summary": "IT之家 12 月 23 日消息，据日经新闻今日报道，丰田汽车与日产汽车正在就发动机采购合作展开谈判，双方还在考虑建立资本合作关系，丰田可能通过入股的方式成为日产股东。 与此同时，日产也在与本田汽车就资本合作进行磋商，相关讨论可能进一步推动双方深化合作。 随着比亚迪等中国汽车制造商加快全球市场扩张，日本汽车产业的整合趋势正在增强。2025 年，中国车企全球销量达到约 2700 万辆，超过日本车企（约 2500 万辆）首次登上全球汽车销…",
+    "categories": [],
+    "where": [
+     "日本"
+    ],
+    "firms": [
+     "丰田",
+     "本田",
+     "日产"
+    ],
+    "score": 67
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/046/447.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "机制",
+    "weight": 58,
+    "title": "丰田回应“与日产洽谈发动机采购合作”：尚无具体合作决定，目前未考虑进行资本合作",
+    "url": "https://www.ithome.com/1/046/447.htm",
+    "date": "2026-12-23",
+    "summary": "IT之家 12 月 23 日消息，据日本经济新闻今日报道，丰田汽车与日产汽车正在就发动机采购合作展开谈判，双方还在考虑建立资本合作关系，丰田可能通过入股的方式成为日产股东。 针对该报道，丰田发言人表示， 目前没有关于双方合作的具体决定，且丰田目前并未考虑资本合作 。该发言人同时表示，丰田日常会与多家企业就合作事宜进行讨论。 另据路透社报道，日产汽车发言人拒绝就该报道置评，但补充道：“日产正在考虑各种可能性，以增强自身竞争力，并为客户及…",
+    "categories": [],
+    "where": [
+     "日本"
+    ],
+    "firms": [
+     "丰田",
+     "日产"
+    ],
+    "score": 57
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/046/352.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "机制",
+    "weight": 58,
+    "title": "合作近 30 年，本田宣布将终止与通用汽车现有的全部合作项目",
+    "url": "https://www.ithome.com/1/046/352.htm",
+    "date": "2026-12-23",
+    "summary": "IT之家 12 月 23 日消息，据法新社报道，日本汽车制造商本田当地时间周三（12 月 23 日）表示， 在维持了近 30 年的合作关系后，与美国汽车巨头通用汽车之间所有现有的合作项目都将结束 。 本田的一位发言人称，公司已决定在 12 月底前停止生产“Prologue”电动汽车。该车型采用了通用汽车的平台，在北美市场广受欢迎。 她补充说，双方在燃料电池系统方面的联合生产也将告一段落，这意味着“ 目前我们所有的合作项目都已经结束了 …",
+    "categories": [],
+    "where": [
+     "美国",
+     "日本"
+    ],
+    "firms": [
+     "本田"
+    ],
+    "score": 55
+   },
    {
     "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7089479.htm",
     "sourceId": "gov-yaowen",
@@ -487,98 +496,57 @@
     "score": 53
    },
    {
-    "key": "zaobao:https://www.zaobao.com.sg/news/world/story20261223-10194418",
-    "sourceId": "zaobao",
-    "sourceName": "联合早报",
-    "short": "早报",
-    "region": "intl",
-    "kind": "机制",
-    "weight": 64,
-    "title": "美国与巴西达成协议 化解两国大使签证外交风波",
-    "url": "https://www.zaobao.com.sg/news/world/story20261223-10194418",
-    "date": "2026-12-23",
-    "summary": "",
-    "categories": [],
-    "where": [
-     "美国",
-     "巴西"
-    ],
-    "firms": [],
-    "score": 48
-   },
-   {
-    "key": "zaobao:https://www.zaobao.com.sg/news/world/story20261223-10194036?ref=today-news-section-card-6",
-    "sourceId": "zaobao",
-    "sourceName": "联合早报",
-    "short": "早报",
-    "region": "intl",
+    "key": "dramx:https://www.dramx.com/News/made-sealing/20261223-41670.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
     "kind": "合作",
-    "weight": 64,
-    "title": "黄仁勋透露英伟达成立临时运营团队 完善接班人计划",
-    "url": "https://www.zaobao.com.sg/news/world/story20261223-10194036?ref=today-news-section-card-6",
+    "weight": 66,
+    "title": "三星携手博通验证面板级封装，AI芯片封装“化圆为方”提速",
+    "url": "https://www.dramx.com/News/made-sealing/20261223-41670.html",
     "date": "2026-12-23",
     "summary": "",
     "categories": [],
     "where": [],
     "firms": [
-     "英伟达"
+     "三星"
     ],
-    "score": 42
-   },
-   {
-    "key": "ithome:https://www.ithome.com/1/046/038.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "合作",
-    "weight": 58,
-    "title": "软银与大和房屋联手测试人形机器人：从铺设地板做起，缓解日本建筑业用工荒",
-    "url": "https://www.ithome.com/1/046/038.htm",
-    "date": "2026-12-23",
-    "summary": "IT之家 12 月 23 日消息，软银与日本建筑企业大和房屋工业（Daiwa House Industry）已启动联合测试，尝试让日本本土制造的人形机器人承担传统上需要人工完成的建筑施工任务，首项任务是为地板支撑柱涂抹黏合剂并完成安装。 两家公司于当地时间 12 月 22 日正式启动了该项目，计划结合计算机仿真和人工远程操控收集作业数据，以此训练 AI 模型。 初期测试主要针对办公楼、商店、仓库及酒店等建筑的室内地板施工，在尝试更复杂…",
-    "categories": [],
-    "where": [
-     "日本"
-    ],
-    "firms": [
-     "软银"
-    ],
-    "score": 32
+    "score": 28
    }
   ],
-  "total": 4,
+  "total": 5,
   "note": ""
  },
  "industry": {
   "items": [
    {
-    "key": "ithome:https://www.ithome.com/1/046/050.htm",
+    "key": "ithome:https://www.ithome.com/1/046/452.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "商务部：1-11 月消费品以旧换新带动相关商品销售超 2.2 万亿元，惠及超 2.8 亿人次",
-    "url": "https://www.ithome.com/1/046/050.htm",
+    "title": "消息称维信诺获 8.6 代 OLED 首个客户，为机械革命供应笔记本面板",
+    "url": "https://www.ithome.com/1/046/452.htm",
     "date": "2026-12-23",
-    "summary": "IT之家 12 月 23 日消息，今天（23 日）上午，商务部消费促进司负责人谈到了 2026 年 1-11 月我国消费市场情况。在此期间，我国消费市场规模稳步扩大，提质升级步伐加快，社会消费商品和服务零售总额同比（下同）增长 2.5%。 IT之家获悉，1-11 月，社会消费品零售总额 46.1 万亿元，增长 1.0%，其中， 除汽车以外的消费品零售额增长 2.8% 。基本生活类商品增势良好，粮油食品、饮料、服装分别增长 5.8%、4…",
+    "summary": "IT之家 12 月 23 日消息，据韩媒 The Elec 今天报道，维信诺已敲定 8.6 代 OLED 的首家客户：机械革命（MECHREVO）， 计划本月交付首批产品 。 据业内人士透露，维信诺计划本月向机械革命供应合肥 8.6 代 OLED 生产线“V5”产出的笔记本电脑显示面板。 据了解，初期供货主要是为了观察市场反应，正式大规模量产计划于明年启动，据称维信诺还与机械革命就新产品设计进行磋商。 据IT之家此前报道 ，维信诺本月…",
     "categories": [],
     "score": 59
    },
    {
-    "key": "ithome:https://www.ithome.com/1/046/049.htm",
+    "key": "ithome:https://www.ithome.com/1/046/398.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "Stellantis 扩大减产规模，并出售 2.28 亿美元铜矿项目股权回笼资金",
-    "url": "https://www.ithome.com/1/046/049.htm",
+    "title": "因发动机可能熄火，丰田在美召回 14.68 万辆混动汽车",
+    "url": "https://www.ithome.com/1/046/398.htm",
     "date": "2026-12-23",
-    "summary": "IT之家 12 月 23 日消息，面对销量下滑、库存积压和现金持续消耗的多重压力，全球第四大汽车制造商 Stellantis 正进一步扩大减产规模，同时出售非核心资产，以集中资源重振汽车主业。 Stellantis 当地时间周二宣布， 位于法国西部的雷恩工厂将在 2027 年 2 月整月停产。 该工厂拥有约 2000 名员工，主要生产雪铁龙 C5 Aircross SUV，此前已计划于明年 1 月停产两周。 Stellantis 一名…",
+    "summary": "IT之家 12 月 23 日消息，美国国家公路交通安全管理局（NHTSA）今日表示，丰田汽车将在美国召回 146,819 辆坦途（Tundra）和红杉（Sequoia）混动汽车，原因是这些车型的发动机可能熄火。 IT之家了解到，此次召回共有两项，第一项共涉及 122,407 辆采用 V35A 发动机的汽车，包含 2022 年-2025 年生产的坦途混动，以及 2023 年-2025 年生产的红杉混动。NHTSA 称，这批发动机在制造过…",
     "categories": [],
     "score": 59
    },
@@ -598,87 +566,88 @@
     "score": 57
    },
    {
-    "key": "dramx:https://www.dramx.com/News/Memory/20261222-41662.html",
+    "key": "dramx:https://www.dramx.com/News/server/20261106-41404.html",
     "sourceId": "dramx",
     "sourceName": "TrendForce 集邦咨询",
     "short": "集邦",
     "region": "cn",
     "kind": "tech",
     "weight": 66,
-    "title": "铠侠收购东芝菲律宾SSD制造业务",
-    "url": "https://www.dramx.com/News/Memory/20261222-41662.html",
+    "title": "HBM、SSD、GPU、MLCC产能告急",
+    "url": "https://www.dramx.com/News/server/20261106-41404.html",
     "date": "2026-12-23",
     "summary": "",
     "categories": [],
     "score": 57
    },
    {
-    "key": "zaobao:https://www.zaobao.com.sg/news/world/story20261223-10194009?ref=today-news-section-card-1",
-    "sourceId": "zaobao",
-    "sourceName": "联合早报",
-    "short": "早报",
-    "region": "intl",
+    "key": "huanqiu:https://world.huanqiu.com/article/4UXLTl6K76L",
+    "sourceId": "huanqiu",
+    "sourceName": "环球网",
+    "short": "环球",
+    "region": "cn",
     "kind": "media",
-    "weight": 64,
-    "title": "美国晶片出口管制法案引发市场忧虑 特朗普签署与否仍未明朗",
-    "url": "https://www.zaobao.com.sg/news/world/story20261223-10194009?ref=today-news-section-card-1",
+    "weight": 56,
+    "title": "外媒专栏作家批欧美：禁止购买中国汽车 是\"汽车行业的耻辱\"",
+    "url": "https://world.huanqiu.com/article/4UXLTl6K76L",
     "date": "2026-12-23",
     "summary": "",
     "categories": [],
-    "score": 56
+    "score": 52
    }
   ],
-  "total": 15,
+  "total": 10,
   "note": ""
  },
  "consensus": {
   "available": true,
   "intlSourcesUp": 9,
-  "cnSourcesUp": 7,
+  "cnSourcesUp": 9,
   "topics": [
    {
     "id": "geopol",
     "label": "地缘冲突",
     "zhCount": 2,
-    "enCount": 2,
+    "enCount": 3,
     "zh": {
-     "key": "huanqiu:https://world.huanqiu.com/article/4UXKj6E5KgS",
+     "key": "huanqiu:https://world.huanqiu.com/article/4UXZSwWiXMf",
      "sourceId": "huanqiu",
      "sourceName": "环球网",
      "short": "环球",
      "region": "cn",
      "kind": "media",
      "weight": 56,
-     "title": "法外长高调宣称已“象征性”进入加沙，以外交部“拆台”",
-     "url": "https://world.huanqiu.com/article/4UXKj6E5KgS",
+     "title": "特朗普与以色列新任总理埃森科特举行首次面对面会谈",
+     "url": "https://world.huanqiu.com/article/4UXZSwWiXMf",
      "date": "2026-12-23",
      "summary": "",
      "categories": []
     },
     "intl": {
-     "key": "un-news:https://news.un.org/feed/view/zh/story/2026/12/1143401",
-     "sourceId": "un-news",
-     "sourceName": "联合国新闻（中文）",
-     "short": "联合国",
+     "key": "zaobao:https://www.zaobao.com.sg/news/world/story20261223-10193984",
+     "sourceId": "zaobao",
+     "sourceName": "联合早报",
+     "short": "早报",
      "region": "intl",
-     "kind": "official",
-     "weight": 80,
-     "title": "联合国呼吁筹集46亿美元 向巴勒斯坦被占领土300万人提供援助",
-     "url": "https://news.un.org/feed/view/zh/story/2026/12/1143401",
-     "date": "2026-12-22",
-     "summary": "联合国及其人道主义合作伙伴12月22日发布《2027年巴勒斯坦被占领土人道主义需求与应对计划》，呼吁筹集46亿美元，为加沙地带和约旦河西岸（包括东耶路撒冷）300万最脆弱人群提供援助和保护服务。其中，40亿美元将用于支持加沙地带210万居民。",
+     "kind": "media",
+     "weight": 64,
+     "title": "以色列新总理首晤特朗普 伊朗核问题成焦点",
+     "url": "https://www.zaobao.com.sg/news/world/story20261223-10193984",
+     "date": "2026-12-23",
+     "summary": "",
      "categories": []
     },
     "shared": [
-     "加沙"
+     "特朗普",
+     "以色列"
     ],
     "zt": 0,
     "et": 0,
     "agree": true,
-    "strength": 76
+    "strength": 100
    }
   ],
-  "note": "境外 9 个源、境内 7 个源同时覆盖；配对规则 = 同一议题 + 共享实体，语气按标题情绪词估算。",
+  "note": "境外 9 个源、境内 9 个源同时覆盖；配对规则 = 同一议题 + 共享实体，语气按标题情绪词估算。",
   "cnOnly": []
  },
  "health": [
@@ -689,7 +658,7 @@
    "kind": "tech",
    "ok": true,
    "count": 16,
-   "ms": 3253
+   "ms": 3723
   },
   {
    "id": "gov-gwy",
@@ -698,7 +667,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 633
+   "ms": 1932
   },
   {
    "id": "gov-yaowen",
@@ -707,7 +676,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 882
+   "ms": 2005
   },
   {
    "id": "gov-zuixin",
@@ -716,7 +685,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1006
+   "ms": 2088
   },
   {
    "id": "guancha",
@@ -725,7 +694,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 2018
+   "ms": 2455
   },
   {
    "id": "huanqiu",
@@ -734,7 +703,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 531
+   "ms": 945
   },
   {
    "id": "ithome",
@@ -743,7 +712,7 @@
    "kind": "tech",
    "ok": true,
    "count": 40,
-   "ms": 1402
+   "ms": 2136
   },
   {
    "id": "qbitai",
@@ -752,7 +721,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 2727
+   "ms": 3633
   },
   {
    "id": "sspai",
@@ -761,7 +730,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 1907
+   "ms": 1275
   },
   {
    "id": "arxiv",
@@ -770,7 +739,7 @@
    "kind": "academic",
    "ok": true,
    "count": 15,
-   "ms": 87
+   "ms": 188
   },
   {
    "id": "bbc",
@@ -778,8 +747,8 @@
    "region": "intl",
    "kind": "media",
    "ok": true,
-   "count": 30,
-   "ms": 46
+   "count": 37,
+   "ms": 133
   },
   {
    "id": "bbc-tech",
@@ -788,7 +757,7 @@
    "kind": "tech",
    "ok": true,
    "count": 21,
-   "ms": 10
+   "ms": 76
   },
   {
    "id": "eetimes",
@@ -797,7 +766,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 79
+   "ms": 152
   },
   {
    "id": "hn",
@@ -806,7 +775,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 58
+   "ms": 265
   },
   {
    "id": "reuters",
@@ -815,7 +784,7 @@
    "kind": "media",
    "ok": false,
    "count": 0,
-   "ms": 2412,
+   "ms": 2850,
    "error": "HTTP 404"
   },
   {
@@ -825,7 +794,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 20
+   "ms": 122
   },
   {
    "id": "theverge",
@@ -834,7 +803,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 59
+   "ms": 134
   },
   {
    "id": "un-news",
@@ -843,7 +812,7 @@
    "kind": "official",
    "ok": true,
    "count": 30,
-   "ms": 27
+   "ms": 126
   },
   {
    "id": "zaobao",
@@ -852,7 +821,7 @@
    "kind": "media",
    "ok": true,
    "count": 18,
-   "ms": 70
+   "ms": 509
   }
  ]
 }
