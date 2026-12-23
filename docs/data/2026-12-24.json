@@ -1,0 +1,795 @@
+{
+ "meta": {
+  "date": "2026-12-24",
+  "weekday": "周四",
+  "generatedAt": "2026-12-23T17:28:10.103Z",
+  "mode": "ci",
+  "totalItems": 426,
+  "cnSources": 9,
+  "cnSourceTotal": 9,
+  "intlSources": 9,
+  "intlSourceTotal": 10,
+  "schema": 1
+ },
+ "day": {
+  "type": "正常一天",
+  "dist": {
+   "normal": 55,
+   "possibility": 28,
+   "foresight": 17
+  },
+  "score": {
+   "sF": 14,
+   "sP": 24,
+   "sN": 47
+  },
+  "oneLine": "今天没有新的国务院文件，科技面是产业与产品消息，内外共识落在既有议题上。对普通人来说，是照常过的一天。",
+  "signals": [
+   {
+    "bucket": "possibility",
+    "w": 12,
+    "text": "市场异动 2 条：日本防卫预算将连续第15年创新高",
+    "tag": "market"
+   },
+   {
+    "bucket": "foresight",
+    "w": 7.040000000000001,
+    "text": "1月1日（8 天后）起施行：生产安全事故隐患排查治理条例",
+    "tag": "policy-effective"
+   }
+  ],
+  "takeaways": [
+   {
+    "label": "政策",
+    "text": "今天没有新增，最近一次是 昨天的《国务院关于河北等9省区市国家级自然保护区和国家…》，最近一个施行节点在 1月1日。"
+   },
+   {
+    "label": "科技",
+    "text": "值得记一笔：Anthropic's internal AI agents co…（BBC）。"
+   },
+   {
+    "label": "内外",
+    "text": "同一件事两边都在说：地缘冲突。境内 2 条、境外 3 条，语气基本同向。"
+   }
+  ],
+  "actions": [
+   "1月1日（8 天后）起《生产安全事故隐患排查治理条例》施行，涉及你的部分提前看原文。",
+   "科技面值得跟进：Anthropic's internal AI age…。"
+  ],
+  "upcoming": [
+   {
+    "date": "2027-01-01",
+    "title": "生产安全事故隐患排查治理条例",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
+    "days": 8,
+    "docNumber": "国令第853号"
+   }
+  ]
+ },
+ "overview": [
+  {
+   "label": "政策",
+   "text": "今天没有新增，最近一次是 昨天的《国务院关于河北等9省区市国家级自然保护区和国家…》，最近一个施行节点在 1月1日。"
+  },
+  {
+   "label": "科技",
+   "text": "Anthropic's internal AI agents could …（BBC）"
+  },
+  {
+   "label": "合作",
+   "text": "中国－中亚外长第七次会晤联合声明（要闻）"
+  },
+  {
+   "label": "产业",
+   "text": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代（量子位）"
+  },
+  {
+   "label": "内外",
+   "text": "地缘冲突：境内 2 条 / 境外 3 条，语气同向"
+  }
+ ],
+ "impact": [
+  {
+   "title": "生产安全事故隐患排查治理条例",
+   "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
+   "short": "最新政策",
+   "affects": "行业",
+   "horizon": "1 个月内",
+   "text": "1月1日 起施行，主要约束机构与企业，个人短期影响有限。"
+  },
+  {
+   "title": "中国－中亚外长第七次会晤联合声明",
+   "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089479.htm",
+   "short": "要闻",
+   "affects": "行业",
+   "horizon": "1-3 个月",
+   "text": "规则与机制先动，价格和供给要过一段才传到终端。"
+  },
+  {
+   "title": "半导体封装基板制造商IBIDEN：近十年产能已基本售罄",
+   "url": "https://www.dramx.com/News/made-sealing/20261223-41668.html",
+   "short": "集邦",
+   "affects": "两者",
+   "horizon": "1-3 个月",
+   "text": "价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
+  }
+ ],
+ "summary": {
+  "people": [
+   {
+    "label": "要不要动",
+    "text": "1月1日（8 天后）起《生产安全事故隐患排查治理条例》施行，涉及你的部分提前看原文。"
+   },
+   {
+    "label": "与你最近",
+    "text": "半导体封装基板制造商IBIDEN：近十年产能已基本售罄——价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
+   },
+   {
+    "label": "下一个节点",
+    "text": "1月1日（8 天后）起《生产安全事故隐患排查治理条例》施行。"
+   }
+  ],
+  "pro": [
+   {
+    "label": "产业面",
+    "text": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理…（量子位）"
+   },
+   {
+    "label": "对外",
+    "text": "中国－中亚外长第七次会晤联合声明｜机制类 · 中亚"
+   },
+   {
+    "label": "技术面",
+    "text": "Anthropic's internal AI agents …（AI）"
+   }
+  ]
+ },
+ "gov": {
+  "headline": "今天国务院层面无新增文件；最近一次文件是 昨天（12月23日）",
+  "todayCount": 0,
+  "newsCount": 0,
+  "weekCount": 1,
+  "items": [
+   {
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202612/content_7089568.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7089568.htm",
+    "date": "2026-12-23",
+    "summary": "",
+    "categories": [],
+    "docNumber": "国函〔2026〕129号",
+    "effectiveAt": "",
+    "excerpt": "原则同意河北、山西、安徽、江西、湖北、广西、海南、重庆、陕西等9省区市国家级自然保护区和国家级风景名胜区整合优化方案，请认真组织实施。",
+    "org": "国务院"
+   },
+   {
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
+    "date": "2026-12-15",
+    "summary": "",
+    "categories": [],
+    "docNumber": "国函〔2026〕125号",
+    "effectiveAt": "",
+    "excerpt": "原则同意《国家重要江河（太湖）流域防洪规划》，请认真组织实施。",
+    "org": "国务院"
+   },
+   {
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "生产安全事故隐患排查治理条例",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
+    "date": "2026-12-15",
+    "summary": "",
+    "categories": [],
+    "docNumber": "国令第853号",
+    "effectiveAt": "2027-01-01",
+    "excerpt": "国务院第102次常务会议通过，现予公布，自2027年1月1日起施行。",
+    "org": "国务院令"
+   },
+   {
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/202612/content_7087837.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
+    "url": "https://www.gov.cn/zhengce/202612/content_7087837.htm",
+    "date": "2026-12-02",
+    "summary": "",
+    "categories": [],
+    "docNumber": "",
+    "effectiveAt": "",
+    "excerpt": "为深入推进基础教育高质量发展，加快建设教育强国，经党中央、国务院同意，现提出如下意见。",
+    "org": "中共中央"
+   }
+  ],
+  "recent": [
+   {
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202612/content_7089568.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7089568.htm",
+    "date": "2026-12-23",
+    "summary": "",
+    "categories": [],
+    "docNumber": "国函〔2026〕129号",
+    "effectiveAt": "",
+    "excerpt": "原则同意河北、山西、安徽、江西、湖北、广西、海南、重庆、陕西等9省区市国家级自然保护区和国家级风景名胜区整合优化方案，请认真组织实施。"
+   },
+   {
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
+    "date": "2026-12-15",
+    "summary": "",
+    "categories": [],
+    "docNumber": "国函〔2026〕125号",
+    "effectiveAt": "",
+    "excerpt": "原则同意《国家重要江河（太湖）流域防洪规划》，请认真组织实施。"
+   },
+   {
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "生产安全事故隐患排查治理条例",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
+    "date": "2026-12-15",
+    "summary": "",
+    "categories": [],
+    "docNumber": "国令第853号",
+    "effectiveAt": "2027-01-01",
+    "excerpt": "国务院第102次常务会议通过，现予公布，自2027年1月1日起施行。"
+   },
+   {
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/202612/content_7087837.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
+    "url": "https://www.gov.cn/zhengce/202612/content_7087837.htm",
+    "date": "2026-12-02",
+    "summary": "",
+    "categories": [],
+    "docNumber": "",
+    "effectiveAt": "",
+    "excerpt": "为深入推进基础教育高质量发展，加快建设教育强国，经党中央、国务院同意，现提出如下意见。"
+   },
+   {
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "跨境赌博防治条例",
+    "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+    "date": "2026-11-30",
+    "summary": "",
+    "categories": []
+   }
+  ],
+  "latestDate": "2026-12-23",
+  "latestTitle": "国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复"
+ },
+ "tech": {
+  "items": [
+   {
+    "key": "bbc:https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+    "sourceId": "bbc",
+    "sourceName": "BBC World",
+    "short": "BBC",
+    "region": "intl",
+    "kind": "media",
+    "weight": 82,
+    "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+    "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-23",
+    "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+    "categories": [],
+    "tag": "AI",
+    "raw": 92.1,
+    "score": 128.94
+   },
+   {
+    "key": "zaobao:https://www.zaobao.com.sg/news/singapore/story20261223-10187156?ref=today-news-section-card-4",
+    "sourceId": "zaobao",
+    "sourceName": "联合早报",
+    "short": "早报",
+    "region": "intl",
+    "kind": "media",
+    "weight": 64,
+    "title": "网红脸AI嘴：假美女相似台词炒作新加坡经济危机",
+    "url": "https://www.zaobao.com.sg/news/singapore/story20261223-10187156?ref=today-news-section-card-4",
+    "date": "2026-12-24",
+    "summary": "",
+    "categories": [],
+    "tag": "AI",
+    "raw": 87.2,
+    "score": 122.08
+   },
+   {
+    "key": "zaobao:https://www.zaobao.com.sg/news/singapore/story20261223-10196775?ref=today-news-section-card-12",
+    "sourceId": "zaobao",
+    "sourceName": "联合早报",
+    "short": "早报",
+    "region": "intl",
+    "kind": "media",
+    "weight": 64,
+    "title": "【早知】本地网袭频发是AI惹祸？网络威胁警戒提高公众该如何应对？",
+    "url": "https://www.zaobao.com.sg/news/singapore/story20261223-10196775?ref=today-news-section-card-12",
+    "date": "2026-12-24",
+    "summary": "",
+    "categories": [],
+    "tag": "AI",
+    "raw": 87.2,
+    "score": 122.08
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/046/600.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "摩根士丹利：预计 2050 年全球机器人硬件销售额将达 25 万亿美元",
+    "url": "https://www.ithome.com/1/046/600.htm",
+    "date": "2026-12-23",
+    "summary": "IT之家 12 月 23 日消息，摩根士丹利具身智能团队近日预计，全球机器人硬件销售额将从 2030 年的约 4,500 亿美元 （IT之家注：现汇率约合 3.02 万亿元人民币） ，增至 2040 年的 8.6 万亿美元 （现汇率约合 57.73 万亿元人民币） ， 并于 2050 年达到约 25 万亿美元 （现汇率约合 167.81 万亿元人民币） 。 届时，全球机器人年销量预计将达到 14 亿台左右，在运机器人将达到 65 亿台…",
+    "categories": [],
+    "tag": "前沿",
+    "raw": 78.9,
+    "score": 90.735
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/046/581.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "法拉第未来宣布 FFR 加州新工厂启动试生产和测试，设计产能 1 万台机器人",
+    "url": "https://www.ithome.com/1/046/581.htm",
+    "date": "2026-12-23",
+    "summary": "IT之家 12 月 23 日消息，法拉第未来官方今日宣布，美国具身智能（EAI）机器人公司 FF EAI Robotics Ecosystem Inc.位于加州圣贝纳迪诺的机器人新工厂已正式投入运营， 启动试生产和测试 。FFR 已就新工厂签署短期协议，并完成设备采购，将很快完成长期租约的签订。 据介绍，随着新工厂投入运营，FFR 将建设可支持多款机器人本体的柔性生产线，逐步扩大美国本土组装、采购及制造能力。 新工厂室内面积约 11,…",
+    "categories": [],
+    "tag": "前沿",
+    "raw": 78.9,
+    "score": 90.735
+   },
+   {
+    "key": "dramx:https://www.dramx.com/News/Memory/20261223-41672.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 66,
+    "title": "大数据块≠顺序写！探索AI时代存储提效降本新路径",
+    "url": "https://www.dramx.com/News/Memory/20261223-41672.html",
+    "date": "2026-12-24",
+    "summary": "",
+    "categories": [],
+    "tag": "半导体",
+    "raw": 88.30000000000001,
+    "score": 83.885
+   },
+   {
+    "key": "dramx:https://www.dramx.com/News/made-sealing/20261223-41670.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 66,
+    "title": "三星携手博通验证面板级封装，AI芯片封装“化圆为方”提速",
+    "url": "https://www.dramx.com/News/made-sealing/20261223-41670.html",
+    "date": "2026-12-24",
+    "summary": "",
+    "categories": [],
+    "tag": "半导体",
+    "raw": 88.30000000000001,
+    "score": 83.885
+   }
+  ],
+  "counts": {
+   "total": 177,
+   "today": 20,
+   "semiconductor": 25,
+   "ai": 51
+  }
+ },
+ "coop": {
+  "items": [
+   {
+    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7089479.htm",
+    "sourceId": "gov-yaowen",
+    "sourceName": "中国政府网 · 要闻",
+    "short": "要闻",
+    "region": "cn",
+    "kind": "机制",
+    "weight": 90,
+    "title": "中国－中亚外长第七次会晤联合声明",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089479.htm",
+    "date": "2026-12-22",
+    "summary": "",
+    "categories": [],
+    "where": [
+     "中亚"
+    ],
+    "firms": [],
+    "score": 53
+   },
+   {
+    "key": "dramx:https://www.dramx.com/News/made-sealing/20261223-41670.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
+    "kind": "合作",
+    "weight": 66,
+    "title": "三星携手博通验证面板级封装，AI芯片封装“化圆为方”提速",
+    "url": "https://www.dramx.com/News/made-sealing/20261223-41670.html",
+    "date": "2026-12-24",
+    "summary": "",
+    "categories": [],
+    "where": [],
+    "firms": [
+     "三星"
+    ],
+    "score": 28
+   }
+  ],
+  "total": 2,
+  "note": ""
+ },
+ "industry": {
+  "items": [
+   {
+    "key": "qbitai:https://www.qbitai.com/2026/12/519067.html",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "short": "量子位",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 72,
+    "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+    "url": "https://www.qbitai.com/2026/12/519067.html",
+    "date": "2026-12-23",
+    "summary": "TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度",
+    "categories": [
+     "资讯",
+     "物原科技"
+    ],
+    "score": 58
+   },
+   {
+    "key": "dramx:https://www.dramx.com/News/made-sealing/20261223-41668.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 66,
+    "title": "半导体封装基板制造商IBIDEN：近十年产能已基本售罄",
+    "url": "https://www.dramx.com/News/made-sealing/20261223-41668.html",
+    "date": "2026-12-24",
+    "summary": "",
+    "categories": [],
+    "score": 57
+   },
+   {
+    "key": "dramx:https://www.dramx.com/News/server/20261106-41404.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 66,
+    "title": "HBM、SSD、GPU、MLCC产能告急",
+    "url": "https://www.dramx.com/News/server/20261106-41404.html",
+    "date": "2026-12-24",
+    "summary": "",
+    "categories": [],
+    "score": 57
+   },
+   {
+    "key": "zaobao:https://www.zaobao.com.sg/news/world/story20261223-10198260?ref=today-news-section-card-6",
+    "sourceId": "zaobao",
+    "sourceName": "联合早报",
+    "short": "早报",
+    "region": "intl",
+    "kind": "media",
+    "weight": 64,
+    "title": "签或不签？对华AI晶片出口管制法案令特朗普陷两难",
+    "url": "https://www.zaobao.com.sg/news/world/story20261223-10198260?ref=today-news-section-card-6",
+    "date": "2026-12-24",
+    "summary": "",
+    "categories": [],
+    "score": 56
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/046/601.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "小米雷军称中国手机市场“最离谱”，竞争复杂度和难度远超汽车行业",
+    "url": "https://www.ithome.com/1/046/601.htm",
+    "date": "2026-12-23",
+    "summary": "IT之家 12 月 23 日消息，小米创办人、董事长兼 CEO 雷军近期在访谈中谈及了手机市场和汽车市场。他直言中国手机市场是他见过“最离谱”的市场。 雷军表示，苹果、三星、华为都是这个星球上的科技巨头，竞争的难度特别高。他随后谈到了中国市场，称这个市场也是自己见过的最离谱的市场 —— 六个主要的玩家，平均都在 15%、16% 的市场份额，有时候这个月高、有时候那个月高，“各领风骚”两三个月。 雷军称，五家同行都是很了不起的公司，从内…",
+    "categories": [],
+    "score": 51
+   }
+  ],
+  "total": 7,
+  "note": ""
+ },
+ "consensus": {
+  "available": true,
+  "intlSourcesUp": 9,
+  "cnSourcesUp": 9,
+  "topics": [
+   {
+    "id": "geopol",
+    "label": "地缘冲突",
+    "zhCount": 2,
+    "enCount": 3,
+    "zh": {
+     "key": "huanqiu:https://world.huanqiu.com/article/4UXZSwWiXMf",
+     "sourceId": "huanqiu",
+     "sourceName": "环球网",
+     "short": "环球",
+     "region": "cn",
+     "kind": "media",
+     "weight": 56,
+     "title": "特朗普与以色列新任总理埃森科特举行首次面对面会谈",
+     "url": "https://world.huanqiu.com/article/4UXZSwWiXMf",
+     "date": "2026-12-24",
+     "summary": "",
+     "categories": []
+    },
+    "intl": {
+     "key": "zaobao:https://www.zaobao.com.sg/news/world/story20261223-10193984",
+     "sourceId": "zaobao",
+     "sourceName": "联合早报",
+     "short": "早报",
+     "region": "intl",
+     "kind": "media",
+     "weight": 64,
+     "title": "以色列新总理首晤特朗普 伊朗核问题成焦点",
+     "url": "https://www.zaobao.com.sg/news/world/story20261223-10193984",
+     "date": "2026-12-24",
+     "summary": "",
+     "categories": []
+    },
+    "shared": [
+     "特朗普",
+     "以色列"
+    ],
+    "zt": 0,
+    "et": 0,
+    "agree": true,
+    "strength": 100
+   }
+  ],
+  "note": "境外 9 个源、境内 9 个源同时覆盖；配对规则 = 同一议题 + 共享实体，语气按标题情绪词估算。",
+  "cnOnly": []
+ },
+ "health": [
+  {
+   "id": "dramx",
+   "name": "TrendForce 集邦咨询",
+   "region": "cn",
+   "kind": "tech",
+   "ok": true,
+   "count": 16,
+   "ms": 3607
+  },
+  {
+   "id": "gov-gwy",
+   "name": "中国政府网 · 国务院文件",
+   "region": "cn",
+   "kind": "official",
+   "ok": true,
+   "count": 40,
+   "ms": 1435
+  },
+  {
+   "id": "gov-yaowen",
+   "name": "中国政府网 · 要闻",
+   "region": "cn",
+   "kind": "official",
+   "ok": true,
+   "count": 40,
+   "ms": 1416
+  },
+  {
+   "id": "gov-zuixin",
+   "name": "中国政府网 · 最新政策",
+   "region": "cn",
+   "kind": "official",
+   "ok": true,
+   "count": 40,
+   "ms": 1463
+  },
+  {
+   "id": "guancha",
+   "name": "观察者网",
+   "region": "cn",
+   "kind": "media",
+   "ok": true,
+   "count": 30,
+   "ms": 2723
+  },
+  {
+   "id": "huanqiu",
+   "name": "环球网",
+   "region": "cn",
+   "kind": "media",
+   "ok": true,
+   "count": 30,
+   "ms": 1576
+  },
+  {
+   "id": "ithome",
+   "name": "IT之家",
+   "region": "cn",
+   "kind": "tech",
+   "ok": true,
+   "count": 40,
+   "ms": 1992
+  },
+  {
+   "id": "qbitai",
+   "name": "量子位",
+   "region": "cn",
+   "kind": "tech",
+   "ok": true,
+   "count": 10,
+   "ms": 3702
+  },
+  {
+   "id": "sspai",
+   "name": "少数派",
+   "region": "cn",
+   "kind": "tech",
+   "ok": true,
+   "count": 10,
+   "ms": 1922
+  },
+  {
+   "id": "arxiv",
+   "name": "arXiv cs.AI",
+   "region": "intl",
+   "kind": "academic",
+   "ok": true,
+   "count": 15,
+   "ms": 79
+  },
+  {
+   "id": "bbc",
+   "name": "BBC World",
+   "region": "intl",
+   "kind": "media",
+   "ok": true,
+   "count": 27,
+   "ms": 360
+  },
+  {
+   "id": "bbc-tech",
+   "name": "BBC Technology",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 21,
+   "ms": 928
+  },
+  {
+   "id": "eetimes",
+   "name": "EE Times",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 10,
+   "ms": 214
+  },
+  {
+   "id": "hn",
+   "name": "Hacker News",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 20,
+   "ms": 3320
+  },
+  {
+   "id": "reuters",
+   "name": "Reuters",
+   "region": "intl",
+   "kind": "media",
+   "ok": false,
+   "count": 0,
+   "ms": 2775,
+   "error": "HTTP 404"
+  },
+  {
+   "id": "techcrunch",
+   "name": "TechCrunch",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 20,
+   "ms": 136
+  },
+  {
+   "id": "theverge",
+   "name": "The Verge",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 10,
+   "ms": 46
+  },
+  {
+   "id": "un-news",
+   "name": "联合国新闻（中文）",
+   "region": "intl",
+   "kind": "official",
+   "ok": true,
+   "count": 30,
+   "ms": 140
+  },
+  {
+   "id": "zaobao",
+   "name": "联合早报",
+   "region": "intl",
+   "kind": "media",
+   "ok": true,
+   "count": 17,
+   "ms": 289
+  }
+ ]
+}
