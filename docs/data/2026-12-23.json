@@ -2,9 +2,9 @@
  "meta": {
   "date": "2026-12-23",
   "weekday": "周三",
-  "generatedAt": "2026-12-22T17:37:14.535Z",
+  "generatedAt": "2026-12-23T03:15:33.808Z",
   "mode": "ci",
-  "totalItems": 427,
+  "totalItems": 430,
   "cnSources": 9,
   "cnSourceTotal": 9,
   "intlSources": 9,
@@ -14,17 +14,23 @@
  "day": {
   "type": "正常一天",
   "dist": {
-   "normal": 64,
-   "possibility": 0,
-   "foresight": 36
+   "normal": 44,
+   "possibility": 26,
+   "foresight": 30
   },
   "score": {
    "sF": 28,
-   "sP": 0,
-   "sN": 50
+   "sP": 24,
+   "sN": 42
   },
   "oneLine": "今天没有新的国务院文件，科技面是产业与产品消息，内外共识落在既有议题上。对普通人来说，是照常过的一天。",
   "signals": [
+   {
+    "bucket": "possibility",
+    "w": 12,
+    "text": "市场异动 2 条：三个月紧急熔断至少 41 次：OpenAI 罕…",
+    "tag": "market"
+   },
    {
     "bucket": "foresight",
     "w": 7.040000000000001,
@@ -49,7 +55,7 @@
    },
    {
     "label": "内外",
-    "text": "今天没有一个议题被两侧同时提及，属于信息上比较「各说各话」的一天。"
+    "text": "同一件事两边都在说：地缘冲突。境内 2 条、境外 2 条，语气基本同向。"
    }
   ],
   "actions": [
@@ -88,7 +94,11 @@
   },
   {
    "label": "产业",
-   "text": "铠侠收购东芝菲律宾SSD制造业务（集邦）"
+   "text": "商务部：1-11 月消费品以旧换新带动相关商品销售超 2.2 万亿元，惠及…（IT之家）"
+  },
+  {
+   "label": "内外",
+   "text": "地缘冲突：境内 2 条 / 境外 2 条，语气同向"
   }
  ],
  "impact": [
@@ -109,8 +119,8 @@
    "text": "规则与机制先动，价格和供给要过一段才传到终端。"
   },
   {
-   "title": "环球晶：2027年各尺寸产能已卖完，年底锁完隔年产能“相当罕见”",
-   "url": "https://www.dramx.com/News/cailiao-shebei/20261222-41660.html",
+   "title": "半导体封装基板制造商IBIDEN：近十年产能已基本售罄",
+   "url": "https://www.dramx.com/News/made-sealing/20261223-41668.html",
    "short": "集邦",
    "affects": "两者",
    "horizon": "1-3 个月",
@@ -125,7 +135,7 @@
    },
    {
     "label": "与你最近",
-    "text": "环球晶：2027年各尺寸产能已卖完，年底锁完隔年产能“相当…——价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
+    "text": "半导体封装基板制造商IBIDEN：近十年产能已基本售罄——价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
    },
    {
     "label": "下一个节点",
@@ -135,7 +145,7 @@
   "pro": [
    {
     "label": "产业面",
-    "text": "铠侠收购东芝菲律宾SSD制造业务（集邦）"
+    "text": "商务部：1-11 月消费品以旧换新带动相关商品销售超 2.2 …（IT之家）"
    },
    {
     "label": "对外",
@@ -148,9 +158,9 @@
   ]
  },
  "gov": {
-  "headline": "今天国务院层面无新增文件；最近一次文件是 8 天前（12月15日）",
+  "headline": "今天国务院层面无新增文件，政府网要闻 1 条；最近一次文件是 8 天前（12月15日）",
   "todayCount": 0,
-  "newsCount": 0,
+  "newsCount": 1,
   "weekCount": 0,
   "items": [
    {
@@ -224,6 +234,24 @@
     "effectiveAt": "2027-01-01",
     "excerpt": "国务院第100次常务会议通过，现予公布，自2027年1月1日起施行。",
     "org": "国务院令"
+   },
+   {
+    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7089542.htm",
+    "sourceId": "gov-yaowen",
+    "sourceName": "中国政府网 · 要闻",
+    "short": "要闻",
+    "region": "cn",
+    "kind": "official",
+    "weight": 90,
+    "title": "王毅同欧盟外交与安全政策高级代表卡拉斯通电话",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089542.htm",
+    "date": "2026-12-23",
+    "summary": "",
+    "categories": [],
+    "docNumber": "",
+    "effectiveAt": "",
+    "excerpt": "中共中央政治局委员、外交部长王毅22日应约同欧盟外交与安全政策高级代表卡拉斯通电话。",
+    "org": "要闻"
    }
   ],
   "recent": [
@@ -319,38 +347,55 @@
     "score": 128.94
    },
    {
-    "key": "dramx:https://www.dramx.com/News/AI/20261221-41658.html",
-    "sourceId": "dramx",
-    "sourceName": "TrendForce 集邦咨询",
-    "short": "集邦",
-    "region": "cn",
+    "key": "bbc-tech:https://www.bbc.co.uk/sounds/play/w3ct8jz1?at_medium=RSS&at_campaign=rss",
+    "sourceId": "bbc-tech",
+    "sourceName": "BBC Technology",
+    "short": "BBC Tech",
+    "region": "intl",
     "kind": "tech",
-    "weight": 66,
-    "title": "厦大成立人工智能学院，高校AI学院“上新潮”持续",
-    "url": "https://www.dramx.com/News/AI/20261221-41658.html",
-    "date": "2026-12-23",
-    "summary": "",
+    "weight": 78,
+    "title": "Tech Life",
+    "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz1?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-22",
+    "summary": "A fictional scenario tests international experts on how to handle an AI emergency.",
     "categories": [],
     "tag": "AI",
-    "raw": 88.30000000000001,
-    "score": 123.62
+    "raw": 89.9,
+    "score": 125.86
    },
    {
-    "key": "zaobao:https://www.zaobao.com.sg/news/singapore/story20261222-10192422?ref=today-news-section-card-2",
-    "sourceId": "zaobao",
-    "sourceName": "联合早报",
-    "short": "早报",
-    "region": "intl",
-    "kind": "media",
-    "weight": 64,
-    "title": "人工智能缓冲电子与制造业下行冲击 我国五年经济年均增3.9%",
-    "url": "https://www.zaobao.com.sg/news/singapore/story20261222-10192422?ref=today-news-section-card-2",
+    "key": "ithome:https://www.ithome.com/1/046/083.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "三星 Galaxy 手机测试新 AI 技能：读懂聊天记录，自动完成订餐厅全流程",
+    "url": "https://www.ithome.com/1/046/083.htm",
     "date": "2026-12-23",
-    "summary": "",
+    "summary": "IT之家 12 月 23 日消息，科技媒体 SamMobile 昨日（12 月 22 日）发布博文，通过挖掘 One UI 9.5 Beta 测试版，发现三星酝酿升级 Galaxy AI 技能，强化主动协助体验， 有望从“给出下一步建议”升级为“轻点一下，直接替用户完成操作”。 IT之家援引博文介绍，根据挖掘代码信息，三星计划升级情境感知功能 Now Nudge，该功能根据用户正在做的事给出快捷操作建议，帮用户更快完成任务。 在最新 …",
     "categories": [],
     "tag": "AI",
-    "raw": 87.2,
-    "score": 122.08
+    "raw": 87.9,
+    "score": 123.06
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/046/038.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "软银与大和房屋联手测试人形机器人：从铺设地板做起，缓解日本建筑业用工荒",
+    "url": "https://www.ithome.com/1/046/038.htm",
+    "date": "2026-12-23",
+    "summary": "IT之家 12 月 23 日消息，软银与日本建筑企业大和房屋工业（Daiwa House Industry）已启动联合测试，尝试让日本本土制造的人形机器人承担传统上需要人工完成的建筑施工任务，首项任务是为地板支撑柱涂抹黏合剂并完成安装。 两家公司于当地时间 12 月 22 日正式启动了该项目，计划结合计算机仿真和人工远程操控收集作业数据，以此训练 AI 模型。 初期测试主要针对办公楼、商店、仓库及酒店等建筑的室内地板施工，在尝试更复杂…",
+    "categories": [],
+    "tag": "前沿",
+    "raw": 87.9,
+    "score": 101.085
    },
    {
     "key": "qbitai:https://www.qbitai.com/2026/12/518834.html",
@@ -373,49 +418,38 @@
     "score": 94.98999999999998
    },
    {
-    "key": "ithome:https://www.ithome.com/1/045/986.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
+    "key": "eetimes:https://www.eetimes.com/four-giants-and-a-wedding/",
+    "sourceId": "eetimes",
+    "sourceName": "EE Times",
+    "short": "EE Times",
+    "region": "intl",
     "kind": "tech",
-    "weight": 58,
-    "title": "华为、中国电信、国盾量子完成量子与光网络融合空芯共纤工程验证：64.6km 光缆实现 24Tbps 传输",
-    "url": "https://www.ithome.com/1/045/986.htm",
-    "date": "2026-12-22",
-    "summary": "IT之家 12 月 22 日消息，中国电信研究院今日发文，宣布联合科大国盾量子技术股份有限公司、华为技术有限公司，在运营商现网完成量子与光网络融合空芯共纤工程验证，实现大容量密集波分复用光通信业务与商用量子密钥分发系统在真实网络环境下稳定共用光纤传输。 此次验证围绕长距离传输和高容量城域网络两类场景展开，项目团队依托空芯光纤，提出波道、功率、系统多维协同优化的共纤传输工程方案，并完成商用量子密钥分发设备与高速光传输设备的现网兼容性验证…",
-    "categories": [],
-    "tag": "前沿",
-    "raw": 78.9,
-    "score": 90.735
+    "weight": 74,
+    "title": "Four Giants and a Wedding",
+    "url": "https://www.eetimes.com/four-giants-and-a-wedding/",
+    "date": "2026-12-23",
+    "summary": "OpenAI, Anthropic, Synopsys, and Cadence are squeezing AI-EDA startups; defensible data, proofs, and physics may decide winners. The post Four Giants and a Wedding appeared first on EE Times .",
+    "categories": [
+     "Advanced Notes",
+     "Blog",
+     "AI chips",
+     "Chip design",
+     "Semiconductors"
+    ],
+    "tag": "半导体",
+    "raw": 96.7,
+    "score": 91.865
    },
    {
-    "key": "ithome:https://www.ithome.com/1/045/945.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 58,
-    "title": "赛力斯正申请问界 E9 / E8 / E7 商标，有望归属全新轿车系列",
-    "url": "https://www.ithome.com/1/045/945.htm",
-    "date": "2026-12-22",
-    "summary": "IT之家 12 月 22 日消息，国家知识产权局商标局最新信息显示，赛力斯汽车有限公司近期申请注册了问界 E9 / E8 / E7 商标， 目前处于“初审公告”（E9）和“等待实质审查”（E8 / E7）阶段 。 三枚商标国际分类为 12，商品 / 服务包括陆、空、水或铁路用机动运载工具；遥控运载工具（非玩具）；电动运载工具；陆地车辆用电动机；自动驾驶送货机器人；汽车底盘； 小汽车 ；汽车；等。 目前赛力斯官方暂未公开三枚商标具体所属…",
-    "categories": [],
-    "tag": "前沿",
-    "raw": 78.9,
-    "score": 90.735
-   },
-   {
-    "key": "dramx:https://www.dramx.com/News/Memory/20261222-41661.html",
+    "key": "dramx:https://www.dramx.com/News/cailiao-shebei/20261223-41669.html",
     "sourceId": "dramx",
     "sourceName": "TrendForce 集邦咨询",
     "short": "集邦",
     "region": "cn",
     "kind": "tech",
     "weight": 66,
-    "title": "三星20万亿韩元押注HBM4E",
-    "url": "https://www.dramx.com/News/Memory/20261222-41661.html",
+    "title": "这家半导体设备厂商完成科创板 IPO 辅导，进入验收阶段",
+    "url": "https://www.dramx.com/News/cailiao-shebei/20261223-41669.html",
     "date": "2026-12-23",
     "summary": "",
     "categories": [],
@@ -425,9 +459,9 @@
    }
   ],
   "counts": {
-   "total": 177,
-   "today": 19,
-   "semiconductor": 23,
+   "total": 181,
+   "today": 71,
+   "semiconductor": 25,
    "ai": 61
   }
  },
@@ -453,15 +487,35 @@
     "score": 53
    },
    {
-    "key": "zaobao:https://www.zaobao.com.sg/news/china/story20261222-10190794?ref=today-news-section-card-11",
+    "key": "zaobao:https://www.zaobao.com.sg/news/world/story20261223-10194418",
     "sourceId": "zaobao",
     "sourceName": "联合早报",
     "short": "早报",
     "region": "intl",
-    "kind": "贸易",
+    "kind": "机制",
     "weight": 64,
-    "title": "英伟达在华受挫 英特尔据报获逾200万颗AI晶片采购承诺",
-    "url": "https://www.zaobao.com.sg/news/china/story20261222-10190794?ref=today-news-section-card-11",
+    "title": "美国与巴西达成协议 化解两国大使签证外交风波",
+    "url": "https://www.zaobao.com.sg/news/world/story20261223-10194418",
+    "date": "2026-12-23",
+    "summary": "",
+    "categories": [],
+    "where": [
+     "美国",
+     "巴西"
+    ],
+    "firms": [],
+    "score": 48
+   },
+   {
+    "key": "zaobao:https://www.zaobao.com.sg/news/world/story20261223-10194036?ref=today-news-section-card-6",
+    "sourceId": "zaobao",
+    "sourceName": "联合早报",
+    "short": "早报",
+    "region": "intl",
+    "kind": "合作",
+    "weight": 64,
+    "title": "黄仁勋透露英伟达成立临时运营团队 完善接班人计划",
+    "url": "https://www.zaobao.com.sg/news/world/story20261223-10194036?ref=today-news-section-card-6",
     "date": "2026-12-23",
     "summary": "",
     "categories": [],
@@ -472,30 +526,77 @@
     "score": 42
    },
    {
-    "key": "huanqiu:https://mil.huanqiu.com/article/4UWbpdlRoXq",
-    "sourceId": "huanqiu",
-    "sourceName": "环球网",
-    "short": "环球",
+    "key": "ithome:https://www.ithome.com/1/046/038.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
     "region": "cn",
-    "kind": "贸易",
-    "weight": 56,
-    "title": "推动“国防自主”，印度艰难重启采购“光辉”战机",
-    "url": "https://mil.huanqiu.com/article/4UWbpdlRoXq",
+    "kind": "合作",
+    "weight": 58,
+    "title": "软银与大和房屋联手测试人形机器人：从铺设地板做起，缓解日本建筑业用工荒",
+    "url": "https://www.ithome.com/1/046/038.htm",
     "date": "2026-12-23",
-    "summary": "",
+    "summary": "IT之家 12 月 23 日消息，软银与日本建筑企业大和房屋工业（Daiwa House Industry）已启动联合测试，尝试让日本本土制造的人形机器人承担传统上需要人工完成的建筑施工任务，首项任务是为地板支撑柱涂抹黏合剂并完成安装。 两家公司于当地时间 12 月 22 日正式启动了该项目，计划结合计算机仿真和人工远程操控收集作业数据，以此训练 AI 模型。 初期测试主要针对办公楼、商店、仓库及酒店等建筑的室内地板施工，在尝试更复杂…",
     "categories": [],
     "where": [
-     "印度"
+     "日本"
     ],
-    "firms": [],
-    "score": 36
+    "firms": [
+     "软银"
+    ],
+    "score": 32
    }
   ],
-  "total": 3,
+  "total": 4,
   "note": ""
  },
  "industry": {
   "items": [
+   {
+    "key": "ithome:https://www.ithome.com/1/046/050.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "商务部：1-11 月消费品以旧换新带动相关商品销售超 2.2 万亿元，惠及超 2.8 亿人次",
+    "url": "https://www.ithome.com/1/046/050.htm",
+    "date": "2026-12-23",
+    "summary": "IT之家 12 月 23 日消息，今天（23 日）上午，商务部消费促进司负责人谈到了 2026 年 1-11 月我国消费市场情况。在此期间，我国消费市场规模稳步扩大，提质升级步伐加快，社会消费商品和服务零售总额同比（下同）增长 2.5%。 IT之家获悉，1-11 月，社会消费品零售总额 46.1 万亿元，增长 1.0%，其中， 除汽车以外的消费品零售额增长 2.8% 。基本生活类商品增势良好，粮油食品、饮料、服装分别增长 5.8%、4…",
+    "categories": [],
+    "score": 59
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/046/049.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "Stellantis 扩大减产规模，并出售 2.28 亿美元铜矿项目股权回笼资金",
+    "url": "https://www.ithome.com/1/046/049.htm",
+    "date": "2026-12-23",
+    "summary": "IT之家 12 月 23 日消息，面对销量下滑、库存积压和现金持续消耗的多重压力，全球第四大汽车制造商 Stellantis 正进一步扩大减产规模，同时出售非核心资产，以集中资源重振汽车主业。 Stellantis 当地时间周二宣布， 位于法国西部的雷恩工厂将在 2027 年 2 月整月停产。 该工厂拥有约 2000 名员工，主要生产雪铁龙 C5 Aircross SUV，此前已计划于明年 1 月停产两周。 Stellantis 一名…",
+    "categories": [],
+    "score": 59
+   },
+   {
+    "key": "dramx:https://www.dramx.com/News/made-sealing/20261223-41668.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 66,
+    "title": "半导体封装基板制造商IBIDEN：近十年产能已基本售罄",
+    "url": "https://www.dramx.com/News/made-sealing/20261223-41668.html",
+    "date": "2026-12-23",
+    "summary": "",
+    "categories": [],
+    "score": 57
+   },
    {
     "key": "dramx:https://www.dramx.com/News/Memory/20261222-41662.html",
     "sourceId": "dramx",
@@ -512,77 +613,71 @@
     "score": 57
    },
    {
-    "key": "dramx:https://www.dramx.com/News/cailiao-shebei/20261222-41660.html",
-    "sourceId": "dramx",
-    "sourceName": "TrendForce 集邦咨询",
-    "short": "集邦",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 66,
-    "title": "环球晶：2027年各尺寸产能已卖完，年底锁完隔年产能“相当罕见”",
-    "url": "https://www.dramx.com/News/cailiao-shebei/20261222-41660.html",
+    "key": "zaobao:https://www.zaobao.com.sg/news/world/story20261223-10194009?ref=today-news-section-card-1",
+    "sourceId": "zaobao",
+    "sourceName": "联合早报",
+    "short": "早报",
+    "region": "intl",
+    "kind": "media",
+    "weight": 64,
+    "title": "美国晶片出口管制法案引发市场忧虑 特朗普签署与否仍未明朗",
+    "url": "https://www.zaobao.com.sg/news/world/story20261223-10194009?ref=today-news-section-card-1",
     "date": "2026-12-23",
     "summary": "",
     "categories": [],
-    "score": 57
-   },
-   {
-    "key": "qbitai:https://www.qbitai.com/2026/12/518770.html",
-    "sourceId": "qbitai",
-    "sourceName": "量子位",
-    "short": "量子位",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 72,
-    "title": "5系报价跌破23万？！宝马降价降出热搜了",
-    "url": "https://www.qbitai.com/2026/12/518770.html",
-    "date": "2026-12-22",
-    "summary": "宝马紧急回应",
-    "categories": [
-     "智能车参考",
-     "宝马"
-    ],
-    "score": 52
-   },
-   {
-    "key": "ithome:https://www.ithome.com/1/045/996.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 58,
-    "title": "消息称荣耀 2nm 骁龙旗舰芯阔折叠工程机电池 7K 开头：主打“超平整无感折痕”，春节后见",
-    "url": "https://www.ithome.com/1/045/996.htm",
-    "date": "2026-12-22",
-    "summary": "IT之家 12 月 22 日消息，博主 @数码闲聊站 今日发文透露，某厂搭载 2nm 骁龙处理器的阔折叠工程机的电池是 7K 开头， 主打超平整无感折痕 ，春节后见。 独家信息，2nm 骁龙阔折叠工程机的电池是 7K 开头，7.6 英寸阔屏的堆叠就这样了，听说这代铰链升级比较大，主打超平整无感折痕，2nm 性能 / 新硅电池 / 2 亿全焦段影像还是有亮点，春节后见。 从博主的暗示表情及评论区讨论来看， 此次曝光的是荣耀品牌的阔折叠手…",
-    "categories": [],
-    "score": 51
-   },
-   {
-    "key": "ithome:https://www.ithome.com/1/045/992.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 58,
-    "title": "专家倡议动力电池“谁定义、谁兜底”，车企应承担最终质量责任",
-    "url": "https://www.ithome.com/1/045/992.htm",
-    "date": "2026-12-22",
-    "summary": "IT之家 12 月 22 日消息，今日，“2026 新能源汽车安全标准与信任共建研讨会”在北京举行，由新华社中国经济信息社主办。 此次会议围绕新能源汽车安全标准、智能驾驶权责划分及动力电池全生命周期安全展开讨论，动力电池安全责任划分成为焦点议题。 中国工程院院士陈清泉在会上指出，动力电池安全需要压实全链条责任，整车企业与电池企业要共同筑牢安全防线，打破责任壁垒。 北京理工大学机械与车辆学院副教授刘鹏表示，现阶段动力电池的安全性和寿命已…",
-    "categories": [],
-    "score": 51
+    "score": 56
    }
   ],
-  "total": 9,
+  "total": 15,
   "note": ""
  },
  "consensus": {
   "available": true,
   "intlSourcesUp": 9,
   "cnSourcesUp": 7,
-  "topics": [],
+  "topics": [
+   {
+    "id": "geopol",
+    "label": "地缘冲突",
+    "zhCount": 2,
+    "enCount": 2,
+    "zh": {
+     "key": "huanqiu:https://world.huanqiu.com/article/4UXKj6E5KgS",
+     "sourceId": "huanqiu",
+     "sourceName": "环球网",
+     "short": "环球",
+     "region": "cn",
+     "kind": "media",
+     "weight": 56,
+     "title": "法外长高调宣称已“象征性”进入加沙，以外交部“拆台”",
+     "url": "https://world.huanqiu.com/article/4UXKj6E5KgS",
+     "date": "2026-12-23",
+     "summary": "",
+     "categories": []
+    },
+    "intl": {
+     "key": "un-news:https://news.un.org/feed/view/zh/story/2026/12/1143401",
+     "sourceId": "un-news",
+     "sourceName": "联合国新闻（中文）",
+     "short": "联合国",
+     "region": "intl",
+     "kind": "official",
+     "weight": 80,
+     "title": "联合国呼吁筹集46亿美元 向巴勒斯坦被占领土300万人提供援助",
+     "url": "https://news.un.org/feed/view/zh/story/2026/12/1143401",
+     "date": "2026-12-22",
+     "summary": "联合国及其人道主义合作伙伴12月22日发布《2027年巴勒斯坦被占领土人道主义需求与应对计划》，呼吁筹集46亿美元，为加沙地带和约旦河西岸（包括东耶路撒冷）300万最脆弱人群提供援助和保护服务。其中，40亿美元将用于支持加沙地带210万居民。",
+     "categories": []
+    },
+    "shared": [
+     "加沙"
+    ],
+    "zt": 0,
+    "et": 0,
+    "agree": true,
+    "strength": 76
+   }
+  ],
   "note": "境外 9 个源、境内 7 个源同时覆盖；配对规则 = 同一议题 + 共享实体，语气按标题情绪词估算。",
   "cnOnly": []
  },
@@ -594,7 +689,7 @@
    "kind": "tech",
    "ok": true,
    "count": 16,
-   "ms": 2000
+   "ms": 3253
   },
   {
    "id": "gov-gwy",
@@ -603,7 +698,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 806
+   "ms": 633
   },
   {
    "id": "gov-yaowen",
@@ -612,7 +707,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 922
+   "ms": 882
   },
   {
    "id": "gov-zuixin",
@@ -621,7 +716,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1003
+   "ms": 1006
   },
   {
    "id": "guancha",
@@ -630,7 +725,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 1410
+   "ms": 2018
   },
   {
    "id": "huanqiu",
@@ -639,7 +734,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 3468
+   "ms": 531
   },
   {
    "id": "ithome",
@@ -648,7 +743,7 @@
    "kind": "tech",
    "ok": true,
    "count": 40,
-   "ms": 958
+   "ms": 1402
   },
   {
    "id": "qbitai",
@@ -657,7 +752,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 1940
+   "ms": 2727
   },
   {
    "id": "sspai",
@@ -666,7 +761,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 865
+   "ms": 1907
   },
   {
    "id": "arxiv",
@@ -675,7 +770,7 @@
    "kind": "academic",
    "ok": true,
    "count": 15,
-   "ms": 262
+   "ms": 87
   },
   {
    "id": "bbc",
@@ -683,8 +778,8 @@
    "region": "intl",
    "kind": "media",
    "ok": true,
-   "count": 28,
-   "ms": 177
+   "count": 30,
+   "ms": 46
   },
   {
    "id": "bbc-tech",
@@ -693,7 +788,7 @@
    "kind": "tech",
    "ok": true,
    "count": 21,
-   "ms": 85
+   "ms": 10
   },
   {
    "id": "eetimes",
@@ -702,7 +797,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 244
+   "ms": 79
   },
   {
    "id": "hn",
@@ -711,7 +806,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 412
+   "ms": 58
   },
   {
    "id": "reuters",
@@ -720,7 +815,7 @@
    "kind": "media",
    "ok": false,
    "count": 0,
-   "ms": 2477,
+   "ms": 2412,
    "error": "HTTP 404"
   },
   {
@@ -730,7 +825,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 92
+   "ms": 20
   },
   {
    "id": "theverge",
@@ -739,7 +834,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 94
+   "ms": 59
   },
   {
    "id": "un-news",
@@ -748,7 +843,7 @@
    "kind": "official",
    "ok": true,
    "count": 30,
-   "ms": 108
+   "ms": 27
   },
   {
    "id": "zaobao",
@@ -756,8 +851,8 @@
    "region": "intl",
    "kind": "media",
    "ok": true,
-   "count": 17,
-   "ms": 281
+   "count": 18,
+   "ms": 70
   }
  ]
 }
