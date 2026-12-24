@@ -2,9 +2,9 @@
  "meta": {
   "date": "2026-12-24",
   "weekday": "周四",
-  "generatedAt": "2026-12-24T03:09:22.228Z",
+  "generatedAt": "2026-12-24T10:48:47.813Z",
   "mode": "ci",
-  "totalItems": 426,
+  "totalItems": 431,
   "cnSources": 9,
   "cnSourceTotal": 9,
   "intlSources": 9,
@@ -14,34 +14,28 @@
  "day": {
   "type": "正常一天",
   "dist": {
-   "normal": 60,
-   "possibility": 22,
-   "foresight": 17
+   "normal": 75,
+   "possibility": 25,
+   "foresight": 0
   },
   "score": {
-   "sF": 14,
+   "sF": 0,
    "sP": 18,
-   "sN": 49
+   "sN": 54
   },
-  "oneLine": "今天没有新的国务院文件，科技面是产业与产品消息，内外共识落在既有议题上。对普通人来说，是照常过的一天。",
+  "oneLine": "今天有官方发布，但落在行业与治理层面，没有直接改动你的日常成本。",
   "signals": [
    {
     "bucket": "possibility",
     "w": 9,
-    "text": "市场异动 1 条：OneLittleWeb 报告 DeepSee…",
+    "text": "市场异动 1 条：网安危机令打印机厂商成意外赢家：施乐股价过去五…",
     "tag": "market"
-   },
-   {
-    "bucket": "foresight",
-    "w": 7.040000000000001,
-    "text": "1月1日（8 天后）起施行：生产安全事故隐患排查治理条例",
-    "tag": "policy-effective"
    }
   ],
   "takeaways": [
    {
     "label": "政策",
-    "text": "今天没有新增，最近一次是 昨天的《国务院关于河北等9省区市国家级自然保护区和国家…》，最近一个施行节点在 1月1日。"
+    "text": "今天新增 1 条官方发布，以行业、治理和程序性内容为主。"
    },
    {
     "label": "科技",
@@ -53,23 +47,14 @@
    }
   ],
   "actions": [
-   "1月1日（8 天后）起《生产安全事故隐患排查治理条例》施行，涉及你的部分提前看原文。",
    "科技面值得跟进：Anthropic's internal AI age…。"
   ],
-  "upcoming": [
-   {
-    "date": "2027-01-01",
-    "title": "生产安全事故隐患排查治理条例",
-    "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
-    "days": 8,
-    "docNumber": "国令第853号"
-   }
-  ]
+  "upcoming": []
  },
  "overview": [
   {
    "label": "政策",
-   "text": "今天没有新增，最近一次是 昨天的《国务院关于河北等9省区市国家级自然保护区和国家…》，最近一个施行节点在 1月1日。"
+   "text": "今天新增 1 条官方发布，以行业、治理和程序性内容为主。"
   },
   {
    "label": "科技",
@@ -81,7 +66,7 @@
   },
   {
    "label": "产业",
-   "text": "欧洲 Euro NCAP“最严”新规下，19 款中国汽车全员获得五星评级（IT之家）"
+   "text": "比亚迪向顺丰批量交付 T5 轻卡：搭载第二代刀片电池，10% 闪充至 97…（IT之家）"
   },
   {
    "label": "内外",
@@ -89,14 +74,6 @@
   }
  ],
  "impact": [
-  {
-   "title": "生产安全事故隐患排查治理条例",
-   "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
-   "short": "国务院文件",
-   "affects": "行业",
-   "horizon": "1 个月内",
-   "text": "1月1日 起施行，主要约束机构与企业，个人短期影响有限。"
-  },
   {
    "title": "中国－中亚外长第七次会晤联合声明",
    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089479.htm",
@@ -106,33 +83,37 @@
    "text": "规则与机制先动，价格和供给要过一段才传到终端。"
   },
   {
-   "title": "半导体封装基板制造商IBIDEN：近十年产能已基本售罄",
-   "url": "https://www.dramx.com/News/made-sealing/20261223-41668.html",
+   "title": "HBM、SSD、GPU、MLCC产能告急",
+   "url": "https://www.dramx.com/News/server/20261106-41404.html",
    "short": "集邦",
    "affects": "两者",
    "horizon": "1-3 个月",
    "text": "价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
+  },
+  {
+   "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+   "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+   "short": "BBC",
+   "affects": "行业",
+   "horizon": "明年",
+   "text": "技术侧的变化不会立刻改变你的选择，但会影响明年的价格与供给。"
   }
  ],
  "summary": {
   "people": [
    {
     "label": "要不要动",
-    "text": "1月1日（8 天后）起《生产安全事故隐患排查治理条例》施行，涉及你的部分提前看原文。"
+    "text": "今天没有必须立刻处理的事，可以把注意力留给长期的事。"
    },
    {
     "label": "与你最近",
-    "text": "半导体封装基板制造商IBIDEN：近十年产能已基本售罄——价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
-   },
-   {
-    "label": "下一个节点",
-    "text": "1月1日（8 天后）起《生产安全事故隐患排查治理条例》施行。"
+    "text": "HBM、SSD、GPU、MLCC产能告急——价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
    }
   ],
   "pro": [
    {
     "label": "产业面",
-    "text": "欧洲 Euro NCAP“最严”新规下，19 款中国汽车全员获…（IT之家）"
+    "text": "比亚迪向顺丰批量交付 T5 轻卡：搭载第二代刀片电池，10% …（IT之家）"
    },
    {
     "label": "对外",
@@ -145,82 +126,28 @@
   ]
  },
  "gov": {
-  "headline": "今天国务院层面无新增文件，政府网要闻 1 条；最近一次文件是 昨天（12月23日）",
-  "todayCount": 0,
+  "headline": "今天国务院层面新增 1 条文件",
+  "todayCount": 1,
   "newsCount": 1,
-  "weekCount": 1,
+  "weekCount": 2,
   "items": [
    {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7089568.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/202612/content_7089648.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
-    "title": "国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复",
-    "url": "https://www.gov.cn/zhengce/content/202612/content_7089568.htm",
-    "date": "2026-12-23",
-    "summary": "国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复",
-    "categories": [],
-    "docNumber": "国函〔2026〕129号",
-    "effectiveAt": "",
-    "excerpt": "原则同意河北、山西、安徽、江西、湖北、广西、海南、重庆、陕西等9省区市国家级自然保护区和国家级风景名胜区整合优化方案，请认真组织实施。",
-    "org": "国务院文件"
-   },
-   {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
-    "region": "cn",
-    "kind": "official",
-    "weight": 100,
-    "title": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
-    "url": "https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
-    "date": "2026-12-15",
-    "summary": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
-    "categories": [],
-    "docNumber": "国函〔2026〕125号",
-    "effectiveAt": "",
-    "excerpt": "原则同意《国家重要江河（太湖）流域防洪规划》，请认真组织实施。",
-    "org": "国务院文件"
-   },
-   {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
-    "region": "cn",
-    "kind": "official",
-    "weight": 100,
-    "title": "生产安全事故隐患排查治理条例",
-    "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
-    "date": "2026-12-15",
-    "summary": "生产安全事故隐患排查治理条例",
-    "categories": [],
-    "docNumber": "国令第853号",
-    "effectiveAt": "2027-01-01",
-    "excerpt": "国务院第102次常务会议通过，现予公布，自2027年1月1日起施行。",
-    "org": "国务院令"
-   },
-   {
-    "key": "gov-gwy:https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
-    "region": "cn",
-    "kind": "official",
-    "weight": 100,
-    "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
-    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
-    "date": "2026-12-02",
-    "summary": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
+    "title": "中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》",
+    "url": "https://www.gov.cn/zhengce/202612/content_7089648.htm",
+    "date": "2026-12-24",
+    "summary": "",
     "categories": [],
     "docNumber": "",
     "effectiveAt": "",
-    "excerpt": "为深入推进基础教育高质量发展，加快建设教育强国，经党中央、国务院同意，现提出如下意见。",
-    "org": "国务院文件"
+    "excerpt": "国务院办公厅印发了《关于做好2027年元旦春节期间有关工作的通知》。",
+    "org": "中共中央"
    },
    {
     "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7089589.htm",
@@ -239,94 +166,132 @@
     "effectiveAt": "",
     "excerpt": "日前召开的中央经济工作会议，将“推进百年变局下高水平对外开放”列为明年经济工作需要把握好的重大问题之一，明确提出“要高举开放合作旗帜，扩大高水平自主开放，努力塑造自主推动、安全韧性、合作共赢的对外开放新格局”。",
     "org": "要闻"
+   },
+   {
+    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7089584.htm",
+    "sourceId": "gov-yaowen",
+    "sourceName": "中国政府网 · 要闻",
+    "short": "要闻",
+    "region": "cn",
+    "kind": "official",
+    "weight": 90,
+    "title": "11.34亿人“在线” 互联网发展呈现新图景",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089584.htm",
+    "date": "2026-12-23",
+    "summary": "",
+    "categories": [],
+    "docNumber": "",
+    "effectiveAt": "",
+    "excerpt": "12月23日，中国互联网络信息中心在京发布第58次《中国互联网络发展状况统计报告》。报告显示，截至2026年9月，我国网民规模达11.34亿人，互联网普及率达80.7%；生成式人工智能用户规模达7.11亿人，普及率达50.6%。",
+    "org": "要闻"
+   },
+   {
+    "key": "gov-yaowen:https://tv.cctv.com/2026/12/23/VIDE1Mk8ITTUSDQyjqFJ8xPn261223.shtml",
+    "sourceId": "gov-yaowen",
+    "sourceName": "中国政府网 · 要闻",
+    "short": "要闻",
+    "region": "cn",
+    "kind": "official",
+    "weight": 90,
+    "title": "【视频】习近平对全国老干部工作作出重要指示强调 强化政治引领管理监督激励关怀 努力让广大老干部生活幸福老有所为 蔡奇出席全国老干部工作先进集体和先进个人表彰大会并讲话",
+    "url": "https://tv.cctv.com/2026/12/23/VIDE1Mk8ITTUSDQyjqFJ8xPn261223.shtml",
+    "date": "2026-12-23",
+    "summary": "",
+    "categories": [],
+    "org": "要闻"
    }
   ],
   "recent": [
    {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7089568.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/202612/content_7089648.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》",
+    "url": "https://www.gov.cn/zhengce/202612/content_7089648.htm",
+    "date": "2026-12-24",
+    "summary": "",
+    "categories": [],
+    "docNumber": "",
+    "effectiveAt": "",
+    "excerpt": "国务院办公厅印发了《关于做好2027年元旦春节期间有关工作的通知》。"
+   },
+   {
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202612/content_7089568.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复",
     "url": "https://www.gov.cn/zhengce/content/202612/content_7089568.htm",
     "date": "2026-12-23",
-    "summary": "国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复",
-    "categories": [],
-    "docNumber": "国函〔2026〕129号",
-    "effectiveAt": "",
-    "excerpt": "原则同意河北、山西、安徽、江西、湖北、广西、海南、重庆、陕西等9省区市国家级自然保护区和国家级风景名胜区整合优化方案，请认真组织实施。"
+    "summary": "",
+    "categories": []
    },
    {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
     "url": "https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
     "date": "2026-12-15",
-    "summary": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
-    "categories": [],
-    "docNumber": "国函〔2026〕125号",
-    "effectiveAt": "",
-    "excerpt": "原则同意《国家重要江河（太湖）流域防洪规划》，请认真组织实施。"
+    "summary": "",
+    "categories": []
    },
    {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "生产安全事故隐患排查治理条例",
     "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
     "date": "2026-12-15",
-    "summary": "生产安全事故隐患排查治理条例",
-    "categories": [],
-    "docNumber": "国令第853号",
-    "effectiveAt": "2027-01-01",
-    "excerpt": "国务院第102次常务会议通过，现予公布，自2027年1月1日起施行。"
+    "summary": "",
+    "categories": []
    },
    {
-    "key": "gov-gwy:https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/202612/content_7087837.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
-    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
+    "url": "https://www.gov.cn/zhengce/202612/content_7087837.htm",
     "date": "2026-12-02",
-    "summary": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
-    "categories": [],
-    "docNumber": "",
-    "effectiveAt": "",
-    "excerpt": "为深入推进基础教育高质量发展，加快建设教育强国，经党中央、国务院同意，现提出如下意见。"
+    "summary": "",
+    "categories": []
    },
    {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "跨境赌博防治条例",
     "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
     "date": "2026-11-30",
-    "summary": "跨境赌博防治条例",
+    "summary": "",
     "categories": []
    }
   ],
-  "latestDate": "2026-12-23",
-  "latestTitle": "国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复"
+  "latestDate": "2026-12-24",
+  "latestTitle": "中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》"
  },
  "tech": {
   "items": [
@@ -348,122 +313,125 @@
     "score": 128.94
    },
    {
-    "key": "ithome:https://www.ithome.com/1/046/675.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 58,
-    "title": "极摩客 CES 2027 将展出锐龙 AI Max+ 388 迷你主机，新旗舰 1 月 7 日发布",
-    "url": "https://www.ithome.com/1/046/675.htm",
-    "date": "2026-12-24",
-    "summary": "IT之家 12 月 24 日消息，极摩客 (GMKtec) 当地时间 23 日宣布，该品牌将于 CES 2027 展示 搭载 AMD 锐龙 AI Max+ 388 的迷你主机 NEO-X3 。该处理器拥有完整 GPU 但 CPU 减少至 8 核，适合游戏等工作负载。 极摩客还将于当地时间 2027 年 1 月 7 日举行旗舰产品发布会， 发布基于下一代计算平台的新旗舰系统 。知名 AMD 嘉宾将出席本次活动。 IT之家注意到，极摩客的…",
-    "categories": [],
-    "tag": "AI",
-    "raw": 87.9,
-    "score": 123.06
-   },
-   {
-    "key": "ithome:https://www.ithome.com/1/046/674.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 58,
-    "title": "奇瑞回应 iCAR 汽车事故后车身开裂：撞击点处超出铝结构抗拉强度，网传多张图片核查为不实照片",
-    "url": "https://www.ithome.com/1/046/674.htm",
-    "date": "2026-12-24",
-    "summary": "IT之家 12 月 24 日消息，近日有网传图片显示，一辆奇瑞 iCAR 新能源车型发生事故，车身右后门与后轮拱之间出现了明显分离。 奇瑞新能源汽车股份有限公司今日凌晨发布【关于网传我司车辆事故图片的情况说明】，IT之家附全文如下： 近日网上流传多张我司车辆“头部严重撞击，车身局部撕裂”的图片， 经核查为不实照片，不排除 AI 造假嫌疑 。现将实际情况说明如下： 2026 年 12 月 21 日下午，用户刘先生开车行驶至衡阳市十里茶乡…",
-    "categories": [],
-    "tag": "AI",
-    "raw": 87.9,
-    "score": 123.06
-   },
-   {
-    "key": "dramx:https://www.dramx.com/News/ict/20261224-41675.html",
-    "sourceId": "dramx",
-    "sourceName": "TrendForce 集邦咨询",
-    "short": "集邦",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 66,
-    "title": "英集芯拟6.48亿元切入高速光通信芯片",
-    "url": "https://www.dramx.com/News/ict/20261224-41675.html",
-    "date": "2026-12-24",
-    "summary": "",
-    "categories": [],
-    "tag": "半导体",
-    "raw": 88.30000000000001,
-    "score": 83.885
-   },
-   {
-    "key": "dramx:https://www.dramx.com/News/cailiao-shebei/20261224-41674.html",
-    "sourceId": "dramx",
-    "sourceName": "TrendForce 集邦咨询",
-    "short": "集邦",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 66,
-    "title": "斯迪克拟向三家子公司增资10亿元，支持磁存储介质及高端膜材项目建设",
-    "url": "https://www.dramx.com/News/cailiao-shebei/20261224-41674.html",
-    "date": "2026-12-24",
-    "summary": "",
-    "categories": [],
-    "tag": "半导体",
-    "raw": 88.30000000000001,
-    "score": 83.885
-   },
-   {
-    "key": "eetimes:https://www.eetimes.com/four-giants-and-a-wedding/",
-    "sourceId": "eetimes",
-    "sourceName": "EE Times",
-    "short": "EE Times",
-    "region": "intl",
-    "kind": "tech",
-    "weight": 74,
-    "title": "Four Giants and a Wedding",
-    "url": "https://www.eetimes.com/four-giants-and-a-wedding/",
-    "date": "2026-12-23",
-    "summary": "OpenAI, Anthropic, Synopsys, and Cadence are squeezing AI-EDA startups; defensible data, proofs, and physics may decide winners. The post Four Giants and a Wedding appeared first on EE Times .",
-    "categories": [
-     "Advanced Notes",
-     "Blog",
-     "AI chips",
-     "Chip design",
-     "Semiconductors"
-    ],
-    "tag": "半导体",
-    "raw": 87.7,
-    "score": 83.315
-   },
-   {
-    "key": "qbitai:https://www.qbitai.com/2026/12/519067.html",
+    "key": "qbitai:https://www.qbitai.com/2026/12/519301.html",
     "sourceId": "qbitai",
     "sourceName": "量子位",
     "short": "量子位",
     "region": "cn",
     "kind": "tech",
     "weight": 72,
-    "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
-    "url": "https://www.qbitai.com/2026/12/519067.html",
-    "date": "2026-12-23",
-    "summary": "TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度",
+    "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
+    "url": "https://www.qbitai.com/2026/12/519301.html",
+    "date": "2026-12-24",
+    "summary": "开源RSI4S-Bench，实测科研Agent递归自我改进",
     "categories": [
      "资讯",
-     "物原科技"
+     "Personal Agent",
+     "元空AI",
+     "北京大学"
     ],
-    "tag": "产品",
-    "raw": 86.6,
-    "score": 73.61
+    "tag": "AI",
+    "raw": 91.6,
+    "score": 128.23999999999998
+   },
+   {
+    "key": "qbitai:https://www.qbitai.com/2026/12/519232.html",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "short": "量子位",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 72,
+    "title": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
+    "url": "https://www.qbitai.com/2026/12/519232.html",
+    "date": "2026-12-24",
+    "summary": "将大语言模型领域的强化学习方法，用到机器人操作上。",
+    "categories": [
+     "资讯",
+     "OpenAI",
+     "具身智能",
+     "具身模型",
+     "机器人",
+     "通用大模型"
+    ],
+    "tag": "AI",
+    "raw": 91.6,
+    "score": 128.23999999999998
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/047/010.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "追觅科技重返 CES 2027 参展名单，展位有所调整",
+    "url": "https://www.ithome.com/1/047/010.htm",
+    "date": "2026-12-24",
+    "summary": "IT之家 12 月 24 日消息，据 CES（消费电子展）官网更新， 追觅创新科技（苏州）有限公司将参加 CES 2027 展会 。 IT之家查询 CES 官网获悉，追觅的展位在威尼斯人会展中心（Venetian）三层，编号为 Murano 3201A。该公司的参展品类包括物联网 / 传感器、生活方式、机器人、智能家居 / 家电。 外媒 The Verge 上周报道称，追觅原计划参加 2027 年国际消费电子展，并曾表示将租用 CES…",
+    "categories": [],
+    "tag": "前沿",
+    "raw": 87.9,
+    "score": 101.085
+   },
+   {
+    "key": "dramx:https://www.dramx.com/News/AI/20261224-41680.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 66,
+    "title": "从一颗芯片到一款产品：2026星宸科技Comake开发者大会构建端边侧 AI 全链路",
+    "url": "https://www.dramx.com/News/AI/20261224-41680.html",
+    "date": "2026-12-24",
+    "summary": "",
+    "categories": [],
+    "tag": "半导体",
+    "raw": 88.30000000000001,
+    "score": 83.885
+   },
+   {
+    "key": "dramx:https://www.dramx.com/News/Memory/20261224-41676.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 66,
+    "title": "爱丽家居拟约 6 亿元收购欧康诺股权，切入存储测试设备领域",
+    "url": "https://www.dramx.com/News/Memory/20261224-41676.html",
+    "date": "2026-12-24",
+    "summary": "",
+    "categories": [],
+    "tag": "半导体",
+    "raw": 88.30000000000001,
+    "score": 83.885
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/047/060.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "消息称三星电机玻璃基板通过博通初步测试，台积电负责封装",
+    "url": "https://www.ithome.com/1/047/060.htm",
+    "date": "2026-12-24",
+    "summary": "IT之家 12 月 24 日消息，据韩媒 The Elec 今天报道，三星电机用于的玻璃基板已经通过博通首轮可靠性评估，该产品在搭载 AI 芯片和无源器件的封装成品状态下，通过了性能、电气特性及耐久性等测试， 封装和测试工作由台积电负责 。 据报道，三星电机在封装成品层面通过了主要客户可靠性评估，属业内首家。博通此次评估的样品使用玻璃，替代了传统倒装芯片球栅阵列（IT之家注：FCBGA）封装基板中以覆铜板（CCL）为基础的有机芯板。该…",
+    "categories": [],
+    "tag": "半导体",
+    "raw": 87.9,
+    "score": 83.505
    }
   ],
   "counts": {
-   "total": 176,
-   "today": 61,
-   "semiconductor": 22,
-   "ai": 65
+   "total": 175,
+   "today": 78,
+   "semiconductor": 24,
+   "ai": 58
   }
  },
  "coop": {
@@ -486,44 +454,6 @@
     ],
     "firms": [],
     "score": 53
-   },
-   {
-    "key": "dramx:https://www.dramx.com/News/made-sealing/20261223-41670.html",
-    "sourceId": "dramx",
-    "sourceName": "TrendForce 集邦咨询",
-    "short": "集邦",
-    "region": "cn",
-    "kind": "合作",
-    "weight": 66,
-    "title": "三星携手博通验证面板级封装，AI芯片封装“化圆为方”提速",
-    "url": "https://www.dramx.com/News/made-sealing/20261223-41670.html",
-    "date": "2026-12-24",
-    "summary": "",
-    "categories": [],
-    "where": [],
-    "firms": [
-     "三星"
-    ],
-    "score": 43
-   },
-   {
-    "key": "zaobao:https://www.zaobao.com.sg/news/china/story20261224-10200595",
-    "sourceId": "zaobao",
-    "sourceName": "联合早报",
-    "short": "早报",
-    "region": "intl",
-    "kind": "机制",
-    "weight": 64,
-    "title": "《人民日报》：美国试图以国内立法给全球科技合作套上枷锁",
-    "url": "https://www.zaobao.com.sg/news/china/story20261224-10200595",
-    "date": "2026-12-24",
-    "summary": "",
-    "categories": [],
-    "where": [
-     "美国"
-    ],
-    "firms": [],
-    "score": 40
    },
    {
     "key": "huanqiu:https://world.huanqiu.com/article/4UYEJyOaaVu",
@@ -564,55 +494,58 @@
     "score": 36
    }
   ],
-  "total": 5,
+  "total": 3,
   "note": ""
  },
  "industry": {
   "items": [
    {
-    "key": "ithome:https://www.ithome.com/1/046/645.htm",
+    "key": "ithome:https://www.ithome.com/1/047/066.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "欧洲 Euro NCAP“最严”新规下，19 款中国汽车全员获得五星评级",
-    "url": "https://www.ithome.com/1/046/645.htm",
+    "title": "比亚迪向顺丰批量交付 T5 轻卡：搭载第二代刀片电池，10% 闪充至 97% 仅 15 分钟",
+    "url": "https://www.ithome.com/1/047/066.htm",
     "date": "2026-12-24",
-    "summary": "IT之家 12 月 24 日消息，当地时间 20 日，据外媒 motor.es 报道，欧洲新车安全评估计划（Euro NCAP）今年迎来历来最严格的测评标准，而即便如此，大批中国汽车仍然拿到了 Euro NCAP 五星评级。 报道列出了多款车型，包括埃安 UT、比亚迪 ATTO 2 DM-i、长安启源 Q05、吉利 E2 和 Monjaro EM-i、长城旗下的欧拉 5 和 H7、奇瑞 JAECOO 5、零跑 B03X 和 B05，以…",
+    "summary": "IT之家 12 月 24 日消息，比亚迪商用车今日宣布，该公司在深圳举行“闪充时代共拓新局”闪充轻卡品鉴会，推出闪充轻卡 T5，并向顺丰交付了一批车型。 据介绍，比亚迪 T5 搭载轻卡专属第二代刀片电池，采用全域 1000V 高压架构和高效热管理系统；从 10% 充至 70% 用时 8 分钟，从 10% 充至 97% 用时 15 分钟。在零下 20℃ 环境中，从 20% 充至 97% 用时 18 分钟，比常温多 3 分钟。 其车内配备…",
     "categories": [],
     "score": 59
    },
    {
-    "key": "ithome:https://www.ithome.com/1/046/639.htm",
+    "key": "ithome:https://www.ithome.com/1/047/001.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "三星 Galaxy Fit4 健身手环偷跑：1.7 英寸屏幕、237mAh 电池",
-    "url": "https://www.ithome.com/1/046/639.htm",
+    "title": "曝安卓某厂子系阔直板规划有 2K 高刷屏、万级大电池等配置，预计归属小米 REDMI 旗下",
+    "url": "https://www.ithome.com/1/047/001.htm",
     "date": "2026-12-24",
-    "summary": "IT之家 12 月 24 日消息，科技媒体 Android Headline 昨日（12 月 23 日）发布博文，报道称 三星 Galaxy Fit4 健身手环偷跑 ，售价为 159.99 阿塞拜疆马纳特（IT之家注：当前汇率约为 631.11 元人民币）。 阿塞拜疆零售商 Seven Space 提前放出 Galaxy Fit4 商品页面，页面公布了这款健身手环黑色款的渲染图、完整规格和售价。 规格方面，Galaxy Fit 4 配…",
+    "summary": "IT之家 12 月 24 日消息，博主 @数码闲聊站 今日发文透露了安卓某厂子系阔直板新机的部分配置信息： 刚刚又摸了一下安卓子系阔直板，目前规划有 0916 系超大马达、1511/1115 系对称式双扬声器、2K 超高刷， 最早一批定版的有万级大电池 ，同时存在定位中端的阔直板， 多价位段安排阔 。 结合评论区讨论、博主暗示表情及过往爆料规律来看， 此次爆料的新机归属小米 REDMI 旗下 。 据IT之家此前报道，今年 11 月，博…",
     "categories": [],
     "score": 59
    },
    {
-    "key": "dramx:https://www.dramx.com/News/made-sealing/20261223-41668.html",
-    "sourceId": "dramx",
-    "sourceName": "TrendForce 集邦咨询",
-    "short": "集邦",
+    "key": "qbitai:https://www.qbitai.com/2026/12/519067.html",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "short": "量子位",
     "region": "cn",
     "kind": "tech",
-    "weight": 66,
-    "title": "半导体封装基板制造商IBIDEN：近十年产能已基本售罄",
-    "url": "https://www.dramx.com/News/made-sealing/20261223-41668.html",
-    "date": "2026-12-24",
-    "summary": "",
-    "categories": [],
-    "score": 57
+    "weight": 72,
+    "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+    "url": "https://www.qbitai.com/2026/12/519067.html",
+    "date": "2026-12-23",
+    "summary": "TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度",
+    "categories": [
+     "资讯",
+     "物原科技"
+    ],
+    "score": 58
    },
    {
     "key": "dramx:https://www.dramx.com/News/server/20261106-41404.html",
@@ -630,22 +563,22 @@
     "score": 57
    },
    {
-    "key": "huanqiu:https://world.huanqiu.com/article/4UYELd1iyNL",
-    "sourceId": "huanqiu",
-    "sourceName": "环球网",
-    "short": "环球",
+    "key": "dramx:https://www.dramx.com/News/made-sealing/20260514-40422.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
     "region": "cn",
-    "kind": "media",
-    "weight": 56,
-    "title": "渥太华开放市场，加拿大喜提中国电动汽车，让美国人眼红",
-    "url": "https://world.huanqiu.com/article/4UYELd1iyNL",
+    "kind": "tech",
+    "weight": 66,
+    "title": "CoWoS产能告急，英特尔EMIB搅动风",
+    "url": "https://www.dramx.com/News/made-sealing/20260514-40422.html",
     "date": "2026-12-24",
     "summary": "",
     "categories": [],
-    "score": 52
+    "score": 57
    }
   ],
-  "total": 8,
+  "total": 11,
   "note": ""
  },
  "consensus": {
@@ -705,8 +638,8 @@
    "region": "cn",
    "kind": "tech",
    "ok": true,
-   "count": 16,
-   "ms": 3100
+   "count": 15,
+   "ms": 3445
   },
   {
    "id": "gov-gwy",
@@ -715,7 +648,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 530
+   "ms": 1622
   },
   {
    "id": "gov-yaowen",
@@ -724,7 +657,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 550
+   "ms": 1609
   },
   {
    "id": "gov-zuixin",
@@ -733,7 +666,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 725
+   "ms": 1662
   },
   {
    "id": "guancha",
@@ -742,7 +675,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 2319
+   "ms": 2815
   },
   {
    "id": "huanqiu",
@@ -751,7 +684,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 678
+   "ms": 899
   },
   {
    "id": "ithome",
@@ -760,7 +693,7 @@
    "kind": "tech",
    "ok": true,
    "count": 40,
-   "ms": 937
+   "ms": 1893
   },
   {
    "id": "qbitai",
@@ -769,7 +702,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 1980
+   "ms": 3322
   },
   {
    "id": "sspai",
@@ -778,7 +711,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 1729
+   "ms": 1242
   },
   {
    "id": "arxiv",
@@ -787,7 +720,7 @@
    "kind": "academic",
    "ok": true,
    "count": 15,
-   "ms": 118
+   "ms": 129
   },
   {
    "id": "bbc",
@@ -795,8 +728,8 @@
    "region": "intl",
    "kind": "media",
    "ok": true,
-   "count": 28,
-   "ms": 444
+   "count": 29,
+   "ms": 137
   },
   {
    "id": "bbc-tech",
@@ -805,7 +738,7 @@
    "kind": "tech",
    "ok": true,
    "count": 21,
-   "ms": 164
+   "ms": 26
   },
   {
    "id": "eetimes",
@@ -814,7 +747,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 236
+   "ms": 99
   },
   {
    "id": "hn",
@@ -823,7 +756,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 145
+   "ms": 5338
   },
   {
    "id": "reuters",
@@ -832,7 +765,7 @@
    "kind": "media",
    "ok": false,
    "count": 0,
-   "ms": 2626,
+   "ms": 2700,
    "error": "HTTP 404"
   },
   {
@@ -842,7 +775,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 77
+   "ms": 51
   },
   {
    "id": "theverge",
@@ -851,7 +784,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 105
+   "ms": 30
   },
   {
    "id": "un-news",
@@ -860,7 +793,7 @@
    "kind": "official",
    "ok": true,
    "count": 30,
-   "ms": 128
+   "ms": 85
   },
   {
    "id": "zaobao",
@@ -868,8 +801,8 @@
    "region": "intl",
    "kind": "media",
    "ok": true,
-   "count": 16,
-   "ms": 174
+   "count": 21,
+   "ms": 199
   }
  ]
 }
