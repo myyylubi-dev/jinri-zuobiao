@@ -2,9 +2,9 @@
  "meta": {
   "date": "2026-12-25",
   "weekday": "周五",
-  "generatedAt": "2026-12-25T02:59:21.740Z",
+  "generatedAt": "2026-12-25T10:57:38.765Z",
   "mode": "ci",
-  "totalItems": 424,
+  "totalItems": 428,
   "cnSources": 9,
   "cnSourceTotal": 9,
   "intlSources": 9,
@@ -14,21 +14,21 @@
  "day": {
   "type": "正常一天",
   "dist": {
-   "normal": 48,
-   "possibility": 33,
-   "foresight": 19
+   "normal": 57,
+   "possibility": 22,
+   "foresight": 21
   },
   "score": {
    "sF": 18,
-   "sP": 30,
-   "sN": 43
+   "sP": 18,
+   "sN": 48
   },
   "oneLine": "今天没有新的国务院文件，科技面是产业与产品消息，内外共识落在既有议题上。对普通人来说，是照常过的一天。",
   "signals": [
    {
     "bucket": "possibility",
-    "w": 15,
-    "text": "市场异动 3 条：第二代 2nm GAA 工艺：三星电子披露 E…",
+    "w": 9,
+    "text": "市场异动 1 条：“电子产品之母”爆发，价格大涨！",
     "tag": "market"
    },
    {
@@ -45,16 +45,16 @@
    },
    {
     "label": "科技",
-    "text": "值得记一笔：OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也…（量子位）。"
+    "text": "值得记一笔：腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速（量子位）。"
    },
    {
     "label": "内外",
-    "text": "同一件事两边都在说：地缘冲突。境内 1 条、境外 2 条，语气基本同向。"
+    "text": "同一件事两边都在说：地缘冲突。境内 1 条、境外 3 条，语气基本同向。"
    }
   ],
   "actions": [
    "1月1日（7 天后）起《生产安全事故隐患排查治理条例》施行，涉及你的部分提前看原文。",
-   "科技面值得跟进：OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，…。"
+   "科技面值得跟进：腾讯云联合MiniMax完成20余项沙箱优化，为大模型…。"
   ],
   "upcoming": [
    {
@@ -73,7 +73,7 @@
   },
   {
    "label": "科技",
-   "text": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了（量子位）"
+   "text": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速（量子位）"
   },
   {
    "label": "合作",
@@ -81,11 +81,11 @@
   },
   {
    "label": "产业",
-   "text": "荣耀 X10 Note“阔直板”手机预售：9000mAh 大电池 + 骁龙…（IT之家）"
+   "text": "长安汽车：子公司天枢科技增资扩股合计募资 67 亿元（IT之家）"
   },
   {
    "label": "内外",
-   "text": "地缘冲突：境内 1 条 / 境外 2 条，语气同向"
+   "text": "地缘冲突：境内 1 条 / 境外 3 条，语气同向"
   }
  ],
  "impact": [
@@ -132,7 +132,7 @@
   "pro": [
    {
     "label": "产业面",
-    "text": "荣耀 X10 Note“阔直板”手机预售：9000mAh 大电…（IT之家）"
+    "text": "长安汽车：子公司天枢科技增资扩股合计募资 67 亿元（IT之家）"
    },
    {
     "label": "对外",
@@ -140,14 +140,14 @@
    },
    {
     "label": "技术面",
-    "text": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学…（AI）"
+    "text": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习…（AI）"
    }
   ]
  },
  "gov": {
-  "headline": "今天国务院层面无新增文件，政府网要闻 1 条；最近一次文件是 昨天（12月24日）",
+  "headline": "今天国务院层面无新增文件，政府网要闻 2 条；最近一次文件是 昨天（12月24日）",
   "todayCount": 0,
-  "newsCount": 1,
+  "newsCount": 2,
   "weekCount": 2,
   "items": [
    {
@@ -223,21 +223,21 @@
     "org": "国务院令"
    },
    {
-    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7089677.htm",
+    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7089711.htm",
     "sourceId": "gov-yaowen",
     "sourceName": "中国政府网 · 要闻",
     "short": "要闻",
     "region": "cn",
     "kind": "official",
     "weight": 90,
-    "title": "聚焦群众急难愁盼 扎实办好民生实事——学习领会中央经济工作会议精神述评之五",
-    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089677.htm",
+    "title": "谌贻琴在湖北调研时强调 强化就业优先政策加力稳就业 促进家政服务业提质扩容",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089711.htm",
     "date": "2026-12-25",
     "summary": "",
     "categories": [],
     "docNumber": "",
     "effectiveAt": "",
-    "excerpt": "日前召开的中央经济工作会议，提出做好2027年经济工作要把握好的几个重大问题。其中之一，就是“加强民生保障和促进共同富裕”。",
+    "excerpt": "国务委员谌贻琴24日至25日在湖北调研，强调要深入贯彻习近平总书记重要讲话精神，按照中央经济工作会议部署，把实施扩大内需战略和就业优先战略摆在突出位置，千方百计扩大就业容量，优化就业结构，进一步强化高品质就业政策服务供给，全力以赴做好稳就业工作。",
     "org": "要闻"
    }
   ],
@@ -345,69 +345,106 @@
  "tech": {
   "items": [
    {
-    "key": "qbitai:https://www.qbitai.com/2026/12/519354.html",
+    "key": "qbitai:https://www.qbitai.com/2026/12/519501.html",
     "sourceId": "qbitai",
     "sourceName": "量子位",
     "short": "量子位",
     "region": "cn",
     "kind": "tech",
     "weight": 72,
-    "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
-    "url": "https://www.qbitai.com/2026/12/519354.html",
+    "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+    "url": "https://www.qbitai.com/2026/12/519501.html",
     "date": "2026-12-25",
-    "summary": "17个Agent，自己把婚结了、娃养了",
+    "summary": "",
     "categories": [
      "资讯",
-     "OpenAI"
+     "腾讯"
     ],
     "tag": "AI",
     "raw": 91.6,
     "score": 128.23999999999998
    },
    {
-    "key": "ithome:https://www.ithome.com/1/047/309.htm",
+    "key": "qbitai:https://www.qbitai.com/2026/12/519486.html",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "short": "量子位",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 72,
+    "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+    "url": "https://www.qbitai.com/2026/12/519486.html",
+    "date": "2026-12-25",
+    "summary": "Adam之父也差点丢饭碗",
+    "categories": [
+     "资讯",
+     "AI"
+    ],
+    "tag": "AI",
+    "raw": 91.6,
+    "score": 128.23999999999998
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/047/633.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "日本翻译公司下达“工作禁令”：除了 3 类事，其他全归 AI",
-    "url": "https://www.ithome.com/1/047/309.htm",
+    "title": "AI 录音设备公司 Plaud 回应中国区业务生变：“已全面退出中国市场”与目前事实不符",
+    "url": "https://www.ithome.com/1/047/633.htm",
     "date": "2026-12-25",
-    "summary": "IT之家 12 月 25 日消息，科技媒体 Business Insider 最新报道称，总部位于东京的翻译公司 MetaReal 于当地时间 12 月 23 日星期二发布“工作禁令”，要求除三类工作外，其余一律交给 AI。 IT之家援引博文介绍，根据规定，员工只能从事三类工作： 发现需要解决的问题、做出决策，以及需要与人直接互动的工作，其余任务必须交给 AI。 员工如果想亲自完成某项工作，须在开工前提交例外申请，写明任务内容，并说明…",
+    "summary": "IT之家 12 月 25 日消息，针对 AI 录音设备公司 Plaud 计划撤离中国市场的传闻，Plaud 合伙人、全球销售与增长营销负责人孙驰（Raymond）向华尔街见闻 · 全天候科技回应称，公司近期对中国大陆市场的业务作了一些战略调整，以聚焦长期发展、优化资源配置； 关于“Plaud 已全面退出中国市场”的消息，与目前事实不符 。 ▲ Plaud Note Pro 据雷峰网・鲸犀今日早些时候报道，知情人士称 Plaud 已启动…",
     "categories": [],
     "tag": "AI",
     "raw": 87.9,
     "score": 123.06
    },
    {
-    "key": "ithome:https://www.ithome.com/1/047/306.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 58,
-    "title": "国家算力互联互通区域（福建）节点启动试运行：已接入 15 个算力中心、汇聚智能算力 3.8EFLOPS",
-    "url": "https://www.ithome.com/1/047/306.htm",
-    "date": "2026-12-25",
-    "summary": "IT之家 12 月 25 日消息，据福建省人民政府办公厅旗下“中国福建”公众号，国家算力互联互通区域（福建）节点于 12 月 23 日在福建省“人工智能 + 信息通信”创新发展交流活动上正式启动试运行。 据介绍，国家算力互联互通区域（福建）节点严格对照国家标准，落实工信部“三统一”（统一标识、统一标准、统一规则）规范要求，目前已完成六大核心模块部署及联调联测，具备启动试运行条件。 已接入 15 个算力中心，预计汇聚智能算力 3.8EF…",
-    "categories": [],
-    "tag": "AI",
-    "raw": 87.9,
-    "score": 123.06
-   },
-   {
-    "key": "dramx:https://www.dramx.com/News/Intelligent/20261225-41683.html",
+    "key": "dramx:https://www.dramx.com/News/Intelligent/20261225-41692.html",
     "sourceId": "dramx",
     "sourceName": "TrendForce 集邦咨询",
     "short": "集邦",
     "region": "cn",
     "kind": "tech",
     "weight": 66,
-    "title": "瑞萨电子与 Atom 签署 MOU 合作开发人形机器人半导体",
-    "url": "https://www.dramx.com/News/Intelligent/20261225-41683.html",
+    "title": "“智驱无界，启序新章”第五届中国机器人产业大会在深圳成功举办",
+    "url": "https://www.dramx.com/News/Intelligent/20261225-41692.html",
+    "date": "2026-12-25",
+    "summary": "",
+    "categories": [],
+    "tag": "前沿",
+    "raw": 88.30000000000001,
+    "score": 101.545
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/047/551.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "小鹏集团副总裁于涛回应“高管减持 200 万股港股”：所得资金用于其个人参与小鹏机器人业务相关股份认购",
+    "url": "https://www.ithome.com/1/047/551.htm",
+    "date": "2026-12-25",
+    "summary": "IT之家 12 月 25 日消息，美国证券交易委员会（SEC）文件显示，小鹏汽车副董事长兼联席总裁 顾宏地于 12 月 21 日在港股市场出售了 200 万股小鹏汽车 A 类普通股 ，套现约 7,930 万港元 （IT之家注：现汇率约合 6,767.3 万元人民币） 。 小鹏集团副总裁于涛（微博昵称 @托马斯电火车）今日在微博上就此事进行回应，他表示，此次高管减持 200 万股港股， 所得资金用于其个人参与小鹏机器人业务相关股份认购 …",
+    "categories": [],
+    "tag": "前沿",
+    "raw": 87.9,
+    "score": 101.085
+   },
+   {
+    "key": "dramx:https://www.dramx.com/News/made-sealing/20261225-41690.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 66,
+    "title": "台积电产能利用率据报升至97%，先进制程晶圆代工价格预计明年上涨",
+    "url": "https://www.dramx.com/News/made-sealing/20261225-41690.html",
     "date": "2026-12-25",
     "summary": "",
     "categories": [],
@@ -416,62 +453,28 @@
     "score": 83.885
    },
    {
-    "key": "dramx:https://www.dramx.com/News/AI/20261224-41680.html",
-    "sourceId": "dramx",
-    "sourceName": "TrendForce 集邦咨询",
-    "short": "集邦",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 66,
-    "title": "从一颗芯片到一款产品：2026星宸科技Comake开发者大会构建端边侧 AI 全链路",
-    "url": "https://www.dramx.com/News/AI/20261224-41680.html",
-    "date": "2026-12-25",
-    "summary": "",
-    "categories": [],
-    "tag": "半导体",
-    "raw": 88.30000000000001,
-    "score": 83.885
-   },
-   {
-    "key": "zaobao:https://www.zaobao.com.sg/news/world/story20261225-10204241?ref=today-news-section-card-1",
+    "key": "zaobao:https://www.zaobao.com.sg/news/china/story20261225-10205073?ref=today-news-section-card-1",
     "sourceId": "zaobao",
     "sourceName": "联合早报",
     "short": "早报",
     "region": "intl",
     "kind": "media",
     "weight": 64,
-    "title": "特朗普拟签收紧对华AI晶片法案 北京警告将坚决反制",
-    "url": "https://www.zaobao.com.sg/news/world/story20261225-10204241?ref=today-news-section-card-1",
+    "title": "中国外交部促美国不得推动AI晶片法案落地生效",
+    "url": "https://www.zaobao.com.sg/news/china/story20261225-10205073?ref=today-news-section-card-1",
     "date": "2026-12-25",
     "summary": "",
     "categories": [],
     "tag": "半导体",
     "raw": 87.2,
     "score": 82.84
-   },
-   {
-    "key": "sspai:https://sspai.com/post/121513",
-    "sourceId": "sspai",
-    "sourceName": "少数派",
-    "short": "少数派",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 42,
-    "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等",
-    "url": "https://sspai.com/post/121513",
-    "date": "2026-12-25",
-    "summary": "智谱开源 GLM-5.4 AI 模型。OpenAI 升级 ChatGPT 与 Codex 声音生成能力等 查看全文",
-    "categories": [],
-    "tag": "产品",
-    "raw": 79.1,
-    "score": 67.235
    }
   ],
   "counts": {
-   "total": 175,
-   "today": 58,
+   "total": 178,
+   "today": 78,
    "semiconductor": 18,
-   "ai": 67
+   "ai": 56
   }
  },
  "coop": {
@@ -496,15 +499,53 @@
     "score": 53
    },
    {
-    "key": "huanqiu:https://world.huanqiu.com/article/4UYTFqhfsbA",
-    "sourceId": "huanqiu",
-    "sourceName": "环球网",
-    "short": "环球",
+    "key": "zaobao:https://www.zaobao.com.sg/news/china/story20261225-10205230",
+    "sourceId": "zaobao",
+    "sourceName": "联合早报",
+    "short": "早报",
+    "region": "intl",
+    "kind": "投资",
+    "weight": 64,
+    "title": "印度放宽中国等邻国赴印投资申报要求",
+    "url": "https://www.zaobao.com.sg/news/china/story20261225-10205230",
+    "date": "2026-12-25",
+    "summary": "",
+    "categories": [],
+    "where": [
+     "印度"
+    ],
+    "firms": [],
+    "score": 40
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/047/615.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
     "region": "cn",
-    "kind": "机制",
-    "weight": 56,
-    "title": "钟声：给科技合作“上锁”，美国锁不住优势",
-    "url": "https://world.huanqiu.com/article/4UYTFqhfsbA",
+    "kind": "合作",
+    "weight": 58,
+    "title": "日本汽车零部件进口 5 年增 7 成，最大来源地中国产品翻倍",
+    "url": "https://www.ithome.com/1/047/615.htm",
+    "date": "2026-12-25",
+    "summary": "IT之家 12 月 25 日消息，据日经新闻今日报道，日本汽车零部件工业协会根据财务省贸易统计汇总的数据显示，2026 年 1–9 月日本汽车零部件进口额为 2.88 万亿日元 （IT之家注：现汇率约合 1,189.44 亿元人民币） ，同比增长 15%，较 2021 年同期增长约 7 成，创出 2017 年有可比数据以来同期新高。 按来源地划分， 中国为第一大进口来源地 ，进口额 9,944 亿日元 （现汇率约合 410.69 亿元…",
+    "categories": [],
+    "where": [
+     "日本"
+    ],
+    "firms": [],
+    "score": 37
+   },
+   {
+    "key": "zaobao:https://www.zaobao.com.sg/news/china/story20261225-10205073?ref=today-news-section-card-1",
+    "sourceId": "zaobao",
+    "sourceName": "联合早报",
+    "short": "早报",
+    "region": "intl",
+    "kind": "合作",
+    "weight": 64,
+    "title": "中国外交部促美国不得推动AI晶片法案落地生效",
+    "url": "https://www.zaobao.com.sg/news/china/story20261225-10205073?ref=today-news-section-card-1",
     "date": "2026-12-25",
     "summary": "",
     "categories": [],
@@ -512,41 +553,41 @@
      "美国"
     ],
     "firms": [],
-    "score": 36
+    "score": 25
    }
   ],
-  "total": 2,
+  "total": 4,
   "note": ""
  },
  "industry": {
   "items": [
    {
-    "key": "ithome:https://www.ithome.com/1/047/310.htm",
+    "key": "ithome:https://www.ithome.com/1/047/626.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "荣耀 X10 Note“阔直板”手机预售：9000mAh 大电池 + 骁龙 4 Gen 4，1899 元起（国补后 1614.15 元起）",
-    "url": "https://www.ithome.com/1/047/310.htm",
+    "title": "长安汽车：子公司天枢科技增资扩股合计募资 67 亿元",
+    "url": "https://www.ithome.com/1/047/626.htm",
     "date": "2026-12-25",
-    "summary": "IT之家 12 月 25 日消息，荣耀 X10 Note“阔直板”手机现已在京东开启预售，12 月 30 日首销，定价 1899 元起，部分地区国补后低至 1614.15 元起，IT之家整理价格如下： 6GB RAM + 128GB 存储空间：1899 元 6GB RAM+256GB 存储空间：2099 元 8GB RAM + 256GB 存储空间：2399 元 8GB RAM + 512GB 存储空间：2799 元 京东 荣耀 X1…",
+    "summary": "IT之家 12 月 25 日消息，长安汽车今日公告，公司全资子公司天枢科技以公开挂牌及非公开协议方式增资扩股， 合计募资 67.00 亿元 ，新增注册资本 9721.61 万元。 其中公开征集 10 名意向增资方拟合计增资 38 亿元，间接控股股东中国长安、控股股东辰致汽车合计拟增资 29 亿元。 增资完成后，公司持股比例降至 48.07% ，不再对天枢科技实施控制，后续采用权益法核算。 IT之家注意到，今年 11 月，重庆长安科技有…",
     "categories": [],
     "score": 59
    },
    {
-    "key": "ithome:https://www.ithome.com/1/047/308.htm",
+    "key": "ithome:https://www.ithome.com/1/047/577.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "狼蛛 F75V2 三模机械键盘预售：屏显 + 旋钮，到手价 299 元起",
-    "url": "https://www.ithome.com/1/047/308.htm",
+    "title": "丰田汽车 11 月在华销量下降 22%，全球销量连续 5 个月下滑",
+    "url": "https://www.ithome.com/1/047/577.htm",
     "date": "2026-12-25",
-    "summary": "IT之家 12 月 25 日消息，狼蛛 (AULA) 近日启动了三模机械键盘新品 F75V2 的预售。其采用 75% (80) 配列， 集成多功能金属旋钮 、 小 TFT 显示屏 ，到手价为 299 / 319 / 359 元。 F75V2 机身外部拥有 360° 环绕式灯带；内部为 Gasket 固定 + 横向开槽 PC 定位板 + 6 层阻尼填充 结构，PCB 集成下灯位 LED，内置 10000mAh 充电温控电池； 支持“双”…",
+    "summary": "IT之家 12 月 25 日消息，12 月 24 日，丰田汽车公布 2026 年 11 月产销数据，丰田单体（含雷克萨斯）全球销量为 832,301 辆 ，同比下滑 7.6%，连续 5 个月同比减少。 据官方公布信息，当月海外销量 715,596 辆，同比减少 7.1%，连续 10 个月下滑；日本国内销量 116,705 辆，同比减少 10.4%。分市场来看，11 月销量数据如下： 中国内地：120,610 辆，同比减少 22.0%；…",
     "categories": [],
     "score": 59
    },
@@ -596,7 +637,7 @@
     "score": 52
    }
   ],
-  "total": 10,
+  "total": 11,
   "note": ""
  },
  "consensus": {
@@ -608,7 +649,7 @@
     "id": "geopol",
     "label": "地缘冲突",
     "zhCount": 1,
-    "enCount": 2,
+    "enCount": 3,
     "zh": {
      "key": "huanqiu:https://world.huanqiu.com/article/4UZBldAbKPK",
      "sourceId": "huanqiu",
@@ -624,17 +665,17 @@
      "categories": []
     },
     "intl": {
-     "key": "zaobao:https://www.zaobao.com.sg/news/world/story20261225-10204471",
-     "sourceId": "zaobao",
-     "sourceName": "联合早报",
-     "short": "早报",
+     "key": "un-news:https://news.un.org/feed/view/zh/story/2026/12/1143413",
+     "sourceId": "un-news",
+     "sourceName": "联合国新闻（中文）",
+     "short": "联合国",
      "region": "intl",
-     "kind": "media",
-     "weight": 64,
-     "title": "特朗普：乌克兰将很快获得美“爱国者”导弹",
-     "url": "https://www.zaobao.com.sg/news/world/story20261225-10204471",
-     "date": "2026-12-25",
-     "summary": "",
+     "kind": "official",
+     "weight": 80,
+     "title": "让圣诞奇迹照亮乌克兰前线社区",
+     "url": "https://news.un.org/feed/view/zh/story/2026/12/1143413",
+     "date": "2026-12-24",
+     "summary": "在乌克兰赫尔松州的马拉·谢斯特尼亚村，五名孩子给圣尼古拉斯写了信。他们除了希望收到心仪的玩具，还提出了一个任何父母都无法满足的愿望：希望战争早日结束，让他们不再生活在恐惧之中。",
      "categories": []
     },
     "shared": [
@@ -643,7 +684,7 @@
     "zt": 0,
     "et": 0,
     "agree": true,
-    "strength": 70
+    "strength": 76
    }
   ],
   "note": "境外 9 个源、境内 9 个源同时覆盖；配对规则 = 同一议题 + 共享实体，语气按标题情绪词估算。",
@@ -656,8 +697,8 @@
    "region": "cn",
    "kind": "tech",
    "ok": true,
-   "count": 15,
-   "ms": 4202
+   "count": 16,
+   "ms": 2745
   },
   {
    "id": "gov-gwy",
@@ -666,7 +707,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 252
+   "ms": 578
   },
   {
    "id": "gov-yaowen",
@@ -675,7 +716,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 411
+   "ms": 649
   },
   {
    "id": "gov-zuixin",
@@ -684,7 +725,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 470
+   "ms": 691
   },
   {
    "id": "guancha",
@@ -693,7 +734,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 2457
+   "ms": 3111
   },
   {
    "id": "huanqiu",
@@ -702,7 +743,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 765
+   "ms": 671
   },
   {
    "id": "ithome",
@@ -711,7 +752,7 @@
    "kind": "tech",
    "ok": true,
    "count": 40,
-   "ms": 768
+   "ms": 740
   },
   {
    "id": "qbitai",
@@ -720,7 +761,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 2058
+   "ms": 2210
   },
   {
    "id": "sspai",
@@ -729,7 +770,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 1689
+   "ms": 1326
   },
   {
    "id": "arxiv",
@@ -738,7 +779,7 @@
    "kind": "academic",
    "ok": true,
    "count": 15,
-   "ms": 55
+   "ms": 128
   },
   {
    "id": "bbc",
@@ -746,8 +787,8 @@
    "region": "intl",
    "kind": "media",
    "ok": true,
-   "count": 25,
-   "ms": 42
+   "count": 26,
+   "ms": 358
   },
   {
    "id": "bbc-tech",
@@ -756,7 +797,7 @@
    "kind": "tech",
    "ok": true,
    "count": 21,
-   "ms": 9
+   "ms": 107
   },
   {
    "id": "eetimes",
@@ -765,7 +806,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 87
+   "ms": 180
   },
   {
    "id": "hn",
@@ -774,7 +815,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 306
+   "ms": 264
   },
   {
    "id": "reuters",
@@ -783,7 +824,7 @@
    "kind": "media",
    "ok": false,
    "count": 0,
-   "ms": 2633,
+   "ms": 2652,
    "error": "HTTP 404"
   },
   {
@@ -793,7 +834,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 31
+   "ms": 79
   },
   {
    "id": "theverge",
@@ -802,7 +843,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 115
+   "ms": 146
   },
   {
    "id": "un-news",
@@ -811,7 +852,7 @@
    "kind": "official",
    "ok": true,
    "count": 30,
-   "ms": 26
+   "ms": 270
   },
   {
    "id": "zaobao",
@@ -819,8 +860,8 @@
    "region": "intl",
    "kind": "media",
    "ok": true,
-   "count": 18,
-   "ms": 134
+   "count": 20,
+   "ms": 231
   }
  ]
 }
