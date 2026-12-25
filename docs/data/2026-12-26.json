@@ -1,0 +1,854 @@
+{
+ "meta": {
+  "date": "2026-12-26",
+  "weekday": "周六",
+  "generatedAt": "2026-12-25T17:17:29.138Z",
+  "mode": "ci",
+  "totalItems": 428,
+  "cnSources": 9,
+  "cnSourceTotal": 9,
+  "intlSources": 9,
+  "intlSourceTotal": 10,
+  "schema": 1
+ },
+ "day": {
+  "type": "正常一天",
+  "dist": {
+   "normal": 57,
+   "possibility": 22,
+   "foresight": 21
+  },
+  "score": {
+   "sF": 18,
+   "sP": 18,
+   "sN": 48
+  },
+  "oneLine": "今天没有新的国务院文件，科技面是产业与产品消息，内外共识落在既有议题上。对普通人来说，是照常过的一天。",
+  "signals": [
+   {
+    "bucket": "possibility",
+    "w": 9,
+    "text": "市场异动 1 条：“电子产品之母”爆发，价格大涨！",
+    "tag": "market"
+   },
+   {
+    "bucket": "foresight",
+    "w": 8.8,
+    "text": "1月1日（6 天后）起施行：生产安全事故隐患排查治理条例",
+    "tag": "policy-effective"
+   }
+  ],
+  "takeaways": [
+   {
+    "label": "政策",
+    "text": "今天没有新增，最近一次是 2 天前的《中共中央办公厅 国务院办公厅印发《关于做好20…》，最近一个施行节点在 1月1日。"
+   },
+   {
+    "label": "科技",
+    "text": "值得记一笔：腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速（量子位）。"
+   },
+   {
+    "label": "内外",
+    "text": "同一件事两边都在说：地缘冲突。境内 1 条、境外 2 条，语气基本同向。"
+   }
+  ],
+  "actions": [
+   "1月1日（6 天后）起《生产安全事故隐患排查治理条例》施行，涉及你的部分提前看原文。",
+   "科技面值得跟进：腾讯云联合MiniMax完成20余项沙箱优化，为大模型…。"
+  ],
+  "upcoming": [
+   {
+    "date": "2027-01-01",
+    "title": "生产安全事故隐患排查治理条例",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
+    "days": 6,
+    "docNumber": "国令第853号"
+   }
+  ]
+ },
+ "overview": [
+  {
+   "label": "政策",
+   "text": "今天没有新增，最近一次是 2 天前的《中共中央办公厅 国务院办公厅印发《关于做好20…》，最近一个施行节点在 1月1日。"
+  },
+  {
+   "label": "科技",
+   "text": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速（量子位）"
+  },
+  {
+   "label": "合作",
+   "text": "亚马逊被曝正与 OpenAI、Meta 洽谈 AI 智能体接入合作，谈判进…（IT之家）"
+  },
+  {
+   "label": "产业",
+   "text": "HBM、SSD、GPU、MLCC产能告急（集邦）"
+  },
+  {
+   "label": "内外",
+   "text": "地缘冲突：境内 1 条 / 境外 2 条，语气同向"
+  }
+ ],
+ "impact": [
+  {
+   "title": "生产安全事故隐患排查治理条例",
+   "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
+   "short": "最新政策",
+   "affects": "行业",
+   "horizon": "1 个月内",
+   "text": "1月1日 起施行，主要约束机构与企业，个人短期影响有限。"
+  },
+  {
+   "title": "亚马逊被曝正与 OpenAI、Meta 洽谈 AI 智能体接入合作，谈判进展缓慢",
+   "url": "https://www.ithome.com/1/047/734.htm",
+   "short": "IT之家",
+   "affects": "行业",
+   "horizon": "1-3 个月",
+   "text": "规则与机制先动，价格和供给要过一段才传到终端。"
+  },
+  {
+   "title": "HBM、SSD、GPU、MLCC产能告急",
+   "url": "https://www.dramx.com/News/server/20261106-41404.html",
+   "short": "集邦",
+   "affects": "两者",
+   "horizon": "1-3 个月",
+   "text": "价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
+  }
+ ],
+ "summary": {
+  "people": [
+   {
+    "label": "要不要动",
+    "text": "1月1日（6 天后）起《生产安全事故隐患排查治理条例》施行，涉及你的部分提前看原文。"
+   },
+   {
+    "label": "与你最近",
+    "text": "HBM、SSD、GPU、MLCC产能告急——价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
+   },
+   {
+    "label": "下一个节点",
+    "text": "1月1日（6 天后）起《生产安全事故隐患排查治理条例》施行。"
+   }
+  ],
+  "pro": [
+   {
+    "label": "产业面",
+    "text": "HBM、SSD、GPU、MLCC产能告急（集邦）"
+   },
+   {
+    "label": "对外",
+    "text": "亚马逊被曝正与 OpenAI、Meta 洽谈 AI 智能体接入…｜机制类 · 美国、英国、亚马逊"
+   },
+   {
+    "label": "技术面",
+    "text": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习…（AI）"
+   }
+  ]
+ },
+ "gov": {
+  "headline": "今天国务院层面无新增文件；最近一次文件是 2 天前（12月24日）",
+  "todayCount": 0,
+  "newsCount": 0,
+  "weekCount": 2,
+  "items": [
+   {
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/202612/content_7089648.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》",
+    "url": "https://www.gov.cn/zhengce/202612/content_7089648.htm",
+    "date": "2026-12-24",
+    "summary": "",
+    "categories": [],
+    "docNumber": "",
+    "effectiveAt": "",
+    "excerpt": "国务院办公厅印发了《关于做好2027年元旦春节期间有关工作的通知》。",
+    "org": "中共中央"
+   },
+   {
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202612/content_7089568.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7089568.htm",
+    "date": "2026-12-23",
+    "summary": "",
+    "categories": [],
+    "docNumber": "国函〔2026〕129号",
+    "effectiveAt": "",
+    "excerpt": "原则同意河北、山西、安徽、江西、湖北、广西、海南、重庆、陕西等9省区市国家级自然保护区和国家级风景名胜区整合优化方案，请认真组织实施。",
+    "org": "国务院"
+   },
+   {
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
+    "date": "2026-12-15",
+    "summary": "",
+    "categories": [],
+    "docNumber": "国函〔2026〕125号",
+    "effectiveAt": "",
+    "excerpt": "原则同意《国家重要江河（太湖）流域防洪规划》，请认真组织实施。",
+    "org": "国务院"
+   },
+   {
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "生产安全事故隐患排查治理条例",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
+    "date": "2026-12-15",
+    "summary": "",
+    "categories": [],
+    "docNumber": "国令第853号",
+    "effectiveAt": "2027-01-01",
+    "excerpt": "国务院第102次常务会议通过，现予公布，自2027年1月1日起施行。",
+    "org": "国务院令"
+   }
+  ],
+  "recent": [
+   {
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/202612/content_7089648.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》",
+    "url": "https://www.gov.cn/zhengce/202612/content_7089648.htm",
+    "date": "2026-12-24",
+    "summary": "",
+    "categories": [],
+    "docNumber": "",
+    "effectiveAt": "",
+    "excerpt": "国务院办公厅印发了《关于做好2027年元旦春节期间有关工作的通知》。"
+   },
+   {
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202612/content_7089568.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7089568.htm",
+    "date": "2026-12-23",
+    "summary": "",
+    "categories": [],
+    "docNumber": "国函〔2026〕129号",
+    "effectiveAt": "",
+    "excerpt": "原则同意河北、山西、安徽、江西、湖北、广西、海南、重庆、陕西等9省区市国家级自然保护区和国家级风景名胜区整合优化方案，请认真组织实施。"
+   },
+   {
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
+    "date": "2026-12-15",
+    "summary": "",
+    "categories": [],
+    "docNumber": "国函〔2026〕125号",
+    "effectiveAt": "",
+    "excerpt": "原则同意《国家重要江河（太湖）流域防洪规划》，请认真组织实施。"
+   },
+   {
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "生产安全事故隐患排查治理条例",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
+    "date": "2026-12-15",
+    "summary": "",
+    "categories": [],
+    "docNumber": "国令第853号",
+    "effectiveAt": "2027-01-01",
+    "excerpt": "国务院第102次常务会议通过，现予公布，自2027年1月1日起施行。"
+   },
+   {
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/202612/content_7087837.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
+    "url": "https://www.gov.cn/zhengce/202612/content_7087837.htm",
+    "date": "2026-12-02",
+    "summary": "",
+    "categories": []
+   },
+   {
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "跨境赌博防治条例",
+    "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+    "date": "2026-11-30",
+    "summary": "",
+    "categories": []
+   }
+  ],
+  "latestDate": "2026-12-24",
+  "latestTitle": "中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》"
+ },
+ "tech": {
+  "items": [
+   {
+    "key": "qbitai:https://www.qbitai.com/2026/12/519501.html",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "short": "量子位",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 72,
+    "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+    "url": "https://www.qbitai.com/2026/12/519501.html",
+    "date": "2026-12-25",
+    "summary": "",
+    "categories": [
+     "资讯",
+     "腾讯"
+    ],
+    "tag": "AI",
+    "raw": 82.6,
+    "score": 115.63999999999999
+   },
+   {
+    "key": "qbitai:https://www.qbitai.com/2026/12/519486.html",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "short": "量子位",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 72,
+    "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+    "url": "https://www.qbitai.com/2026/12/519486.html",
+    "date": "2026-12-25",
+    "summary": "Adam之父也差点丢饭碗",
+    "categories": [
+     "资讯",
+     "AI"
+    ],
+    "tag": "AI",
+    "raw": 82.6,
+    "score": 115.63999999999999
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/047/762.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "AI 数据中心扩张引发争议：日本印西市数据中心遭居民起诉，距离公寓楼仅 11 米",
+    "url": "https://www.ithome.com/1/047/762.htm",
+    "date": "2026-12-25",
+    "summary": "IT之家 12 月 25 日消息，据路透社 11 月 25 日报道，日本千叶县印西市一座正在建设的数据中心引发周边居民反对。 由于项目建筑高度约 52 米，距离附近住宅楼仅约 11 米，居民担心其影响居住环境，并已对项目审批机构 Japan ERI 提起诉讼，要求将其归类为工厂而非办公建筑（工厂不能在住宅区域内建设）。 印西市因数据中心高度集中，被称为日本的“数据中心银座”。该市位于东京东北方向，距离东京约 32 公里，拥有数据中心所…",
+    "categories": [],
+    "tag": "AI",
+    "raw": 78.9,
+    "score": 110.46000000000001
+   },
+   {
+    "key": "dramx:https://www.dramx.com/News/Intelligent/20261225-41692.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 66,
+    "title": "“智驱无界，启序新章”第五届中国机器人产业大会在深圳成功举办",
+    "url": "https://www.dramx.com/News/Intelligent/20261225-41692.html",
+    "date": "2026-12-26",
+    "summary": "",
+    "categories": [],
+    "tag": "前沿",
+    "raw": 88.30000000000001,
+    "score": 101.545
+   },
+   {
+    "key": "dramx:https://www.dramx.com/News/made-sealing/20261225-41690.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 66,
+    "title": "台积电产能利用率据报升至97%，先进制程晶圆代工价格预计明年上涨",
+    "url": "https://www.dramx.com/News/made-sealing/20261225-41690.html",
+    "date": "2026-12-26",
+    "summary": "",
+    "categories": [],
+    "tag": "半导体",
+    "raw": 88.30000000000001,
+    "score": 83.885
+   },
+   {
+    "key": "zaobao:https://www.zaobao.com.sg/news/china/story20261225-10205073?ref=today-news-section-card-4",
+    "sourceId": "zaobao",
+    "sourceName": "联合早报",
+    "short": "早报",
+    "region": "intl",
+    "kind": "media",
+    "weight": 64,
+    "title": "中国外交部促美国不得推动AI晶片法案落地生效",
+    "url": "https://www.zaobao.com.sg/news/china/story20261225-10205073?ref=today-news-section-card-4",
+    "date": "2026-12-26",
+    "summary": "",
+    "categories": [],
+    "tag": "半导体",
+    "raw": 87.2,
+    "score": 82.84
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/047/761.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "七彩虹 iGame X870E VULCAN X OC V14 主板上市，3999 元持平白“火神”",
+    "url": "https://www.ithome.com/1/047/761.htm",
+    "date": "2026-12-25",
+    "summary": "IT之家 12 月 25 日消息，七彩虹 (Colorful) 早些时候上线官网的 iGame X870E VULCAN X OC V14 现已销售解禁。其 定价为 3999 元 ，持平同配置的“白火神” iGame X870E VULCAN W OC V14。 该主板采用 ATX 板型，基于 10 层 PCB，搭载 18+2+2 相 110A DrMOS 供电； 配备独立时钟发生器芯片 ， 支持 10600+MT/s DDR5 内存…",
+    "categories": [],
+    "tag": "半导体",
+    "raw": 78.9,
+    "score": 74.955
+   }
+  ],
+  "counts": {
+   "total": 175,
+   "today": 17,
+   "semiconductor": 20,
+   "ai": 53
+  }
+ },
+ "coop": {
+  "items": [
+   {
+    "key": "ithome:https://www.ithome.com/1/047/734.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "机制",
+    "weight": 58,
+    "title": "亚马逊被曝正与 OpenAI、Meta 洽谈 AI 智能体接入合作，谈判进展缓慢",
+    "url": "https://www.ithome.com/1/047/734.htm",
+    "date": "2026-12-25",
+    "summary": "IT之家 12 月 25 日消息，据英国《金融时报》今日报道，美国电商巨头亚马逊正与 Meta、OpenAI 讨论 AI 智能体接入合作，谈判进展缓慢；此前 12 月 21 日，亚马逊已宣布与初创公司 Instinct 达成受限合作。 12 月 21 日，亚马逊宣布与旧金山 AI 助手初创公司 Instinct 合作。Instinct 主要通过 iMessage、RCS 等短信渠道运行， 可协助用户规划旅行、采购生鲜和线上购物 ，目前…",
+    "categories": [],
+    "where": [
+     "美国",
+     "英国"
+    ],
+    "firms": [
+     "亚马逊",
+     "Meta"
+    ],
+    "score": 65
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/047/725.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "机制",
+    "weight": 58,
+    "title": "欧洲车企越来越依赖中国零部件：进口电机数量增长至 24 倍，零跑欧宝合作车型计划 2028 年上市",
+    "url": "https://www.ithome.com/1/047/725.htm",
+    "date": "2026-12-25",
+    "summary": "IT之家 12 月 25 日消息，据法国《世界报》12 月 24 日报道，随着欧洲汽车产业加快电动化转型，雷诺、斯特兰蒂斯等欧洲汽车制造商正越来越多地采用中国企业提供的零部件和技术，以降低生产成本、提高产品价格竞争力。这一趋势已经从电机、电池等核心零部件延伸至整车平台和电子电气架构。 法国汽车产业研究机构 GERPISA 数据显示，2020 年以来，欧洲从中国进口的汽车零部件数量持续增长。其中，中国制造的汽车基础零部件进口额增长了 1…",
+    "categories": [],
+    "where": [
+     "欧洲",
+     "法国"
+    ],
+    "firms": [],
+    "score": 45
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/047/732.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "机制",
+    "weight": 58,
+    "title": "中缅泰警方合作在缅甸妙瓦底抓获 478 名涉诈犯罪嫌疑人，解救多名失联人员",
+    "url": "https://www.ithome.com/1/047/732.htm",
+    "date": "2026-12-25",
+    "summary": "IT之家 12 月 25 日消息，据公安部官方，近日，在国际打击电信网络诈骗联盟框架下，中国和缅甸、泰国警方密切开展执法合作，持续打击清剿缅甸妙瓦底地区电诈园区， 成功抓获 478 名涉诈犯罪嫌疑人 。 IT之家从官方公告获悉，2025 年以来，中缅泰三国警方协力对缅甸妙瓦底地区电诈园区开展多轮次集中打击行动，抓获一大批犯罪嫌疑人，KK 园区、亚太新城数百栋涉诈建筑被拆除。但受不法利益驱动，近期妙瓦底地区电诈犯罪有所抬头。 公安部对此…",
+    "categories": [],
+    "where": [
+     "泰国"
+    ],
+    "firms": [],
+    "score": 37
+   },
+   {
+    "key": "zaobao:https://www.zaobao.com.sg/news/china/story20261225-10205073?ref=today-news-section-card-4",
+    "sourceId": "zaobao",
+    "sourceName": "联合早报",
+    "short": "早报",
+    "region": "intl",
+    "kind": "合作",
+    "weight": 64,
+    "title": "中国外交部促美国不得推动AI晶片法案落地生效",
+    "url": "https://www.zaobao.com.sg/news/china/story20261225-10205073?ref=today-news-section-card-4",
+    "date": "2026-12-26",
+    "summary": "",
+    "categories": [],
+    "where": [
+     "美国"
+    ],
+    "firms": [],
+    "score": 25
+   }
+  ],
+  "total": 4,
+  "note": ""
+ },
+ "industry": {
+  "items": [
+   {
+    "key": "dramx:https://www.dramx.com/News/server/20261106-41404.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 66,
+    "title": "HBM、SSD、GPU、MLCC产能告急",
+    "url": "https://www.dramx.com/News/server/20261106-41404.html",
+    "date": "2026-12-26",
+    "summary": "",
+    "categories": [],
+    "score": 57
+   },
+   {
+    "key": "dramx:https://www.dramx.com/News/made-sealing/20260514-40422.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 66,
+    "title": "CoWoS产能告急，英特尔EMIB搅动风",
+    "url": "https://www.dramx.com/News/made-sealing/20260514-40422.html",
+    "date": "2026-12-26",
+    "summary": "",
+    "categories": [],
+    "score": 57
+   },
+   {
+    "key": "huanqiu:https://world.huanqiu.com/article/4UZ0zGTZkW9",
+    "sourceId": "huanqiu",
+    "sourceName": "环球网",
+    "short": "环球",
+    "region": "cn",
+    "kind": "media",
+    "weight": 56,
+    "title": "展现卓越工业韧性，实现巨大技术创新，全球投资者看好2027年的中国",
+    "url": "https://world.huanqiu.com/article/4UZ0zGTZkW9",
+    "date": "2026-12-26",
+    "summary": "",
+    "categories": [],
+    "score": 52
+   },
+   {
+    "key": "huanqiu:https://world.huanqiu.com/article/4UZ0uifS3eJ",
+    "sourceId": "huanqiu",
+    "sourceName": "环球网",
+    "short": "环球",
+    "region": "cn",
+    "kind": "media",
+    "weight": 56,
+    "title": "财经观察：第三大航空市场，十年倒下十一家，印度航司为什么难开下去？",
+    "url": "https://world.huanqiu.com/article/4UZ0uifS3eJ",
+    "date": "2026-12-26",
+    "summary": "",
+    "categories": [],
+    "score": 52
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/047/754.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "乘联分会崔东树：1-11 月中国汽车出口 1092 万辆增 49%，全年预计超 1200 万辆",
+    "url": "https://www.ithome.com/1/047/754.htm",
+    "date": "2026-12-25",
+    "summary": "IT之家 12 月 25 日消息，乘联分会秘书长崔东树发文表示：2026 年 1-11 月中国汽车实现出口 1092 万辆， 同比 2025 年同期增速 49% ，11 月中国汽车实现出口 119 万辆，同比增 46%，环比增 7%，总体走势总体较强， 全年预计超 1200 万辆。 文章称，今年的主要动力仍是高油价和中国产品竞争力提升及 全球南方国家 市场的持续增长。今年全年海关各类车型增速分化，乘用车出口增速逐步回升到 52%，客车…",
+    "categories": [],
+    "score": 51
+   }
+  ],
+  "total": 12,
+  "note": ""
+ },
+ "consensus": {
+  "available": true,
+  "intlSourcesUp": 9,
+  "cnSourcesUp": 9,
+  "topics": [
+   {
+    "id": "geopol",
+    "label": "地缘冲突",
+    "zhCount": 1,
+    "enCount": 2,
+    "zh": {
+     "key": "huanqiu:https://world.huanqiu.com/article/4UZBldAbKPK",
+     "sourceId": "huanqiu",
+     "sourceName": "环球网",
+     "short": "环球",
+     "region": "cn",
+     "kind": "media",
+     "weight": 56,
+     "title": "乌克兰提议“不间断”节日停火 俄方称未讨论该安排",
+     "url": "https://world.huanqiu.com/article/4UZBldAbKPK",
+     "date": "2026-12-26",
+     "summary": "",
+     "categories": []
+    },
+    "intl": {
+     "key": "un-news:https://news.un.org/feed/view/zh/story/2026/12/1143416",
+     "sourceId": "un-news",
+     "sourceName": "联合国新闻（中文）",
+     "short": "联合国",
+     "region": "intl",
+     "kind": "official",
+     "weight": 80,
+     "title": "【世界进行时】2026年12月25日",
+     "url": "https://news.un.org/feed/view/zh/story/2026/12/1143416",
+     "date": "2026-12-25",
+     "summary": "本期要点：联合国大会任命凯瑟琳·波拉德为代理秘书长；强厄尔尼诺现象预计明年1月达到峰值；联合国警告乌克兰平民和儿童面临日益严重的袭击威胁；世卫组织审议新疆三例中东呼吸综合征病例；国际海事组织谴责袭击商船；肯尼亚埃博拉疫情结束；人权高专呼吁美国停止驱逐索马里难民计划。",
+     "categories": []
+    },
+    "shared": [
+     "乌克兰"
+    ],
+    "zt": 0,
+    "et": 0,
+    "agree": true,
+    "strength": 70
+   }
+  ],
+  "note": "境外 9 个源、境内 9 个源同时覆盖；配对规则 = 同一议题 + 共享实体，语气按标题情绪词估算。",
+  "cnOnly": []
+ },
+ "health": [
+  {
+   "id": "dramx",
+   "name": "TrendForce 集邦咨询",
+   "region": "cn",
+   "kind": "tech",
+   "ok": true,
+   "count": 16,
+   "ms": 5286
+  },
+  {
+   "id": "gov-gwy",
+   "name": "中国政府网 · 国务院文件",
+   "region": "cn",
+   "kind": "official",
+   "ok": true,
+   "count": 40,
+   "ms": 1132
+  },
+  {
+   "id": "gov-yaowen",
+   "name": "中国政府网 · 要闻",
+   "region": "cn",
+   "kind": "official",
+   "ok": true,
+   "count": 40,
+   "ms": 953
+  },
+  {
+   "id": "gov-zuixin",
+   "name": "中国政府网 · 最新政策",
+   "region": "cn",
+   "kind": "official",
+   "ok": true,
+   "count": 40,
+   "ms": 1012
+  },
+  {
+   "id": "guancha",
+   "name": "观察者网",
+   "region": "cn",
+   "kind": "media",
+   "ok": true,
+   "count": 30,
+   "ms": 1865
+  },
+  {
+   "id": "huanqiu",
+   "name": "环球网",
+   "region": "cn",
+   "kind": "media",
+   "ok": true,
+   "count": 30,
+   "ms": 635
+  },
+  {
+   "id": "ithome",
+   "name": "IT之家",
+   "region": "cn",
+   "kind": "tech",
+   "ok": true,
+   "count": 40,
+   "ms": 1225
+  },
+  {
+   "id": "qbitai",
+   "name": "量子位",
+   "region": "cn",
+   "kind": "tech",
+   "ok": true,
+   "count": 10,
+   "ms": 2247
+  },
+  {
+   "id": "sspai",
+   "name": "少数派",
+   "region": "cn",
+   "kind": "tech",
+   "ok": true,
+   "count": 10,
+   "ms": 1431
+  },
+  {
+   "id": "arxiv",
+   "name": "arXiv cs.AI",
+   "region": "intl",
+   "kind": "academic",
+   "ok": true,
+   "count": 15,
+   "ms": 98
+  },
+  {
+   "id": "bbc",
+   "name": "BBC World",
+   "region": "intl",
+   "kind": "media",
+   "ok": true,
+   "count": 28,
+   "ms": 243
+  },
+  {
+   "id": "bbc-tech",
+   "name": "BBC Technology",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 21,
+   "ms": 79
+  },
+  {
+   "id": "eetimes",
+   "name": "EE Times",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 10,
+   "ms": 202
+  },
+  {
+   "id": "hn",
+   "name": "Hacker News",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 20,
+   "ms": 3383
+  },
+  {
+   "id": "reuters",
+   "name": "Reuters",
+   "region": "intl",
+   "kind": "media",
+   "ok": false,
+   "count": 0,
+   "ms": 2651,
+   "error": "HTTP 404"
+  },
+  {
+   "id": "techcrunch",
+   "name": "TechCrunch",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 20,
+   "ms": 63
+  },
+  {
+   "id": "theverge",
+   "name": "The Verge",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 10,
+   "ms": 95
+  },
+  {
+   "id": "un-news",
+   "name": "联合国新闻（中文）",
+   "region": "intl",
+   "kind": "official",
+   "ok": true,
+   "count": 30,
+   "ms": 113
+  },
+  {
+   "id": "zaobao",
+   "name": "联合早报",
+   "region": "intl",
+   "kind": "media",
+   "ok": true,
+   "count": 18,
+   "ms": 230
+  }
+ ]
+}
