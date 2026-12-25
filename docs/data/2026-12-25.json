@@ -2,9 +2,9 @@
  "meta": {
   "date": "2026-12-25",
   "weekday": "周五",
-  "generatedAt": "2026-12-24T17:23:01.939Z",
+  "generatedAt": "2026-12-25T02:59:21.740Z",
   "mode": "ci",
-  "totalItems": 426,
+  "totalItems": 424,
   "cnSources": 9,
   "cnSourceTotal": 9,
   "intlSources": 9,
@@ -14,17 +14,23 @@
  "day": {
   "type": "正常一天",
   "dist": {
-   "normal": 75,
-   "possibility": 0,
-   "foresight": 25
+   "normal": 48,
+   "possibility": 33,
+   "foresight": 19
   },
   "score": {
    "sF": 18,
-   "sP": 0,
-   "sN": 54
+   "sP": 30,
+   "sN": 43
   },
   "oneLine": "今天没有新的国务院文件，科技面是产业与产品消息，内外共识落在既有议题上。对普通人来说，是照常过的一天。",
   "signals": [
+   {
+    "bucket": "possibility",
+    "w": 15,
+    "text": "市场异动 3 条：第二代 2nm GAA 工艺：三星电子披露 E…",
+    "tag": "market"
+   },
    {
     "bucket": "foresight",
     "w": 8.8,
@@ -39,16 +45,16 @@
    },
    {
     "label": "科技",
-    "text": "值得记一笔：What Do You Want to Build This Ho…（EE Times）。"
+    "text": "值得记一笔：OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也…（量子位）。"
    },
    {
     "label": "内外",
-    "text": "今天没有一个议题被两侧同时提及，属于信息上比较「各说各话」的一天。"
+    "text": "同一件事两边都在说：地缘冲突。境内 1 条、境外 2 条，语气基本同向。"
    }
   ],
   "actions": [
    "1月1日（7 天后）起《生产安全事故隐患排查治理条例》施行，涉及你的部分提前看原文。",
-   "科技面值得跟进：What Do You Want to Build T…。"
+   "科技面值得跟进：OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，…。"
   ],
   "upcoming": [
    {
@@ -67,7 +73,7 @@
   },
   {
    "label": "科技",
-   "text": "What Do You Want to Build This Holida…（EE Times）"
+   "text": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了（量子位）"
   },
   {
    "label": "合作",
@@ -75,7 +81,11 @@
   },
   {
    "label": "产业",
-   "text": "HBM、SSD、GPU、MLCC产能告急（集邦）"
+   "text": "荣耀 X10 Note“阔直板”手机预售：9000mAh 大电池 + 骁龙…（IT之家）"
+  },
+  {
+   "label": "内外",
+   "text": "地缘冲突：境内 1 条 / 境外 2 条，语气同向"
   }
  ],
  "impact": [
@@ -122,7 +132,7 @@
   "pro": [
    {
     "label": "产业面",
-    "text": "HBM、SSD、GPU、MLCC产能告急（集邦）"
+    "text": "荣耀 X10 Note“阔直板”手机预售：9000mAh 大电…（IT之家）"
    },
    {
     "label": "对外",
@@ -130,14 +140,14 @@
    },
    {
     "label": "技术面",
-    "text": "What Do You Want to Build This …（AI）"
+    "text": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学…（AI）"
    }
   ]
  },
  "gov": {
-  "headline": "今天国务院层面无新增文件；最近一次文件是 昨天（12月24日）",
+  "headline": "今天国务院层面无新增文件，政府网要闻 1 条；最近一次文件是 昨天（12月24日）",
   "todayCount": 0,
-  "newsCount": 0,
+  "newsCount": 1,
   "weekCount": 2,
   "items": [
    {
@@ -211,6 +221,24 @@
     "effectiveAt": "2027-01-01",
     "excerpt": "国务院第102次常务会议通过，现予公布，自2027年1月1日起施行。",
     "org": "国务院令"
+   },
+   {
+    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7089677.htm",
+    "sourceId": "gov-yaowen",
+    "sourceName": "中国政府网 · 要闻",
+    "short": "要闻",
+    "region": "cn",
+    "kind": "official",
+    "weight": 90,
+    "title": "聚焦群众急难愁盼 扎实办好民生实事——学习领会中央经济工作会议精神述评之五",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089677.htm",
+    "date": "2026-12-25",
+    "summary": "",
+    "categories": [],
+    "docNumber": "",
+    "effectiveAt": "",
+    "excerpt": "日前召开的中央经济工作会议，提出做好2027年经济工作要把握好的几个重大问题。其中之一，就是“加强民生保障和促进共同富裕”。",
+    "org": "要闻"
    }
   ],
   "recent": [
@@ -317,70 +345,75 @@
  "tech": {
   "items": [
    {
-    "key": "eetimes:https://www.eetimes.com/what-do-you-want-to-build-this-holiday/",
-    "sourceId": "eetimes",
-    "sourceName": "EE Times",
-    "short": "EE Times",
-    "region": "intl",
+    "key": "qbitai:https://www.qbitai.com/2026/12/519354.html",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "short": "量子位",
+    "region": "cn",
     "kind": "tech",
-    "weight": 74,
-    "title": "What Do You Want to Build This Holiday?",
-    "url": "https://www.eetimes.com/what-do-you-want-to-build-this-holiday/",
-    "date": "2026-12-24",
-    "summary": "This holiday, hands-on building—from LEGO to Raspberry Pi—keeps AI-era engineering instincts sharp. The post What Do You Want to Build This Holiday? appeared first on EE Times .",
+    "weight": 72,
+    "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
+    "url": "https://www.qbitai.com/2026/12/519354.html",
+    "date": "2026-12-25",
+    "summary": "17个Agent，自己把婚结了、娃养了",
     "categories": [
-     "Advanced Notes",
-     "Blog",
-     "Chip design",
-     "EE Life",
-     "Engineering Education",
-     "Semiconductors",
-     "skills gap"
+     "资讯",
+     "OpenAI"
     ],
     "tag": "AI",
-    "raw": 87.7,
-    "score": 122.78
+    "raw": 91.6,
+    "score": 128.23999999999998
    },
    {
-    "key": "techcrunch:https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
-    "sourceId": "techcrunch",
-    "sourceName": "TechCrunch",
-    "short": "TC",
-    "region": "intl",
+    "key": "ithome:https://www.ithome.com/1/047/309.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
     "kind": "tech",
-    "weight": 68,
-    "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-    "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
-    "date": "2026-12-24",
-    "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
-    "categories": [
-     "Gadgets",
-     "Hardware",
-     "pet tech",
-     "Reviews"
-    ],
+    "weight": 58,
+    "title": "日本翻译公司下达“工作禁令”：除了 3 类事，其他全归 AI",
+    "url": "https://www.ithome.com/1/047/309.htm",
+    "date": "2026-12-25",
+    "summary": "IT之家 12 月 25 日消息，科技媒体 Business Insider 最新报道称，总部位于东京的翻译公司 MetaReal 于当地时间 12 月 23 日星期二发布“工作禁令”，要求除三类工作外，其余一律交给 AI。 IT之家援引博文介绍，根据规定，员工只能从事三类工作： 发现需要解决的问题、做出决策，以及需要与人直接互动的工作，其余任务必须交给 AI。 员工如果想亲自完成某项工作，须在开工前提交例外申请，写明任务内容，并说明…",
+    "categories": [],
     "tag": "AI",
-    "raw": 84.4,
-    "score": 118.16
+    "raw": 87.9,
+    "score": 123.06
    },
    {
-    "key": "techcrunch:https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-    "sourceId": "techcrunch",
-    "sourceName": "TechCrunch",
-    "short": "TC",
-    "region": "intl",
+    "key": "ithome:https://www.ithome.com/1/047/306.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
     "kind": "tech",
-    "weight": 68,
-    "title": "Why tech made us feel insane this year",
-    "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-    "date": "2026-12-24",
-    "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-    "categories": [
-     "AI"
-    ],
+    "weight": 58,
+    "title": "国家算力互联互通区域（福建）节点启动试运行：已接入 15 个算力中心、汇聚智能算力 3.8EFLOPS",
+    "url": "https://www.ithome.com/1/047/306.htm",
+    "date": "2026-12-25",
+    "summary": "IT之家 12 月 25 日消息，据福建省人民政府办公厅旗下“中国福建”公众号，国家算力互联互通区域（福建）节点于 12 月 23 日在福建省“人工智能 + 信息通信”创新发展交流活动上正式启动试运行。 据介绍，国家算力互联互通区域（福建）节点严格对照国家标准，落实工信部“三统一”（统一标识、统一标准、统一规则）规范要求，目前已完成六大核心模块部署及联调联测，具备启动试运行条件。 已接入 15 个算力中心，预计汇聚智能算力 3.8EF…",
+    "categories": [],
     "tag": "AI",
-    "raw": 84.4,
-    "score": 118.16
+    "raw": 87.9,
+    "score": 123.06
+   },
+   {
+    "key": "dramx:https://www.dramx.com/News/Intelligent/20261225-41683.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 66,
+    "title": "瑞萨电子与 Atom 签署 MOU 合作开发人形机器人半导体",
+    "url": "https://www.dramx.com/News/Intelligent/20261225-41683.html",
+    "date": "2026-12-25",
+    "summary": "",
+    "categories": [],
+    "tag": "半导体",
+    "raw": 88.30000000000001,
+    "score": 83.885
    },
    {
     "key": "dramx:https://www.dramx.com/News/AI/20261224-41680.html",
@@ -400,62 +433,45 @@
     "score": 83.885
    },
    {
-    "key": "dramx:https://www.dramx.com/News/Memory/20261224-41676.html",
-    "sourceId": "dramx",
-    "sourceName": "TrendForce 集邦咨询",
-    "short": "集邦",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 66,
-    "title": "爱丽家居拟约 6 亿元收购欧康诺股权，切入存储测试设备领域",
-    "url": "https://www.dramx.com/News/Memory/20261224-41676.html",
+    "key": "zaobao:https://www.zaobao.com.sg/news/world/story20261225-10204241?ref=today-news-section-card-1",
+    "sourceId": "zaobao",
+    "sourceName": "联合早报",
+    "short": "早报",
+    "region": "intl",
+    "kind": "media",
+    "weight": 64,
+    "title": "特朗普拟签收紧对华AI晶片法案 北京警告将坚决反制",
+    "url": "https://www.zaobao.com.sg/news/world/story20261225-10204241?ref=today-news-section-card-1",
     "date": "2026-12-25",
     "summary": "",
     "categories": [],
     "tag": "半导体",
-    "raw": 88.30000000000001,
-    "score": 83.885
+    "raw": 87.2,
+    "score": 82.84
    },
    {
-    "key": "ithome:https://www.ithome.com/1/047/237.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
+    "key": "sspai:https://sspai.com/post/121513",
+    "sourceId": "sspai",
+    "sourceName": "少数派",
+    "short": "少数派",
     "region": "cn",
     "kind": "tech",
-    "weight": 58,
-    "title": "华为计算：潞晨科技 Colossal-AI 基于昇腾打通世界模型训练到评测全链路",
-    "url": "https://www.ithome.com/1/047/237.htm",
-    "date": "2026-12-24",
-    "summary": "IT之家 12 月 24 日消息，据华为计算官方公众号消息，潞晨科技联合昇腾发布基于 Colossal-AI 的物理 AI 高效训练解决方案，实现了国内算力平台上从世界模型适配、分布式训练、算子优化、精度验证到闭环仿真评测的 全链路打通 。 据介绍， 该方案已支持 Cosmos3-Edge、CloudRobo-WM 1.2 等世界模型 ，在保障训练精度的同时，实现端到端训练算效达到海外主流算力平台官方框架的 1.48 倍， 单样本算力…",
-    "categories": [],
-    "tag": "半导体",
-    "raw": 78.9,
-    "score": 74.955
-   },
-   {
-    "key": "ithome:https://www.ithome.com/1/047/200.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 58,
-    "title": "用 CPU 运行图形任务：谷歌开源 VROOOM Vulkan 驱动，支持 Linux 和 Android",
-    "url": "https://www.ithome.com/1/047/200.htm",
-    "date": "2026-12-24",
-    "summary": "IT之家 12 月 24 日消息，谷歌开源了一款名为 VROOOM（Vulkan Rust Out-of-Order Machine）的全新 Vulkan 驱动，完全采用 Rust 编写，不依赖 Mesa 图形库，能够利用 CPU 执行图形渲染任务。 VROOOM 目前以 Apache 2.0 协议开源，项目代码及架构设计文档已发布在 GitHub 上。 VROOOM 定位为面向 64 位平台的 Vulkan 1.4 软件实现，支持 …",
+    "weight": 42,
+    "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等",
+    "url": "https://sspai.com/post/121513",
+    "date": "2026-12-25",
+    "summary": "智谱开源 GLM-5.4 AI 模型。OpenAI 升级 ChatGPT 与 Codex 声音生成能力等 查看全文",
     "categories": [],
     "tag": "产品",
-    "raw": 78.9,
-    "score": 67.065
+    "raw": 79.1,
+    "score": 67.235
    }
   ],
   "counts": {
-   "total": 174,
-   "today": 15,
-   "semiconductor": 21,
-   "ai": 60
+   "total": 175,
+   "today": 58,
+   "semiconductor": 18,
+   "ai": 67
   }
  },
  "coop": {
@@ -480,45 +496,6 @@
     "score": 53
    },
    {
-    "key": "ithome:https://www.ithome.com/1/047/235.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "贸易",
-    "weight": 58,
-    "title": "苹果 OLED 版 iPad Air 被曝明年上半年推出，京东方据称拿下 11 英寸订单",
-    "url": "https://www.ithome.com/1/047/235.htm",
-    "date": "2026-12-24",
-    "summary": "IT之家 12 月 24 日消息，据韩媒 ZDNet Korea 昨天报道，京东方（BOE）近期已获得苹果批准， 开始为下一代 iPad Air（11 英寸）平板电脑量产 OLED 面板 。 IT之家从原报道获悉，苹果计划明年上半年推出 OLED 版 iPad Air，提供 11 英寸和 13 英寸机型。其中 13 英寸面板由三星显示供应，11 英寸此前只有三星显示一家供应商，如今京东方成为第二家。 多位业内人士透露，京东方已在第六代…",
-    "categories": [],
-    "where": [],
-    "firms": [
-     "苹果",
-     "三星"
-    ],
-    "score": 49
-   },
-   {
-    "key": "huanqiu:https://world.huanqiu.com/article/4UYEJyOaaVu",
-    "sourceId": "huanqiu",
-    "sourceName": "环球网",
-    "short": "环球",
-    "region": "cn",
-    "kind": "投资",
-    "weight": 56,
-    "title": "\"投资热\"变成\"还债潮\",\"替代中国\"算盘落空,韩国电池业陷入\"破产恐慌\"",
-    "url": "https://world.huanqiu.com/article/4UYEJyOaaVu",
-    "date": "2026-12-25",
-    "summary": "",
-    "categories": [],
-    "where": [
-     "韩国"
-    ],
-    "firms": [],
-    "score": 36
-   },
-   {
     "key": "huanqiu:https://world.huanqiu.com/article/4UYTFqhfsbA",
     "sourceId": "huanqiu",
     "sourceName": "环球网",
@@ -538,11 +515,41 @@
     "score": 36
    }
   ],
-  "total": 4,
+  "total": 2,
   "note": ""
  },
  "industry": {
   "items": [
+   {
+    "key": "ithome:https://www.ithome.com/1/047/310.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "荣耀 X10 Note“阔直板”手机预售：9000mAh 大电池 + 骁龙 4 Gen 4，1899 元起（国补后 1614.15 元起）",
+    "url": "https://www.ithome.com/1/047/310.htm",
+    "date": "2026-12-25",
+    "summary": "IT之家 12 月 25 日消息，荣耀 X10 Note“阔直板”手机现已在京东开启预售，12 月 30 日首销，定价 1899 元起，部分地区国补后低至 1614.15 元起，IT之家整理价格如下： 6GB RAM + 128GB 存储空间：1899 元 6GB RAM+256GB 存储空间：2099 元 8GB RAM + 256GB 存储空间：2399 元 8GB RAM + 512GB 存储空间：2799 元 京东 荣耀 X1…",
+    "categories": [],
+    "score": 59
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/047/308.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "狼蛛 F75V2 三模机械键盘预售：屏显 + 旋钮，到手价 299 元起",
+    "url": "https://www.ithome.com/1/047/308.htm",
+    "date": "2026-12-25",
+    "summary": "IT之家 12 月 25 日消息，狼蛛 (AULA) 近日启动了三模机械键盘新品 F75V2 的预售。其采用 75% (80) 配列， 集成多功能金属旋钮 、 小 TFT 显示屏 ，到手价为 299 / 319 / 359 元。 F75V2 机身外部拥有 360° 环绕式灯带；内部为 Gasket 固定 + 横向开槽 PC 定位板 + 6 层阻尼填充 结构，PCB 集成下灯位 LED，内置 10000mAh 充电温控电池； 支持“双”…",
+    "categories": [],
+    "score": 59
+   },
    {
     "key": "dramx:https://www.dramx.com/News/server/20261106-41404.html",
     "sourceId": "dramx",
@@ -574,59 +581,71 @@
     "score": 57
    },
    {
-    "key": "zaobao:https://www.zaobao.com.sg/news/china/story20261224-10201657?ref=today-news-section-card-8",
-    "sourceId": "zaobao",
-    "sourceName": "联合早报",
-    "short": "早报",
-    "region": "intl",
-    "kind": "media",
-    "weight": 64,
-    "title": "中美贸易休战再延半年 晶片稀土角力未歇",
-    "url": "https://www.zaobao.com.sg/news/china/story20261224-10201657?ref=today-news-section-card-8",
-    "date": "2026-12-25",
-    "summary": "",
-    "categories": [],
-    "score": 56
-   },
-   {
-    "key": "huanqiu:https://world.huanqiu.com/article/4UYELd1iyNL",
+    "key": "huanqiu:https://world.huanqiu.com/article/4UZ0zGTZkW9",
     "sourceId": "huanqiu",
     "sourceName": "环球网",
     "short": "环球",
     "region": "cn",
     "kind": "media",
     "weight": 56,
-    "title": "渥太华开放市场，加拿大喜提中国电动汽车，让美国人眼红",
-    "url": "https://world.huanqiu.com/article/4UYELd1iyNL",
-    "date": "2026-12-25",
-    "summary": "",
-    "categories": [],
-    "score": 52
-   },
-   {
-    "key": "huanqiu:https://finance.huanqiu.com/article/4UYT7QX4h4P",
-    "sourceId": "huanqiu",
-    "sourceName": "环球网",
-    "short": "环球",
-    "region": "cn",
-    "kind": "media",
-    "weight": 56,
-    "title": "拼价格变拼创新 中国卖家探路跨境电商新打法",
-    "url": "https://finance.huanqiu.com/article/4UYT7QX4h4P",
+    "title": "展现卓越工业韧性，实现巨大技术创新，全球投资者看好2027年的中国",
+    "url": "https://world.huanqiu.com/article/4UZ0zGTZkW9",
     "date": "2026-12-25",
     "summary": "",
     "categories": [],
     "score": 52
    }
   ],
-  "total": 9,
+  "total": 10,
   "note": ""
  },
  "consensus": {
   "available": true,
   "intlSourcesUp": 9,
   "cnSourcesUp": 9,
-  "topics": [],
+  "topics": [
+   {
+    "id": "geopol",
+    "label": "地缘冲突",
+    "zhCount": 1,
+    "enCount": 2,
+    "zh": {
+     "key": "huanqiu:https://world.huanqiu.com/article/4UZBldAbKPK",
+     "sourceId": "huanqiu",
+     "sourceName": "环球网",
+     "short": "环球",
+     "region": "cn",
+     "kind": "media",
+     "weight": 56,
+     "title": "乌克兰提议“不间断”节日停火 俄方称未讨论该安排",
+     "url": "https://world.huanqiu.com/article/4UZBldAbKPK",
+     "date": "2026-12-25",
+     "summary": "",
+     "categories": []
+    },
+    "intl": {
+     "key": "zaobao:https://www.zaobao.com.sg/news/world/story20261225-10204471",
+     "sourceId": "zaobao",
+     "sourceName": "联合早报",
+     "short": "早报",
+     "region": "intl",
+     "kind": "media",
+     "weight": 64,
+     "title": "特朗普：乌克兰将很快获得美“爱国者”导弹",
+     "url": "https://www.zaobao.com.sg/news/world/story20261225-10204471",
+     "date": "2026-12-25",
+     "summary": "",
+     "categories": []
+    },
+    "shared": [
+     "乌克兰"
+    ],
+    "zt": 0,
+    "et": 0,
+    "agree": true,
+    "strength": 70
+   }
+  ],
   "note": "境外 9 个源、境内 9 个源同时覆盖；配对规则 = 同一议题 + 共享实体，语气按标题情绪词估算。",
   "cnOnly": []
  },
@@ -638,7 +657,7 @@
    "kind": "tech",
    "ok": true,
    "count": 15,
-   "ms": 5502
+   "ms": 4202
   },
   {
    "id": "gov-gwy",
@@ -647,7 +666,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1046
+   "ms": 252
   },
   {
    "id": "gov-yaowen",
@@ -656,7 +675,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1265
+   "ms": 411
   },
   {
    "id": "gov-zuixin",
@@ -665,7 +684,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1381
+   "ms": 470
   },
   {
    "id": "guancha",
@@ -674,7 +693,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 1388
+   "ms": 2457
   },
   {
    "id": "huanqiu",
@@ -683,7 +702,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 2580
+   "ms": 765
   },
   {
    "id": "ithome",
@@ -692,7 +711,7 @@
    "kind": "tech",
    "ok": true,
    "count": 40,
-   "ms": 1545
+   "ms": 768
   },
   {
    "id": "qbitai",
@@ -701,7 +720,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 2374
+   "ms": 2058
   },
   {
    "id": "sspai",
@@ -710,7 +729,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 848
+   "ms": 1689
   },
   {
    "id": "arxiv",
@@ -719,7 +738,7 @@
    "kind": "academic",
    "ok": true,
    "count": 15,
-   "ms": 68
+   "ms": 55
   },
   {
    "id": "bbc",
@@ -728,7 +747,7 @@
    "kind": "media",
    "ok": true,
    "count": 25,
-   "ms": 159
+   "ms": 42
   },
   {
    "id": "bbc-tech",
@@ -737,7 +756,7 @@
    "kind": "tech",
    "ok": true,
    "count": 21,
-   "ms": 77
+   "ms": 9
   },
   {
    "id": "eetimes",
@@ -746,7 +765,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 931
+   "ms": 87
   },
   {
    "id": "hn",
@@ -755,7 +774,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 395
+   "ms": 306
   },
   {
    "id": "reuters",
@@ -764,7 +783,7 @@
    "kind": "media",
    "ok": false,
    "count": 0,
-   "ms": 2542,
+   "ms": 2633,
    "error": "HTTP 404"
   },
   {
@@ -774,7 +793,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 43
+   "ms": 31
   },
   {
    "id": "theverge",
@@ -783,7 +802,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 31
+   "ms": 115
   },
   {
    "id": "un-news",
@@ -792,7 +811,7 @@
    "kind": "official",
    "ok": true,
    "count": 30,
-   "ms": 129
+   "ms": 26
   },
   {
    "id": "zaobao",
@@ -800,8 +819,8 @@
    "region": "intl",
    "kind": "media",
    "ok": true,
-   "count": 20,
-   "ms": 299
+   "count": 18,
+   "ms": 134
   }
  ]
 }
