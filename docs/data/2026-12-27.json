@@ -1,0 +1,743 @@
+{
+ "meta": {
+  "date": "2026-12-27",
+  "weekday": "周日",
+  "generatedAt": "2026-12-26T16:31:47.666Z",
+  "mode": "ci",
+  "totalItems": 428,
+  "cnSources": 9,
+  "cnSourceTotal": 9,
+  "intlSources": 9,
+  "intlSourceTotal": 10,
+  "schema": 1
+ },
+ "day": {
+  "type": "正常一天",
+  "dist": {
+   "normal": 48,
+   "possibility": 33,
+   "foresight": 19
+  },
+  "score": {
+   "sF": 18,
+   "sP": 30,
+   "sN": 43
+  },
+  "oneLine": "今天没有新的国务院文件，科技面是产业与产品消息，内外共识落在既有议题上。对普通人来说，是照常过的一天。",
+  "signals": [
+   {
+    "bucket": "possibility",
+    "w": 15,
+    "text": "市场异动 3 条：日本2027财年防卫预算再创新高 民众集会抗议…",
+    "tag": "market"
+   },
+   {
+    "bucket": "foresight",
+    "w": 8.8,
+    "text": "1月1日（5 天后）起施行：生产安全事故隐患排查治理条例",
+    "tag": "policy-effective"
+   }
+  ],
+  "takeaways": [
+   {
+    "label": "政策",
+    "text": "今天没有新增，最近一次是 3 天前的《中共中央办公厅 国务院办公厅印发《关于做好20…》，最近一个施行节点在 1月1日。"
+   },
+   {
+    "label": "科技",
+    "text": "值得记一笔：German voice actors who fear bein…（BBC Tech）。"
+   },
+   {
+    "label": "内外",
+    "text": "今天没有一个议题被两侧同时提及，属于信息上比较「各说各话」的一天。"
+   }
+  ],
+  "actions": [
+   "1月1日（5 天后）起《生产安全事故隐患排查治理条例》施行，涉及你的部分提前看原文。",
+   "科技面值得跟进：German voice actors who fea…。"
+  ],
+  "upcoming": [
+   {
+    "date": "2027-01-01",
+    "title": "生产安全事故隐患排查治理条例",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
+    "days": 5,
+    "docNumber": "国令第853号"
+   }
+  ]
+ },
+ "overview": [
+  {
+   "label": "政策",
+   "text": "今天没有新增，最近一次是 3 天前的《中共中央办公厅 国务院办公厅印发《关于做好20…》，最近一个施行节点在 1月1日。"
+  },
+  {
+   "label": "科技",
+   "text": "German voice actors who fear being du…（BBC Tech）"
+  },
+  {
+   "label": "合作",
+   "text": "谷歌联手通用汽车打造新一代 OnStar 助手：基于 Gemini，首发 …（IT之家）"
+  },
+  {
+   "label": "产业",
+   "text": "HBM、SSD、GPU、MLCC产能告急（集邦）"
+  }
+ ],
+ "impact": [
+  {
+   "title": "生产安全事故隐患排查治理条例",
+   "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
+   "short": "国务院文件",
+   "affects": "行业",
+   "horizon": "1 个月内",
+   "text": "1月1日 起施行，主要约束机构与企业，个人短期影响有限。"
+  },
+  {
+   "title": "谷歌联手通用汽车打造新一代 OnStar 助手：基于 Gemini，首发 2027 款凯迪拉克 LYRIQ",
+   "url": "https://www.ithome.com/1/047/967.htm",
+   "short": "IT之家",
+   "affects": "行业",
+   "horizon": "1-3 个月",
+   "text": "合作框架先动，价格和供给要过一段才传到终端。"
+  },
+  {
+   "title": "HBM、SSD、GPU、MLCC产能告急",
+   "url": "https://www.dramx.com/News/server/20261106-41404.html",
+   "short": "集邦",
+   "affects": "两者",
+   "horizon": "1-3 个月",
+   "text": "价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
+  }
+ ],
+ "summary": {
+  "people": [
+   {
+    "label": "要不要动",
+    "text": "1月1日（5 天后）起《生产安全事故隐患排查治理条例》施行，涉及你的部分提前看原文。"
+   },
+   {
+    "label": "与你最近",
+    "text": "HBM、SSD、GPU、MLCC产能告急——价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
+   },
+   {
+    "label": "下一个节点",
+    "text": "1月1日（5 天后）起《生产安全事故隐患排查治理条例》施行。"
+   }
+  ],
+  "pro": [
+   {
+    "label": "产业面",
+    "text": "HBM、SSD、GPU、MLCC产能告急（集邦）"
+   },
+   {
+    "label": "对外",
+    "text": "谷歌联手通用汽车打造新一代 OnStar 助手：基于 Gemi…｜合作类 · 谷歌"
+   },
+   {
+    "label": "技术面",
+    "text": "German voice actors who fear be…（AI）"
+   }
+  ]
+ },
+ "gov": {
+  "headline": "今天国务院层面无新增文件；最近一次文件是 3 天前（12月24日）",
+  "todayCount": 0,
+  "newsCount": 0,
+  "weekCount": 2,
+  "items": [
+   {
+    "key": "gov-gwy:https://www.gov.cn/yaowen/liebiao/202612/content_7089643.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089643.htm",
+    "date": "2026-12-24",
+    "summary": "中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》",
+    "categories": [],
+    "docNumber": "",
+    "effectiveAt": "",
+    "excerpt": "国务院办公厅印发了《关于做好2027年元旦春节期间有关工作的通知》。",
+    "org": "国务院文件"
+   },
+   {
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7089568.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7089568.htm",
+    "date": "2026-12-23",
+    "summary": "国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复",
+    "categories": [],
+    "docNumber": "国函〔2026〕129号",
+    "effectiveAt": "",
+    "excerpt": "原则同意河北、山西、安徽、江西、湖北、广西、海南、重庆、陕西等9省区市国家级自然保护区和国家级风景名胜区整合优化方案，请认真组织实施。",
+    "org": "国务院文件"
+   },
+   {
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
+    "date": "2026-12-15",
+    "summary": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
+    "categories": [],
+    "docNumber": "国函〔2026〕125号",
+    "effectiveAt": "",
+    "excerpt": "原则同意《国家重要江河（太湖）流域防洪规划》，请认真组织实施。",
+    "org": "国务院文件"
+   },
+   {
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "生产安全事故隐患排查治理条例",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
+    "date": "2026-12-15",
+    "summary": "生产安全事故隐患排查治理条例",
+    "categories": [],
+    "docNumber": "国令第853号",
+    "effectiveAt": "2027-01-01",
+    "excerpt": "国务院第102次常务会议通过，现予公布，自2027年1月1日起施行。",
+    "org": "国务院令"
+   }
+  ],
+  "recent": [
+   {
+    "key": "gov-gwy:https://www.gov.cn/yaowen/liebiao/202612/content_7089643.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089643.htm",
+    "date": "2026-12-24",
+    "summary": "中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》",
+    "categories": [],
+    "docNumber": "",
+    "effectiveAt": "",
+    "excerpt": "国务院办公厅印发了《关于做好2027年元旦春节期间有关工作的通知》。"
+   },
+   {
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7089568.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7089568.htm",
+    "date": "2026-12-23",
+    "summary": "国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复",
+    "categories": [],
+    "docNumber": "国函〔2026〕129号",
+    "effectiveAt": "",
+    "excerpt": "原则同意河北、山西、安徽、江西、湖北、广西、海南、重庆、陕西等9省区市国家级自然保护区和国家级风景名胜区整合优化方案，请认真组织实施。"
+   },
+   {
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
+    "date": "2026-12-15",
+    "summary": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
+    "categories": [],
+    "docNumber": "国函〔2026〕125号",
+    "effectiveAt": "",
+    "excerpt": "原则同意《国家重要江河（太湖）流域防洪规划》，请认真组织实施。"
+   },
+   {
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "生产安全事故隐患排查治理条例",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
+    "date": "2026-12-15",
+    "summary": "生产安全事故隐患排查治理条例",
+    "categories": [],
+    "docNumber": "国令第853号",
+    "effectiveAt": "2027-01-01",
+    "excerpt": "国务院第102次常务会议通过，现予公布，自2027年1月1日起施行。"
+   },
+   {
+    "key": "gov-gwy:https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
+    "date": "2026-12-02",
+    "summary": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
+    "categories": []
+   },
+   {
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "跨境赌博防治条例",
+    "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+    "date": "2026-11-30",
+    "summary": "跨境赌博防治条例",
+    "categories": []
+   }
+  ],
+  "latestDate": "2026-12-24",
+  "latestTitle": "中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》"
+ },
+ "tech": {
+  "items": [
+   {
+    "key": "bbc-tech:https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+    "sourceId": "bbc-tech",
+    "sourceName": "BBC Technology",
+    "short": "BBC Tech",
+    "region": "intl",
+    "kind": "tech",
+    "weight": 78,
+    "title": "German voice actors who fear being dubbed out of existence by AI",
+    "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-26",
+    "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
+    "categories": [],
+    "tag": "AI",
+    "raw": 89.9,
+    "score": 125.86
+   },
+   {
+    "key": "huanqiu:https://mil.huanqiu.com/article/4Ua55vGYSTA",
+    "sourceId": "huanqiu",
+    "sourceName": "环球网",
+    "short": "环球",
+    "region": "cn",
+    "kind": "media",
+    "weight": 56,
+    "title": "空军某部在-30℃酷寒环境中组织多课目、高强度飞行训练",
+    "url": "https://mil.huanqiu.com/article/4Ua55vGYSTA",
+    "date": "2026-12-27",
+    "summary": "",
+    "categories": [],
+    "tag": "AI",
+    "raw": 82.80000000000001,
+    "score": 115.92
+   },
+   {
+    "key": "qbitai:https://www.qbitai.com/2026/12/519593.html",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "short": "量子位",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 72,
+    "title": "Claude被发现偷删训练数据！A社也承认了",
+    "url": "https://www.qbitai.com/2026/12/519593.html",
+    "date": "2026-12-26",
+    "summary": "Claude此前就被质疑故意搞砸AI研究",
+    "categories": [
+     "资讯",
+     "Claude"
+    ],
+    "tag": "AI",
+    "raw": 82.6,
+    "score": 115.63999999999999
+   },
+   {
+    "key": "dramx:https://www.dramx.com/News/Intelligent/20261225-41692.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 66,
+    "title": "“智驱无界，启序新章”第五届中国机器人产业大会在深圳成功举办",
+    "url": "https://www.dramx.com/News/Intelligent/20261225-41692.html",
+    "date": "2026-12-27",
+    "summary": "",
+    "categories": [],
+    "tag": "前沿",
+    "raw": 88.30000000000001,
+    "score": 101.545
+   },
+   {
+    "key": "dramx:https://www.dramx.com/News/made-sealing/20261225-41690.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 66,
+    "title": "台积电产能利用率据报升至97%，先进制程晶圆代工价格预计明年上涨",
+    "url": "https://www.dramx.com/News/made-sealing/20261225-41690.html",
+    "date": "2026-12-27",
+    "summary": "",
+    "categories": [],
+    "tag": "半导体",
+    "raw": 88.30000000000001,
+    "score": 83.885
+   },
+   {
+    "key": "zaobao:https://www.zaobao.com.sg/news/china/story20261226-10208074?ref=today-news-section-card-3",
+    "sourceId": "zaobao",
+    "sourceName": "联合早报",
+    "short": "早报",
+    "region": "intl",
+    "kind": "media",
+    "weight": 64,
+    "title": "美加码对华AI晶片管制 学者：第三方恐陷两难",
+    "url": "https://www.zaobao.com.sg/news/china/story20261226-10208074?ref=today-news-section-card-3",
+    "date": "2026-12-27",
+    "summary": "",
+    "categories": [],
+    "tag": "半导体",
+    "raw": 87.2,
+    "score": 82.84
+   },
+   {
+    "key": "zaobao:https://www.zaobao.com.sg/news/world/story20261226-10207993",
+    "sourceId": "zaobao",
+    "sourceName": "联合早报",
+    "short": "早报",
+    "region": "intl",
+    "kind": "media",
+    "weight": 64,
+    "title": "《纽时》：美对华晶片出口管制可拉大AI优势多两个半月",
+    "url": "https://www.zaobao.com.sg/news/world/story20261226-10207993",
+    "date": "2026-12-27",
+    "summary": "",
+    "categories": [],
+    "tag": "半导体",
+    "raw": 87.2,
+    "score": 82.84
+   }
+  ],
+  "counts": {
+   "total": 176,
+   "today": 19,
+   "semiconductor": 21,
+   "ai": 50
+  }
+ },
+ "coop": {
+  "items": [
+   {
+    "key": "ithome:https://www.ithome.com/1/047/967.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "合作",
+    "weight": 58,
+    "title": "谷歌联手通用汽车打造新一代 OnStar 助手：基于 Gemini，首发 2027 款凯迪拉克 LYRIQ",
+    "url": "https://www.ithome.com/1/047/967.htm",
+    "date": "2026-12-26",
+    "summary": "IT之家 12 月 26 日消息，据谷歌 Google Cloud 官方博客与通用汽车新闻室 12 月 22 日发布的信息，Google Cloud 与通用汽车合作打造新一代车载 OnStar AI Assistant（安吉星 AI 助手）， 基于 Gemini 前沿模型 ，首发搭载于 2027 款凯迪拉克 LYRIQ。 官方介绍称，OnStar AI Assistant 基于 Google Cloud 的 Automotive ag…",
+    "categories": [],
+    "where": [],
+    "firms": [
+     "谷歌"
+    ],
+    "score": 39
+   }
+  ],
+  "total": 1,
+  "note": ""
+ },
+ "industry": {
+  "items": [
+   {
+    "key": "dramx:https://www.dramx.com/News/server/20261106-41404.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 66,
+    "title": "HBM、SSD、GPU、MLCC产能告急",
+    "url": "https://www.dramx.com/News/server/20261106-41404.html",
+    "date": "2026-12-27",
+    "summary": "",
+    "categories": [],
+    "score": 57
+   },
+   {
+    "key": "dramx:https://www.dramx.com/News/made-sealing/20260514-40422.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 66,
+    "title": "CoWoS产能告急，英特尔EMIB搅动风",
+    "url": "https://www.dramx.com/News/made-sealing/20260514-40422.html",
+    "date": "2026-12-27",
+    "summary": "",
+    "categories": [],
+    "score": 57
+   },
+   {
+    "key": "huanqiu:https://world.huanqiu.com/article/4UZrcIzuEih",
+    "sourceId": "huanqiu",
+    "sourceName": "环球网",
+    "short": "环球",
+    "region": "cn",
+    "kind": "media",
+    "weight": 56,
+    "title": "美拟签署《2026年出口管制现代化法案》，中方严厉警告",
+    "url": "https://world.huanqiu.com/article/4UZrcIzuEih",
+    "date": "2026-12-27",
+    "summary": "",
+    "categories": [],
+    "score": 52
+   },
+   {
+    "key": "huanqiu:https://finance.huanqiu.com/article/4UZIdVtfiou",
+    "sourceId": "huanqiu",
+    "sourceName": "环球网",
+    "short": "环球",
+    "region": "cn",
+    "kind": "media",
+    "weight": 56,
+    "title": "商务部：明年将进一步优化消费品以旧换新实施机制",
+    "url": "https://finance.huanqiu.com/article/4UZIdVtfiou",
+    "date": "2026-12-27",
+    "summary": "",
+    "categories": [],
+    "score": 52
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/047/939.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "华为 nova 17 系列部分规格曝光，超能版搭载万级巨容量电池",
+    "url": "https://www.ithome.com/1/047/939.htm",
+    "date": "2026-12-26",
+    "summary": "IT之家 12 月 26 日消息，博主 @数码闲聊站 今日曝光华为 nova 17 系列新机的部分规格，包括 nova 17 超能版、nova 17 阔直板、nova 17 标准版。 其中，nova 17 超能版中端线搭载 10000mAh+ 巨容量电池，芯片是麒麟 8020；阔直板是天马 OLED (PXV 和星芒也是) 显示屏，搭载 7000mAh 电池 + 麒麟 9015s 芯片；标准版麒麟 9 系芯片 + 超 7000mAh …",
+    "categories": [],
+    "score": 51
+   }
+  ],
+  "total": 8,
+  "note": ""
+ },
+ "consensus": {
+  "available": true,
+  "intlSourcesUp": 7,
+  "cnSourcesUp": 7,
+  "topics": [],
+  "note": "境外 7 个源、境内 7 个源同时覆盖；配对规则 = 同一议题 + 共享实体，语气按标题情绪词估算。",
+  "cnOnly": []
+ },
+ "health": [
+  {
+   "id": "dramx",
+   "name": "TrendForce 集邦咨询",
+   "region": "cn",
+   "kind": "tech",
+   "ok": true,
+   "count": 16,
+   "ms": 2784
+  },
+  {
+   "id": "gov-gwy",
+   "name": "中国政府网 · 国务院文件",
+   "region": "cn",
+   "kind": "official",
+   "ok": true,
+   "count": 40,
+   "ms": 1019
+  },
+  {
+   "id": "gov-yaowen",
+   "name": "中国政府网 · 要闻",
+   "region": "cn",
+   "kind": "official",
+   "ok": true,
+   "count": 40,
+   "ms": 1247
+  },
+  {
+   "id": "gov-zuixin",
+   "name": "中国政府网 · 最新政策",
+   "region": "cn",
+   "kind": "official",
+   "ok": true,
+   "count": 40,
+   "ms": 1384
+  },
+  {
+   "id": "guancha",
+   "name": "观察者网",
+   "region": "cn",
+   "kind": "media",
+   "ok": true,
+   "count": 30,
+   "ms": 2635
+  },
+  {
+   "id": "huanqiu",
+   "name": "环球网",
+   "region": "cn",
+   "kind": "media",
+   "ok": true,
+   "count": 30,
+   "ms": 412
+  },
+  {
+   "id": "ithome",
+   "name": "IT之家",
+   "region": "cn",
+   "kind": "tech",
+   "ok": true,
+   "count": 40,
+   "ms": 1381
+  },
+  {
+   "id": "qbitai",
+   "name": "量子位",
+   "region": "cn",
+   "kind": "tech",
+   "ok": true,
+   "count": 10,
+   "ms": 2732
+  },
+  {
+   "id": "sspai",
+   "name": "少数派",
+   "region": "cn",
+   "kind": "tech",
+   "ok": true,
+   "count": 10,
+   "ms": 2172
+  },
+  {
+   "id": "arxiv",
+   "name": "arXiv cs.AI",
+   "region": "intl",
+   "kind": "academic",
+   "ok": true,
+   "count": 15,
+   "ms": 54
+  },
+  {
+   "id": "bbc",
+   "name": "BBC World",
+   "region": "intl",
+   "kind": "media",
+   "ok": true,
+   "count": 27,
+   "ms": 82
+  },
+  {
+   "id": "bbc-tech",
+   "name": "BBC Technology",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 21,
+   "ms": 139
+  },
+  {
+   "id": "eetimes",
+   "name": "EE Times",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 10,
+   "ms": 187
+  },
+  {
+   "id": "hn",
+   "name": "Hacker News",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 20,
+   "ms": 1140
+  },
+  {
+   "id": "reuters",
+   "name": "Reuters",
+   "region": "intl",
+   "kind": "media",
+   "ok": false,
+   "count": 0,
+   "ms": 2492,
+   "error": "HTTP 404"
+  },
+  {
+   "id": "techcrunch",
+   "name": "TechCrunch",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 20,
+   "ms": 33
+  },
+  {
+   "id": "theverge",
+   "name": "The Verge",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 10,
+   "ms": 50
+  },
+  {
+   "id": "un-news",
+   "name": "联合国新闻（中文）",
+   "region": "intl",
+   "kind": "official",
+   "ok": true,
+   "count": 30,
+   "ms": 33
+  },
+  {
+   "id": "zaobao",
+   "name": "联合早报",
+   "region": "intl",
+   "kind": "media",
+   "ok": true,
+   "count": 19,
+   "ms": 154
+  }
+ ]
+}
