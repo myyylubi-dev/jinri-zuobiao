@@ -2,9 +2,9 @@
  "meta": {
   "date": "2026-12-26",
   "weekday": "周六",
-  "generatedAt": "2026-12-26T02:54:10.455Z",
+  "generatedAt": "2026-12-26T10:29:17.342Z",
   "mode": "ci",
-  "totalItems": 422,
+  "totalItems": 425,
   "cnSources": 9,
   "cnSourceTotal": 9,
   "intlSources": 9,
@@ -14,21 +14,21 @@
  "day": {
   "type": "正常一天",
   "dist": {
-   "normal": 41,
-   "possibility": 41,
-   "foresight": 18
+   "normal": 48,
+   "possibility": 33,
+   "foresight": 19
   },
   "score": {
    "sF": 18,
-   "sP": 40,
-   "sN": 40
+   "sP": 30,
+   "sN": 43
   },
   "oneLine": "今天没有新的国务院文件，科技面是产业与产品消息，内外共识落在既有议题上。对普通人来说，是照常过的一天。",
   "signals": [
    {
     "bucket": "possibility",
-    "w": 12,
-    "text": "市场异动 2 条：中国10年期国债收益率创新低 央行关注债市非理…",
+    "w": 15,
+    "text": "市场异动 3 条：全球存储芯片价格今年暴涨 300%，高盛预估 …",
     "tag": "market"
    },
    {
@@ -36,12 +36,6 @@
     "w": 8.8,
     "text": "1月1日（6 天后）起施行：生产安全事故隐患排查治理条例",
     "tag": "policy-effective"
-   },
-   {
-    "bucket": "possibility",
-    "w": 8,
-    "text": "宏观口径变化：中国10年期国债收益率创新低 央行关注债市非理性交易",
-    "tag": "macro"
    }
   ],
   "takeaways": [
@@ -82,34 +76,38 @@
    "text": "German voice actors who fear being du…（BBC Tech）"
   },
   {
+   "label": "合作",
+   "text": "乘联分会崔东树：2026 年 11 月中国汽车进口 2.4 万辆，同比下降…（IT之家）"
+  },
+  {
    "label": "产业",
-   "text": "OPPO 史上最大电量、A 系列最抗摔手机 A7 Ultra 首销：120…（IT之家）"
+   "text": "我国锂电池储能柜首次实现铁路运输，从重庆发往厦门再海运至中东（IT之家）"
   }
  ],
  "impact": [
   {
    "title": "生产安全事故隐患排查治理条例",
    "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
-   "short": "国务院文件",
+   "short": "最新政策",
    "affects": "行业",
    "horizon": "1 个月内",
    "text": "1月1日 起施行，主要约束机构与企业，个人短期影响有限。"
   },
   {
-   "title": "HBM、SSD、GPU、MLCC产能告急",
-   "url": "https://www.dramx.com/News/server/20261106-41404.html",
-   "short": "集邦",
+   "title": "乘联分会崔东树：2026 年 11 月中国汽车进口 2.4 万辆，同比下降 44%",
+   "url": "https://www.ithome.com/1/047/893.htm",
+   "short": "IT之家",
+   "affects": "行业",
+   "horizon": "1-3 个月",
+   "text": "合作框架先动，价格和供给要过一段才传到终端。"
+  },
+  {
+   "title": "全球存储芯片价格今年暴涨 300%，高盛预估 2028 年将迎来拐点",
+   "url": "https://www.ithome.com/1/047/903.htm",
+   "short": "IT之家",
    "affects": "两者",
    "horizon": "1-3 个月",
    "text": "价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
-  },
-  {
-   "title": "German voice actors who fear being dubbed out of existence by AI",
-   "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
-   "short": "BBC Tech",
-   "affects": "行业",
-   "horizon": "明年",
-   "text": "技术侧的变化不会立刻改变你的选择，但会影响明年的价格与供给。"
   }
  ],
  "summary": {
@@ -120,7 +118,7 @@
    },
    {
     "label": "与你最近",
-    "text": "HBM、SSD、GPU、MLCC产能告急——价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
+    "text": "全球存储芯片价格今年暴涨 300%，高盛预估 2028 年…——价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
    },
    {
     "label": "下一个节点",
@@ -130,192 +128,210 @@
   "pro": [
    {
     "label": "产业面",
-    "text": "OPPO 史上最大电量、A 系列最抗摔手机 A7 Ultra …（IT之家）"
+    "text": "我国锂电池储能柜首次实现铁路运输，从重庆发往厦门再海运至中东（IT之家）"
+   },
+   {
+    "label": "对外",
+    "text": "乘联分会崔东树：2026 年 11 月中国汽车进口 2.4 万…｜合作类 · 日本、韩国、德国"
    },
    {
     "label": "技术面",
     "text": "German voice actors who fear be…（AI）"
-   },
-   {
-    "label": "要盯的数",
-    "text": "市场异动 2 条：中国10年期国债收益率创新低 央行关注债市非理…"
    }
   ]
  },
  "gov": {
-  "headline": "今天国务院层面无新增文件；最近一次文件是 2 天前（12月24日）",
+  "headline": "今天国务院层面无新增文件，政府网要闻 2 条；最近一次文件是 2 天前（12月24日）",
   "todayCount": 0,
-  "newsCount": 0,
+  "newsCount": 2,
   "weekCount": 2,
   "items": [
    {
-    "key": "gov-gwy:https://www.gov.cn/yaowen/liebiao/202612/content_7089643.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/202612/content_7089648.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》",
-    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089643.htm",
+    "url": "https://www.gov.cn/zhengce/202612/content_7089648.htm",
     "date": "2026-12-24",
-    "summary": "中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》",
+    "summary": "",
     "categories": [],
     "docNumber": "",
     "effectiveAt": "",
     "excerpt": "国务院办公厅印发了《关于做好2027年元旦春节期间有关工作的通知》。",
-    "org": "国务院文件"
+    "org": "中共中央"
    },
    {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7089568.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202612/content_7089568.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复",
     "url": "https://www.gov.cn/zhengce/content/202612/content_7089568.htm",
     "date": "2026-12-23",
-    "summary": "国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复",
+    "summary": "",
     "categories": [],
     "docNumber": "国函〔2026〕129号",
     "effectiveAt": "",
     "excerpt": "原则同意河北、山西、安徽、江西、湖北、广西、海南、重庆、陕西等9省区市国家级自然保护区和国家级风景名胜区整合优化方案，请认真组织实施。",
-    "org": "国务院文件"
+    "org": "国务院"
    },
    {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
     "url": "https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
     "date": "2026-12-15",
-    "summary": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
+    "summary": "",
     "categories": [],
     "docNumber": "国函〔2026〕125号",
     "effectiveAt": "",
     "excerpt": "原则同意《国家重要江河（太湖）流域防洪规划》，请认真组织实施。",
-    "org": "国务院文件"
+    "org": "国务院"
    },
    {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "生产安全事故隐患排查治理条例",
     "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
     "date": "2026-12-15",
-    "summary": "生产安全事故隐患排查治理条例",
+    "summary": "",
     "categories": [],
     "docNumber": "国令第853号",
     "effectiveAt": "2027-01-01",
     "excerpt": "国务院第102次常务会议通过，现予公布，自2027年1月1日起施行。",
     "org": "国务院令"
+   },
+   {
+    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7089767.htm",
+    "sourceId": "gov-yaowen",
+    "sourceName": "中国政府网 · 要闻",
+    "short": "要闻",
+    "region": "cn",
+    "kind": "official",
+    "weight": 90,
+    "title": "为世界经济谋增长，中国方案如何作答——深入学习领会习近平主席二十国集团领导人峰会重要讲话述评之一",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089767.htm",
+    "date": "2026-12-26",
+    "summary": "",
+    "categories": [],
+    "docNumber": "",
+    "effectiveAt": "",
+    "excerpt": "近日，习近平主席在美国迈阿密举行的二十国集团（G20）领导人第二十一次峰会上发表重要讲话，提出“筑牢稳健强韧的全球增长基础”“营造开放包容的全球增长环境”“拓展合作共赢的全球增长路径”三点建议，回应的是一个重大命题——世界需要怎样的增长、怎样实现全球增长。",
+    "org": "要闻"
    }
   ],
   "recent": [
    {
-    "key": "gov-gwy:https://www.gov.cn/yaowen/liebiao/202612/content_7089643.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/202612/content_7089648.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》",
-    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089643.htm",
+    "url": "https://www.gov.cn/zhengce/202612/content_7089648.htm",
     "date": "2026-12-24",
-    "summary": "中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》",
+    "summary": "",
     "categories": [],
     "docNumber": "",
     "effectiveAt": "",
     "excerpt": "国务院办公厅印发了《关于做好2027年元旦春节期间有关工作的通知》。"
    },
    {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7089568.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202612/content_7089568.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复",
     "url": "https://www.gov.cn/zhengce/content/202612/content_7089568.htm",
     "date": "2026-12-23",
-    "summary": "国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复",
+    "summary": "",
     "categories": [],
     "docNumber": "国函〔2026〕129号",
     "effectiveAt": "",
     "excerpt": "原则同意河北、山西、安徽、江西、湖北、广西、海南、重庆、陕西等9省区市国家级自然保护区和国家级风景名胜区整合优化方案，请认真组织实施。"
    },
    {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
     "url": "https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
     "date": "2026-12-15",
-    "summary": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
+    "summary": "",
     "categories": [],
     "docNumber": "国函〔2026〕125号",
     "effectiveAt": "",
     "excerpt": "原则同意《国家重要江河（太湖）流域防洪规划》，请认真组织实施。"
    },
    {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "生产安全事故隐患排查治理条例",
     "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
     "date": "2026-12-15",
-    "summary": "生产安全事故隐患排查治理条例",
+    "summary": "",
     "categories": [],
     "docNumber": "国令第853号",
     "effectiveAt": "2027-01-01",
     "excerpt": "国务院第102次常务会议通过，现予公布，自2027年1月1日起施行。"
    },
    {
-    "key": "gov-gwy:https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/202612/content_7087837.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
-    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
+    "url": "https://www.gov.cn/zhengce/202612/content_7087837.htm",
     "date": "2026-12-02",
-    "summary": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
+    "summary": "",
     "categories": []
    },
    {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "跨境赌博防治条例",
     "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
     "date": "2026-11-30",
-    "summary": "跨境赌博防治条例",
+    "summary": "",
     "categories": []
    }
   ],
@@ -399,38 +415,21 @@
     "score": 101.545
    },
    {
-    "key": "ithome:https://www.ithome.com/1/047/790.htm",
+    "key": "ithome:https://www.ithome.com/1/047/895.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "日本智库实探深圳机器人产业链：一小时车程内配套齐全，有时当天就能拿到样品",
-    "url": "https://www.ithome.com/1/047/790.htm",
+    "title": "日本修订车辆安全标准：部分无人车可取消方向盘、踏板，为引入特斯拉 Cybercab 铺路",
+    "url": "https://www.ithome.com/1/047/895.htm",
     "date": "2026-12-26",
-    "summary": "IT之家 12 月 26 日消息，日本智库日本损保综研（SOMPO Institute Plus）昨日（12 月 25 日）发布报告，指出人形机器人正依托各国既有产业基础加速形成产业，数据飞轮能否转得更快更大，将成为各方共同的竞争焦点。 报告指出中国凭借制造业集群和政策推动已抢占先机。据 IDC 数据，2026 年上半年全球人形机器人出货量约 2.5 万台，中国厂商占 95% 以上，出货目的地中国占 77.9%。 在供应链方面，报告称…",
+    "summary": "IT之家 12 月 26 日消息，日本国土交通省于 12 月 25 日宣布修订《道路运送车辆安全标准》，符合条件的无人驾驶车辆可不再配备方向盘、踏板和后视镜等装置，相关规定自 12 月 27 日起适用。这为特斯拉 Cybercab 一类车型进入日本市场扫除了硬件方面的一项重要法规障碍。 据 CNET Japan 报道，此次适用豁免的对象是未设驾驶席、仅能以不高于 6 km/h 的速度手动驾驶的自动驾驶车辆。符合条件的车型无需配备方向盘…",
     "categories": [],
     "tag": "前沿",
     "raw": 87.9,
     "score": 101.085
-   },
-   {
-    "key": "ithome:https://www.ithome.com/1/047/770.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 58,
-    "title": "每天必须干 16 小时活，英初创公司 Humanoid 人形机器人将到德国“进厂打工”",
-    "url": "https://www.ithome.com/1/047/770.htm",
-    "date": "2026-12-25",
-    "summary": "IT之家 12 月 26 日消息，据路透社 23 日报道，下月起，英国初创公司 Humanoid 的人形机器人将走进汽车零部件供应商舍弗勒在德国的两座工厂，接受为期 3 至 6 个月的考验， 每天必须稳定运行 16 小时 。 Humanoid 的工业版机器人戴着黑色面罩，双手形似爪子，移动靠的是轮子。Humanoid 首席产品官索蒂里奥斯 · 斯塔西诺普洛斯告诉路透社：“大多数客户都跟我们说，机器人其实不用长腿。” 这款机器人的不少技…",
-    "categories": [],
-    "tag": "前沿",
-    "raw": 78.9,
-    "score": 90.735
    },
    {
     "key": "dramx:https://www.dramx.com/News/made-sealing/20261225-41690.html",
@@ -448,49 +447,88 @@
     "tag": "半导体",
     "raw": 88.30000000000001,
     "score": 83.885
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/047/939.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "华为 nova 17 系列部分规格曝光，超能版搭载万级巨容量电池",
+    "url": "https://www.ithome.com/1/047/939.htm",
+    "date": "2026-12-26",
+    "summary": "IT之家 12 月 26 日消息，博主 @数码闲聊站 今日曝光华为 nova 17 系列新机的部分规格，包括 nova 17 超能版、nova 17 阔直板、nova 17 标准版。 其中，nova 17 超能版中端线搭载 10000mAh+ 巨容量电池，芯片是麒麟 8020；阔直板是天马 OLED (PXV 和星芒也是) 显示屏，搭载 7000mAh 电池 + 麒麟 9015s 芯片；标准版麒麟 9 系芯片 + 超 7000mAh …",
+    "categories": [],
+    "tag": "半导体",
+    "raw": 87.9,
+    "score": 83.505
    }
   ],
   "counts": {
-   "total": 173,
-   "today": 53,
-   "semiconductor": 16,
-   "ai": 59
+   "total": 176,
+   "today": 72,
+   "semiconductor": 22,
+   "ai": 50
   }
  },
  "coop": {
-  "items": [],
-  "total": 0,
-  "note": "今天没有抓到明确的中外合作类条目。"
+  "items": [
+   {
+    "key": "ithome:https://www.ithome.com/1/047/893.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "合作",
+    "weight": 58,
+    "title": "乘联分会崔东树：2026 年 11 月中国汽车进口 2.4 万辆，同比下降 44%",
+    "url": "https://www.ithome.com/1/047/893.htm",
+    "date": "2026-12-26",
+    "summary": "IT之家 12 月 26 日消息，乘联分会秘书长崔东树今日发文， 2026 年 11 月进口车进口 2.4 万辆，同比下滑 44% ，环比增 5%。2026 年 1-11 月进口汽车 33 万辆，同比下降 25%。 此外，今年 1-11 月进口车零售 33 万辆，同比下滑 33%；11 月 2.6 万辆，同比下降 36%。 其中，2026 年 11 月进口最高的前 5 国家是： 日本 8,887 辆 韩国 5,719 辆 德国 3,3…",
+    "categories": [],
+    "where": [
+     "日本",
+     "韩国",
+     "德国"
+    ],
+    "firms": [],
+    "score": 53
+   }
+  ],
+  "total": 1,
+  "note": ""
  },
  "industry": {
   "items": [
    {
-    "key": "ithome:https://www.ithome.com/1/047/807.htm",
+    "key": "ithome:https://www.ithome.com/1/047/909.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "OPPO 史上最大电量、A 系列最抗摔手机 A7 Ultra 首销：12000mAh 大电池，国补价 2379.15 元起",
-    "url": "https://www.ithome.com/1/047/807.htm",
+    "title": "我国锂电池储能柜首次实现铁路运输，从重庆发往厦门再海运至中东",
+    "url": "https://www.ithome.com/1/047/909.htm",
     "date": "2026-12-26",
-    "summary": "IT之家 12 月 26 日消息，OPPO A7 Ultra 手机于今天开启首销，该机主打耐用，宣称是“OPPO 史上最抗摔的 A”，定价 3099 元起，首销回馈叠加国补到手价 2379.15 元起。 6GB + 256GB 官方零售价 3099 元，首销回馈叠加国补到手价 2379.15 元 8GB + 256GB 官方零售价 3299 元，首销回馈叠加国补到手价 2549.15 元 12GB + 256GB 官方零售价 3599…",
+    "summary": "IT之家 12 月 26 日消息，据央视新闻报道，今天（26 日）上午，一列搭载两台锂电池储能柜的列车从重庆长寿区渝巴铁路专用线驶往厦门，再换装海轮发往中东地区，这是 锂电池储能柜首次在我国实现铁路运输 。 IT之家注： 与使用集装箱装运动力锂电池不同 ，此次试运的储能柜是集储能电池、电池管理系统、热管理系统、消防系统等于一体的终端产品， 箱体本身就是储能系统的重要组成部分 。 上个月，铁路行业标准《锂电池铁路运输技术要求》正式实施，…",
     "categories": [],
     "score": 59
    },
    {
-    "key": "ithome:https://www.ithome.com/1/047/799.htm",
+    "key": "ithome:https://www.ithome.com/1/047/903.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "映泰推出 \"Wildcat Lake\" 工业主板，采用 Thin Mini-ITX 板型",
-    "url": "https://www.ithome.com/1/047/799.htm",
+    "title": "全球存储芯片价格今年暴涨 300%，高盛预估 2028 年将迎来拐点",
+    "url": "https://www.ithome.com/1/047/903.htm",
     "date": "2026-12-26",
-    "summary": "IT之家 12 月 26 日消息，映泰 (BIOSTAR) 本月 24 日宣布推出 BIWCL-IHT 工业主板。其采用 Thin Mini-ITX 板型， 基于第 3 代英特尔酷睿处理器 \"Wildcat Lake\" ，支持 9~24V DC 供电，集成散热器，工作温度 0~60℃。 IT之家注： Thin Mini-ITX 板型的长宽与标准 Mini-ITX 一致，均为 170×170 (mm)，但其允许的高度更低，更适合紧凑部署…",
+    "summary": "IT之家 12 月 26 日消息，@央视网 今天（12 月 26 日）发布微博，援引美国投行高盛 12 月 22 日报告， 称在人工智能（AI）数据中心需求爆发的推动下，今年全球存储芯片价格涨幅约为 300%。 IT之家查询公开资料，该报告作者是首席美国经济学家大卫 · 梅里克（David Mericle）团队，主要面向高盛客户发布，暂未找到公开的免费全文。 报告称涨价潮正在向消费电子终端传导。受存储成本飙升影响，预计到 2027 年…",
     "categories": [],
     "score": 59
    },
@@ -525,19 +563,19 @@
     "score": 57
    },
    {
-    "key": "zaobao:https://www.zaobao.com.sg/news/china/story20261226-10205835?ref=today-news-section-card-1",
-    "sourceId": "zaobao",
-    "sourceName": "联合早报",
-    "short": "早报",
-    "region": "intl",
+    "key": "guancha:https://www.guancha.cn/dailiting/2026_12_26_913932.shtml",
+    "sourceId": "guancha",
+    "sourceName": "观察者网",
+    "short": "观察者",
+    "region": "cn",
     "kind": "media",
-    "weight": 64,
-    "title": "美拟签新法收紧对华晶片出口 中国商务部：必将反制",
-    "url": "https://www.zaobao.com.sg/news/china/story20261226-10205835?ref=today-news-section-card-1",
+    "weight": 60,
+    "title": "靠一部出口管制法，美国拼得出“AI北约”吗？",
+    "url": "https://www.guancha.cn/dailiting/2026_12_26_913932.shtml",
     "date": "2026-12-26",
     "summary": "",
     "categories": [],
-    "score": 56
+    "score": 54
    }
   ],
   "total": 12,
@@ -559,7 +597,7 @@
    "kind": "tech",
    "ok": true,
    "count": 16,
-   "ms": 2388
+   "ms": 2158
   },
   {
    "id": "gov-gwy",
@@ -568,7 +606,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 940
+   "ms": 898
   },
   {
    "id": "gov-yaowen",
@@ -577,7 +615,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1284
+   "ms": 747
   },
   {
    "id": "gov-zuixin",
@@ -586,7 +624,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1411
+   "ms": 1083
   },
   {
    "id": "guancha",
@@ -595,7 +633,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 935
+   "ms": 1325
   },
   {
    "id": "huanqiu",
@@ -604,7 +642,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 1560
+   "ms": 610
   },
   {
    "id": "ithome",
@@ -613,7 +651,7 @@
    "kind": "tech",
    "ok": true,
    "count": 40,
-   "ms": 1651
+   "ms": 778
   },
   {
    "id": "qbitai",
@@ -622,7 +660,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 2134
+   "ms": 1776
   },
   {
    "id": "sspai",
@@ -631,7 +669,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 1150
+   "ms": 918
   },
   {
    "id": "arxiv",
@@ -640,7 +678,7 @@
    "kind": "academic",
    "ok": true,
    "count": 15,
-   "ms": 305
+   "ms": 99
   },
   {
    "id": "bbc",
@@ -648,8 +686,8 @@
    "region": "intl",
    "kind": "media",
    "ok": true,
-   "count": 23,
-   "ms": 128
+   "count": 26,
+   "ms": 71
   },
   {
    "id": "bbc-tech",
@@ -658,7 +696,7 @@
    "kind": "tech",
    "ok": true,
    "count": 21,
-   "ms": 249
+   "ms": 25
   },
   {
    "id": "eetimes",
@@ -667,7 +705,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 160
+   "ms": 141
   },
   {
    "id": "hn",
@@ -676,7 +714,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 455
+   "ms": 376
   },
   {
    "id": "reuters",
@@ -685,7 +723,7 @@
    "kind": "media",
    "ok": false,
    "count": 0,
-   "ms": 2477,
+   "ms": 2490,
    "error": "HTTP 404"
   },
   {
@@ -695,7 +733,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 47
+   "ms": 26
   },
   {
    "id": "theverge",
@@ -704,7 +742,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 28
+   "ms": 25
   },
   {
    "id": "un-news",
@@ -713,7 +751,7 @@
    "kind": "official",
    "ok": true,
    "count": 30,
-   "ms": 105
+   "ms": 88
   },
   {
    "id": "zaobao",
@@ -722,7 +760,7 @@
    "kind": "media",
    "ok": true,
    "count": 17,
-   "ms": 124
+   "ms": 74
   }
  ]
 }
