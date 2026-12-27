@@ -1,0 +1,776 @@
+{
+ "meta": {
+  "date": "2026-12-28",
+  "weekday": "周一",
+  "generatedAt": "2026-12-27T17:01:50.030Z",
+  "mode": "ci",
+  "totalItems": 427,
+  "cnSources": 9,
+  "cnSourceTotal": 9,
+  "intlSources": 9,
+  "intlSourceTotal": 10,
+  "schema": 1
+ },
+ "day": {
+  "type": "正常一天",
+  "dist": {
+   "normal": 57,
+   "possibility": 22,
+   "foresight": 21
+  },
+  "score": {
+   "sF": 18,
+   "sP": 18,
+   "sN": 48
+  },
+  "oneLine": "今天没有新的国务院文件，科技面是产业与产品消息，内外共识落在既有议题上。对普通人来说，是照常过的一天。",
+  "signals": [
+   {
+    "bucket": "possibility",
+    "w": 9,
+    "text": "市场异动 1 条：日本防卫预算暴涨50% 日劳工组织批评高市政府",
+    "tag": "market"
+   },
+   {
+    "bucket": "foresight",
+    "w": 8.8,
+    "text": "1月1日（4 天后）起施行：生产安全事故隐患排查治理条例",
+    "tag": "policy-effective"
+   }
+  ],
+  "takeaways": [
+   {
+    "label": "政策",
+    "text": "今天没有新增，最近一次是 4 天前的《中共中央办公厅 国务院办公厅印发《关于做好20…》，最近一个施行节点在 1月1日。"
+   },
+   {
+    "label": "科技",
+    "text": "值得记一笔：训练负载65%、万模适配完成！摩尔线程MTT S5000支撑北京移…（集邦）。"
+   },
+   {
+    "label": "内外",
+    "text": "同一件事两边都在说：地缘冲突。境内 2 条、境外 1 条，语气基本同向。"
+   }
+  ],
+  "actions": [
+   "1月1日（4 天后）起《生产安全事故隐患排查治理条例》施行，涉及你的部分提前看原文。",
+   "科技面值得跟进：训练负载65%、万模适配完成！摩尔线程MTT S500…。"
+  ],
+  "upcoming": [
+   {
+    "date": "2027-01-01",
+    "title": "生产安全事故隐患排查治理条例",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
+    "days": 4,
+    "docNumber": "国令第853号"
+   }
+  ]
+ },
+ "overview": [
+  {
+   "label": "政策",
+   "text": "今天没有新增，最近一次是 4 天前的《中共中央办公厅 国务院办公厅印发《关于做好20…》，最近一个施行节点在 1月1日。"
+  },
+  {
+   "label": "科技",
+   "text": "训练负载65%、万模适配完成！摩尔线程MTT S5000支撑北京移动千卡级…（集邦）"
+  },
+  {
+   "label": "产业",
+   "text": "台积电产能利用率据报升至97%，先进制程晶圆代工价格预计明年上涨（集邦）"
+  },
+  {
+   "label": "内外",
+   "text": "地缘冲突：境内 2 条 / 境外 1 条，语气同向"
+  }
+ ],
+ "impact": [
+  {
+   "title": "生产安全事故隐患排查治理条例",
+   "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
+   "short": "国务院文件",
+   "affects": "行业",
+   "horizon": "1 个月内",
+   "text": "1月1日 起施行，主要约束机构与企业，个人短期影响有限。"
+  },
+  {
+   "title": "台积电产能利用率据报升至97%，先进制程晶圆代工价格预计明年上涨",
+   "url": "https://www.dramx.com/News/made-sealing/20261225-41690.html",
+   "short": "集邦",
+   "affects": "两者",
+   "horizon": "1-3 个月",
+   "text": "价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
+  },
+  {
+   "title": "训练负载65%、万模适配完成！摩尔线程MTT S5000支撑北京移动千卡级“京芯”智算中心投运",
+   "url": "https://www.dramx.com/News/AI/20261227-41694.html",
+   "short": "集邦",
+   "affects": "行业",
+   "horizon": "明年",
+   "text": "技术侧的变化不会立刻改变你的选择，但会影响明年的价格与供给。"
+  }
+ ],
+ "summary": {
+  "people": [
+   {
+    "label": "要不要动",
+    "text": "1月1日（4 天后）起《生产安全事故隐患排查治理条例》施行，涉及你的部分提前看原文。"
+   },
+   {
+    "label": "与你最近",
+    "text": "台积电产能利用率据报升至97%，先进制程晶圆代工价格预计明…——价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
+   },
+   {
+    "label": "下一个节点",
+    "text": "1月1日（4 天后）起《生产安全事故隐患排查治理条例》施行。"
+   }
+  ],
+  "pro": [
+   {
+    "label": "产业面",
+    "text": "台积电产能利用率据报升至97%，先进制程晶圆代工价格预计明年上涨（集邦）"
+   },
+   {
+    "label": "技术面",
+    "text": "训练负载65%、万模适配完成！摩尔线程MTT S5000支撑北…（AI）"
+   },
+   {
+    "label": "要盯的数",
+    "text": "市场异动 1 条：日本防卫预算暴涨50% 日劳工组织批评高市政府"
+   }
+  ]
+ },
+ "gov": {
+  "headline": "今天国务院层面无新增文件；最近一次文件是 4 天前（12月24日）",
+  "todayCount": 0,
+  "newsCount": 0,
+  "weekCount": 2,
+  "items": [
+   {
+    "key": "gov-gwy:https://www.gov.cn/yaowen/liebiao/202612/content_7089643.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089643.htm",
+    "date": "2026-12-24",
+    "summary": "中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》",
+    "categories": [],
+    "docNumber": "",
+    "effectiveAt": "",
+    "excerpt": "国务院办公厅印发了《关于做好2027年元旦春节期间有关工作的通知》。",
+    "org": "国务院文件"
+   },
+   {
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7089568.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7089568.htm",
+    "date": "2026-12-23",
+    "summary": "国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复",
+    "categories": [],
+    "docNumber": "国函〔2026〕129号",
+    "effectiveAt": "",
+    "excerpt": "原则同意河北、山西、安徽、江西、湖北、广西、海南、重庆、陕西等9省区市国家级自然保护区和国家级风景名胜区整合优化方案，请认真组织实施。",
+    "org": "国务院文件"
+   },
+   {
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
+    "date": "2026-12-15",
+    "summary": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
+    "categories": [],
+    "docNumber": "国函〔2026〕125号",
+    "effectiveAt": "",
+    "excerpt": "原则同意《国家重要江河（太湖）流域防洪规划》，请认真组织实施。",
+    "org": "国务院文件"
+   },
+   {
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "生产安全事故隐患排查治理条例",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
+    "date": "2026-12-15",
+    "summary": "生产安全事故隐患排查治理条例",
+    "categories": [],
+    "docNumber": "国令第853号",
+    "effectiveAt": "2027-01-01",
+    "excerpt": "国务院第102次常务会议通过，现予公布，自2027年1月1日起施行。",
+    "org": "国务院令"
+   }
+  ],
+  "recent": [
+   {
+    "key": "gov-gwy:https://www.gov.cn/yaowen/liebiao/202612/content_7089643.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089643.htm",
+    "date": "2026-12-24",
+    "summary": "中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》",
+    "categories": [],
+    "docNumber": "",
+    "effectiveAt": "",
+    "excerpt": "国务院办公厅印发了《关于做好2027年元旦春节期间有关工作的通知》。"
+   },
+   {
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7089568.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7089568.htm",
+    "date": "2026-12-23",
+    "summary": "国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复",
+    "categories": [],
+    "docNumber": "国函〔2026〕129号",
+    "effectiveAt": "",
+    "excerpt": "原则同意河北、山西、安徽、江西、湖北、广西、海南、重庆、陕西等9省区市国家级自然保护区和国家级风景名胜区整合优化方案，请认真组织实施。"
+   },
+   {
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
+    "date": "2026-12-15",
+    "summary": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
+    "categories": [],
+    "docNumber": "国函〔2026〕125号",
+    "effectiveAt": "",
+    "excerpt": "原则同意《国家重要江河（太湖）流域防洪规划》，请认真组织实施。"
+   },
+   {
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "生产安全事故隐患排查治理条例",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
+    "date": "2026-12-15",
+    "summary": "生产安全事故隐患排查治理条例",
+    "categories": [],
+    "docNumber": "国令第853号",
+    "effectiveAt": "2027-01-01",
+    "excerpt": "国务院第102次常务会议通过，现予公布，自2027年1月1日起施行。"
+   },
+   {
+    "key": "gov-gwy:https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
+    "date": "2026-12-02",
+    "summary": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
+    "categories": []
+   },
+   {
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "跨境赌博防治条例",
+    "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+    "date": "2026-11-30",
+    "summary": "跨境赌博防治条例",
+    "categories": []
+   }
+  ],
+  "latestDate": "2026-12-24",
+  "latestTitle": "中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》"
+ },
+ "tech": {
+  "items": [
+   {
+    "key": "dramx:https://www.dramx.com/News/AI/20261227-41694.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 66,
+    "title": "训练负载65%、万模适配完成！摩尔线程MTT S5000支撑北京移动千卡级“京芯”智算中心投运",
+    "url": "https://www.dramx.com/News/AI/20261227-41694.html",
+    "date": "2026-12-28",
+    "summary": "",
+    "categories": [],
+    "tag": "AI",
+    "raw": 88.30000000000001,
+    "score": 123.62
+   },
+   {
+    "key": "zaobao:https://www.zaobao.com.sg/news/china/story20261227-10210007?ref=today-news-section-card-11",
+    "sourceId": "zaobao",
+    "sourceName": "联合早报",
+    "short": "早报",
+    "region": "intl",
+    "kind": "media",
+    "weight": 64,
+    "title": "消息：黑客用AI攻击逾50家中国第三方支付机构",
+    "url": "https://www.zaobao.com.sg/news/china/story20261227-10210007?ref=today-news-section-card-11",
+    "date": "2026-12-28",
+    "summary": "",
+    "categories": [],
+    "tag": "AI",
+    "raw": 87.2,
+    "score": 122.08
+   },
+   {
+    "key": "techcrunch:https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+    "sourceId": "techcrunch",
+    "sourceName": "TechCrunch",
+    "short": "TC",
+    "region": "intl",
+    "kind": "tech",
+    "weight": 68,
+    "title": "Asia-Pacific ends 2026 on high cyber alert",
+    "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+    "date": "2026-12-27",
+    "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+    "categories": [
+     "Security",
+     "AI",
+     "Japan",
+     "security",
+     "security threats",
+     "Australia",
+     "China",
+     "Singapore",
+     "south korea",
+     "cybersecurity",
+     "asia pacific",
+     "Security Breach",
+     "AI cybersecurity tools"
+    ],
+    "tag": "AI",
+    "raw": 84.4,
+    "score": 118.16
+   },
+   {
+    "key": "dramx:https://www.dramx.com/News/Intelligent/20261225-41692.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 66,
+    "title": "“智驱无界，启序新章”第五届中国机器人产业大会在深圳成功举办",
+    "url": "https://www.dramx.com/News/Intelligent/20261225-41692.html",
+    "date": "2026-12-28",
+    "summary": "",
+    "categories": [],
+    "tag": "前沿",
+    "raw": 88.30000000000001,
+    "score": 101.545
+   },
+   {
+    "key": "zaobao:https://www.zaobao.com.sg/news/singapore/story20261227-10172294?ref=today-news-section-card-4",
+    "sourceId": "zaobao",
+    "sourceName": "联合早报",
+    "short": "早报",
+    "region": "intl",
+    "kind": "media",
+    "weight": 64,
+    "title": "花1万1500元升级全自动驾驶功能 车主苦等近五年获判全额退款",
+    "url": "https://www.zaobao.com.sg/news/singapore/story20261227-10172294?ref=today-news-section-card-4",
+    "date": "2026-12-28",
+    "summary": "",
+    "categories": [],
+    "tag": "前沿",
+    "raw": 87.2,
+    "score": 100.28
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/048/225.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "比亚迪杨冬生：在售 L3 架构车型尚未获得相关公告，未来不能通过 OTA 升级获得 L3 功能",
+    "url": "https://www.ithome.com/1/048/225.htm",
+    "date": "2026-12-27",
+    "summary": "IT之家 12 月 27 日消息，比亚迪智能化发布会今晚举行，比亚迪集团高级副总裁、汽车新技术研究院院长杨冬生表示，面向消费者的 L3 自动驾驶功能落地，还需要等待相关法规和配套体系完善。 他提到，智能网联汽车自动驾驶系统安全要求将于 2027 年 7 月 1 日实施，届时车企可开展产品合规测试。但公告准入、车辆上牌及道路通行仍涉及道路交通安全法、地方通行法规和保险体系等配套建设，预计到 2028 年才能全面准备到位。 他认为，当下销…",
+    "categories": [],
+    "tag": "前沿",
+    "raw": 78.9,
+    "score": 90.735
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/048/224.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "比亚迪：面向消费者的 L3 有望 2028 年公告上牌",
+    "url": "https://www.ithome.com/1/048/224.htm",
+    "date": "2026-12-27",
+    "summary": "IT之家 12 月 27 日消息，比亚迪智能化发布会今晚举行，官方预告面向消费者的 L3 有望 2028 年公告上牌。 具体节点如下： 2027 年 7 月 1 日，国家标准《智能网联汽车自动驾驶系统安全要求》 预计 2028 年，法律法规《道路交通安全法》《道交法实施条例》 试点中，产品准入管理，L3 产品公告审查实施 预计 2028 年，上路通行保障，自动驾驶交强险 IT之家注意到，在 2026 地平线技术生态大会上，比亚迪集团高…",
+    "categories": [],
+    "tag": "前沿",
+    "raw": 78.9,
+    "score": 90.735
+   }
+  ],
+  "counts": {
+   "total": 175,
+   "today": 18,
+   "semiconductor": 22,
+   "ai": 55
+  }
+ },
+ "coop": {
+  "items": [],
+  "total": 0,
+  "note": "今天没有抓到明确的中外合作类条目。"
+ },
+ "industry": {
+  "items": [
+   {
+    "key": "dramx:https://www.dramx.com/News/made-sealing/20261225-41690.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 66,
+    "title": "台积电产能利用率据报升至97%，先进制程晶圆代工价格预计明年上涨",
+    "url": "https://www.dramx.com/News/made-sealing/20261225-41690.html",
+    "date": "2026-12-28",
+    "summary": "",
+    "categories": [],
+    "score": 57
+   },
+   {
+    "key": "dramx:https://www.dramx.com/News/server/20261106-41404.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 66,
+    "title": "HBM、SSD、GPU、MLCC产能告急",
+    "url": "https://www.dramx.com/News/server/20261106-41404.html",
+    "date": "2026-12-28",
+    "summary": "",
+    "categories": [],
+    "score": 57
+   },
+   {
+    "key": "huanqiu:https://finance.huanqiu.com/article/4UZIdVtfiou",
+    "sourceId": "huanqiu",
+    "sourceName": "环球网",
+    "short": "环球",
+    "region": "cn",
+    "kind": "media",
+    "weight": 56,
+    "title": "商务部：明年将进一步优化消费品以旧换新实施机制",
+    "url": "https://finance.huanqiu.com/article/4UZIdVtfiou",
+    "date": "2026-12-28",
+    "summary": "",
+    "categories": [],
+    "score": 52
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/048/236.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "九号创始人王野称不参与低水平价格竞争，智能电动车国内累计出货量超 1400 万台",
+    "url": "https://www.ithome.com/1/048/236.htm",
+    "date": "2026-12-27",
+    "summary": "IT之家 12 月 27 日消息，据界面新闻今日报道，九号公司在 2027 经销商大会上披露，其智能电动车国内累计出货量已超 1400 万台。九号公司联合创始人兼 CEO 王野表示， 下一阶段将不参与低水平价格竞争 ，加大电芯、电池包及扁线电机等核心技术的自研投入，加快九号和赛格威（SEGWAY）双品牌的海外市场拓展。 据官方公布信息，九号公司同日发布 N5 系列、2027 款 N3 等多款新品，首次展示第二代全栈自研平台，并推出覆盖…",
+    "categories": [],
+    "score": 51
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/048/212.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "国家统计局：1—11 月份全国规模以上工业企业实现利润总额 74548.5 亿元，同比增长 14.8%",
+    "url": "https://www.ithome.com/1/048/212.htm",
+    "date": "2026-12-27",
+    "summary": "IT之家 12 月 27 日消息，国家统计局今日公布数据，1—11 月份，全国规模以上工业企业实现利润总额 74548.5 亿元， 同比增长 14.8% 。 IT之家从报告获悉，1—11 月份，规模以上工业企业中，国有控股企业实现利润总额 22676.9 亿元，同比增长 12.1%；股份制企业实现利润总额 57958.6 亿元，增长 19.6%；外商及港澳台投资企业实现利润总额 16289.6 亿元，增长 0.6%；私营企业实现利润总…",
+    "categories": [],
+    "score": 51
+   }
+  ],
+  "total": 8,
+  "note": ""
+ },
+ "consensus": {
+  "available": true,
+  "intlSourcesUp": 6,
+  "cnSourcesUp": 7,
+  "topics": [
+   {
+    "id": "geopol",
+    "label": "地缘冲突",
+    "zhCount": 2,
+    "enCount": 1,
+    "zh": {
+     "key": "huanqiu:https://world.huanqiu.com/article/4UarQaMzuSo",
+     "sourceId": "huanqiu",
+     "sourceName": "环球网",
+     "short": "环球",
+     "region": "cn",
+     "kind": "media",
+     "weight": 56,
+     "title": "以色列总理否认计划从叙利亚缓冲区撤军",
+     "url": "https://world.huanqiu.com/article/4UarQaMzuSo",
+     "date": "2026-12-28",
+     "summary": "",
+     "categories": []
+    },
+    "intl": {
+     "key": "zaobao:https://www.zaobao.com.sg/news/world/story20261227-10208904",
+     "sourceId": "zaobao",
+     "sourceName": "联合早报",
+     "short": "早报",
+     "region": "intl",
+     "kind": "media",
+     "weight": 64,
+     "title": "以色列新政府首袭黎巴嫩真主党高层 击毙军事参谋长",
+     "url": "https://www.zaobao.com.sg/news/world/story20261227-10208904",
+     "date": "2026-12-28",
+     "summary": "",
+     "categories": []
+    },
+    "shared": [
+     "以色列"
+    ],
+    "zt": 0,
+    "et": 0,
+    "agree": true,
+    "strength": 70
+   }
+  ],
+  "note": "境外 6 个源、境内 7 个源同时覆盖；配对规则 = 同一议题 + 共享实体，语气按标题情绪词估算。",
+  "cnOnly": []
+ },
+ "health": [
+  {
+   "id": "dramx",
+   "name": "TrendForce 集邦咨询",
+   "region": "cn",
+   "kind": "tech",
+   "ok": true,
+   "count": 16,
+   "ms": 2453
+  },
+  {
+   "id": "gov-gwy",
+   "name": "中国政府网 · 国务院文件",
+   "region": "cn",
+   "kind": "official",
+   "ok": true,
+   "count": 40,
+   "ms": 1486
+  },
+  {
+   "id": "gov-yaowen",
+   "name": "中国政府网 · 要闻",
+   "region": "cn",
+   "kind": "official",
+   "ok": true,
+   "count": 40,
+   "ms": 1584
+  },
+  {
+   "id": "gov-zuixin",
+   "name": "中国政府网 · 最新政策",
+   "region": "cn",
+   "kind": "official",
+   "ok": true,
+   "count": 40,
+   "ms": 1717
+  },
+  {
+   "id": "guancha",
+   "name": "观察者网",
+   "region": "cn",
+   "kind": "media",
+   "ok": true,
+   "count": 30,
+   "ms": 1727
+  },
+  {
+   "id": "huanqiu",
+   "name": "环球网",
+   "region": "cn",
+   "kind": "media",
+   "ok": true,
+   "count": 30,
+   "ms": 947
+  },
+  {
+   "id": "ithome",
+   "name": "IT之家",
+   "region": "cn",
+   "kind": "tech",
+   "ok": true,
+   "count": 40,
+   "ms": 1616
+  },
+  {
+   "id": "qbitai",
+   "name": "量子位",
+   "region": "cn",
+   "kind": "tech",
+   "ok": true,
+   "count": 10,
+   "ms": 3003
+  },
+  {
+   "id": "sspai",
+   "name": "少数派",
+   "region": "cn",
+   "kind": "tech",
+   "ok": true,
+   "count": 10,
+   "ms": 1097
+  },
+  {
+   "id": "arxiv",
+   "name": "arXiv cs.AI",
+   "region": "intl",
+   "kind": "academic",
+   "ok": true,
+   "count": 15,
+   "ms": 99
+  },
+  {
+   "id": "bbc",
+   "name": "BBC World",
+   "region": "intl",
+   "kind": "media",
+   "ok": true,
+   "count": 26,
+   "ms": 101
+  },
+  {
+   "id": "bbc-tech",
+   "name": "BBC Technology",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 21,
+   "ms": 119
+  },
+  {
+   "id": "eetimes",
+   "name": "EE Times",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 10,
+   "ms": 235
+  },
+  {
+   "id": "hn",
+   "name": "Hacker News",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 20,
+   "ms": 11279
+  },
+  {
+   "id": "reuters",
+   "name": "Reuters",
+   "region": "intl",
+   "kind": "media",
+   "ok": false,
+   "count": 0,
+   "ms": 2797,
+   "error": "HTTP 404"
+  },
+  {
+   "id": "techcrunch",
+   "name": "TechCrunch",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 20,
+   "ms": 65
+  },
+  {
+   "id": "theverge",
+   "name": "The Verge",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 10,
+   "ms": 56
+  },
+  {
+   "id": "un-news",
+   "name": "联合国新闻（中文）",
+   "region": "intl",
+   "kind": "official",
+   "ok": true,
+   "count": 30,
+   "ms": 115
+  },
+  {
+   "id": "zaobao",
+   "name": "联合早报",
+   "region": "intl",
+   "kind": "media",
+   "ok": true,
+   "count": 19,
+   "ms": 339
+  }
+ ]
+}
