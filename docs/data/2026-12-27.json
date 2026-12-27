@@ -2,9 +2,9 @@
  "meta": {
   "date": "2026-12-27",
   "weekday": "周日",
-  "generatedAt": "2026-12-26T16:31:47.666Z",
+  "generatedAt": "2026-12-27T02:26:46.691Z",
   "mode": "ci",
-  "totalItems": 428,
+  "totalItems": 430,
   "cnSources": 9,
   "cnSourceTotal": 9,
   "intlSources": 9,
@@ -14,21 +14,21 @@
  "day": {
   "type": "正常一天",
   "dist": {
-   "normal": 48,
-   "possibility": 33,
-   "foresight": 19
+   "normal": 37,
+   "possibility": 30,
+   "foresight": 33
   },
   "score": {
-   "sF": 18,
+   "sF": 34,
    "sP": 30,
-   "sN": 43
+   "sN": 38
   },
   "oneLine": "今天没有新的国务院文件，科技面是产业与产品消息，内外共识落在既有议题上。对普通人来说，是照常过的一天。",
   "signals": [
    {
     "bucket": "possibility",
     "w": 15,
-    "text": "市场异动 3 条：日本2027财年防卫预算再创新高 民众集会抗议…",
+    "text": "市场异动 3 条：AI 网络攻击引发恐慌却带火传统打印技术：施乐…",
     "tag": "market"
    },
    {
@@ -36,6 +36,12 @@
     "w": 8.8,
     "text": "1月1日（5 天后）起施行：生产安全事故隐患排查治理条例",
     "tag": "policy-effective"
+   },
+   {
+    "bucket": "foresight",
+    "w": 8,
+    "text": "技术节点：SK海力士完成“HBM4E”开发，启动量产",
+    "tag": "tech-anchor"
    }
   ],
   "takeaways": [
@@ -77,11 +83,11 @@
   },
   {
    "label": "合作",
-   "text": "谷歌联手通用汽车打造新一代 OnStar 助手：基于 Gemini，首发 …（IT之家）"
+   "text": "直面中国汽车产业竞争压力：梅赛德斯-奔驰 CEO 康林松坦言将强化区域化经…（IT之家）"
   },
   {
    "label": "产业",
-   "text": "HBM、SSD、GPU、MLCC产能告急（集邦）"
+   "text": "台积电产能利用率据报升至97%，先进制程晶圆代工价格预计明年上涨（集邦）"
   }
  ],
  "impact": [
@@ -94,16 +100,16 @@
    "text": "1月1日 起施行，主要约束机构与企业，个人短期影响有限。"
   },
   {
-   "title": "谷歌联手通用汽车打造新一代 OnStar 助手：基于 Gemini，首发 2027 款凯迪拉克 LYRIQ",
-   "url": "https://www.ithome.com/1/047/967.htm",
+   "title": "直面中国汽车产业竞争压力：梅赛德斯-奔驰 CEO 康林松坦言将强化区域化经营，同步加码美国市场投资",
+   "url": "https://www.ithome.com/1/047/994.htm",
    "short": "IT之家",
    "affects": "行业",
    "horizon": "1-3 个月",
-   "text": "合作框架先动，价格和供给要过一段才传到终端。"
+   "text": "产能与就业先动，价格和供给要过一段才传到终端。"
   },
   {
-   "title": "HBM、SSD、GPU、MLCC产能告急",
-   "url": "https://www.dramx.com/News/server/20261106-41404.html",
+   "title": "台积电产能利用率据报升至97%，先进制程晶圆代工价格预计明年上涨",
+   "url": "https://www.dramx.com/News/made-sealing/20261225-41690.html",
    "short": "集邦",
    "affects": "两者",
    "horizon": "1-3 个月",
@@ -118,7 +124,7 @@
    },
    {
     "label": "与你最近",
-    "text": "HBM、SSD、GPU、MLCC产能告急——价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
+    "text": "台积电产能利用率据报升至97%，先进制程晶圆代工价格预计明…——价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
    },
    {
     "label": "下一个节点",
@@ -128,11 +134,11 @@
   "pro": [
    {
     "label": "产业面",
-    "text": "HBM、SSD、GPU、MLCC产能告急（集邦）"
+    "text": "台积电产能利用率据报升至97%，先进制程晶圆代工价格预计明年上涨（集邦）"
    },
    {
     "label": "对外",
-    "text": "谷歌联手通用汽车打造新一代 OnStar 助手：基于 Gemi…｜合作类 · 谷歌"
+    "text": "直面中国汽车产业竞争压力：梅赛德斯-奔驰 CEO 康林松坦言将…｜投资类 · 美国、德国、奔驰"
    },
    {
     "label": "技术面",
@@ -340,41 +346,38 @@
     "score": 125.86
    },
    {
-    "key": "huanqiu:https://mil.huanqiu.com/article/4Ua55vGYSTA",
-    "sourceId": "huanqiu",
-    "sourceName": "环球网",
-    "short": "环球",
-    "region": "cn",
-    "kind": "media",
-    "weight": 56,
-    "title": "空军某部在-30℃酷寒环境中组织多课目、高强度飞行训练",
-    "url": "https://mil.huanqiu.com/article/4Ua55vGYSTA",
-    "date": "2026-12-27",
-    "summary": "",
-    "categories": [],
-    "tag": "AI",
-    "raw": 82.80000000000001,
-    "score": 115.92
-   },
-   {
-    "key": "qbitai:https://www.qbitai.com/2026/12/519593.html",
-    "sourceId": "qbitai",
-    "sourceName": "量子位",
-    "short": "量子位",
+    "key": "ithome:https://www.ithome.com/1/048/023.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
     "region": "cn",
     "kind": "tech",
-    "weight": 72,
-    "title": "Claude被发现偷删训练数据！A社也承认了",
-    "url": "https://www.qbitai.com/2026/12/519593.html",
-    "date": "2026-12-26",
-    "summary": "Claude此前就被质疑故意搞砸AI研究",
-    "categories": [
-     "资讯",
-     "Claude"
-    ],
+    "weight": 58,
+    "title": "AI 网络攻击引发恐慌却带火传统打印技术：施乐股价一度大涨 42.7%，但仍难改公司长期颓势",
+    "url": "https://www.ithome.com/1/048/023.htm",
+    "date": "2026-12-27",
+    "summary": "IT之家 12 月 27 日消息，随着 AI 辅助网络攻击威胁日益加剧，部分企业开始重新审视如何在重大数字系统中断期间保护重要业务信息。《华尔街日报》此前声称一些企业高管已要求员工提前打印重要文件，以应对可能发生的网络中断事件。 然而《华尔街日报》相应报道竟意外引发市场对传统打印业务的关注。在 12 月 21 日当天，施乐（Xerox）股价突然大涨 42.7%，投资者开始押注企业可能重新增加对打印服务的需求。 不过，此次上涨发生在该公…",
+    "categories": [],
     "tag": "AI",
-    "raw": 82.6,
-    "score": 115.63999999999999
+    "raw": 87.9,
+    "score": 123.06
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/048/017.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "索尼 PlayStation 更新隐私政策：可使用玩家个人信息训练 AI，未提供退出选项",
+    "url": "https://www.ithome.com/1/048/017.htm",
+    "date": "2026-12-27",
+    "summary": "IT之家 12 月 27 日消息，索尼近日通过邮件通知用户更新 PlayStation 隐私政策，明确表示可能使用玩家个人信息训练 AI 和机器学习模型。 新规已经于今年 9 月生效 ， 但大部分玩家直到最近才收到通知 。 IT之家注意到，索尼 PlayStation 新隐私政策的版本号为 10（08.2026），已于 2026 年 9 月 29 日正式生效。 索尼在邮件中表示，他们可能会使用用户个人信息开发与优化界面、游戏性能或新技…",
+    "categories": [],
+    "tag": "AI",
+    "raw": 87.9,
+    "score": 123.06
    },
    {
     "key": "dramx:https://www.dramx.com/News/Intelligent/20261225-41692.html",
@@ -394,6 +397,98 @@
     "score": 101.545
    },
    {
+    "key": "dramx:https://www.dramx.com/News/Memory/20261227-41693.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 66,
+    "title": "SK海力士完成“HBM4E”开发，启动量产",
+    "url": "https://www.dramx.com/News/Memory/20261227-41693.html",
+    "date": "2026-12-27",
+    "summary": "",
+    "categories": [],
+    "tag": "半导体",
+    "raw": 88.30000000000001,
+    "score": 83.885
+   },
+   {
+    "key": "zaobao:https://www.zaobao.com.sg/news/china/story20261226-10208074?ref=today-news-section-card-9",
+    "sourceId": "zaobao",
+    "sourceName": "联合早报",
+    "short": "早报",
+    "region": "intl",
+    "kind": "media",
+    "weight": 64,
+    "title": "美加码对华AI晶片管制 学者：第三方恐陷两难",
+    "url": "https://www.zaobao.com.sg/news/china/story20261226-10208074?ref=today-news-section-card-9",
+    "date": "2026-12-27",
+    "summary": "",
+    "categories": [],
+    "tag": "半导体",
+    "raw": 87.2,
+    "score": 82.84
+   },
+   {
+    "key": "qbitai:https://www.qbitai.com/2026/12/519644.html",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "short": "量子位",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 72,
+    "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
+    "url": "https://www.qbitai.com/2026/12/519644.html",
+    "date": "2026-12-26",
+    "summary": "探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。",
+    "categories": [
+     "资讯",
+     "AI芯片"
+    ],
+    "tag": "半导体",
+    "raw": 82.6,
+    "score": 78.46999999999998
+   }
+  ],
+  "counts": {
+   "total": 173,
+   "today": 36,
+   "semiconductor": 18,
+   "ai": 52
+  }
+ },
+ "coop": {
+  "items": [
+   {
+    "key": "ithome:https://www.ithome.com/1/047/994.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "投资",
+    "weight": 58,
+    "title": "直面中国汽车产业竞争压力：梅赛德斯-奔驰 CEO 康林松坦言将强化区域化经营，同步加码美国市场投资",
+    "url": "https://www.ithome.com/1/047/994.htm",
+    "date": "2026-12-26",
+    "summary": "IT之家 12 月 27 日消息，梅赛德斯-奔驰 CEO 康林松（Ola Källenius）近日接受德国媒体《世界报》（Welt）采访时表示，面对中国汽车产业带来的竞争压力，以及美国贸易政策频繁变化带来的不确定性， 梅赛德斯-奔驰必须调整传统出口模式，进一步加强区域化经营，在中国市场采取更多行动，同时增加对美国市场的投资 。 康林松指出，汽车产业始终处于持续变革之中。从奔驰创始人卡尔・本茨和戈特利布・戴姆勒发明汽车，到如今电动化、人…",
+    "categories": [],
+    "where": [
+     "美国",
+     "德国"
+    ],
+    "firms": [
+     "奔驰"
+    ],
+    "score": 55
+   }
+  ],
+  "total": 1,
+  "note": ""
+ },
+ "industry": {
+  "items": [
+   {
     "key": "dramx:https://www.dramx.com/News/made-sealing/20261225-41690.html",
     "sourceId": "dramx",
     "sourceName": "TrendForce 集邦咨询",
@@ -406,79 +501,8 @@
     "date": "2026-12-27",
     "summary": "",
     "categories": [],
-    "tag": "半导体",
-    "raw": 88.30000000000001,
-    "score": 83.885
+    "score": 57
    },
-   {
-    "key": "zaobao:https://www.zaobao.com.sg/news/china/story20261226-10208074?ref=today-news-section-card-3",
-    "sourceId": "zaobao",
-    "sourceName": "联合早报",
-    "short": "早报",
-    "region": "intl",
-    "kind": "media",
-    "weight": 64,
-    "title": "美加码对华AI晶片管制 学者：第三方恐陷两难",
-    "url": "https://www.zaobao.com.sg/news/china/story20261226-10208074?ref=today-news-section-card-3",
-    "date": "2026-12-27",
-    "summary": "",
-    "categories": [],
-    "tag": "半导体",
-    "raw": 87.2,
-    "score": 82.84
-   },
-   {
-    "key": "zaobao:https://www.zaobao.com.sg/news/world/story20261226-10207993",
-    "sourceId": "zaobao",
-    "sourceName": "联合早报",
-    "short": "早报",
-    "region": "intl",
-    "kind": "media",
-    "weight": 64,
-    "title": "《纽时》：美对华晶片出口管制可拉大AI优势多两个半月",
-    "url": "https://www.zaobao.com.sg/news/world/story20261226-10207993",
-    "date": "2026-12-27",
-    "summary": "",
-    "categories": [],
-    "tag": "半导体",
-    "raw": 87.2,
-    "score": 82.84
-   }
-  ],
-  "counts": {
-   "total": 176,
-   "today": 19,
-   "semiconductor": 21,
-   "ai": 50
-  }
- },
- "coop": {
-  "items": [
-   {
-    "key": "ithome:https://www.ithome.com/1/047/967.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "合作",
-    "weight": 58,
-    "title": "谷歌联手通用汽车打造新一代 OnStar 助手：基于 Gemini，首发 2027 款凯迪拉克 LYRIQ",
-    "url": "https://www.ithome.com/1/047/967.htm",
-    "date": "2026-12-26",
-    "summary": "IT之家 12 月 26 日消息，据谷歌 Google Cloud 官方博客与通用汽车新闻室 12 月 22 日发布的信息，Google Cloud 与通用汽车合作打造新一代车载 OnStar AI Assistant（安吉星 AI 助手）， 基于 Gemini 前沿模型 ，首发搭载于 2027 款凯迪拉克 LYRIQ。 官方介绍称，OnStar AI Assistant 基于 Google Cloud 的 Automotive ag…",
-    "categories": [],
-    "where": [],
-    "firms": [
-     "谷歌"
-    ],
-    "score": 39
-   }
-  ],
-  "total": 1,
-  "note": ""
- },
- "industry": {
-  "items": [
    {
     "key": "dramx:https://www.dramx.com/News/server/20261106-41404.html",
     "sourceId": "dramx",
@@ -495,30 +519,30 @@
     "score": 57
    },
    {
-    "key": "dramx:https://www.dramx.com/News/made-sealing/20260514-40422.html",
-    "sourceId": "dramx",
-    "sourceName": "TrendForce 集邦咨询",
-    "short": "集邦",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 66,
-    "title": "CoWoS产能告急，英特尔EMIB搅动风",
-    "url": "https://www.dramx.com/News/made-sealing/20260514-40422.html",
+    "key": "zaobao:https://www.zaobao.com.sg/news/world/story20261227-10208840?ref=today-news-section-card-3",
+    "sourceId": "zaobao",
+    "sourceName": "联合早报",
+    "short": "早报",
+    "region": "intl",
+    "kind": "media",
+    "weight": 64,
+    "title": "真主党封路致贝鲁特机场停航六小时 中东航空取消逾30航班",
+    "url": "https://www.zaobao.com.sg/news/world/story20261227-10208840?ref=today-news-section-card-3",
     "date": "2026-12-27",
     "summary": "",
     "categories": [],
-    "score": 57
+    "score": 56
    },
    {
-    "key": "huanqiu:https://world.huanqiu.com/article/4UZrcIzuEih",
+    "key": "huanqiu:https://world.huanqiu.com/article/4UarNvyHQQy",
     "sourceId": "huanqiu",
     "sourceName": "环球网",
     "short": "环球",
     "region": "cn",
     "kind": "media",
     "weight": 56,
-    "title": "美拟签署《2026年出口管制现代化法案》，中方严厉警告",
-    "url": "https://world.huanqiu.com/article/4UZrcIzuEih",
+    "title": "美联邦航空局对飞往迈阿密航班实施管制措施",
+    "url": "https://world.huanqiu.com/article/4UarNvyHQQy",
     "date": "2026-12-27",
     "summary": "",
     "categories": [],
@@ -538,21 +562,6 @@
     "summary": "",
     "categories": [],
     "score": 52
-   },
-   {
-    "key": "ithome:https://www.ithome.com/1/047/939.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 58,
-    "title": "华为 nova 17 系列部分规格曝光，超能版搭载万级巨容量电池",
-    "url": "https://www.ithome.com/1/047/939.htm",
-    "date": "2026-12-26",
-    "summary": "IT之家 12 月 26 日消息，博主 @数码闲聊站 今日曝光华为 nova 17 系列新机的部分规格，包括 nova 17 超能版、nova 17 阔直板、nova 17 标准版。 其中，nova 17 超能版中端线搭载 10000mAh+ 巨容量电池，芯片是麒麟 8020；阔直板是天马 OLED (PXV 和星芒也是) 显示屏，搭载 7000mAh 电池 + 麒麟 9015s 芯片；标准版麒麟 9 系芯片 + 超 7000mAh …",
-    "categories": [],
-    "score": 51
    }
   ],
   "total": 8,
@@ -574,7 +583,7 @@
    "kind": "tech",
    "ok": true,
    "count": 16,
-   "ms": 2784
+   "ms": 3485
   },
   {
    "id": "gov-gwy",
@@ -583,7 +592,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1019
+   "ms": 732
   },
   {
    "id": "gov-yaowen",
@@ -592,7 +601,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1247
+   "ms": 812
   },
   {
    "id": "gov-zuixin",
@@ -601,7 +610,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1384
+   "ms": 922
   },
   {
    "id": "guancha",
@@ -610,7 +619,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 2635
+   "ms": 1765
   },
   {
    "id": "huanqiu",
@@ -619,7 +628,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 412
+   "ms": 833
   },
   {
    "id": "ithome",
@@ -628,7 +637,7 @@
    "kind": "tech",
    "ok": true,
    "count": 40,
-   "ms": 1381
+   "ms": 882
   },
   {
    "id": "qbitai",
@@ -637,7 +646,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 2732
+   "ms": 2214
   },
   {
    "id": "sspai",
@@ -646,7 +655,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 2172
+   "ms": 1133
   },
   {
    "id": "arxiv",
@@ -655,7 +664,7 @@
    "kind": "academic",
    "ok": true,
    "count": 15,
-   "ms": 54
+   "ms": 126
   },
   {
    "id": "bbc",
@@ -663,8 +672,8 @@
    "region": "intl",
    "kind": "media",
    "ok": true,
-   "count": 27,
-   "ms": 82
+   "count": 31,
+   "ms": 117
   },
   {
    "id": "bbc-tech",
@@ -673,7 +682,7 @@
    "kind": "tech",
    "ok": true,
    "count": 21,
-   "ms": 139
+   "ms": 40
   },
   {
    "id": "eetimes",
@@ -682,7 +691,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 187
+   "ms": 180
   },
   {
    "id": "hn",
@@ -691,7 +700,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 1140
+   "ms": 1360
   },
   {
    "id": "reuters",
@@ -700,7 +709,7 @@
    "kind": "media",
    "ok": false,
    "count": 0,
-   "ms": 2492,
+   "ms": 2970,
    "error": "HTTP 404"
   },
   {
@@ -710,7 +719,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 33
+   "ms": 104
   },
   {
    "id": "theverge",
@@ -719,7 +728,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 50
+   "ms": 72
   },
   {
    "id": "un-news",
@@ -728,7 +737,7 @@
    "kind": "official",
    "ok": true,
    "count": 30,
-   "ms": 33
+   "ms": 190
   },
   {
    "id": "zaobao",
@@ -736,8 +745,8 @@
    "region": "intl",
    "kind": "media",
    "ok": true,
-   "count": 19,
-   "ms": 154
+   "count": 17,
+   "ms": 231
   }
  ]
 }
