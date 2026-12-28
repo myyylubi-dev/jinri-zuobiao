@@ -2,9 +2,9 @@
  "meta": {
   "date": "2026-12-28",
   "weekday": "周一",
-  "generatedAt": "2026-12-27T17:01:50.030Z",
+  "generatedAt": "2026-12-28T02:46:19.780Z",
   "mode": "ci",
-  "totalItems": 427,
+  "totalItems": 426,
   "cnSources": 9,
   "cnSourceTotal": 9,
   "intlSources": 9,
@@ -45,16 +45,16 @@
    },
    {
     "label": "科技",
-    "text": "值得记一笔：训练负载65%、万模适配完成！摩尔线程MTT S5000支撑北京移…（集邦）。"
+    "text": "值得记一笔：Indian courts have more than 50 m…（BBC Tech）。"
    },
    {
     "label": "内外",
-    "text": "同一件事两边都在说：地缘冲突。境内 2 条、境外 1 条，语气基本同向。"
+    "text": "同一件事两边都在说：全球贸易。境内 2 条、境外 2 条，语气基本同向。"
    }
   ],
   "actions": [
    "1月1日（4 天后）起《生产安全事故隐患排查治理条例》施行，涉及你的部分提前看原文。",
-   "科技面值得跟进：训练负载65%、万模适配完成！摩尔线程MTT S500…。"
+   "科技面值得跟进：Indian courts have more tha…。"
   ],
   "upcoming": [
    {
@@ -73,15 +73,15 @@
   },
   {
    "label": "科技",
-   "text": "训练负载65%、万模适配完成！摩尔线程MTT S5000支撑北京移动千卡级…（集邦）"
+   "text": "Indian courts have more than 50 milli…（BBC Tech）"
   },
   {
    "label": "产业",
-   "text": "台积电产能利用率据报升至97%，先进制程晶圆代工价格预计明年上涨（集邦）"
+   "text": "“7 英寸大阔”：荣耀 X90Pro Max 手机搭载 13500mAh …（IT之家）"
   },
   {
    "label": "内外",
-   "text": "地缘冲突：境内 2 条 / 境外 1 条，语气同向"
+   "text": "全球贸易：境内 2 条 / 境外 2 条，语气同向"
   }
  ],
  "impact": [
@@ -94,17 +94,17 @@
    "text": "1月1日 起施行，主要约束机构与企业，个人短期影响有限。"
   },
   {
-   "title": "台积电产能利用率据报升至97%，先进制程晶圆代工价格预计明年上涨",
-   "url": "https://www.dramx.com/News/made-sealing/20261225-41690.html",
+   "title": "HBM、SSD、GPU、MLCC产能告急",
+   "url": "https://www.dramx.com/News/server/20261106-41404.html",
    "short": "集邦",
    "affects": "两者",
    "horizon": "1-3 个月",
    "text": "价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
   },
   {
-   "title": "训练负载65%、万模适配完成！摩尔线程MTT S5000支撑北京移动千卡级“京芯”智算中心投运",
-   "url": "https://www.dramx.com/News/AI/20261227-41694.html",
-   "short": "集邦",
+   "title": "Indian courts have more than 50 million pending cases - can AI help?",
+   "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+   "short": "BBC Tech",
    "affects": "行业",
    "horizon": "明年",
    "text": "技术侧的变化不会立刻改变你的选择，但会影响明年的价格与供给。"
@@ -118,7 +118,7 @@
    },
    {
     "label": "与你最近",
-    "text": "台积电产能利用率据报升至97%，先进制程晶圆代工价格预计明…——价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
+    "text": "HBM、SSD、GPU、MLCC产能告急——价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
    },
    {
     "label": "下一个节点",
@@ -128,11 +128,11 @@
   "pro": [
    {
     "label": "产业面",
-    "text": "台积电产能利用率据报升至97%，先进制程晶圆代工价格预计明年上涨（集邦）"
+    "text": "“7 英寸大阔”：荣耀 X90Pro Max 手机搭载 135…（IT之家）"
    },
    {
     "label": "技术面",
-    "text": "训练负载65%、万模适配完成！摩尔线程MTT S5000支撑北…（AI）"
+    "text": "Indian courts have more than 50…（AI）"
    },
    {
     "label": "要盯的数",
@@ -141,9 +141,9 @@
   ]
  },
  "gov": {
-  "headline": "今天国务院层面无新增文件；最近一次文件是 4 天前（12月24日）",
+  "headline": "今天国务院层面无新增文件，政府网要闻 1 条；最近一次文件是 4 天前（12月24日）",
   "todayCount": 0,
-  "newsCount": 0,
+  "newsCount": 1,
   "weekCount": 2,
   "items": [
    {
@@ -217,6 +217,24 @@
     "effectiveAt": "2027-01-01",
     "excerpt": "国务院第102次常务会议通过，现予公布，自2027年1月1日起施行。",
     "org": "国务院令"
+   },
+   {
+    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7089795.htm",
+    "sourceId": "gov-yaowen",
+    "sourceName": "中国政府网 · 要闻",
+    "short": "要闻",
+    "region": "cn",
+    "kind": "official",
+    "weight": 90,
+    "title": "总书记的人民情怀 | “促进民营经济健康发展、高质量发展”",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089795.htm",
+    "date": "2026-12-28",
+    "summary": "",
+    "categories": [],
+    "docNumber": "",
+    "effectiveAt": "",
+    "excerpt": "现代化的生力军，是高质量发展的重要基础。日前，习近平总书记出席中央经济工作会议并发表重要讲话。会议提出“支持民营企业参与国家重大项目”“开展民营经济发展环境优化行动”，将进一步激发民营经济生机活力。",
+    "org": "要闻"
    }
   ],
   "recent": [
@@ -323,6 +341,40 @@
  "tech": {
   "items": [
    {
+    "key": "bbc-tech:https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+    "sourceId": "bbc-tech",
+    "sourceName": "BBC Technology",
+    "short": "BBC Tech",
+    "region": "intl",
+    "kind": "tech",
+    "weight": 78,
+    "title": "Indian courts have more than 50 million pending cases - can AI help?",
+    "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-28",
+    "summary": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
+    "categories": [],
+    "tag": "AI",
+    "raw": 98.9,
+    "score": 138.46
+   },
+   {
+    "key": "bbc:https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+    "sourceId": "bbc",
+    "sourceName": "BBC World",
+    "short": "BBC",
+    "region": "intl",
+    "kind": "media",
+    "weight": 82,
+    "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+    "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-27",
+    "summary": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+    "categories": [],
+    "tag": "AI",
+    "raw": 92.1,
+    "score": 128.94
+   },
+   {
     "key": "dramx:https://www.dramx.com/News/AI/20261227-41694.html",
     "sourceId": "dramx",
     "sourceName": "TrendForce 集邦咨询",
@@ -338,54 +390,6 @@
     "tag": "AI",
     "raw": 88.30000000000001,
     "score": 123.62
-   },
-   {
-    "key": "zaobao:https://www.zaobao.com.sg/news/china/story20261227-10210007?ref=today-news-section-card-11",
-    "sourceId": "zaobao",
-    "sourceName": "联合早报",
-    "short": "早报",
-    "region": "intl",
-    "kind": "media",
-    "weight": 64,
-    "title": "消息：黑客用AI攻击逾50家中国第三方支付机构",
-    "url": "https://www.zaobao.com.sg/news/china/story20261227-10210007?ref=today-news-section-card-11",
-    "date": "2026-12-28",
-    "summary": "",
-    "categories": [],
-    "tag": "AI",
-    "raw": 87.2,
-    "score": 122.08
-   },
-   {
-    "key": "techcrunch:https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-    "sourceId": "techcrunch",
-    "sourceName": "TechCrunch",
-    "short": "TC",
-    "region": "intl",
-    "kind": "tech",
-    "weight": 68,
-    "title": "Asia-Pacific ends 2026 on high cyber alert",
-    "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-    "date": "2026-12-27",
-    "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
-    "categories": [
-     "Security",
-     "AI",
-     "Japan",
-     "security",
-     "security threats",
-     "Australia",
-     "China",
-     "Singapore",
-     "south korea",
-     "cybersecurity",
-     "asia pacific",
-     "Security Breach",
-     "AI cybersecurity tools"
-    ],
-    "tag": "AI",
-    "raw": 84.4,
-    "score": 118.16
    },
    {
     "key": "dramx:https://www.dramx.com/News/Intelligent/20261225-41692.html",
@@ -405,62 +409,65 @@
     "score": 101.545
    },
    {
-    "key": "zaobao:https://www.zaobao.com.sg/news/singapore/story20261227-10172294?ref=today-news-section-card-4",
-    "sourceId": "zaobao",
-    "sourceName": "联合早报",
-    "short": "早报",
-    "region": "intl",
-    "kind": "media",
-    "weight": 64,
-    "title": "花1万1500元升级全自动驾驶功能 车主苦等近五年获判全额退款",
-    "url": "https://www.zaobao.com.sg/news/singapore/story20261227-10172294?ref=today-news-section-card-4",
+    "key": "ithome:https://www.ithome.com/1/048/292.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "贾跃亭：法拉第未来 CES 2027 将首秀“杀手级”机器狗新品，FF Robotics 机器人新工厂启动试生产",
+    "url": "https://www.ithome.com/1/048/292.htm",
     "date": "2026-12-28",
-    "summary": "",
+    "summary": "IT之家 12 月 28 日消息，贾跃亭今天（12 月 28 日）发布了 FFR 周报第 87 期，预告将于美西时间 2027 年 1 月 4 日下午 2 点举办 FF Robotics CES 2027“四核全智”机器人生态发布会，围绕 2027 年上半年三大核心战略带来三大重磅发布。 贾跃亭表示，打头阵的是 Built in USA 机器人世界 3.0 及首款 BIU 版“杀手级”新品首秀， 其声称“这款酝酿已久的新品将以‘两倍担…",
     "categories": [],
     "tag": "前沿",
-    "raw": 87.2,
-    "score": 100.28
+    "raw": 87.9,
+    "score": 101.085
    },
    {
-    "key": "ithome:https://www.ithome.com/1/048/225.htm",
+    "key": "qbitai:https://www.qbitai.com/2026/12/519737.html",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "short": "量子位",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 72,
+    "title": "旧时代密码告危，量子计算创业投资已经抢起来了",
+    "url": "https://www.qbitai.com/2026/12/519737.html",
+    "date": "2026-12-26",
+    "summary": "一场AI之外的创业潮，已悄然展开",
+    "categories": [
+     "资讯",
+     "密码学"
+    ],
+    "tag": "前沿",
+    "raw": 73.6,
+    "score": 84.63999999999999
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/048/317.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "比亚迪杨冬生：在售 L3 架构车型尚未获得相关公告，未来不能通过 OTA 升级获得 L3 功能",
-    "url": "https://www.ithome.com/1/048/225.htm",
-    "date": "2026-12-27",
-    "summary": "IT之家 12 月 27 日消息，比亚迪智能化发布会今晚举行，比亚迪集团高级副总裁、汽车新技术研究院院长杨冬生表示，面向消费者的 L3 自动驾驶功能落地，还需要等待相关法规和配套体系完善。 他提到，智能网联汽车自动驾驶系统安全要求将于 2027 年 7 月 1 日实施，届时车企可开展产品合规测试。但公告准入、车辆上牌及道路通行仍涉及道路交通安全法、地方通行法规和保险体系等配套建设，预计到 2028 年才能全面准备到位。 他认为，当下销…",
+    "title": "全球最大 NOR 闪存制造商华邦遭遇网络安全事故，部分信息系统被未经授权访问",
+    "url": "https://www.ithome.com/1/048/317.htm",
+    "date": "2026-12-28",
+    "summary": "IT之家 12 月 28 日消息，中国台湾地区半导体企业华邦电子 (Winbond) 今日发布情况说明，表示该企业于昨日发现 公司部分信息系统被不明人士未经授权访问 。 IT之家注意到，华邦电子业务横跨存储半导体和逻辑半导体两大板块。其中在存储半导体方面， 该企业是全球最大的 NOR 闪存制造商 。 华邦在发现信息系统异常后，立即启动应急程序，对受影响系统采取必要的隔离、防护和访问控制措施，并进行事件调查和信息安全鉴别，以防止影响范围…",
     "categories": [],
-    "tag": "前沿",
-    "raw": 78.9,
-    "score": 90.735
-   },
-   {
-    "key": "ithome:https://www.ithome.com/1/048/224.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 58,
-    "title": "比亚迪：面向消费者的 L3 有望 2028 年公告上牌",
-    "url": "https://www.ithome.com/1/048/224.htm",
-    "date": "2026-12-27",
-    "summary": "IT之家 12 月 27 日消息，比亚迪智能化发布会今晚举行，官方预告面向消费者的 L3 有望 2028 年公告上牌。 具体节点如下： 2027 年 7 月 1 日，国家标准《智能网联汽车自动驾驶系统安全要求》 预计 2028 年，法律法规《道路交通安全法》《道交法实施条例》 试点中，产品准入管理，L3 产品公告审查实施 预计 2028 年，上路通行保障，自动驾驶交强险 IT之家注意到，在 2026 地平线技术生态大会上，比亚迪集团高…",
-    "categories": [],
-    "tag": "前沿",
-    "raw": 78.9,
-    "score": 90.735
+    "tag": "半导体",
+    "raw": 87.9,
+    "score": 83.505
    }
   ],
   "counts": {
-   "total": 175,
-   "today": 18,
+   "total": 179,
+   "today": 69,
    "semiconductor": 22,
-   "ai": 55
+   "ai": 56
   }
  },
  "coop": {
@@ -471,19 +478,34 @@
  "industry": {
   "items": [
    {
-    "key": "dramx:https://www.dramx.com/News/made-sealing/20261225-41690.html",
-    "sourceId": "dramx",
-    "sourceName": "TrendForce 集邦咨询",
-    "short": "集邦",
+    "key": "ithome:https://www.ithome.com/1/048/309.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
     "region": "cn",
     "kind": "tech",
-    "weight": 66,
-    "title": "台积电产能利用率据报升至97%，先进制程晶圆代工价格预计明年上涨",
-    "url": "https://www.dramx.com/News/made-sealing/20261225-41690.html",
+    "weight": 58,
+    "title": "“7 英寸大阔”：荣耀 X90Pro Max 手机搭载 13500mAh 青海湖电池",
+    "url": "https://www.ithome.com/1/048/309.htm",
     "date": "2026-12-28",
-    "summary": "",
+    "summary": "IT之家 12 月 28 日消息，荣耀官方今天宣布，荣耀 X90 Pro Max 手机将搭载 13500mAh 青海湖电池，号称“行业最大”。该机形态为“7 英寸大阔”， 1 月 4 日发布 。 IT之家注意到，根据官方此前预热，荣耀 X90 Pro Max 手机拥有全新配色，包括年年有鱼、月影白和幻夜黑。官方表示，新配色升级微透镜悬浮成像工艺，可以让掌中锦鲤光随影动，栩栩如生。 根据荣耀官方说法，这款新机是“史上最强荣耀 X 系列”…",
     "categories": [],
-    "score": 57
+    "score": 59
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/048/298.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "首个年销量破 100 万新势力：零跑汽车官宣提前达成百万年销目标，单价 10 万以上产品占比超 7 成",
+    "url": "https://www.ithome.com/1/048/298.htm",
+    "date": "2026-12-28",
+    "summary": "IT之家 12 月 28 日消息，零跑汽车今日发布长文，宣布今年总交付量达到 100 万辆。数据显示，其中单价 10 万以上产品占比超 7 成。 这是零跑年销量首次突破 100 万辆 ，零跑也是目前首个年销量超过 100 万辆的新势力车企。 据IT之家此前报道，本月初，零跑汽车公布 11 月全球交付成绩：达 111823 台，同比增长 59%，实现连续 5 个月月销超 10 万台；稳居新势力领先位置，并位居中国新能源品牌前三、全球新能…",
+    "categories": [],
+    "score": 59
    },
    {
     "key": "dramx:https://www.dramx.com/News/server/20261106-41404.html",
@@ -501,52 +523,37 @@
     "score": 57
    },
    {
-    "key": "huanqiu:https://finance.huanqiu.com/article/4UZIdVtfiou",
-    "sourceId": "huanqiu",
-    "sourceName": "环球网",
-    "short": "环球",
+    "key": "dramx:https://www.dramx.com/News/made-sealing/20260514-40422.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
     "region": "cn",
-    "kind": "media",
-    "weight": 56,
-    "title": "商务部：明年将进一步优化消费品以旧换新实施机制",
-    "url": "https://finance.huanqiu.com/article/4UZIdVtfiou",
+    "kind": "tech",
+    "weight": 66,
+    "title": "CoWoS产能告急，英特尔EMIB搅动风",
+    "url": "https://www.dramx.com/News/made-sealing/20260514-40422.html",
     "date": "2026-12-28",
     "summary": "",
     "categories": [],
-    "score": 52
+    "score": 57
    },
    {
-    "key": "ithome:https://www.ithome.com/1/048/236.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 58,
-    "title": "九号创始人王野称不参与低水平价格竞争，智能电动车国内累计出货量超 1400 万台",
-    "url": "https://www.ithome.com/1/048/236.htm",
-    "date": "2026-12-27",
-    "summary": "IT之家 12 月 27 日消息，据界面新闻今日报道，九号公司在 2027 经销商大会上披露，其智能电动车国内累计出货量已超 1400 万台。九号公司联合创始人兼 CEO 王野表示， 下一阶段将不参与低水平价格竞争 ，加大电芯、电池包及扁线电机等核心技术的自研投入，加快九号和赛格威（SEGWAY）双品牌的海外市场拓展。 据官方公布信息，九号公司同日发布 N5 系列、2027 款 N3 等多款新品，首次展示第二代全栈自研平台，并推出覆盖…",
+    "key": "zaobao:https://www.zaobao.com.sg/news/world/story20261228-10211799?ref=today-news-section-card-5",
+    "sourceId": "zaobao",
+    "sourceName": "联合早报",
+    "short": "早报",
+    "region": "intl",
+    "kind": "media",
+    "weight": 64,
+    "title": "特朗普改口称不签署晶片出口管制法案 警告或引爆第三次世界大战",
+    "url": "https://www.zaobao.com.sg/news/world/story20261228-10211799?ref=today-news-section-card-5",
+    "date": "2026-12-28",
+    "summary": "",
     "categories": [],
-    "score": 51
-   },
-   {
-    "key": "ithome:https://www.ithome.com/1/048/212.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 58,
-    "title": "国家统计局：1—11 月份全国规模以上工业企业实现利润总额 74548.5 亿元，同比增长 14.8%",
-    "url": "https://www.ithome.com/1/048/212.htm",
-    "date": "2026-12-27",
-    "summary": "IT之家 12 月 27 日消息，国家统计局今日公布数据，1—11 月份，全国规模以上工业企业实现利润总额 74548.5 亿元， 同比增长 14.8% 。 IT之家从报告获悉，1—11 月份，规模以上工业企业中，国有控股企业实现利润总额 22676.9 亿元，同比增长 12.1%；股份制企业实现利润总额 57958.6 亿元，增长 19.6%；外商及港澳台投资企业实现利润总额 16289.6 亿元，增长 0.6%；私营企业实现利润总…",
-    "categories": [],
-    "score": 51
+    "score": 56
    }
   ],
-  "total": 8,
+  "total": 11,
   "note": ""
  },
  "consensus": {
@@ -555,45 +562,45 @@
   "cnSourcesUp": 7,
   "topics": [
    {
-    "id": "geopol",
-    "label": "地缘冲突",
+    "id": "trade",
+    "label": "全球贸易",
     "zhCount": 2,
-    "enCount": 1,
+    "enCount": 2,
     "zh": {
-     "key": "huanqiu:https://world.huanqiu.com/article/4UarQaMzuSo",
-     "sourceId": "huanqiu",
-     "sourceName": "环球网",
-     "short": "环球",
+     "key": "ithome:https://www.ithome.com/1/048/283.htm",
+     "sourceId": "ithome",
+     "sourceName": "IT之家",
+     "short": "IT之家",
      "region": "cn",
-     "kind": "media",
-     "weight": 56,
-     "title": "以色列总理否认计划从叙利亚缓冲区撤军",
-     "url": "https://world.huanqiu.com/article/4UarQaMzuSo",
+     "kind": "tech",
+     "weight": 58,
+     "title": "特朗普：我不会签署《出口管制现代化法案》，因为它严重损害中美关系",
+     "url": "https://www.ithome.com/1/048/283.htm",
      "date": "2026-12-28",
-     "summary": "",
+     "summary": "IT之家 12 月 28 日消息，美国总统唐纳德 · 特朗普今日在 X 平台发文称， 他不会签署《2026 年出口管制现代化法案》 （IT之家注：Export Controls Modernization Act of 2026）。 特朗普表示， 他不签署该法案的理由是“它没有必要，且会严重损害中美关系” 。该法案对美国农民造成的伤害，将超过以往提出的任何一项立法。原本那些农产品采购订单的规模，足以改变美国中部腹地的面貌。 特朗普在文…",
      "categories": []
     },
     "intl": {
-     "key": "zaobao:https://www.zaobao.com.sg/news/world/story20261227-10208904",
+     "key": "zaobao:https://www.zaobao.com.sg/news/world/story20261228-10211799?ref=today-news-section-card-5",
      "sourceId": "zaobao",
      "sourceName": "联合早报",
      "short": "早报",
      "region": "intl",
      "kind": "media",
      "weight": 64,
-     "title": "以色列新政府首袭黎巴嫩真主党高层 击毙军事参谋长",
-     "url": "https://www.zaobao.com.sg/news/world/story20261227-10208904",
+     "title": "特朗普改口称不签署晶片出口管制法案 警告或引爆第三次世界大战",
+     "url": "https://www.zaobao.com.sg/news/world/story20261228-10211799?ref=today-news-section-card-5",
      "date": "2026-12-28",
      "summary": "",
      "categories": []
     },
     "shared": [
-     "以色列"
+     "特朗普"
     ],
-    "zt": 0,
+    "zt": 1,
     "et": 0,
     "agree": true,
-    "strength": 70
+    "strength": 76
    }
   ],
   "note": "境外 6 个源、境内 7 个源同时覆盖；配对规则 = 同一议题 + 共享实体，语气按标题情绪词估算。",
@@ -607,7 +614,7 @@
    "kind": "tech",
    "ok": true,
    "count": 16,
-   "ms": 2453
+   "ms": 2780
   },
   {
    "id": "gov-gwy",
@@ -616,7 +623,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1486
+   "ms": 2298
   },
   {
    "id": "gov-yaowen",
@@ -625,7 +632,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1584
+   "ms": 2524
   },
   {
    "id": "gov-zuixin",
@@ -634,7 +641,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1717
+   "ms": 2681
   },
   {
    "id": "guancha",
@@ -643,7 +650,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 1727
+   "ms": 2302
   },
   {
    "id": "huanqiu",
@@ -652,7 +659,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 947
+   "ms": 1787
   },
   {
    "id": "ithome",
@@ -661,7 +668,7 @@
    "kind": "tech",
    "ok": true,
    "count": 40,
-   "ms": 1616
+   "ms": 2693
   },
   {
    "id": "qbitai",
@@ -670,7 +677,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 3003
+   "ms": 3748
   },
   {
    "id": "sspai",
@@ -679,7 +686,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 1097
+   "ms": 1577
   },
   {
    "id": "arxiv",
@@ -688,7 +695,7 @@
    "kind": "academic",
    "ok": true,
    "count": 15,
-   "ms": 99
+   "ms": 138
   },
   {
    "id": "bbc",
@@ -696,8 +703,8 @@
    "region": "intl",
    "kind": "media",
    "ok": true,
-   "count": 26,
-   "ms": 101
+   "count": 24,
+   "ms": 193
   },
   {
    "id": "bbc-tech",
@@ -706,7 +713,7 @@
    "kind": "tech",
    "ok": true,
    "count": 21,
-   "ms": 119
+   "ms": 22
   },
   {
    "id": "eetimes",
@@ -715,7 +722,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 235
+   "ms": 225
   },
   {
    "id": "hn",
@@ -724,7 +731,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 11279
+   "ms": 240
   },
   {
    "id": "reuters",
@@ -733,7 +740,7 @@
    "kind": "media",
    "ok": false,
    "count": 0,
-   "ms": 2797,
+   "ms": 2667,
    "error": "HTTP 404"
   },
   {
@@ -743,7 +750,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 65
+   "ms": 106
   },
   {
    "id": "theverge",
@@ -752,7 +759,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 56
+   "ms": 100
   },
   {
    "id": "un-news",
@@ -761,7 +768,7 @@
    "kind": "official",
    "ok": true,
    "count": 30,
-   "ms": 115
+   "ms": 121
   },
   {
    "id": "zaobao",
@@ -769,8 +776,8 @@
    "region": "intl",
    "kind": "media",
    "ok": true,
-   "count": 19,
-   "ms": 339
+   "count": 20,
+   "ms": 208
   }
  ]
 }
