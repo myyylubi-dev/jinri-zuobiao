@@ -1,0 +1,688 @@
+{
+ "meta": {
+  "date": "2026-12-29",
+  "weekday": "周二",
+  "generatedAt": "2026-12-28T20:57:07.945Z",
+  "mode": "ci",
+  "totalItems": 421,
+  "cnSources": 9,
+  "cnSourceTotal": 9,
+  "intlSources": 9,
+  "intlSourceTotal": 10,
+  "schema": 1
+ },
+ "day": {
+  "type": "正常一天",
+  "dist": {
+   "normal": 59,
+   "possibility": 22,
+   "foresight": 19
+  },
+  "score": {
+   "sF": 16,
+   "sP": 18,
+   "sN": 48
+  },
+  "oneLine": "今天没有新的国务院文件，科技面是产业与产品消息，内外共识落在既有议题上。对普通人来说，是照常过的一天。",
+  "signals": [
+   {
+    "bucket": "possibility",
+    "w": 9,
+    "text": "市场异动 1 条：日本防卫预算暴涨50% 日劳工组织批评高市政府",
+    "tag": "market"
+   },
+   {
+    "bucket": "foresight",
+    "w": 8,
+    "text": "技术节点：SK海力士完成“HBM4E”开发，启动量产",
+    "tag": "tech-anchor"
+   }
+  ],
+  "takeaways": [
+   {
+    "label": "政策",
+    "text": "今天没有新增，最近一次是 昨天的《国务院办公厅关于印发《全民科学素质行动规划纲要…》。"
+   },
+   {
+    "label": "科技",
+    "text": "值得记一笔：Trump says he will not sign bill …（BBC）。"
+   },
+   {
+    "label": "内外",
+    "text": "今天没有一个议题被两侧同时提及，属于信息上比较「各说各话」的一天。"
+   }
+  ],
+  "actions": [
+   "科技面值得跟进：Trump says he will not sign…。"
+  ],
+  "upcoming": []
+ },
+ "overview": [
+  {
+   "label": "政策",
+   "text": "今天没有新增，最近一次是 昨天的《国务院办公厅关于印发《全民科学素质行动规划纲要…》。"
+  },
+  {
+   "label": "科技",
+   "text": "Trump says he will not sign bill that…（BBC）"
+  },
+  {
+   "label": "产业",
+   "text": "HBM、SSD、GPU、MLCC产能告急（集邦）"
+  }
+ ],
+ "impact": [
+  {
+   "title": "HBM、SSD、GPU、MLCC产能告急",
+   "url": "https://www.dramx.com/News/server/20261106-41404.html",
+   "short": "集邦",
+   "affects": "两者",
+   "horizon": "1-3 个月",
+   "text": "价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
+  },
+  {
+   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+   "short": "BBC",
+   "affects": "行业",
+   "horizon": "明年",
+   "text": "技术侧的变化不会立刻改变你的选择，但会影响明年的价格与供给。"
+  }
+ ],
+ "summary": {
+  "people": [
+   {
+    "label": "要不要动",
+    "text": "今天没有必须立刻处理的事，可以把注意力留给长期的事。"
+   },
+   {
+    "label": "与你最近",
+    "text": "HBM、SSD、GPU、MLCC产能告急——价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
+   }
+  ],
+  "pro": [
+   {
+    "label": "产业面",
+    "text": "HBM、SSD、GPU、MLCC产能告急（集邦）"
+   },
+   {
+    "label": "技术面",
+    "text": "Trump says he will not sign bil…（AI）"
+   },
+   {
+    "label": "要盯的数",
+    "text": "市场异动 1 条：日本防卫预算暴涨50% 日劳工组织批评高市政府"
+   }
+  ]
+ },
+ "gov": {
+  "headline": "今天国务院层面无新增文件；最近一次文件是 昨天（12月28日）",
+  "todayCount": 0,
+  "newsCount": 0,
+  "weekCount": 3,
+  "items": [
+   {
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7089830.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "国务院办公厅关于印发《全民科学素质行动规划纲要实施方案》的通知",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7089830.htm",
+    "date": "2026-12-28",
+    "summary": "国务院办公厅关于印发《全民科学素质行动规划纲要实施方案》的通知",
+    "categories": [],
+    "docNumber": "国办发〔2026〕34号",
+    "effectiveAt": "",
+    "excerpt": "国务院同意，现印发给你们，请结合实际认真贯彻执行。",
+    "org": "国办"
+   },
+   {
+    "key": "gov-gwy:https://www.gov.cn/yaowen/liebiao/202612/content_7089643.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089643.htm",
+    "date": "2026-12-24",
+    "summary": "中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》",
+    "categories": [],
+    "docNumber": "",
+    "effectiveAt": "",
+    "excerpt": "国务院办公厅印发了《关于做好2027年元旦春节期间有关工作的通知》。",
+    "org": "国务院文件"
+   },
+   {
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7089568.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7089568.htm",
+    "date": "2026-12-23",
+    "summary": "国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复",
+    "categories": [],
+    "docNumber": "国函〔2026〕129号",
+    "effectiveAt": "",
+    "excerpt": "原则同意河北、山西、安徽、江西、湖北、广西、海南、重庆、陕西等9省区市国家级自然保护区和国家级风景名胜区整合优化方案，请认真组织实施。",
+    "org": "国务院文件"
+   }
+  ],
+  "recent": [
+   {
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7089830.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "国务院办公厅关于印发《全民科学素质行动规划纲要实施方案》的通知",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7089830.htm",
+    "date": "2026-12-28",
+    "summary": "国务院办公厅关于印发《全民科学素质行动规划纲要实施方案》的通知",
+    "categories": [],
+    "docNumber": "国办发〔2026〕34号",
+    "effectiveAt": "",
+    "excerpt": "国务院同意，现印发给你们，请结合实际认真贯彻执行。"
+   },
+   {
+    "key": "gov-gwy:https://www.gov.cn/yaowen/liebiao/202612/content_7089643.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089643.htm",
+    "date": "2026-12-24",
+    "summary": "中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》",
+    "categories": [],
+    "docNumber": "",
+    "effectiveAt": "",
+    "excerpt": "国务院办公厅印发了《关于做好2027年元旦春节期间有关工作的通知》。"
+   },
+   {
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7089568.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7089568.htm",
+    "date": "2026-12-23",
+    "summary": "国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复",
+    "categories": [],
+    "docNumber": "国函〔2026〕129号",
+    "effectiveAt": "",
+    "excerpt": "原则同意河北、山西、安徽、江西、湖北、广西、海南、重庆、陕西等9省区市国家级自然保护区和国家级风景名胜区整合优化方案，请认真组织实施。"
+   },
+   {
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
+    "date": "2026-12-15",
+    "summary": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
+    "categories": []
+   },
+   {
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "生产安全事故隐患排查治理条例",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
+    "date": "2026-12-15",
+    "summary": "生产安全事故隐患排查治理条例",
+    "categories": []
+   },
+   {
+    "key": "gov-gwy:https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
+    "date": "2026-12-02",
+    "summary": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
+    "categories": []
+   },
+   {
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "跨境赌博防治条例",
+    "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+    "date": "2026-11-30",
+    "summary": "跨境赌博防治条例",
+    "categories": []
+   }
+  ],
+  "latestDate": "2026-12-28",
+  "latestTitle": "国务院办公厅关于印发《全民科学素质行动规划纲要实施方案》的通知"
+ },
+ "tech": {
+  "items": [
+   {
+    "key": "bbc:https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+    "sourceId": "bbc",
+    "sourceName": "BBC World",
+    "short": "BBC",
+    "region": "intl",
+    "kind": "media",
+    "weight": 82,
+    "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+    "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-28",
+    "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+    "categories": [],
+    "tag": "AI",
+    "raw": 92.1,
+    "score": 128.94
+   },
+   {
+    "key": "un-news:https://news.un.org/feed/view/zh/story/2026/12/1143361",
+    "sourceId": "un-news",
+    "sourceName": "联合国新闻（中文）",
+    "short": "联合国",
+    "region": "intl",
+    "kind": "official",
+    "weight": 80,
+    "title": "【专题报道】人工智能让预警跑在台风前面",
+    "url": "https://news.un.org/feed/view/zh/story/2026/12/1143361",
+    "date": "2026-12-28",
+    "summary": "从预测台风和极端高温，到帮助数千个村庄提前做好准备，人工智能正在为气候适应和防灾减灾开辟新的可能。但技术能否真正发挥作用，关键不仅在于预测得有多准确，更在于预警能否及时抵达最脆弱的社区，并转化为实际行动。",
+    "categories": [],
+    "tag": "AI",
+    "raw": 91,
+    "score": 127.39999999999999
+   },
+   {
+    "key": "bbc-tech:https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+    "sourceId": "bbc-tech",
+    "sourceName": "BBC Technology",
+    "short": "BBC Tech",
+    "region": "intl",
+    "kind": "tech",
+    "weight": 78,
+    "title": "Indian courts have more than 50 million pending cases - can AI help?",
+    "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-28",
+    "summary": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
+    "categories": [],
+    "tag": "AI",
+    "raw": 89.9,
+    "score": 125.86
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/048/779.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "TCL 115C12M 上市：超大尺寸 SQD-Mini LED 电视，5184 万象分区 II，XDR6500，69999 元",
+    "url": "https://www.ithome.com/1/048/779.htm",
+    "date": "2026-12-28",
+    "summary": "IT之家 12 月 28 日消息，TCL 现已在电商平台销售超大尺寸 SQD-Mini LED 电视 115C12M。这一型号拥有 5,184 个第二代万象分区，XDR 亮度 6500nits， 上市价 69999 元 。 该型号搭载第二代 SQD-Mini LED 技术，通过光回收系统实现 30% 发光效率改进，同时 SQD 超级量子点材料的改进让光谱纯净度提升 24%。 其色域 100% BT.2020，色偏 ΔE＜0.99，全屏…",
+    "categories": [],
+    "tag": "前沿",
+    "raw": 78.9,
+    "score": 90.735
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/048/775.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "TCL SQD-Mini LED 电视 115X11M 上线：20736 万象分区 II，XDR10000",
+    "url": "https://www.ithome.com/1/048/775.htm",
+    "date": "2026-12-28",
+    "summary": "IT之家 12 月 28 日消息，TCL 现已在电商平台上架新一代 SQD-Mini LED 电视“机皇”115X11M。这一型号 拥有 20,736 个第二代万象分区 ， XDR 亮度达 10000nit ，预计将在明日正式发布。 得益于万象分区背光、SQD 超级量子点材料的升级，115X11M 实现了 30% 的光效提升 、 24% 的光谱纯净度提升 。 其 色域达 100% BT.2020 ，分辨率 4K UHD， 原生刷新率 …",
+    "categories": [],
+    "tag": "前沿",
+    "raw": 78.9,
+    "score": 90.735
+   },
+   {
+    "key": "dramx:https://www.dramx.com/News/cailiao-shebei/20261228-41701.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 66,
+    "title": "斥资11.55亿元！京仪装备拟投建高端半导体设备项目",
+    "url": "https://www.dramx.com/News/cailiao-shebei/20261228-41701.html",
+    "date": "2026-12-29",
+    "summary": "",
+    "categories": [],
+    "tag": "半导体",
+    "raw": 88.30000000000001,
+    "score": 83.885
+   },
+   {
+    "key": "dramx:https://www.dramx.com/News/Memory/20261227-41693.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 66,
+    "title": "SK海力士完成“HBM4E”开发，启动量产",
+    "url": "https://www.dramx.com/News/Memory/20261227-41693.html",
+    "date": "2026-12-29",
+    "summary": "",
+    "categories": [],
+    "tag": "半导体",
+    "raw": 88.30000000000001,
+    "score": 83.885
+   }
+  ],
+  "counts": {
+   "total": 173,
+   "today": 19,
+   "semiconductor": 17,
+   "ai": 48
+  }
+ },
+ "coop": {
+  "items": [],
+  "total": 0,
+  "note": "今天没有抓到明确的中外合作类条目。"
+ },
+ "industry": {
+  "items": [
+   {
+    "key": "dramx:https://www.dramx.com/News/server/20261106-41404.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 66,
+    "title": "HBM、SSD、GPU、MLCC产能告急",
+    "url": "https://www.dramx.com/News/server/20261106-41404.html",
+    "date": "2026-12-29",
+    "summary": "",
+    "categories": [],
+    "score": 57
+   },
+   {
+    "key": "dramx:https://www.dramx.com/News/made-sealing/20260514-40422.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 66,
+    "title": "CoWoS产能告急，英特尔EMIB搅动风",
+    "url": "https://www.dramx.com/News/made-sealing/20260514-40422.html",
+    "date": "2026-12-29",
+    "summary": "",
+    "categories": [],
+    "score": 57
+   },
+   {
+    "key": "zaobao:https://www.zaobao.com.sg/news/china/story20261228-10214084?ref=today-news-section-card-9",
+    "sourceId": "zaobao",
+    "sourceName": "联合早报",
+    "short": "早报",
+    "region": "intl",
+    "kind": "media",
+    "weight": 64,
+    "title": "杭州发生车祸致多人受伤 目击者称汽车全速冲向过马路行人",
+    "url": "https://www.zaobao.com.sg/news/china/story20261228-10214084?ref=today-news-section-card-9",
+    "date": "2026-12-29",
+    "summary": "",
+    "categories": [],
+    "score": 56
+   },
+   {
+    "key": "zaobao:https://www.zaobao.com.sg/news/china/story20261228-10216220",
+    "sourceId": "zaobao",
+    "sourceName": "联合早报",
+    "short": "早报",
+    "region": "intl",
+    "kind": "media",
+    "weight": 64,
+    "title": "美国加强AI环保监管与出口管制 学者：恐冲击台湾出口",
+    "url": "https://www.zaobao.com.sg/news/china/story20261228-10216220",
+    "date": "2026-12-29",
+    "summary": "",
+    "categories": [],
+    "score": 56
+   },
+   {
+    "key": "huanqiu:https://finance.huanqiu.com/article/4Ubn7XZLna8",
+    "sourceId": "huanqiu",
+    "sourceName": "环球网",
+    "short": "环球",
+    "region": "cn",
+    "kind": "media",
+    "weight": 56,
+    "title": "工信部：明年全力保持工业经济平稳增长",
+    "url": "https://finance.huanqiu.com/article/4Ubn7XZLna8",
+    "date": "2026-12-29",
+    "summary": "",
+    "categories": [],
+    "score": 52
+   }
+  ],
+  "total": 11,
+  "note": ""
+ },
+ "consensus": {
+  "available": true,
+  "intlSourcesUp": 8,
+  "cnSourcesUp": 9,
+  "topics": [],
+  "note": "境外 8 个源、境内 9 个源同时覆盖；配对规则 = 同一议题 + 共享实体，语气按标题情绪词估算。",
+  "cnOnly": []
+ },
+ "health": [
+  {
+   "id": "dramx",
+   "name": "TrendForce 集邦咨询",
+   "region": "cn",
+   "kind": "tech",
+   "ok": true,
+   "count": 16,
+   "ms": 2593
+  },
+  {
+   "id": "gov-gwy",
+   "name": "中国政府网 · 国务院文件",
+   "region": "cn",
+   "kind": "official",
+   "ok": true,
+   "count": 40,
+   "ms": 1260
+  },
+  {
+   "id": "gov-yaowen",
+   "name": "中国政府网 · 要闻",
+   "region": "cn",
+   "kind": "official",
+   "ok": true,
+   "count": 40,
+   "ms": 1555
+  },
+  {
+   "id": "gov-zuixin",
+   "name": "中国政府网 · 最新政策",
+   "region": "cn",
+   "kind": "official",
+   "ok": true,
+   "count": 40,
+   "ms": 1681
+  },
+  {
+   "id": "guancha",
+   "name": "观察者网",
+   "region": "cn",
+   "kind": "media",
+   "ok": true,
+   "count": 30,
+   "ms": 1245
+  },
+  {
+   "id": "huanqiu",
+   "name": "环球网",
+   "region": "cn",
+   "kind": "media",
+   "ok": true,
+   "count": 30,
+   "ms": 320
+  },
+  {
+   "id": "ithome",
+   "name": "IT之家",
+   "region": "cn",
+   "kind": "tech",
+   "ok": true,
+   "count": 40,
+   "ms": 1992
+  },
+  {
+   "id": "qbitai",
+   "name": "量子位",
+   "region": "cn",
+   "kind": "tech",
+   "ok": true,
+   "count": 10,
+   "ms": 2665
+  },
+  {
+   "id": "sspai",
+   "name": "少数派",
+   "region": "cn",
+   "kind": "tech",
+   "ok": true,
+   "count": 10,
+   "ms": 1272
+  },
+  {
+   "id": "arxiv",
+   "name": "arXiv cs.AI",
+   "region": "intl",
+   "kind": "academic",
+   "ok": true,
+   "count": 15,
+   "ms": 78
+  },
+  {
+   "id": "bbc",
+   "name": "BBC World",
+   "region": "intl",
+   "kind": "media",
+   "ok": true,
+   "count": 23,
+   "ms": 276
+  },
+  {
+   "id": "bbc-tech",
+   "name": "BBC Technology",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 21,
+   "ms": 260
+  },
+  {
+   "id": "eetimes",
+   "name": "EE Times",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 10,
+   "ms": 167
+  },
+  {
+   "id": "hn",
+   "name": "Hacker News",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 20,
+   "ms": 405
+  },
+  {
+   "id": "reuters",
+   "name": "Reuters",
+   "region": "intl",
+   "kind": "media",
+   "ok": false,
+   "count": 0,
+   "ms": 2889,
+   "error": "HTTP 404"
+  },
+  {
+   "id": "techcrunch",
+   "name": "TechCrunch",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 20,
+   "ms": 39
+  },
+  {
+   "id": "theverge",
+   "name": "The Verge",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 10,
+   "ms": 31
+  },
+  {
+   "id": "un-news",
+   "name": "联合国新闻（中文）",
+   "region": "intl",
+   "kind": "official",
+   "ok": true,
+   "count": 30,
+   "ms": 109
+  },
+  {
+   "id": "zaobao",
+   "name": "联合早报",
+   "region": "intl",
+   "kind": "media",
+   "ok": true,
+   "count": 16,
+   "ms": 117
+  }
+ ]
+}
