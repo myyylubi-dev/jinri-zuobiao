@@ -1,0 +1,761 @@
+{
+ "meta": {
+  "date": "2026-12-30",
+  "weekday": "周三",
+  "generatedAt": "2026-12-29T18:10:34.072Z",
+  "mode": "ci",
+  "totalItems": 429,
+  "cnSources": 9,
+  "cnSourceTotal": 9,
+  "intlSources": 9,
+  "intlSourceTotal": 10,
+  "schema": 1
+ },
+ "day": {
+  "type": "正常一天",
+  "dist": {
+   "normal": 77,
+   "possibility": 0,
+   "foresight": 23
+  },
+  "score": {
+   "sF": 16,
+   "sP": 0,
+   "sN": 54
+  },
+  "oneLine": "今天没有新的国务院文件，科技面是产业与产品消息，内外共识落在既有议题上。对普通人来说，是照常过的一天。",
+  "signals": [
+   {
+    "bucket": "foresight",
+    "w": 8,
+    "text": "技术节点：元点机器人官宣达成全球首个 5000 台消费级人形机器人量产交付",
+    "tag": "tech-anchor"
+   }
+  ],
+  "takeaways": [
+   {
+    "label": "政策",
+    "text": "今天没有新增，最近一次是 2 天前的《国务院办公厅关于印发《全民科学素质行动规划纲要…》。"
+   },
+   {
+    "label": "科技",
+    "text": "值得记一笔：AI Demand Pushes Lead Times for M…（EE Times）。"
+   },
+   {
+    "label": "内外",
+    "text": "今天没有一个议题被两侧同时提及，属于信息上比较「各说各话」的一天。"
+   }
+  ],
+  "actions": [
+   "科技面值得跟进：AI Demand Pushes Lead Times…。"
+  ],
+  "upcoming": []
+ },
+ "overview": [
+  {
+   "label": "政策",
+   "text": "今天没有新增，最近一次是 2 天前的《国务院办公厅关于印发《全民科学素质行动规划纲要…》。"
+  },
+  {
+   "label": "科技",
+   "text": "AI Demand Pushes Lead Times for Motio…（EE Times）"
+  },
+  {
+   "label": "合作",
+   "text": "从半导体投资到产业并购，A股上市公司借力拓展布局（环球）"
+  },
+  {
+   "label": "产业",
+   "text": "HBM、SSD、GPU、MLCC产能告急（集邦）"
+  }
+ ],
+ "impact": [
+  {
+   "title": "从半导体投资到产业并购，A股上市公司借力拓展布局",
+   "url": "https://finance.huanqiu.com/article/4Ucf6v4PUo4",
+   "short": "环球",
+   "affects": "行业",
+   "horizon": "1-3 个月",
+   "text": "产能与就业先动，价格和供给要过一段才传到终端。"
+  },
+  {
+   "title": "HBM、SSD、GPU、MLCC产能告急",
+   "url": "https://www.dramx.com/News/server/20261106-41404.html",
+   "short": "集邦",
+   "affects": "两者",
+   "horizon": "1-3 个月",
+   "text": "价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
+  },
+  {
+   "title": "AI Demand Pushes Lead Times for Motion Control Components to 12 Months",
+   "url": "https://www.eetimes.com/ai-demand-pushes-lead-times-for-motion-control-components-to-12-months/",
+   "short": "EE Times",
+   "affects": "行业",
+   "horizon": "明年",
+   "text": "技术侧的变化不会立刻改变你的选择，但会影响明年的价格与供给。"
+  }
+ ],
+ "summary": {
+  "people": [
+   {
+    "label": "要不要动",
+    "text": "今天没有必须立刻处理的事，可以把注意力留给长期的事。"
+   },
+   {
+    "label": "与你最近",
+    "text": "HBM、SSD、GPU、MLCC产能告急——价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
+   }
+  ],
+  "pro": [
+   {
+    "label": "产业面",
+    "text": "HBM、SSD、GPU、MLCC产能告急（集邦）"
+   },
+   {
+    "label": "对外",
+    "text": "从半导体投资到产业并购，A股上市公司借力拓展布局｜投资类 · 力拓"
+   },
+   {
+    "label": "技术面",
+    "text": "AI Demand Pushes Lead Times for…（AI）"
+   }
+  ]
+ },
+ "gov": {
+  "headline": "今天国务院层面无新增文件；最近一次文件是 2 天前（12月28日）",
+  "todayCount": 0,
+  "newsCount": 0,
+  "weekCount": 3,
+  "items": [
+   {
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202612/content_7089830.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "国务院办公厅关于印发《全民科学素质行动规划纲要实施方案》的通知",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7089830.htm",
+    "date": "2026-12-28",
+    "summary": "",
+    "categories": [],
+    "docNumber": "国办发〔2026〕34号",
+    "effectiveAt": "",
+    "excerpt": "国务院同意，现印发给你们，请结合实际认真贯彻执行。",
+    "org": "国办"
+   },
+   {
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/202612/content_7089648.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》",
+    "url": "https://www.gov.cn/zhengce/202612/content_7089648.htm",
+    "date": "2026-12-24",
+    "summary": "",
+    "categories": [],
+    "docNumber": "",
+    "effectiveAt": "",
+    "excerpt": "国务院办公厅印发了《关于做好2027年元旦春节期间有关工作的通知》。",
+    "org": "中共中央"
+   },
+   {
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202612/content_7089568.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7089568.htm",
+    "date": "2026-12-23",
+    "summary": "",
+    "categories": [],
+    "docNumber": "国函〔2026〕129号",
+    "effectiveAt": "",
+    "excerpt": "原则同意河北、山西、安徽、江西、湖北、广西、海南、重庆、陕西等9省区市国家级自然保护区和国家级风景名胜区整合优化方案，请认真组织实施。",
+    "org": "国务院"
+   }
+  ],
+  "recent": [
+   {
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202612/content_7089830.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "国务院办公厅关于印发《全民科学素质行动规划纲要实施方案》的通知",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7089830.htm",
+    "date": "2026-12-28",
+    "summary": "",
+    "categories": [],
+    "docNumber": "国办发〔2026〕34号",
+    "effectiveAt": "",
+    "excerpt": "国务院同意，现印发给你们，请结合实际认真贯彻执行。"
+   },
+   {
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/202612/content_7089648.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》",
+    "url": "https://www.gov.cn/zhengce/202612/content_7089648.htm",
+    "date": "2026-12-24",
+    "summary": "",
+    "categories": [],
+    "docNumber": "",
+    "effectiveAt": "",
+    "excerpt": "国务院办公厅印发了《关于做好2027年元旦春节期间有关工作的通知》。"
+   },
+   {
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202612/content_7089568.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7089568.htm",
+    "date": "2026-12-23",
+    "summary": "",
+    "categories": [],
+    "docNumber": "国函〔2026〕129号",
+    "effectiveAt": "",
+    "excerpt": "原则同意河北、山西、安徽、江西、湖北、广西、海南、重庆、陕西等9省区市国家级自然保护区和国家级风景名胜区整合优化方案，请认真组织实施。"
+   },
+   {
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
+    "date": "2026-12-15",
+    "summary": "",
+    "categories": []
+   },
+   {
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "生产安全事故隐患排查治理条例",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
+    "date": "2026-12-15",
+    "summary": "",
+    "categories": []
+   },
+   {
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/202612/content_7087837.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
+    "url": "https://www.gov.cn/zhengce/202612/content_7087837.htm",
+    "date": "2026-12-02",
+    "summary": "",
+    "categories": []
+   },
+   {
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "跨境赌博防治条例",
+    "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+    "date": "2026-11-30",
+    "summary": "",
+    "categories": []
+   }
+  ],
+  "latestDate": "2026-12-28",
+  "latestTitle": "国务院办公厅关于印发《全民科学素质行动规划纲要实施方案》的通知"
+ },
+ "tech": {
+  "items": [
+   {
+    "key": "eetimes:https://www.eetimes.com/ai-demand-pushes-lead-times-for-motion-control-components-to-12-months/",
+    "sourceId": "eetimes",
+    "sourceName": "EE Times",
+    "short": "EE Times",
+    "region": "intl",
+    "kind": "tech",
+    "weight": 74,
+    "title": "AI Demand Pushes Lead Times for Motion Control Components to 12 Months",
+    "url": "https://www.eetimes.com/ai-demand-pushes-lead-times-for-motion-control-components-to-12-months/",
+    "date": "2026-12-29",
+    "summary": "Chip tool makers wait on encoders and bearings as AI demand outpaces suppliers. The post AI Demand Pushes Lead Times for Motion Control Components to 12 Months appeared first on EE Times .",
+    "categories": [
+     "News",
+     "Supply Chain & Distribution",
+     "advanced packaging",
+     "Motion control",
+     "Semiconductor supply chains",
+     "Semiconductors",
+     "Supply Chain and Distribution"
+    ],
+    "tag": "AI",
+    "raw": 87.7,
+    "score": 122.78
+   },
+   {
+    "key": "techcrunch:https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+    "sourceId": "techcrunch",
+    "sourceName": "TechCrunch",
+    "short": "TC",
+    "region": "intl",
+    "kind": "tech",
+    "weight": 68,
+    "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+    "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+    "date": "2026-12-29",
+    "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+    "categories": [
+     "AI",
+     "Fundraising",
+     "Startups",
+     "corporate venture arms",
+     "evergreens",
+     "nvidia"
+    ],
+    "tag": "AI",
+    "raw": 84.4,
+    "score": 118.16
+   },
+   {
+    "key": "techcrunch:https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+    "sourceId": "techcrunch",
+    "sourceName": "TechCrunch",
+    "short": "TC",
+    "region": "intl",
+    "kind": "tech",
+    "weight": 68,
+    "title": "AI will get cheaper to use, and pricier to build, in 2027",
+    "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+    "date": "2026-12-29",
+    "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+    "categories": [
+     "Enterprise",
+     "Startups",
+     "AI",
+     "open source",
+     "data centers",
+     "Enterprise AI",
+     "AI compute",
+     "ai investment"
+    ],
+    "tag": "AI",
+    "raw": 84.4,
+    "score": 118.16
+   },
+   {
+    "key": "qbitai:https://www.qbitai.com/2026/12/519999.html",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "short": "量子位",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 72,
+    "title": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！",
+    "url": "https://www.qbitai.com/2026/12/519999.html",
+    "date": "2026-12-29",
+    "summary": "教机器人新本领，只需三步",
+    "categories": [
+     "资讯",
+     "首页轮播",
+     "RoboScience机器科学"
+    ],
+    "tag": "前沿",
+    "raw": 82.6,
+    "score": 94.98999999999998
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/049/430.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "元点机器人官宣达成全球首个 5000 台消费级人形机器人量产交付",
+    "url": "https://www.ithome.com/1/049/430.htm",
+    "date": "2026-12-29",
+    "summary": "IT之家 12 月 29 日消息，乐享科技旗下 Zeroth 元点机器人今日在苏州举行 5,000 台人形机器人量产下线交付仪式。官方表示，这一节点标志着 元点 M1 成为全球首款达成这一量产规模的消费级人形机器人 。 目前，乐享科技已累计完成百余项原创专利布局，其中发明专利占比超 70%。在发布会现场，元点机器人还邀请媒体和用户走进元点自建的人形机器人量产工厂， 成为全球首家向媒体全链路开放自建量产工厂的消费级人形机器人企业 。 I…",
+    "categories": [],
+    "tag": "前沿",
+    "raw": 78.9,
+    "score": 90.735
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/049/419.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "瑞莎推出 2499 元 mcDuck 开源双足机器人开发套件：ZERO 3W 主控、15 颗 TTL 舵机，同步推出五款配件",
+    "url": "https://www.ithome.com/1/049/419.htm",
+    "date": "2026-12-29",
+    "summary": "IT之家 12 月 29 日消息，开源硬件厂商瑞莎（Radxa）昨日宣布推出 mcDuck 开源双足机器人开发套件并开放预售，预售价 2499 元。 京东 RADXA 瑞莎 Radxa mcDuck 麦克鸭【不含机身 3D 打印结构】 开源双足机器人开发套件 MicroDuck 替代方案 15 自由度 强化学习 Microduck 开发套件 2499 元 直达链接 据介绍，mcDuck 是一套 15 自由度的双足机器人开发套件，主控采…",
+    "categories": [],
+    "tag": "前沿",
+    "raw": 78.9,
+    "score": 90.735
+   },
+   {
+    "key": "dramx:https://www.dramx.com/News/AI/20261229-41712.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 66,
+    "title": "全国产化工艺、十余款新品齐发、开发者破百万：摩尔线程MDC 2026秀出全功能GPU“硬核”全栈实力",
+    "url": "https://www.dramx.com/News/AI/20261229-41712.html",
+    "date": "2026-12-30",
+    "summary": "",
+    "categories": [],
+    "tag": "半导体",
+    "raw": 88.30000000000001,
+    "score": 83.885
+   }
+  ],
+  "counts": {
+   "total": 163,
+   "today": 19,
+   "semiconductor": 21,
+   "ai": 46
+  }
+ },
+ "coop": {
+  "items": [
+   {
+    "key": "huanqiu:https://finance.huanqiu.com/article/4Ucf6v4PUo4",
+    "sourceId": "huanqiu",
+    "sourceName": "环球网",
+    "short": "环球",
+    "region": "cn",
+    "kind": "投资",
+    "weight": 56,
+    "title": "从半导体投资到产业并购，A股上市公司借力拓展布局",
+    "url": "https://finance.huanqiu.com/article/4Ucf6v4PUo4",
+    "date": "2026-12-30",
+    "summary": "",
+    "categories": [],
+    "where": [],
+    "firms": [
+     "力拓"
+    ],
+    "score": 38
+   },
+   {
+    "key": "huanqiu:https://finance.huanqiu.com/article/4UcnU5ICiqh",
+    "sourceId": "huanqiu",
+    "sourceName": "环球网",
+    "short": "环球",
+    "region": "cn",
+    "kind": "投资",
+    "weight": 56,
+    "title": "美国投资公司CEO看好黄金后续上涨潜力",
+    "url": "https://finance.huanqiu.com/article/4UcnU5ICiqh",
+    "date": "2026-12-30",
+    "summary": "",
+    "categories": [],
+    "where": [
+     "美国"
+    ],
+    "firms": [],
+    "score": 36
+   }
+  ],
+  "total": 2,
+  "note": ""
+ },
+ "industry": {
+  "items": [
+   {
+    "key": "dramx:https://www.dramx.com/News/server/20261106-41404.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 66,
+    "title": "HBM、SSD、GPU、MLCC产能告急",
+    "url": "https://www.dramx.com/News/server/20261106-41404.html",
+    "date": "2026-12-30",
+    "summary": "",
+    "categories": [],
+    "score": 57
+   },
+   {
+    "key": "dramx:https://www.dramx.com/News/made-sealing/20260514-40422.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 66,
+    "title": "CoWoS产能告急，英特尔EMIB搅动风",
+    "url": "https://www.dramx.com/News/made-sealing/20260514-40422.html",
+    "date": "2026-12-30",
+    "summary": "",
+    "categories": [],
+    "score": 57
+   },
+   {
+    "key": "zaobao:https://www.zaobao.com.sg/news/china/story20261229-10217371?ref=today-news-section-card-11",
+    "sourceId": "zaobao",
+    "sourceName": "联合早报",
+    "short": "早报",
+    "region": "intl",
+    "kind": "media",
+    "weight": 64,
+    "title": "中芯联合创始人：中国晶片制造落后台积电五六年",
+    "url": "https://www.zaobao.com.sg/news/china/story20261229-10217371?ref=today-news-section-card-11",
+    "date": "2026-12-30",
+    "summary": "",
+    "categories": [],
+    "score": 56
+   },
+   {
+    "key": "huanqiu:https://world.huanqiu.com/article/4UcRDevWl6F",
+    "sourceId": "huanqiu",
+    "sourceName": "环球网",
+    "short": "环球",
+    "region": "cn",
+    "kind": "media",
+    "weight": 56,
+    "title": "财经观察：抱团应对产业变革，日本汽车巨头想通过“结盟”破局",
+    "url": "https://world.huanqiu.com/article/4UcRDevWl6F",
+    "date": "2026-12-30",
+    "summary": "",
+    "categories": [],
+    "score": 52
+   },
+   {
+    "key": "huanqiu:https://finance.huanqiu.com/article/4Ucc0s5amvI",
+    "sourceId": "huanqiu",
+    "sourceName": "环球网",
+    "short": "环球",
+    "region": "cn",
+    "kind": "media",
+    "weight": 56,
+    "title": "汽车行业“十五五”技术标准体系建设方案发布",
+    "url": "https://finance.huanqiu.com/article/4Ucc0s5amvI",
+    "date": "2026-12-30",
+    "summary": "",
+    "categories": [],
+    "score": 52
+   }
+  ],
+  "total": 9,
+  "note": ""
+ },
+ "consensus": {
+  "available": true,
+  "intlSourcesUp": 9,
+  "cnSourcesUp": 9,
+  "topics": [],
+  "note": "境外 9 个源、境内 9 个源同时覆盖；配对规则 = 同一议题 + 共享实体，语气按标题情绪词估算。",
+  "cnOnly": []
+ },
+ "health": [
+  {
+   "id": "dramx",
+   "name": "TrendForce 集邦咨询",
+   "region": "cn",
+   "kind": "tech",
+   "ok": true,
+   "count": 15,
+   "ms": 2792
+  },
+  {
+   "id": "gov-gwy",
+   "name": "中国政府网 · 国务院文件",
+   "region": "cn",
+   "kind": "official",
+   "ok": true,
+   "count": 40,
+   "ms": 1996
+  },
+  {
+   "id": "gov-yaowen",
+   "name": "中国政府网 · 要闻",
+   "region": "cn",
+   "kind": "official",
+   "ok": true,
+   "count": 40,
+   "ms": 1481
+  },
+  {
+   "id": "gov-zuixin",
+   "name": "中国政府网 · 最新政策",
+   "region": "cn",
+   "kind": "official",
+   "ok": true,
+   "count": 40,
+   "ms": 1558
+  },
+  {
+   "id": "guancha",
+   "name": "观察者网",
+   "region": "cn",
+   "kind": "media",
+   "ok": true,
+   "count": 30,
+   "ms": 1718
+  },
+  {
+   "id": "huanqiu",
+   "name": "环球网",
+   "region": "cn",
+   "kind": "media",
+   "ok": true,
+   "count": 30,
+   "ms": 484
+  },
+  {
+   "id": "ithome",
+   "name": "IT之家",
+   "region": "cn",
+   "kind": "tech",
+   "ok": true,
+   "count": 40,
+   "ms": 1991
+  },
+  {
+   "id": "qbitai",
+   "name": "量子位",
+   "region": "cn",
+   "kind": "tech",
+   "ok": true,
+   "count": 10,
+   "ms": 3085
+  },
+  {
+   "id": "sspai",
+   "name": "少数派",
+   "region": "cn",
+   "kind": "tech",
+   "ok": true,
+   "count": 10,
+   "ms": 1480
+  },
+  {
+   "id": "arxiv",
+   "name": "arXiv cs.AI",
+   "region": "intl",
+   "kind": "academic",
+   "ok": true,
+   "count": 15,
+   "ms": 136
+  },
+  {
+   "id": "bbc",
+   "name": "BBC World",
+   "region": "intl",
+   "kind": "media",
+   "ok": true,
+   "count": 27,
+   "ms": 255
+  },
+  {
+   "id": "bbc-tech",
+   "name": "BBC Technology",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 21,
+   "ms": 156
+  },
+  {
+   "id": "eetimes",
+   "name": "EE Times",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 10,
+   "ms": 345
+  },
+  {
+   "id": "hn",
+   "name": "Hacker News",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 20,
+   "ms": 228
+  },
+  {
+   "id": "reuters",
+   "name": "Reuters",
+   "region": "intl",
+   "kind": "media",
+   "ok": false,
+   "count": 0,
+   "ms": 2525,
+   "error": "HTTP 404"
+  },
+  {
+   "id": "techcrunch",
+   "name": "TechCrunch",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 20,
+   "ms": 114
+  },
+  {
+   "id": "theverge",
+   "name": "The Verge",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 10,
+   "ms": 143
+  },
+  {
+   "id": "un-news",
+   "name": "联合国新闻（中文）",
+   "region": "intl",
+   "kind": "official",
+   "ok": true,
+   "count": 30,
+   "ms": 71
+  },
+  {
+   "id": "zaobao",
+   "name": "联合早报",
+   "region": "intl",
+   "kind": "media",
+   "ok": true,
+   "count": 21,
+   "ms": 387
+  }
+ ]
+}
