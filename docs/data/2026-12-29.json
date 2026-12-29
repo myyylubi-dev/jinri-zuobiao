@@ -2,9 +2,9 @@
  "meta": {
   "date": "2026-12-29",
   "weekday": "周二",
-  "generatedAt": "2026-12-28T20:57:07.945Z",
+  "generatedAt": "2026-12-29T04:37:03.575Z",
   "mode": "ci",
-  "totalItems": 421,
+  "totalItems": 418,
   "cnSources": 9,
   "cnSourceTotal": 9,
   "intlSources": 9,
@@ -14,27 +14,27 @@
  "day": {
   "type": "正常一天",
   "dist": {
-   "normal": 59,
-   "possibility": 22,
-   "foresight": 19
+   "normal": 60,
+   "possibility": 0,
+   "foresight": 40
   },
   "score": {
-   "sF": 16,
-   "sP": 18,
-   "sN": 48
+   "sF": 32,
+   "sP": 0,
+   "sN": 49
   },
   "oneLine": "今天没有新的国务院文件，科技面是产业与产品消息，内外共识落在既有议题上。对普通人来说，是照常过的一天。",
   "signals": [
    {
-    "bucket": "possibility",
-    "w": 9,
-    "text": "市场异动 1 条：日本防卫预算暴涨50% 日劳工组织批评高市政府",
-    "tag": "market"
+    "bucket": "foresight",
+    "w": 8,
+    "text": "技术节点：上海：加快推动 L3、L4 级自动驾驶汽车量产应用",
+    "tag": "tech-anchor"
    },
    {
     "bucket": "foresight",
     "w": 8,
-    "text": "技术节点：SK海力士完成“HBM4E”开发，启动量产",
+    "text": "技术节点：微珩启元连融两轮数亿元，推进云端AI推理芯片量产",
     "tag": "tech-anchor"
    }
   ],
@@ -68,7 +68,7 @@
   },
   {
    "label": "产业",
-   "text": "HBM、SSD、GPU、MLCC产能告急（集邦）"
+   "text": "理想汽车拟向李想授出 1.03 亿股购股权，但得做到万亿港元市值才能拿满（IT之家）"
   }
  ],
  "impact": [
@@ -103,36 +103,32 @@
   "pro": [
    {
     "label": "产业面",
-    "text": "HBM、SSD、GPU、MLCC产能告急（集邦）"
+    "text": "理想汽车拟向李想授出 1.03 亿股购股权，但得做到万亿港元市…（IT之家）"
    },
    {
     "label": "技术面",
     "text": "Trump says he will not sign bil…（AI）"
-   },
-   {
-    "label": "要盯的数",
-    "text": "市场异动 1 条：日本防卫预算暴涨50% 日劳工组织批评高市政府"
    }
   ]
  },
  "gov": {
-  "headline": "今天国务院层面无新增文件；最近一次文件是 昨天（12月28日）",
+  "headline": "今天国务院层面无新增文件，政府网要闻 1 条；最近一次文件是 昨天（12月28日）",
   "todayCount": 0,
-  "newsCount": 0,
+  "newsCount": 1,
   "weekCount": 3,
   "items": [
    {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7089830.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202612/content_7089830.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "国务院办公厅关于印发《全民科学素质行动规划纲要实施方案》的通知",
     "url": "https://www.gov.cn/zhengce/content/202612/content_7089830.htm",
     "date": "2026-12-28",
-    "summary": "国务院办公厅关于印发《全民科学素质行动规划纲要实施方案》的通知",
+    "summary": "",
     "categories": [],
     "docNumber": "国办发〔2026〕34号",
     "effectiveAt": "",
@@ -140,148 +136,166 @@
     "org": "国办"
    },
    {
-    "key": "gov-gwy:https://www.gov.cn/yaowen/liebiao/202612/content_7089643.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/202612/content_7089648.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》",
-    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089643.htm",
+    "url": "https://www.gov.cn/zhengce/202612/content_7089648.htm",
     "date": "2026-12-24",
-    "summary": "中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》",
+    "summary": "",
     "categories": [],
     "docNumber": "",
     "effectiveAt": "",
     "excerpt": "国务院办公厅印发了《关于做好2027年元旦春节期间有关工作的通知》。",
-    "org": "国务院文件"
+    "org": "中共中央"
    },
    {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7089568.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202612/content_7089568.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复",
     "url": "https://www.gov.cn/zhengce/content/202612/content_7089568.htm",
     "date": "2026-12-23",
-    "summary": "国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复",
+    "summary": "",
     "categories": [],
     "docNumber": "国函〔2026〕129号",
     "effectiveAt": "",
     "excerpt": "原则同意河北、山西、安徽、江西、湖北、广西、海南、重庆、陕西等9省区市国家级自然保护区和国家级风景名胜区整合优化方案，请认真组织实施。",
-    "org": "国务院文件"
+    "org": "国务院"
+   },
+   {
+    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7089919.htm",
+    "sourceId": "gov-yaowen",
+    "sourceName": "中国政府网 · 要闻",
+    "short": "要闻",
+    "region": "cn",
+    "kind": "official",
+    "weight": 90,
+    "title": "李强会见缅甸总统敏昂莱",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089919.htm",
+    "date": "2026-12-29",
+    "summary": "",
+    "categories": [],
+    "docNumber": "",
+    "effectiveAt": "",
+    "excerpt": "国务院总理李强12月29日在广西桂林会见来华出席澜沧江－湄公河合作第五次领导人会议的缅甸总统敏昂莱。",
+    "org": "要闻"
    }
   ],
   "recent": [
    {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7089830.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202612/content_7089830.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "国务院办公厅关于印发《全民科学素质行动规划纲要实施方案》的通知",
     "url": "https://www.gov.cn/zhengce/content/202612/content_7089830.htm",
     "date": "2026-12-28",
-    "summary": "国务院办公厅关于印发《全民科学素质行动规划纲要实施方案》的通知",
+    "summary": "",
     "categories": [],
     "docNumber": "国办发〔2026〕34号",
     "effectiveAt": "",
     "excerpt": "国务院同意，现印发给你们，请结合实际认真贯彻执行。"
    },
    {
-    "key": "gov-gwy:https://www.gov.cn/yaowen/liebiao/202612/content_7089643.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/202612/content_7089648.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》",
-    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089643.htm",
+    "url": "https://www.gov.cn/zhengce/202612/content_7089648.htm",
     "date": "2026-12-24",
-    "summary": "中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》",
+    "summary": "",
     "categories": [],
     "docNumber": "",
     "effectiveAt": "",
     "excerpt": "国务院办公厅印发了《关于做好2027年元旦春节期间有关工作的通知》。"
    },
    {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7089568.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202612/content_7089568.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复",
     "url": "https://www.gov.cn/zhengce/content/202612/content_7089568.htm",
     "date": "2026-12-23",
-    "summary": "国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复",
+    "summary": "",
     "categories": [],
     "docNumber": "国函〔2026〕129号",
     "effectiveAt": "",
     "excerpt": "原则同意河北、山西、安徽、江西、湖北、广西、海南、重庆、陕西等9省区市国家级自然保护区和国家级风景名胜区整合优化方案，请认真组织实施。"
    },
    {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
     "url": "https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
     "date": "2026-12-15",
-    "summary": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
+    "summary": "",
     "categories": []
    },
    {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "生产安全事故隐患排查治理条例",
     "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
     "date": "2026-12-15",
-    "summary": "生产安全事故隐患排查治理条例",
+    "summary": "",
     "categories": []
    },
    {
-    "key": "gov-gwy:https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/202612/content_7087837.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
-    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7087836.htm",
+    "url": "https://www.gov.cn/zhengce/202612/content_7087837.htm",
     "date": "2026-12-02",
-    "summary": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
+    "summary": "",
     "categories": []
    },
    {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
     "region": "cn",
     "kind": "official",
     "weight": 100,
     "title": "跨境赌博防治条例",
     "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
     "date": "2026-11-30",
-    "summary": "跨境赌博防治条例",
+    "summary": "",
     "categories": []
    }
   ],
@@ -342,49 +356,32 @@
     "score": 125.86
    },
    {
-    "key": "ithome:https://www.ithome.com/1/048/779.htm",
+    "key": "ithome:https://www.ithome.com/1/048/888.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "TCL 115C12M 上市：超大尺寸 SQD-Mini LED 电视，5184 万象分区 II，XDR6500，69999 元",
-    "url": "https://www.ithome.com/1/048/779.htm",
-    "date": "2026-12-28",
-    "summary": "IT之家 12 月 28 日消息，TCL 现已在电商平台销售超大尺寸 SQD-Mini LED 电视 115C12M。这一型号拥有 5,184 个第二代万象分区，XDR 亮度 6500nits， 上市价 69999 元 。 该型号搭载第二代 SQD-Mini LED 技术，通过光回收系统实现 30% 发光效率改进，同时 SQD 超级量子点材料的改进让光谱纯净度提升 24%。 其色域 100% BT.2020，色偏 ΔE＜0.99，全屏…",
+    "title": "上海：加快推动 L3、L4 级自动驾驶汽车量产应用",
+    "url": "https://www.ithome.com/1/048/888.htm",
+    "date": "2026-12-29",
+    "summary": "IT之家 12 月 29 日消息，上海市人民政府办公厅印发《上海市关于深入推进“模塑申城”加快智能经济发展的实施方案》。其中提到，提升自动驾驶产品落地能力。推进智能辅助驾驶大模型核心技术攻关，布局软硬集成的智能座舱系统，推动智能底盘控制技术迭代。 其中提到，完善智能汽车芯片“设计 — 制造 — 检测 — 应用”全链条产业生态，加快关键芯片规模量产。提升自动驾驶运营效率和安全性，有序推进智能网联汽车道路测试与示范应用。 加快推动三级（L…",
     "categories": [],
     "tag": "前沿",
-    "raw": 78.9,
-    "score": 90.735
+    "raw": 87.9,
+    "score": 101.085
    },
    {
-    "key": "ithome:https://www.ithome.com/1/048/775.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 58,
-    "title": "TCL SQD-Mini LED 电视 115X11M 上线：20736 万象分区 II，XDR10000",
-    "url": "https://www.ithome.com/1/048/775.htm",
-    "date": "2026-12-28",
-    "summary": "IT之家 12 月 28 日消息，TCL 现已在电商平台上架新一代 SQD-Mini LED 电视“机皇”115X11M。这一型号 拥有 20,736 个第二代万象分区 ， XDR 亮度达 10000nit ，预计将在明日正式发布。 得益于万象分区背光、SQD 超级量子点材料的升级，115X11M 实现了 30% 的光效提升 、 24% 的光谱纯净度提升 。 其 色域达 100% BT.2020 ，分辨率 4K UHD， 原生刷新率 …",
-    "categories": [],
-    "tag": "前沿",
-    "raw": 78.9,
-    "score": 90.735
-   },
-   {
-    "key": "dramx:https://www.dramx.com/News/cailiao-shebei/20261228-41701.html",
+    "key": "dramx:https://www.dramx.com/News/AI/20261229-41709.html",
     "sourceId": "dramx",
     "sourceName": "TrendForce 集邦咨询",
     "short": "集邦",
     "region": "cn",
     "kind": "tech",
     "weight": 66,
-    "title": "斥资11.55亿元！京仪装备拟投建高端半导体设备项目",
-    "url": "https://www.dramx.com/News/cailiao-shebei/20261228-41701.html",
+    "title": "微珩启元连融两轮数亿元，推进云端AI推理芯片量产",
+    "url": "https://www.dramx.com/News/AI/20261229-41709.html",
     "date": "2026-12-29",
     "summary": "",
     "categories": [],
@@ -393,28 +390,45 @@
     "score": 83.885
    },
    {
-    "key": "dramx:https://www.dramx.com/News/Memory/20261227-41693.html",
+    "key": "dramx:https://www.dramx.com/News/AI/20261229-41708.html",
     "sourceId": "dramx",
     "sourceName": "TrendForce 集邦咨询",
     "short": "集邦",
     "region": "cn",
     "kind": "tech",
     "weight": 66,
-    "title": "SK海力士完成“HBM4E”开发，启动量产",
-    "url": "https://www.dramx.com/News/Memory/20261227-41693.html",
+    "title": "消息称英伟达重组系统级测试部门，适配AI芯片测试需求",
+    "url": "https://www.dramx.com/News/AI/20261229-41708.html",
     "date": "2026-12-29",
     "summary": "",
     "categories": [],
     "tag": "半导体",
     "raw": 88.30000000000001,
     "score": 83.885
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/048/915.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "摩尔线程 MTT T1000 数据中心级 AI 推理 GPU 发布：192GB 显存，还有 32 卡互联超节点",
+    "url": "https://www.ithome.com/1/048/915.htm",
+    "date": "2026-12-29",
+    "summary": "IT之家 12 月 29 日现场消息，在今日的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）中， 摩尔线程 MTT T1000 数据中心级 AI 推理 GPU 正式发布。 MTT T1000 支持原生 FP4 精度， 搭载 192GB 大显存，宣称可单卡支撑全场景 AI 应用 。“一般的中小企业，可能买一张卡就可以完成推理。” IT之家在大会现场获悉，对于需要更强推理能力的企业，摩尔线程为其打造了 MTT C32 超…",
+    "categories": [],
+    "tag": "半导体",
+    "raw": 87.9,
+    "score": 83.505
    }
   ],
   "counts": {
-   "total": 173,
-   "today": 19,
-   "semiconductor": 17,
-   "ai": 48
+   "total": 174,
+   "today": 70,
+   "semiconductor": 19,
+   "ai": 50
   }
  },
  "coop": {
@@ -424,6 +438,21 @@
  },
  "industry": {
   "items": [
+   {
+    "key": "ithome:https://www.ithome.com/1/048/863.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "理想汽车拟向李想授出 1.03 亿股购股权，但得做到万亿港元市值才能拿满",
+    "url": "https://www.ithome.com/1/048/863.htm",
+    "date": "2026-12-29",
+    "summary": "IT之家 12 月 29 日消息，理想汽车今日在港交所发布公告，建议采纳 2027 年首次公开发售后员工股份激励计划、计划授权限额及服务提供者分项限额以及建议向李想授出购股权。 12 月 28 日，理想汽车董事会（李想已放弃投票）议决向公司董事长、执行董事、首席执行官及公司主要股东李想有条件授出购股权， 以认购合共 1.03 亿股 A 类普通股 （可获行使为 A 类普通股及 / 或美国存托股份）。于授出日期的 A 类普通股市价为每股 …",
+    "categories": [],
+    "score": 59
+   },
    {
     "key": "dramx:https://www.dramx.com/News/server/20261106-41404.html",
     "sourceId": "dramx",
@@ -455,52 +484,37 @@
     "score": 57
    },
    {
-    "key": "zaobao:https://www.zaobao.com.sg/news/china/story20261228-10214084?ref=today-news-section-card-9",
-    "sourceId": "zaobao",
-    "sourceName": "联合早报",
-    "short": "早报",
-    "region": "intl",
-    "kind": "media",
-    "weight": 64,
-    "title": "杭州发生车祸致多人受伤 目击者称汽车全速冲向过马路行人",
-    "url": "https://www.zaobao.com.sg/news/china/story20261228-10214084?ref=today-news-section-card-9",
-    "date": "2026-12-29",
-    "summary": "",
-    "categories": [],
-    "score": 56
-   },
-   {
-    "key": "zaobao:https://www.zaobao.com.sg/news/china/story20261228-10216220",
-    "sourceId": "zaobao",
-    "sourceName": "联合早报",
-    "short": "早报",
-    "region": "intl",
-    "kind": "media",
-    "weight": 64,
-    "title": "美国加强AI环保监管与出口管制 学者：恐冲击台湾出口",
-    "url": "https://www.zaobao.com.sg/news/china/story20261228-10216220",
-    "date": "2026-12-29",
-    "summary": "",
-    "categories": [],
-    "score": 56
-   },
-   {
-    "key": "huanqiu:https://finance.huanqiu.com/article/4Ubn7XZLna8",
+    "key": "huanqiu:https://world.huanqiu.com/article/4UcRDevWl6F",
     "sourceId": "huanqiu",
     "sourceName": "环球网",
     "short": "环球",
     "region": "cn",
     "kind": "media",
     "weight": 56,
-    "title": "工信部：明年全力保持工业经济平稳增长",
-    "url": "https://finance.huanqiu.com/article/4Ubn7XZLna8",
+    "title": "财经观察：抱团应对产业变革，日本汽车巨头想通过“结盟”破局",
+    "url": "https://world.huanqiu.com/article/4UcRDevWl6F",
+    "date": "2026-12-29",
+    "summary": "",
+    "categories": [],
+    "score": 52
+   },
+   {
+    "key": "huanqiu:https://finance.huanqiu.com/article/4Ucc0s5amvI",
+    "sourceId": "huanqiu",
+    "sourceName": "环球网",
+    "short": "环球",
+    "region": "cn",
+    "kind": "media",
+    "weight": 56,
+    "title": "汽车行业“十五五”技术标准体系建设方案发布",
+    "url": "https://finance.huanqiu.com/article/4Ucc0s5amvI",
     "date": "2026-12-29",
     "summary": "",
     "categories": [],
     "score": 52
    }
   ],
-  "total": 11,
+  "total": 9,
   "note": ""
  },
  "consensus": {
@@ -519,7 +533,7 @@
    "kind": "tech",
    "ok": true,
    "count": 16,
-   "ms": 2593
+   "ms": 2570
   },
   {
    "id": "gov-gwy",
@@ -528,7 +542,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1260
+   "ms": 1850
   },
   {
    "id": "gov-yaowen",
@@ -537,7 +551,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1555
+   "ms": 1947
   },
   {
    "id": "gov-zuixin",
@@ -546,7 +560,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1681
+   "ms": 1797
   },
   {
    "id": "guancha",
@@ -555,7 +569,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 1245
+   "ms": 1824
   },
   {
    "id": "huanqiu",
@@ -564,7 +578,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 320
+   "ms": 700
   },
   {
    "id": "ithome",
@@ -573,7 +587,7 @@
    "kind": "tech",
    "ok": true,
    "count": 40,
-   "ms": 1992
+   "ms": 2120
   },
   {
    "id": "qbitai",
@@ -582,7 +596,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 2665
+   "ms": 3412
   },
   {
    "id": "sspai",
@@ -591,7 +605,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 1272
+   "ms": 1562
   },
   {
    "id": "arxiv",
@@ -600,7 +614,7 @@
    "kind": "academic",
    "ok": true,
    "count": 15,
-   "ms": 78
+   "ms": 120
   },
   {
    "id": "bbc",
@@ -609,7 +623,7 @@
    "kind": "media",
    "ok": true,
    "count": 23,
-   "ms": 276
+   "ms": 127
   },
   {
    "id": "bbc-tech",
@@ -618,7 +632,7 @@
    "kind": "tech",
    "ok": true,
    "count": 21,
-   "ms": 260
+   "ms": 74
   },
   {
    "id": "eetimes",
@@ -627,7 +641,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 167
+   "ms": 231
   },
   {
    "id": "hn",
@@ -636,7 +650,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 405
+   "ms": 1817
   },
   {
    "id": "reuters",
@@ -645,7 +659,7 @@
    "kind": "media",
    "ok": false,
    "count": 0,
-   "ms": 2889,
+   "ms": 2535,
    "error": "HTTP 404"
   },
   {
@@ -655,7 +669,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 39
+   "ms": 73
   },
   {
    "id": "theverge",
@@ -664,7 +678,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 31
+   "ms": 103
   },
   {
    "id": "un-news",
@@ -673,7 +687,7 @@
    "kind": "official",
    "ok": true,
    "count": 30,
-   "ms": 109
+   "ms": 255
   },
   {
    "id": "zaobao",
@@ -681,8 +695,8 @@
    "region": "intl",
    "kind": "media",
    "ok": true,
-   "count": 16,
-   "ms": 117
+   "count": 13,
+   "ms": 160
   }
  ]
 }
