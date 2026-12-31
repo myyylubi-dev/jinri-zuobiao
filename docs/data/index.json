@@ -2,13 +2,13 @@
  {
   "date": "2026-12-31",
   "weekday": "周四",
-  "type": "前瞻性一天",
+  "type": "正常一天",
   "dist": {
-   "normal": 26,
-   "possibility": 33,
-   "foresight": 41
+   "normal": 43,
+   "possibility": 40,
+   "foresight": 17
   },
-  "headline": "今天的关键词是「倒计时」：有明确的未来时间点，现在就把日程往前排更划算。"
+  "headline": "今天有官方发布，但落在行业与治理层面，没有直接改动你的日常成本。"
  },
  {
   "date": "2026-12-30",

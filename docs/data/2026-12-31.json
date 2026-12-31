@@ -2,9 +2,9 @@
  "meta": {
   "date": "2026-12-31",
   "weekday": "周四",
-  "generatedAt": "2026-12-31T03:37:12.913Z",
+  "generatedAt": "2026-12-31T11:26:20.893Z",
   "mode": "ci",
-  "totalItems": 425,
+  "totalItems": 431,
   "cnSources": 9,
   "cnSourceTotal": 9,
   "intlSources": 9,
@@ -12,18 +12,18 @@
   "schema": 1
  },
  "day": {
-  "type": "前瞻性一天",
+  "type": "正常一天",
   "dist": {
-   "normal": 26,
-   "possibility": 33,
-   "foresight": 41
+   "normal": 43,
+   "possibility": 40,
+   "foresight": 17
   },
   "score": {
-   "sF": 48,
+   "sF": 16,
    "sP": 38,
-   "sN": 30
+   "sN": 41
   },
-  "oneLine": "今天的关键词是「倒计时」：有明确的未来时间点，现在就把日程往前排更划算。",
+  "oneLine": "今天有官方发布，但落在行业与治理层面，没有直接改动你的日常成本。",
   "signals": [
    {
     "bucket": "possibility",
@@ -40,18 +40,6 @@
    {
     "bucket": "foresight",
     "w": 8,
-    "text": "2月1日（32 天后）起施行：中华人民共和国反间谍法实施条例",
-    "tag": "policy-effective"
-   },
-   {
-    "bucket": "foresight",
-    "w": 8,
-    "text": "技术节点：摩尔线程 MTT S180 发布：96GB 显存 + 首款国产…",
-    "tag": "tech-anchor"
-   },
-   {
-    "bucket": "foresight",
-    "w": 8,
     "text": "技术节点：元点机器人达成全球首个5000台消费级人形机器人量产交付，全球…",
     "tag": "tech-anchor"
    }
@@ -59,7 +47,7 @@
   "takeaways": [
    {
     "label": "政策",
-    "text": "今天没有新增，最近一次是 昨天的《中华人民共和国反间谍法实施条例》，最近一个施行节点在 2月1日。"
+    "text": "今天新增 2 条官方发布，以行业、治理和程序性内容为主。"
    },
    {
     "label": "科技",
@@ -73,20 +61,12 @@
   "actions": [
    "科技面值得跟进：Meta AI boss apologises for…。"
   ],
-  "upcoming": [
-   {
-    "date": "2027-02-01",
-    "title": "中华人民共和国反间谍法实施条例",
-    "url": "https://www.gov.cn/zhengce/content/202612/content_7090050.htm",
-    "days": 32,
-    "docNumber": "国令第855号"
-   }
-  ]
+  "upcoming": []
  },
  "overview": [
   {
    "label": "政策",
-   "text": "今天没有新增，最近一次是 昨天的《中华人民共和国反间谍法实施条例》，最近一个施行节点在 2月1日。"
+   "text": "今天新增 2 条官方发布，以行业、治理和程序性内容为主。"
   },
   {
    "label": "科技",
@@ -94,29 +74,21 @@
   },
   {
    "label": "合作",
-   "text": "富士通未来五财年向量子计算投资 3000 亿日元，目标 2030 年后实现…（IT之家）"
+   "text": "前轮制动软管存安全隐患，奔驰召回超 8.4 万辆进口 S 级轿车（IT之家）"
   },
   {
    "label": "产业",
-   "text": "要进厂打工还要进店当销售，消息称吉利汽车具身机器人 EvaBot 明年拟实…（IT之家）"
+   "text": "工信部：2026 年前 11 个月我国规上电子信息制造业利润同比增长 1.…（IT之家）"
   }
  ],
  "impact": [
   {
-   "title": "中华人民共和国反间谍法实施条例",
-   "url": "https://www.gov.cn/zhengce/content/202612/content_7090050.htm",
-   "short": "国务院文件",
-   "affects": "行业",
-   "horizon": "3 个月内",
-   "text": "2月1日 起施行，主要约束机构与企业，个人短期影响有限。"
-  },
-  {
-   "title": "富士通未来五财年向量子计算投资 3000 亿日元，目标 2030 年后实现业务盈利",
-   "url": "https://www.ithome.com/1/050/174.htm",
+   "title": "前轮制动软管存安全隐患，奔驰召回超 8.4 万辆进口 S 级轿车",
+   "url": "https://www.ithome.com/1/050/554.htm",
    "short": "IT之家",
    "affects": "行业",
    "horizon": "1-3 个月",
-   "text": "产能与就业先动，价格和供给要过一段才传到终端。"
+   "text": "合作框架先动，价格和供给要过一段才传到终端。"
   },
   {
    "title": "HBM、SSD、GPU、MLCC产能告急",
@@ -125,6 +97,14 @@
    "affects": "两者",
    "horizon": "1-3 个月",
    "text": "价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
+  },
+  {
+   "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+   "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+   "short": "BBC",
+   "affects": "行业",
+   "horizon": "明年",
+   "text": "技术侧的变化不会立刻改变你的选择，但会影响明年的价格与供给。"
   }
  ],
  "summary": {
@@ -136,20 +116,16 @@
    {
     "label": "与你最近",
     "text": "HBM、SSD、GPU、MLCC产能告急——价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
-   },
-   {
-    "label": "下一个节点",
-    "text": "2月1日（32 天后）起《中华人民共和国反间谍法实施条例》施行。"
    }
   ],
   "pro": [
    {
     "label": "产业面",
-    "text": "要进厂打工还要进店当销售，消息称吉利汽车具身机器人 EvaBo…（IT之家）"
+    "text": "工信部：2026 年前 11 个月我国规上电子信息制造业利润同…（IT之家）"
    },
    {
     "label": "对外",
-    "text": "富士通未来五财年向量子计算投资 3000 亿日元，目标 203…｜投资类 · 日本"
+    "text": "前轮制动软管存安全隐患，奔驰召回超 8.4 万辆进口 S 级轿车｜合作类 · 奔驰"
    },
    {
     "label": "技术面",
@@ -158,103 +134,119 @@
   ]
  },
  "gov": {
-  "headline": "今天国务院层面无新增文件，政府网要闻 4 条；最近一次文件是 昨天（12月30日）",
-  "todayCount": 0,
-  "newsCount": 4,
-  "weekCount": 6,
+  "headline": "今天国务院层面新增 2 条文件",
+  "todayCount": 2,
+  "newsCount": 16,
+  "weekCount": 8,
   "items": [
    {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7090050.htm",
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7090197.htm",
     "sourceId": "gov-gwy",
     "sourceName": "中国政府网 · 国务院文件",
     "short": "国务院文件",
     "region": "cn",
     "kind": "official",
     "weight": 100,
-    "title": "中华人民共和国反间谍法实施条例",
-    "url": "https://www.gov.cn/zhengce/content/202612/content_7090050.htm",
-    "date": "2026-12-30",
-    "summary": "中华人民共和国反间谍法实施条例",
+    "title": "国务院关于修改和废止部分行政法规的决定",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7090197.htm",
+    "date": "2026-12-31",
+    "summary": "国务院关于修改和废止部分行政法规的决定",
     "categories": [],
-    "docNumber": "国令第855号",
-    "effectiveAt": "2027-02-01",
-    "excerpt": "国务院第103次常务会议通过，现予公布，自2027年2月1日起施行。",
+    "docNumber": "国令第854号",
+    "effectiveAt": "2009-10-01",
+    "excerpt": "国务院第103次常务会议通过，现予公布，自公布之日起施行。",
     "org": "国务院令"
    },
    {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7090037.htm",
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7090195.htm",
     "sourceId": "gov-gwy",
     "sourceName": "中国政府网 · 国务院文件",
     "short": "国务院文件",
     "region": "cn",
     "kind": "official",
     "weight": 100,
-    "title": "国务院办公厅关于同意《广州南沙深化粤港澳全面合作发展规划》的函",
-    "url": "https://www.gov.cn/zhengce/content/202612/content_7090037.htm",
-    "date": "2026-12-30",
-    "summary": "国务院办公厅关于同意《广州南沙深化粤港澳全面合作发展规划》的函",
+    "title": "国务院办公厅关于开展第三次全国污染源普查的通知",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7090195.htm",
+    "date": "2026-12-31",
+    "summary": "国务院办公厅关于开展第三次全国污染源普查的通知",
     "categories": [],
-    "docNumber": "国办函〔2026〕100号",
+    "docNumber": "国办发〔2026〕36号",
     "effectiveAt": "",
-    "excerpt": "国务院原则同意《广州南沙深化粤港澳全面合作发展规划》，请认真组织实施。",
-    "org": "国务院文件"
-   },
-   {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7090028.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
-    "region": "cn",
-    "kind": "official",
-    "weight": 100,
-    "title": "国务院关于做好自由贸易试验区第八批改革试点经验复制推广工作的通知",
-    "url": "https://www.gov.cn/zhengce/content/202612/content_7090028.htm",
-    "date": "2026-12-30",
-    "summary": "国务院关于做好自由贸易试验区第八批改革试点经验复制推广工作的通知",
-    "categories": [],
-    "docNumber": "国函〔2026〕130号",
-    "effectiveAt": "",
-    "excerpt": "按照党中央、国务院决策部署，各自贸试验区立足功能定位和自身特色，深入开展首创性、集成式、差别化改革探索，形成了自贸试验区第八批改革试点经验，将在全国范围内复制推广。",
-    "org": "国务院文件"
-   },
-   {
-    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7089830.htm",
-    "sourceId": "gov-gwy",
-    "sourceName": "中国政府网 · 国务院文件",
-    "short": "国务院文件",
-    "region": "cn",
-    "kind": "official",
-    "weight": 100,
-    "title": "国务院办公厅关于印发《全民科学素质行动规划纲要实施方案》的通知",
-    "url": "https://www.gov.cn/zhengce/content/202612/content_7089830.htm",
-    "date": "2026-12-28",
-    "summary": "国务院办公厅关于印发《全民科学素质行动规划纲要实施方案》的通知",
-    "categories": [],
-    "docNumber": "国办发〔2026〕34号",
-    "effectiveAt": "",
-    "excerpt": "国务院同意，现印发给你们，请结合实际认真贯彻执行。",
+    "excerpt": "根据《中华人民共和国生态环境法典》和《全国污染源普查条例》规定，国务院决定于2027年开展第三次全国污染源普查。",
     "org": "国办"
    },
    {
-    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7090152.htm",
+    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7090249.htm",
     "sourceId": "gov-yaowen",
     "sourceName": "中国政府网 · 要闻",
     "short": "要闻",
     "region": "cn",
     "kind": "official",
     "weight": 90,
-    "title": "习近平致中国国际电视台开播10周年的贺信",
-    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7090152.htm",
+    "title": "国家主席习近平发表二〇二七年新年贺词",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7090249.htm",
     "date": "2026-12-31",
     "summary": "",
     "categories": [],
     "docNumber": "",
     "effectiveAt": "",
-    "excerpt": "值此中国国际电视台开播10周年之际，我谨表示祝贺！向电视台全体同志和支持中国国际传播事业的外国专家、友人致以问候！",
+    "excerpt": "让我们带着热爱和期许，一起奔赴2027。祝祖国时和岁稔、物阜民丰！祝大家三阳开泰、四时呈祥，福气满满、喜气洋洋！",
+    "org": "要闻"
+   },
+   {
+    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202612/content_7090248.htm",
+    "sourceId": "gov-yaowen",
+    "sourceName": "中国政府网 · 要闻",
+    "short": "要闻",
+    "region": "cn",
+    "kind": "official",
+    "weight": 90,
+    "title": "国务院任免国家工作人员（2026年12月31日）",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7090248.htm",
+    "date": "2026-12-31",
+    "summary": "",
+    "categories": [],
+    "docNumber": "",
+    "effectiveAt": "",
+    "excerpt": "国务院任免国家工作人员。巴特尔兼任国家自然资源总督察。",
     "org": "要闻"
    }
   ],
   "recent": [
+   {
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7090197.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "国务院关于修改和废止部分行政法规的决定",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7090197.htm",
+    "date": "2026-12-31",
+    "summary": "国务院关于修改和废止部分行政法规的决定",
+    "categories": [],
+    "docNumber": "国令第854号",
+    "effectiveAt": "2009-10-01",
+    "excerpt": "国务院第103次常务会议通过，现予公布，自公布之日起施行。"
+   },
+   {
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7090195.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "国务院办公厅关于开展第三次全国污染源普查的通知",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7090195.htm",
+    "date": "2026-12-31",
+    "summary": "国务院办公厅关于开展第三次全国污染源普查的通知",
+    "categories": [],
+    "docNumber": "国办发〔2026〕36号",
+    "effectiveAt": "",
+    "excerpt": "根据《中华人民共和国生态环境法典》和《全国污染源普查条例》规定，国务院决定于2027年开展第三次全国污染源普查。"
+   },
    {
     "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7090050.htm",
     "sourceId": "gov-gwy",
@@ -267,10 +259,7 @@
     "url": "https://www.gov.cn/zhengce/content/202612/content_7090050.htm",
     "date": "2026-12-30",
     "summary": "中华人民共和国反间谍法实施条例",
-    "categories": [],
-    "docNumber": "国令第855号",
-    "effectiveAt": "2027-02-01",
-    "excerpt": "国务院第103次常务会议通过，现予公布，自2027年2月1日起施行。"
+    "categories": []
    },
    {
     "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7090037.htm",
@@ -284,10 +273,7 @@
     "url": "https://www.gov.cn/zhengce/content/202612/content_7090037.htm",
     "date": "2026-12-30",
     "summary": "国务院办公厅关于同意《广州南沙深化粤港澳全面合作发展规划》的函",
-    "categories": [],
-    "docNumber": "国办函〔2026〕100号",
-    "effectiveAt": "",
-    "excerpt": "国务院原则同意《广州南沙深化粤港澳全面合作发展规划》，请认真组织实施。"
+    "categories": []
    },
    {
     "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7090028.htm",
@@ -301,10 +287,7 @@
     "url": "https://www.gov.cn/zhengce/content/202612/content_7090028.htm",
     "date": "2026-12-30",
     "summary": "国务院关于做好自由贸易试验区第八批改革试点经验复制推广工作的通知",
-    "categories": [],
-    "docNumber": "国函〔2026〕130号",
-    "effectiveAt": "",
-    "excerpt": "按照党中央、国务院决策部署，各自贸试验区立足功能定位和自身特色，深入开展首创性、集成式、差别化改革探索，形成了自贸试验区第八批改革试点经验，将在全国范围内复制推广。"
+    "categories": []
    },
    {
     "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7089830.htm",
@@ -318,10 +301,7 @@
     "url": "https://www.gov.cn/zhengce/content/202612/content_7089830.htm",
     "date": "2026-12-28",
     "summary": "国务院办公厅关于印发《全民科学素质行动规划纲要实施方案》的通知",
-    "categories": [],
-    "docNumber": "国办发〔2026〕34号",
-    "effectiveAt": "",
-    "excerpt": "国务院同意，现印发给你们，请结合实际认真贯彻执行。"
+    "categories": []
    },
    {
     "key": "gov-gwy:https://www.gov.cn/yaowen/liebiao/202612/content_7089643.htm",
@@ -408,8 +388,8 @@
     "categories": []
    }
   ],
-  "latestDate": "2026-12-30",
-  "latestTitle": "中华人民共和国反间谍法实施条例"
+  "latestDate": "2026-12-31",
+  "latestTitle": "国务院关于修改和废止部分行政法规的决定"
  },
  "tech": {
   "items": [
@@ -448,34 +428,54 @@
     "score": 128.94
    },
    {
-    "key": "ithome:https://www.ithome.com/1/050/170.htm",
-    "sourceId": "ithome",
-    "sourceName": "IT之家",
-    "short": "IT之家",
+    "key": "qbitai:https://www.qbitai.com/2026/12/520277.html",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "short": "量子位",
     "region": "cn",
     "kind": "tech",
-    "weight": 58,
-    "title": "摩尔线程 MTT S180 发布：96GB 显存 + 首款国产硬件光追，支持千亿模型本地推理",
-    "url": "https://www.ithome.com/1/050/170.htm",
+    "weight": 72,
+    "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+    "url": "https://www.qbitai.com/2026/12/520277.html",
     "date": "2026-12-31",
-    "summary": "12 月 29 日，摩尔线程在 2026 MUSA 开发者大会（MDC 2026）上，宣布全国产化“庐山”工程。摩尔线程称，这一工程已打通先进算力全链条国产化，覆盖芯片设计、晶圆制造、封装测试、模组与加速卡、整机服务器、超节点及智算集群。 大会现场，摩尔线程创始人、董事长兼 CEO 张建中展示了基于“庐山”工程的国产晶圆。 会上，摩尔线程集中发布了十多款新品及解决方案，覆盖消费级显卡、专业卡、数据中心 GPU、超节点与智算集群： 消费…",
-    "categories": [],
+    "summary": "",
+    "categories": [
+     "资讯",
+     "具身智能"
+    ],
     "tag": "AI",
-    "raw": 87.9,
-    "score": 123.06
+    "raw": 91.6,
+    "score": 128.23999999999998
    },
    {
-    "key": "ithome:https://www.ithome.com/1/050/174.htm",
+    "key": "ithome:https://www.ithome.com/1/050/595.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "富士通未来五财年向量子计算投资 3000 亿日元，目标 2030 年后实现业务盈利",
-    "url": "https://www.ithome.com/1/050/174.htm",
+    "title": "特斯拉申请扩建德国柏林超级工厂，拟投 30 亿欧元建百万辆级 Cybercab 车间",
+    "url": "https://www.ithome.com/1/050/595.htm",
     "date": "2026-12-31",
-    "summary": "IT之家 12 月 31 日消息，富士通 (Fujitsu) 社长时田隆仁近日接受《日本经济新闻》采访，他表示企业计划在自 2027 财年开始的五个财年内 向量子计算领域投资 3,000 亿日元 （IT之家注：现汇率约合 123.25 亿元人民币） 。 富士通在直到 2035 财年的长期规划中向包含量子计算和人工智能的新兴增长领域编列了 3 万亿日元 （现汇率约合 1,232.49 亿元人民币） 的总体预算。而 2027~2031 财…",
+    "summary": "IT之家 12 月 31 日消息，特斯拉已于当地时间 2026 年 12 月 30 日下午向德国勃兰登堡州环境局提交了格伦海德（Grünheide）柏林超级工厂扩建项目的第二份分项许可申请，并同步申请了提前开工许可。 此次扩建的核心是一座投资约 30 亿欧元 （IT之家注：现汇率约合 212.37 亿元人民币） 的新生产车间，专门用于生产特斯拉无方向盘、无踏板的两座自动驾驶出租车 Cybercab，远期规划年产能最高可达 100 万辆…",
+    "categories": [],
+    "tag": "前沿",
+    "raw": 87.9,
+    "score": 101.085
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/050/465.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "机器人送外卖上楼，骑手都发愁的 9000 户超大型小区打通配送“最后一百米”",
+    "url": "https://www.ithome.com/1/050/465.htm",
+    "date": "2026-12-31",
+    "summary": "IT之家 12 月 31 日消息，面对占地广、楼栋分散的大型社区，快递、外卖如何更快送到居民家门口？据央视新闻今日报道，在四川成都， 一批配送机器人开始接手社区配送的“最后一百米” ，让末端配送更高效。 在成都市温江区的一个小区里，多台智能配送机器人正穿梭于楼栋之间。依靠自主导航、智能避障，以及与电梯、门禁系统联动，机器人可自主完成从小区入口到居民家门口的配送。 这个小区共有 50 栋住宅楼、约 9000 户住户，每天有近 1000 …",
     "categories": [],
     "tag": "前沿",
     "raw": 87.9,
@@ -502,35 +502,15 @@
     "score": 99.58999999999999
    },
    {
-    "key": "qbitai:https://www.qbitai.com/2026/12/520099.html",
-    "sourceId": "qbitai",
-    "sourceName": "量子位",
-    "short": "量子位",
-    "region": "cn",
-    "kind": "tech",
-    "weight": 72,
-    "title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
-    "url": "https://www.qbitai.com/2026/12/520099.html",
-    "date": "2026-12-30",
-    "summary": "12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型",
-    "categories": [
-     "资讯",
-     "小米"
-    ],
-    "tag": "前沿",
-    "raw": 82.6,
-    "score": 94.98999999999998
-   },
-   {
-    "key": "dramx:https://www.dramx.com/News/IC/20261230-41720.html",
+    "key": "dramx:https://www.dramx.com/News/AI/20261231-41703.html",
     "sourceId": "dramx",
     "sourceName": "TrendForce 集邦咨询",
     "short": "集邦",
     "region": "cn",
     "kind": "tech",
     "weight": 66,
-    "title": "上海，将重点攻关三大芯片！",
-    "url": "https://www.dramx.com/News/IC/20261230-41720.html",
+    "title": "感知AI芯片厂商中星微科创板IPO获受理，拟募资38.5亿元",
+    "url": "https://www.dramx.com/News/AI/20261231-41703.html",
     "date": "2026-12-31",
     "summary": "",
     "categories": [],
@@ -540,32 +520,32 @@
    }
   ],
   "counts": {
-   "total": 169,
-   "today": 60,
-   "semiconductor": 16,
-   "ai": 55
+   "total": 168,
+   "today": 74,
+   "semiconductor": 17,
+   "ai": 43
   }
  },
  "coop": {
   "items": [
    {
-    "key": "ithome:https://www.ithome.com/1/050/174.htm",
+    "key": "ithome:https://www.ithome.com/1/050/554.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
-    "kind": "投资",
+    "kind": "合作",
     "weight": 58,
-    "title": "富士通未来五财年向量子计算投资 3000 亿日元，目标 2030 年后实现业务盈利",
-    "url": "https://www.ithome.com/1/050/174.htm",
+    "title": "前轮制动软管存安全隐患，奔驰召回超 8.4 万辆进口 S 级轿车",
+    "url": "https://www.ithome.com/1/050/554.htm",
     "date": "2026-12-31",
-    "summary": "IT之家 12 月 31 日消息，富士通 (Fujitsu) 社长时田隆仁近日接受《日本经济新闻》采访，他表示企业计划在自 2027 财年开始的五个财年内 向量子计算领域投资 3,000 亿日元 （IT之家注：现汇率约合 123.25 亿元人民币） 。 富士通在直到 2035 财年的长期规划中向包含量子计算和人工智能的新兴增长领域编列了 3 万亿日元 （现汇率约合 1,232.49 亿元人民币） 的总体预算。而 2027~2031 财…",
+    "summary": "IT之家 12 月 31 日消息，IT之家从国家市场监督管理总局获悉，日前，梅赛德斯-奔驰（中国）汽车销售有限公司根据《缺陷汽车产品召回管理条例》、《缺陷汽车产品召回管理条例实施办法》的要求，向国家市场监督管理总局备案了召回计划。 召回编号 S2026M0167V：自 2027 年 2 月 24 日起，召回生产日期在 2022 年 3 月 24 日至 2024 年 11 月 28 日期间的部分进口 S 级汽车，共计 84331 辆。 …",
     "categories": [],
-    "where": [
-     "日本"
+    "where": [],
+    "firms": [
+     "奔驰"
     ],
-    "firms": [],
-    "score": 22
+    "score": 39
    }
   ],
   "total": 1,
@@ -574,32 +554,32 @@
  "industry": {
   "items": [
    {
-    "key": "ithome:https://www.ithome.com/1/050/097.htm",
+    "key": "ithome:https://www.ithome.com/1/050/592.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "要进厂打工还要进店当销售，消息称吉利汽车具身机器人 EvaBot 明年拟实现特定场景使用",
-    "url": "https://www.ithome.com/1/050/097.htm",
+    "title": "工信部：2026 年前 11 个月我国规上电子信息制造业利润同比增长 1.03 倍，营收达 18.8 万亿元",
+    "url": "https://www.ithome.com/1/050/592.htm",
     "date": "2026-12-31",
-    "summary": "IT之家 12 月 31 日消息，今天（31 日）上午，财联社独家获悉，吉利汽车集团 12 月 30 日召开内部战略解析会，披露围绕超级 Eva 在具身智能领域的三种智能形态。其中，EvaCar 面向个人用户，是自主智能移动空间；EvaCab 面向城市交通运营方，把定制车辆、运营平台、补能、维保和调度连成体系； EvaBot 则是具身机器人，2027 年将实现特定场景使用，在自有制造基地和门店跑通任务 。 此外，会上还披露吉利计划成立…",
+    "summary": "IT之家 12 月 31 日消息，工信部今日发布《2026 年 1—11 月电子信息制造业运行情况》，2026 年 1—11 月，我国电子信息制造业生产保持稳步增长，出口延续较快增长，利润持续翻倍增长，投资增速稳中有升，行业整体发展态势良好。 一、生产保持稳步增长 1—11 月份，规模以上电子信息制造业增加值同比增长 16.8%，增速较去年同期提高 6.4 个百分点。11 月份，规模以上电子信息制造业增加值同比增长 21.9%。主要产…",
     "categories": [],
     "score": 59
    },
    {
-    "key": "ithome:https://www.ithome.com/1/050/091.htm",
+    "key": "ithome:https://www.ithome.com/1/050/591.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "华为首款万级电池手机今起预订！nova 17 超能版内置 12100mAh“巨鲸”",
-    "url": "https://www.ithome.com/1/050/091.htm",
+    "title": "厦门宣判 3 起手机销售强迫交易案：11 人用低价引流套路逼迫消费者买高价机获刑",
+    "url": "https://www.ithome.com/1/050/591.htm",
     "date": "2026-12-31",
-    "summary": "IT之家 12 月 31 日消息，今天（31 日）上午，华为终端官微宣布：华为 nova 17 超能版手机将拥有“超能续航 + 超强防护”，搭载 12100mAh 巨鲸超大电池 。同时，这款新机将于今天午间 12:08 开启新品预订。 官方暂时没有披露新机的更多配置信息。据IT之家了解，华为 nova 17 系列及全场景新品发布会已定档 2027 年 1 月 5 日 14:30 举行。 @数码闲聊站 在 28 日透露了 nova 17…",
+    "summary": "IT之家 12 月 31 日消息，厦门市思明区人民法院昨日通报，近日对 3 起手机销售领域强迫交易恶势力犯罪案件进行集中公开宣判， 11 名被告人均因犯强迫交易罪，一审被判处有期徒刑并处罚金。 法院审理查明，3 起案件的作案手法高度相似，均由手机店店主组织、指挥，店员分工配合，形成成员相对固定的恶势力犯罪团伙。 据IT之家了解， 这些团伙先在网络平台发布低价出售知名品牌手机的虚假广告 ，吸引消费者到店。随后以锁定货源、预留机型为由，要…",
     "categories": [],
     "score": 59
    },
@@ -634,22 +614,22 @@
     "score": 57
    },
    {
-    "key": "huanqiu:https://finance.huanqiu.com/article/4UeGqJayNfr",
-    "sourceId": "huanqiu",
-    "sourceName": "环球网",
-    "short": "环球",
+    "key": "guancha:https://www.guancha.cn/kegongliliang/2026_12_31_914764.shtml",
+    "sourceId": "guancha",
+    "sourceName": "观察者网",
+    "short": "观察者",
     "region": "cn",
     "kind": "media",
-    "weight": 56,
-    "title": "两部门：推动汽车、动力电池企业优化账期管理",
-    "url": "https://finance.huanqiu.com/article/4UeGqJayNfr",
+    "weight": 60,
+    "title": "从13%到0：中国电池失去缓冲带",
+    "url": "https://www.guancha.cn/kegongliliang/2026_12_31_914764.shtml",
     "date": "2026-12-31",
     "summary": "",
     "categories": [],
-    "score": 52
+    "score": 54
    }
   ],
-  "total": 7,
+  "total": 18,
   "note": ""
  },
  "consensus": {
@@ -667,8 +647,8 @@
    "region": "cn",
    "kind": "tech",
    "ok": true,
-   "count": 15,
-   "ms": 4749
+   "count": 14,
+   "ms": 2176
   },
   {
    "id": "gov-gwy",
@@ -677,7 +657,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 95
+   "ms": 924
   },
   {
    "id": "gov-yaowen",
@@ -686,7 +666,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 126
+   "ms": 1203
   },
   {
    "id": "gov-zuixin",
@@ -695,7 +675,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 269
+   "ms": 1295
   },
   {
    "id": "guancha",
@@ -704,7 +684,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 1950
+   "ms": 1367
   },
   {
    "id": "huanqiu",
@@ -713,7 +693,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 869
+   "ms": 552
   },
   {
    "id": "ithome",
@@ -722,7 +702,7 @@
    "kind": "tech",
    "ok": true,
    "count": 40,
-   "ms": 456
+   "ms": 1420
   },
   {
    "id": "qbitai",
@@ -731,7 +711,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 1803
+   "ms": 1682
   },
   {
    "id": "sspai",
@@ -740,7 +720,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 1549
+   "ms": 1058
   },
   {
    "id": "arxiv",
@@ -749,7 +729,7 @@
    "kind": "academic",
    "ok": true,
    "count": 15,
-   "ms": 121
+   "ms": 76
   },
   {
    "id": "bbc",
@@ -757,8 +737,8 @@
    "region": "intl",
    "kind": "media",
    "ok": true,
-   "count": 27,
-   "ms": 26
+   "count": 32,
+   "ms": 230
   },
   {
    "id": "bbc-tech",
@@ -767,7 +747,7 @@
    "kind": "tech",
    "ok": true,
    "count": 21,
-   "ms": 7
+   "ms": 159
   },
   {
    "id": "eetimes",
@@ -776,7 +756,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 286
+   "ms": 161
   },
   {
    "id": "hn",
@@ -785,7 +765,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 3317
+   "ms": 2570
   },
   {
    "id": "reuters",
@@ -794,7 +774,7 @@
    "kind": "media",
    "ok": false,
    "count": 0,
-   "ms": 2580,
+   "ms": 3012,
    "error": "HTTP 404"
   },
   {
@@ -804,7 +784,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 51
+   "ms": 147
   },
   {
    "id": "theverge",
@@ -813,7 +793,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 44
+   "ms": 100
   },
   {
    "id": "un-news",
@@ -822,7 +802,7 @@
    "kind": "official",
    "ok": true,
    "count": 30,
-   "ms": 50
+   "ms": 107
   },
   {
    "id": "zaobao",
@@ -830,8 +810,8 @@
    "region": "intl",
    "kind": "media",
    "ok": true,
-   "count": 17,
-   "ms": 184
+   "count": 19,
+   "ms": 172
   }
  ]
 }
