@@ -1,0 +1,863 @@
+{
+ "meta": {
+  "date": "2027-01-02",
+  "weekday": "周六",
+  "generatedAt": "2027-01-01T18:21:53.978Z",
+  "mode": "ci",
+  "totalItems": 438,
+  "cnSources": 9,
+  "cnSourceTotal": 9,
+  "intlSources": 9,
+  "intlSourceTotal": 10,
+  "schema": 1
+ },
+ "day": {
+  "type": "可能性一天",
+  "dist": {
+   "normal": 39,
+   "possibility": 40,
+   "foresight": 21
+  },
+  "score": {
+   "sF": 20,
+   "sP": 40,
+   "sN": 39
+  },
+  "oneLine": "今天出现了可能改变你近期选择的信息，值得花两分钟看完下面三条再决定要不要行动。",
+  "signals": [
+   {
+    "bucket": "possibility",
+    "w": 12,
+    "text": "市场异动 2 条：海外出口暴涨 157%：吉利汽车集团 2026…",
+    "tag": "market"
+   },
+   {
+    "bucket": "foresight",
+    "w": 10.240000000000002,
+    "text": "2月1日（30 天后）起施行：中华人民共和国反间谍法实施条例",
+    "tag": "policy-effective"
+   },
+   {
+    "bucket": "possibility",
+    "w": 8,
+    "text": "进入意见征集 / 试点：国务院关于做好自由贸易试验区第八批改革试点经验复制推广工作…",
+    "tag": "consultation"
+   }
+  ],
+  "takeaways": [
+   {
+    "label": "政策",
+    "text": "今天没有新增，最近一次是 2 天前的《国务院关于修改和废止部分行政法规的决定》，最近一个施行节点在 2月1日。"
+   },
+   {
+    "label": "科技",
+    "text": "值得记一笔：摩尔线程发布 S6000、C256 等十余款产品，先进算力全链条国…（集邦）。"
+   },
+   {
+    "label": "内外",
+    "text": "同一件事两边都在说：地缘冲突。境内 2 条、境外 4 条，语气基本同向。"
+   }
+  ],
+  "actions": [
+   "科技面值得跟进：摩尔线程发布 S6000、C256 等十余款产品，先进…。"
+  ],
+  "upcoming": [
+   {
+    "date": "2027-02-01",
+    "title": "中华人民共和国反间谍法实施条例",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7090050.htm",
+    "days": 30,
+    "docNumber": "国令第855号"
+   }
+  ]
+ },
+ "overview": [
+  {
+   "label": "政策",
+   "text": "今天没有新增，最近一次是 2 天前的《国务院关于修改和废止部分行政法规的决定》，最近一个施行节点在 2月1日。"
+  },
+  {
+   "label": "科技",
+   "text": "摩尔线程发布 S6000、C256 等十余款产品，先进算力全链条国产化落地（集邦）"
+  },
+  {
+   "label": "合作",
+   "text": "海外销量同比翻番：阿维塔 12 月交付新车 7277 辆，2026 全年约…（IT之家）"
+  },
+  {
+   "label": "产业",
+   "text": "HBM、SSD、GPU、MLCC产能告急（集邦）"
+  },
+  {
+   "label": "内外",
+   "text": "地缘冲突：境内 2 条 / 境外 4 条，语气同向"
+  }
+ ],
+ "impact": [
+  {
+   "title": "中华人民共和国反间谍法实施条例",
+   "url": "https://www.gov.cn/zhengce/content/202612/content_7090050.htm",
+   "short": "国务院文件",
+   "affects": "行业",
+   "horizon": "1 个月内",
+   "text": "2月1日 起施行，主要约束机构与企业，个人短期影响有限。"
+  },
+  {
+   "title": "海外销量同比翻番：阿维塔 12 月交付新车 7277 辆，2026 全年约 79726 辆同比下滑 35%",
+   "url": "https://www.ithome.com/1/050/808.htm",
+   "short": "IT之家",
+   "affects": "行业",
+   "horizon": "1-3 个月",
+   "text": "订单与出货先动，价格和供给要过一段才传到终端。"
+  },
+  {
+   "title": "HBM、SSD、GPU、MLCC产能告急",
+   "url": "https://www.dramx.com/News/server/20261106-41404.html",
+   "short": "集邦",
+   "affects": "两者",
+   "horizon": "1-3 个月",
+   "text": "价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
+  }
+ ],
+ "summary": {
+  "people": [
+   {
+    "label": "要不要动",
+    "text": "今天没有必须立刻处理的事，可以把注意力留给长期的事。"
+   },
+   {
+    "label": "与你最近",
+    "text": "HBM、SSD、GPU、MLCC产能告急——价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
+   },
+   {
+    "label": "下一个节点",
+    "text": "2月1日（30 天后）起《中华人民共和国反间谍法实施条例》施行。"
+   }
+  ],
+  "pro": [
+   {
+    "label": "产业面",
+    "text": "HBM、SSD、GPU、MLCC产能告急（集邦）"
+   },
+   {
+    "label": "对外",
+    "text": "海外销量同比翻番：阿维塔 12 月交付新车 7277 辆，20…｜贸易类 · 泰国"
+   },
+   {
+    "label": "技术面",
+    "text": "摩尔线程发布 S6000、C256 等十余款产品，先进算力全链…（AI）"
+   }
+  ]
+ },
+ "gov": {
+  "headline": "今天国务院层面无新增文件；最近一次文件是 2 天前（12月31日）",
+  "todayCount": 0,
+  "newsCount": 0,
+  "weekCount": 6,
+  "items": [
+   {
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7090197.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "国务院关于修改和废止部分行政法规的决定",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7090197.htm",
+    "date": "2026-12-31",
+    "summary": "国务院关于修改和废止部分行政法规的决定",
+    "categories": [],
+    "docNumber": "国令第854号",
+    "effectiveAt": "2009-10-01",
+    "excerpt": "国务院第103次常务会议通过，现予公布，自公布之日起施行。",
+    "org": "国务院令"
+   },
+   {
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7090195.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "国务院办公厅关于开展第三次全国污染源普查的通知",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7090195.htm",
+    "date": "2026-12-31",
+    "summary": "国务院办公厅关于开展第三次全国污染源普查的通知",
+    "categories": [],
+    "docNumber": "国办发〔2026〕36号",
+    "effectiveAt": "",
+    "excerpt": "根据《中华人民共和国生态环境法典》和《全国污染源普查条例》规定，国务院决定于2027年开展第三次全国污染源普查。",
+    "org": "国办"
+   },
+   {
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7090050.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "中华人民共和国反间谍法实施条例",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7090050.htm",
+    "date": "2026-12-30",
+    "summary": "中华人民共和国反间谍法实施条例",
+    "categories": [],
+    "docNumber": "国令第855号",
+    "effectiveAt": "2027-02-01",
+    "excerpt": "国务院第103次常务会议通过，现予公布，自2027年2月1日起施行。",
+    "org": "国务院令"
+   },
+   {
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7090037.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "国务院办公厅关于同意《广州南沙深化粤港澳全面合作发展规划》的函",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7090037.htm",
+    "date": "2026-12-30",
+    "summary": "国务院办公厅关于同意《广州南沙深化粤港澳全面合作发展规划》的函",
+    "categories": [],
+    "docNumber": "国办函〔2026〕100号",
+    "effectiveAt": "",
+    "excerpt": "国务院原则同意《广州南沙深化粤港澳全面合作发展规划》，请认真组织实施。",
+    "org": "国务院文件"
+   }
+  ],
+  "recent": [
+   {
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7090197.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "国务院关于修改和废止部分行政法规的决定",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7090197.htm",
+    "date": "2026-12-31",
+    "summary": "国务院关于修改和废止部分行政法规的决定",
+    "categories": [],
+    "docNumber": "国令第854号",
+    "effectiveAt": "2009-10-01",
+    "excerpt": "国务院第103次常务会议通过，现予公布，自公布之日起施行。"
+   },
+   {
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7090195.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "国务院办公厅关于开展第三次全国污染源普查的通知",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7090195.htm",
+    "date": "2026-12-31",
+    "summary": "国务院办公厅关于开展第三次全国污染源普查的通知",
+    "categories": [],
+    "docNumber": "国办发〔2026〕36号",
+    "effectiveAt": "",
+    "excerpt": "根据《中华人民共和国生态环境法典》和《全国污染源普查条例》规定，国务院决定于2027年开展第三次全国污染源普查。"
+   },
+   {
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7090050.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "中华人民共和国反间谍法实施条例",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7090050.htm",
+    "date": "2026-12-30",
+    "summary": "中华人民共和国反间谍法实施条例",
+    "categories": [],
+    "docNumber": "国令第855号",
+    "effectiveAt": "2027-02-01",
+    "excerpt": "国务院第103次常务会议通过，现予公布，自2027年2月1日起施行。"
+   },
+   {
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7090037.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "国务院办公厅关于同意《广州南沙深化粤港澳全面合作发展规划》的函",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7090037.htm",
+    "date": "2026-12-30",
+    "summary": "国务院办公厅关于同意《广州南沙深化粤港澳全面合作发展规划》的函",
+    "categories": [],
+    "docNumber": "国办函〔2026〕100号",
+    "effectiveAt": "",
+    "excerpt": "国务院原则同意《广州南沙深化粤港澳全面合作发展规划》，请认真组织实施。"
+   },
+   {
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7090028.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "国务院关于做好自由贸易试验区第八批改革试点经验复制推广工作的通知",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7090028.htm",
+    "date": "2026-12-30",
+    "summary": "国务院关于做好自由贸易试验区第八批改革试点经验复制推广工作的通知",
+    "categories": []
+   },
+   {
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7089830.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "国务院办公厅关于印发《全民科学素质行动规划纲要实施方案》的通知",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7089830.htm",
+    "date": "2026-12-28",
+    "summary": "国务院办公厅关于印发《全民科学素质行动规划纲要实施方案》的通知",
+    "categories": []
+   },
+   {
+    "key": "gov-gwy:https://www.gov.cn/yaowen/liebiao/202612/content_7089643.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089643.htm",
+    "date": "2026-12-24",
+    "summary": "中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》",
+    "categories": []
+   },
+   {
+    "key": "gov-zuixin:https://www.gov.cn/zhengce/202612/content_7089648.htm",
+    "sourceId": "gov-zuixin",
+    "sourceName": "中国政府网 · 最新政策",
+    "short": "最新政策",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "中办国办印发《关于做好2027年元旦春节期间有关工作的通知》",
+    "url": "https://www.gov.cn/zhengce/202612/content_7089648.htm",
+    "date": "2026-12-24",
+    "summary": "",
+    "categories": []
+   },
+   {
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7089568.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7089568.htm",
+    "date": "2026-12-23",
+    "summary": "国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复",
+    "categories": []
+   },
+   {
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
+    "date": "2026-12-15",
+    "summary": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
+    "categories": []
+   },
+   {
+    "key": "gov-gwy:https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
+    "sourceId": "gov-gwy",
+    "sourceName": "中国政府网 · 国务院文件",
+    "short": "国务院文件",
+    "region": "cn",
+    "kind": "official",
+    "weight": 100,
+    "title": "生产安全事故隐患排查治理条例",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
+    "date": "2026-12-15",
+    "summary": "生产安全事故隐患排查治理条例",
+    "categories": []
+   }
+  ],
+  "latestDate": "2026-12-31",
+  "latestTitle": "国务院关于修改和废止部分行政法规的决定"
+ },
+ "tech": {
+  "items": [
+   {
+    "key": "dramx:https://www.dramx.com/News/AI/20270101-41727.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 66,
+    "title": "摩尔线程发布 S6000、C256 等十余款产品，先进算力全链条国产化落地",
+    "url": "https://www.dramx.com/News/AI/20270101-41727.html",
+    "date": "2027-01-02",
+    "summary": "",
+    "categories": [],
+    "tag": "AI",
+    "raw": 88.30000000000001,
+    "score": 123.62
+   },
+   {
+    "key": "techcrunch:https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+    "sourceId": "techcrunch",
+    "sourceName": "TechCrunch",
+    "short": "TC",
+    "region": "intl",
+    "kind": "tech",
+    "weight": 68,
+    "title": "The government squeezes in one more startup stake before 2027",
+    "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+    "date": "2027-01-01",
+    "summary": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
+    "categories": [
+     "Government & Policy"
+    ],
+    "tag": "AI",
+    "raw": 84.4,
+    "score": 118.16
+   },
+   {
+    "key": "theverge:https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+    "sourceId": "theverge",
+    "sourceName": "The Verge",
+    "short": "Verge",
+    "region": "intl",
+    "kind": "tech",
+    "weight": 64,
+    "title": "Meet the new tech laws of 2027",
+    "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+    "date": "2027-01-01",
+    "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic…",
+    "categories": [],
+    "tag": "AI",
+    "raw": 82.2,
+    "score": 115.08
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/050/843.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "奕境总经理曾清林谈“L3 自动驾驶”：现售车型能否升级由法规、标准和准入审查来回答",
+    "url": "https://www.ithome.com/1/050/843.htm",
+    "date": "2027-01-01",
+    "summary": "IT之家 1 月 1 日消息，奕境汽车品牌总经理曾清林 2026 年 12 月 31 日在其微博发文谈 L3 自动驾驶标准，称坚定支持 L3 相关国家标准和准入体系建设，当前阶段应把精力放在提升 L2 阶段辅助驾驶的能力与安全性上。 ▲ 奕境汽车品牌总经理曾清林 据其微博内容，他认为 L3 标准让智驾能力的评价 不再只依赖企业自己的讲述 、一段视频或某个特定场景下的展示，而是回到统一、严格、可验证的安全标尺之下。 曾清林称，他此前已把…",
+    "categories": [],
+    "tag": "前沿",
+    "raw": 78.9,
+    "score": 90.735
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/050/817.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "科沃斯扫地机器人新年批量“罢工”后陆续恢复，官方给出处理方案",
+    "url": "https://www.ithome.com/1/050/817.htm",
+    "date": "2027-01-01",
+    "summary": "IT之家 1 月 1 日消息，科沃斯扫地机器人在经历新年第一天批量“罢工”后，IT之家网友今晚反馈官方已经给出解决方案，产品已陆续恢复使用。 官方公告显示：“App 离线相关问题处理：将地宝放置于网络信号良好区域，将地宝关机后再次开机， 等待 2 分钟后再进行使用 。” 据IT之家今日早些时候报道，有多位网友在社交平台反映，科沃斯扫地机器人出现 长时间离线、无法正常工作 的情况。 从公开反馈看，出现问题的设备多表现为 App 端无法配…",
+    "categories": [],
+    "tag": "前沿",
+    "raw": 78.9,
+    "score": 90.735
+   },
+   {
+    "key": "dramx:https://www.dramx.com/News/made-sealing/20270101-41704.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 66,
+    "title": "微针半导体完成B轮融资，湖北产融旗下基金领投",
+    "url": "https://www.dramx.com/News/made-sealing/20270101-41704.html",
+    "date": "2027-01-02",
+    "summary": "",
+    "categories": [],
+    "tag": "半导体",
+    "raw": 88.30000000000001,
+    "score": 83.885
+   },
+   {
+    "key": "guancha:https://www.guancha.cn/yanmo/2027_01_01_914559.shtml",
+    "sourceId": "guancha",
+    "sourceName": "观察者网",
+    "short": "观察者",
+    "region": "cn",
+    "kind": "media",
+    "weight": 60,
+    "title": "瞄准台积电，就是反制美国的最佳途径",
+    "url": "https://www.guancha.cn/yanmo/2027_01_01_914559.shtml",
+    "date": "2027-01-01",
+    "summary": "",
+    "categories": [],
+    "tag": "半导体",
+    "raw": 76,
+    "score": 72.2
+   }
+  ],
+  "counts": {
+   "total": 166,
+   "today": 15,
+   "semiconductor": 17,
+   "ai": 50
+  }
+ },
+ "coop": {
+  "items": [
+   {
+    "key": "ithome:https://www.ithome.com/1/050/808.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "贸易",
+    "weight": 58,
+    "title": "海外销量同比翻番：阿维塔 12 月交付新车 7277 辆，2026 全年约 79726 辆同比下滑 35%",
+    "url": "https://www.ithome.com/1/050/808.htm",
+    "date": "2027-01-01",
+    "summary": "IT之家 1 月 1 日消息，阿维塔 2026 年 12 月全系交付 7277 辆，同比下滑 30.5%，环比微增约 2%。 同时，阿维塔还提到海外销量同比翻番，但并未披露海外销量的具体数值。另外，阿维塔泰国工厂将于 2027 年投产。 将 12 月数据与已公布的 1-11 月度数据（72449 辆）合并，阿维塔 2026 年全年累计交付约 79726 辆。对比 2025 年全年的 122702 辆，同比下滑约 35%。年初阿维塔定下…",
+    "categories": [],
+    "where": [
+     "泰国"
+    ],
+    "firms": [],
+    "score": 37
+   }
+  ],
+  "total": 1,
+  "note": ""
+ },
+ "industry": {
+  "items": [
+   {
+    "key": "dramx:https://www.dramx.com/News/server/20261106-41404.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 66,
+    "title": "HBM、SSD、GPU、MLCC产能告急",
+    "url": "https://www.dramx.com/News/server/20261106-41404.html",
+    "date": "2027-01-02",
+    "summary": "",
+    "categories": [],
+    "score": 57
+   },
+   {
+    "key": "dramx:https://www.dramx.com/News/made-sealing/20260514-40422.html",
+    "sourceId": "dramx",
+    "sourceName": "TrendForce 集邦咨询",
+    "short": "集邦",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 66,
+    "title": "CoWoS产能告急，英特尔EMIB搅动风",
+    "url": "https://www.dramx.com/News/made-sealing/20260514-40422.html",
+    "date": "2027-01-02",
+    "summary": "",
+    "categories": [],
+    "score": 57
+   },
+   {
+    "key": "huanqiu:https://world.huanqiu.com/article/4Ue9zj4cbur",
+    "sourceId": "huanqiu",
+    "sourceName": "环球网",
+    "short": "环球",
+    "region": "cn",
+    "kind": "media",
+    "weight": 56,
+    "title": "巴拿马航空恢复古巴航线 首架航班抵达哈瓦那",
+    "url": "https://world.huanqiu.com/article/4Ue9zj4cbur",
+    "date": "2027-01-02",
+    "summary": "",
+    "categories": [],
+    "score": 52
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/050/838.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "2027 年我国首台开工核电机组：三门核电 6 号机组浇筑核岛第一罐混凝土，采用华龙一号",
+    "url": "https://www.ithome.com/1/050/838.htm",
+    "date": "2027-01-01",
+    "summary": "IT之家 1 月 1 日消息，中核集团今日宣布，三门核电 6 号机组浇筑核岛第一罐混凝土（FCD），标志着三门核电三期工程建设全面铺开。 该机组由中国核电投资控股，采用我国完全自主知识产权的三代核电“华龙一号”技术。据中核集团介绍， 6 号机组是 2027 年我国首台开工建设的核电机组 。 中核集团称，“华龙一号”是该集团落实国家“双碳”战略的重要成果，已成为当前世界核电市场上具有竞争力的三代核电机型之一。 据中核集团公布的数据，“华…",
+    "categories": [],
+    "score": 51
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/050/835.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "tech",
+    "weight": 58,
+    "title": "2026 年汽车销量 / 交付榜出炉：比亚迪 460 万辆再夺冠，零跑狂飙增长 68% 新势力一哥",
+    "url": "https://www.ithome.com/1/050/835.htm",
+    "date": "2027-01-01",
+    "summary": "IT之家 1 月 1 日消息，2027 年第一天，一大批汽车厂商 / 品牌已经公布了 2026 全年汽车销量 / 交付数据，IT之家为大家汇总榜单如下（截至发稿，官方未公布全年数据的不计入统计）： 从目前数据来看， 比亚迪再次夺冠，成为 2026 年全年国产车企销量冠军 ，2026 年全球总销量达 460 万辆，海外保持高速增长。 零跑汽车成为 2026 年国产造车新势力销冠 ，2026 年全球交付突破 100 万辆，同比增长超 68…",
+    "categories": [],
+    "score": 51
+   }
+  ],
+  "total": 12,
+  "note": ""
+ },
+ "consensus": {
+  "available": true,
+  "intlSourcesUp": 9,
+  "cnSourcesUp": 9,
+  "topics": [
+   {
+    "id": "geopol",
+    "label": "地缘冲突",
+    "zhCount": 2,
+    "enCount": 4,
+    "zh": {
+     "key": "guancha:https://www.guancha.cn/AntonNeeleman/2026_12_31_914636.shtml",
+     "sourceId": "guancha",
+     "sourceName": "观察者网",
+     "short": "观察者",
+     "region": "cn",
+     "kind": "media",
+     "weight": 60,
+     "title": "圣诞树不够“乌克兰”？新年也成了政治表态",
+     "url": "https://www.guancha.cn/AntonNeeleman/2026_12_31_914636.shtml",
+     "date": "2026-12-31",
+     "summary": "",
+     "categories": []
+    },
+    "intl": {
+     "key": "un-news:https://news.un.org/feed/view/zh/story/2026/12/1143438",
+     "sourceId": "un-news",
+     "sourceName": "联合国新闻（中文）",
+     "short": "联合国",
+     "region": "intl",
+     "kind": "official",
+     "weight": 80,
+     "title": "联合国人权高专敦促俄乌双方全面遵守新年停火协议",
+     "url": "https://news.un.org/feed/view/zh/story/2026/12/1143438",
+     "date": "2026-12-31",
+     "summary": "联合国人权事务高级专员蒂尔克周四敦促俄罗斯和乌克兰充分遵守于前一晚深夜生效的新年停火协议，确保协议为平民带来迫切需要的喘息之机。",
+     "categories": []
+    },
+    "shared": [
+     "乌克兰"
+    ],
+    "zt": 0,
+    "et": 0,
+    "agree": true,
+    "strength": 82
+   }
+  ],
+  "note": "境外 9 个源、境内 9 个源同时覆盖；配对规则 = 同一议题 + 共享实体，语气按标题情绪词估算。",
+  "cnOnly": []
+ },
+ "health": [
+  {
+   "id": "dramx",
+   "name": "TrendForce 集邦咨询",
+   "region": "cn",
+   "kind": "tech",
+   "ok": true,
+   "count": 15,
+   "ms": 3338
+  },
+  {
+   "id": "gov-gwy",
+   "name": "中国政府网 · 国务院文件",
+   "region": "cn",
+   "kind": "official",
+   "ok": true,
+   "count": 40,
+   "ms": 854
+  },
+  {
+   "id": "gov-yaowen",
+   "name": "中国政府网 · 要闻",
+   "region": "cn",
+   "kind": "official",
+   "ok": true,
+   "count": 40,
+   "ms": 1078
+  },
+  {
+   "id": "gov-zuixin",
+   "name": "中国政府网 · 最新政策",
+   "region": "cn",
+   "kind": "official",
+   "ok": true,
+   "count": 40,
+   "ms": 1153
+  },
+  {
+   "id": "guancha",
+   "name": "观察者网",
+   "region": "cn",
+   "kind": "media",
+   "ok": true,
+   "count": 30,
+   "ms": 1752
+  },
+  {
+   "id": "huanqiu",
+   "name": "环球网",
+   "region": "cn",
+   "kind": "media",
+   "ok": true,
+   "count": 30,
+   "ms": 465
+  },
+  {
+   "id": "ithome",
+   "name": "IT之家",
+   "region": "cn",
+   "kind": "tech",
+   "ok": true,
+   "count": 40,
+   "ms": 1475
+  },
+  {
+   "id": "qbitai",
+   "name": "量子位",
+   "region": "cn",
+   "kind": "tech",
+   "ok": true,
+   "count": 10,
+   "ms": 2325
+  },
+  {
+   "id": "sspai",
+   "name": "少数派",
+   "region": "cn",
+   "kind": "tech",
+   "ok": true,
+   "count": 10,
+   "ms": 1467
+  },
+  {
+   "id": "arxiv",
+   "name": "arXiv cs.AI",
+   "region": "intl",
+   "kind": "academic",
+   "ok": true,
+   "count": 15,
+   "ms": 138
+  },
+  {
+   "id": "bbc",
+   "name": "BBC World",
+   "region": "intl",
+   "kind": "media",
+   "ok": true,
+   "count": 40,
+   "ms": 167
+  },
+  {
+   "id": "bbc-tech",
+   "name": "BBC Technology",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 21,
+   "ms": 165
+  },
+  {
+   "id": "eetimes",
+   "name": "EE Times",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 10,
+   "ms": 203
+  },
+  {
+   "id": "hn",
+   "name": "Hacker News",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 20,
+   "ms": 1041
+  },
+  {
+   "id": "reuters",
+   "name": "Reuters",
+   "region": "intl",
+   "kind": "media",
+   "ok": false,
+   "count": 0,
+   "ms": 2641,
+   "error": "HTTP 404"
+  },
+  {
+   "id": "techcrunch",
+   "name": "TechCrunch",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 20,
+   "ms": 35
+  },
+  {
+   "id": "theverge",
+   "name": "The Verge",
+   "region": "intl",
+   "kind": "tech",
+   "ok": true,
+   "count": 10,
+   "ms": 38
+  },
+  {
+   "id": "un-news",
+   "name": "联合国新闻（中文）",
+   "region": "intl",
+   "kind": "official",
+   "ok": true,
+   "count": 30,
+   "ms": 112
+  },
+  {
+   "id": "zaobao",
+   "name": "联合早报",
+   "region": "intl",
+   "kind": "media",
+   "ok": true,
+   "count": 17,
+   "ms": 107
+  }
+ ]
+}
