@@ -4,9 +4,9 @@
   "weekday": "周五",
   "type": "可能性一天",
   "dist": {
-   "normal": 34,
-   "possibility": 36,
-   "foresight": 30
+   "normal": 28,
+   "possibility": 44,
+   "foresight": 28
   },
   "headline": "今天出现了可能改变你近期选择的信息，值得花两分钟看完下面三条再决定要不要行动。"
  },
