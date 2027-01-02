@@ -2,9 +2,9 @@
  "meta": {
   "date": "2027-01-02",
   "weekday": "周六",
-  "generatedAt": "2027-01-02T03:18:47.085Z",
+  "generatedAt": "2027-01-02T10:43:17.332Z",
   "mode": "ci",
-  "totalItems": 439,
+  "totalItems": 438,
   "cnSources": 9,
   "cnSourceTotal": 9,
   "intlSources": 9,
@@ -55,7 +55,7 @@
    },
    {
     "label": "内外",
-    "text": "同一件事两边都在说：地缘冲突。境内 2 条、境外 4 条，语气基本同向。"
+    "text": "同一件事两边都在说：地缘冲突。境内 2 条、境外 3 条，语气基本同向。"
    }
   ],
   "actions": [
@@ -81,12 +81,16 @@
    "text": "摩尔线程发布 S6000、C256 等十余款产品，先进算力全链条国产化落地（集邦）"
   },
   {
+   "label": "合作",
+   "text": "马斯克、杨立昆罕见达成共识：没有任何 AI 大模型能实时控制机器人（IT之家）"
+  },
+  {
    "label": "产业",
-   "text": "上汽集团 2026 全年销售整车 451.3 万辆，新能源车、海外销量均创…（IT之家）"
+   "text": "通用汽车新专利主打“我的方向盘我做主”：可更换模块让油门、刹车都能用手控制（IT之家）"
   },
   {
    "label": "内外",
-   "text": "地缘冲突：境内 2 条 / 境外 4 条，语气同向"
+   "text": "地缘冲突：境内 2 条 / 境外 3 条，语气同向"
   }
  ],
  "impact": [
@@ -99,20 +103,20 @@
    "text": "2月1日 起施行，主要约束机构与企业，个人短期影响有限。"
   },
   {
-   "title": "上汽 MG：因关键零部件涨价，全系车型自 2 月起下定将取消无门槛置换补贴政策",
-   "url": "https://www.ithome.com/1/050/870.htm",
+   "title": "马斯克、杨立昆罕见达成共识：没有任何 AI 大模型能实时控制机器人",
+   "url": "https://www.ithome.com/1/050/945.htm",
    "short": "IT之家",
+   "affects": "行业",
+   "horizon": "1-3 个月",
+   "text": "合作框架先动，价格和供给要过一段才传到终端。"
+  },
+  {
+   "title": "HBM、SSD、GPU、MLCC产能告急",
+   "url": "https://www.dramx.com/News/server/20261106-41404.html",
+   "short": "集邦",
    "affects": "两者",
    "horizon": "1-3 个月",
    "text": "价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
-  },
-  {
-   "title": "摩尔线程发布 S6000、C256 等十余款产品，先进算力全链条国产化落地",
-   "url": "https://www.dramx.com/News/AI/20270101-41727.html",
-   "short": "集邦",
-   "affects": "行业",
-   "horizon": "明年",
-   "text": "技术侧的变化不会立刻改变你的选择，但会影响明年的价格与供给。"
   }
  ],
  "summary": {
@@ -123,7 +127,7 @@
    },
    {
     "label": "与你最近",
-    "text": "上汽 MG：因关键零部件涨价，全系车型自 2 月起下定将取…——价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
+    "text": "HBM、SSD、GPU、MLCC产能告急——价格与产能会先出现在企业报表里，再传到货架和你的账单上。"
    },
    {
     "label": "下一个节点",
@@ -133,22 +137,22 @@
   "pro": [
    {
     "label": "产业面",
-    "text": "上汽集团 2026 全年销售整车 451.3 万辆，新能源车、…（IT之家）"
+    "text": "通用汽车新专利主打“我的方向盘我做主”：可更换模块让油门、刹车…（IT之家）"
+   },
+   {
+    "label": "对外",
+    "text": "马斯克、杨立昆罕见达成共识：没有任何 AI 大模型能实时控制机…｜合作类 · 美国、特斯拉"
    },
    {
     "label": "技术面",
     "text": "摩尔线程发布 S6000、C256 等十余款产品，先进算力全链…（AI）"
-   },
-   {
-    "label": "要盯的数",
-    "text": "市场异动 1 条：芯天下港股上市，首日暴涨114%！"
    }
   ]
  },
  "gov": {
-  "headline": "今天国务院层面无新增文件，政府网要闻 2 条；最近一次文件是 2 天前（12月31日）",
+  "headline": "今天国务院层面无新增文件，政府网要闻 3 条；最近一次文件是 2 天前（12月31日）",
   "todayCount": 0,
-  "newsCount": 2,
+  "newsCount": 3,
   "weekCount": 6,
   "items": [
    {
@@ -224,21 +228,21 @@
     "org": "国务院文件"
    },
    {
-    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202701/content_7090373.htm",
+    "key": "gov-yaowen:https://www.gov.cn/yaowen/liebiao/202701/content_7090378.htm",
     "sourceId": "gov-yaowen",
     "sourceName": "中国政府网 · 要闻",
     "short": "要闻",
     "region": "cn",
     "kind": "official",
     "weight": 90,
-    "title": "蒸蒸日上的中国为世界增添信心与希望——习近平主席二〇二七年新年贺词引发国际社会热烈反响",
-    "url": "https://www.gov.cn/yaowen/liebiao/202701/content_7090373.htm",
+    "title": "习近平同乌兹别克斯坦总统米尔济约耶夫就中乌建交35周年互致贺电",
+    "url": "https://www.gov.cn/yaowen/liebiao/202701/content_7090378.htm",
     "date": "2027-01-02",
     "summary": "",
     "categories": [],
     "docNumber": "",
     "effectiveAt": "",
-    "excerpt": "新年前夕，国家主席习近平发表二〇二七年新年贺词。多国人士在接受新华社记者采访时表示，习近平主席的新年贺词总结中国在“十五五”开局之年取得的丰硕成果，充分彰显奋发向上的中国韧性十足、活力满满，也有力展现胸怀天下的中国开放包容、担当作为，给动荡不安的世界带来信心…",
+    "excerpt": "1月2日，国家主席习近平同乌兹别克斯坦总统米尔济约耶夫互致贺电，庆祝两国建交35周年。",
     "org": "要闻"
    }
   ],
@@ -433,49 +437,49 @@
     "score": 123.62
    },
    {
-    "key": "ithome:https://www.ithome.com/1/050/877.htm",
+    "key": "ithome:https://www.ithome.com/1/050/976.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "魅族 AI 小方块搭载 5000 万像素手机级主摄三星 JN1，纯平背板镜头无突起",
-    "url": "https://www.ithome.com/1/050/877.htm",
+    "title": "欧盟拟修订版权法：增强创作者议价权，推动 AI 训练公平报酬",
+    "url": "https://www.ithome.com/1/050/976.htm",
     "date": "2027-01-02",
-    "summary": "IT之家 1 月 2 日消息，魅族 AI 小方块将于 1 月 6 日 14:30 发布，官方今日进行预热，宣布新品搭载 5000 万像素手机级主摄三星 JN1（IT之家注：1/2.76 英寸）。 此外，这款产品采用 纯平背板，镜头无突起 ，官方宣称“不只拍照，更是 AI 视觉入口”。 据介绍，魅族 AI 小方块的定位是“手机之外的第二随身设备”：正面配备 4 英寸四边等宽小方屏，背面采用 Unibody 一体式设计。 博主 @数码闲聊…",
+    "summary": "IT之家 1 月 2 日消息，据《金融时报》当地时间 1 月 2 日报道，欧盟委员会执行副主席、科技事务负责人亨娜 · 维尔库宁（Henna Virkkunen）表示，欧盟计划修订版权法，以增强出版商、音乐人及其他权利人 在作品被用于 AI 模型训练时的议价能力 ，从而确保相关权利人及创作者获得公平报酬。 维尔库宁指出，大多数权利人都非常愿意分享其内容， 但前提是必须获得公平报酬 ，以确保无人能够在未给予报酬的情况下利用他人作品开展商…",
     "categories": [],
     "tag": "AI",
     "raw": 87.9,
     "score": 123.06
    },
    {
-    "key": "ithome:https://www.ithome.com/1/050/871.htm",
+    "key": "ithome:https://www.ithome.com/1/050/960.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "从氛围编程到人肉代理：英国《卫报》教你读懂 AI 时代 40 个英文“流行语”",
-    "url": "https://www.ithome.com/1/050/871.htm",
+    "title": "领取你的「IT之家 2026 年度报告」",
+    "url": "https://www.ithome.com/1/050/960.htm",
     "date": "2027-01-02",
-    "summary": "IT之家 1 月 2 日消息，当地时间 1 月 1 日，英国《卫报》整理了一份术语表，收录了势力日益壮大的 AI 寡头们向公众灌输的“行话”，详细解释了 AI 时代流行的 40 个英语词汇的背后含义。 IT之家汇总如下： 智能体（Agent，名词）／具备智能体能力的（Agentic，形容词） 一种只需很少人工干预就能完成各种任务和工作流程的 AI 软件，比如发邮件、做表格、写代码（另见“氛围编程”）。基本上，凡是你嫌无聊、嫌麻烦、不愿…",
+    "summary": "2026 年过去了，IT之家感谢这一年有你的陪伴。 这一年，你读过多少篇文章，写下多少条评论，哪个话题你追了一整年，观点收获了多少赞同 —— 这些问题的答案，都在你的「 IT之家 2026 年度报告 」里（ 点此领取 ）。 2026 年，IT之家和你都在拥抱 AI，水评座、搜索雷达…… 好玩的新功能一直在等你发现。打开年度报告，首次点亮你的 AI 探索印记。 ▲ 点击图片或文内链接打开「IT之家 2026 年度报告」 看完报告，快来圈…",
     "categories": [],
     "tag": "AI",
     "raw": 87.9,
     "score": 123.06
    },
    {
-    "key": "dramx:https://www.dramx.com/News/made-sealing/20270101-41704.html",
+    "key": "dramx:https://www.dramx.com/News/AI/20270102-41705.html",
     "sourceId": "dramx",
     "sourceName": "TrendForce 集邦咨询",
     "short": "集邦",
     "region": "cn",
     "kind": "tech",
     "weight": 66,
-    "title": "微针半导体完成B轮融资，湖北产融旗下基金领投",
-    "url": "https://www.dramx.com/News/made-sealing/20270101-41704.html",
+    "title": "美团入股存算融合AI芯片企业九天睿芯",
+    "url": "https://www.dramx.com/News/AI/20270102-41705.html",
     "date": "2027-01-02",
     "summary": "",
     "categories": [],
@@ -518,68 +522,111 @@
     "score": 67.45
    },
    {
-    "key": "qbitai:https://www.qbitai.com/2026/12/520243.html",
-    "sourceId": "qbitai",
-    "sourceName": "量子位",
-    "short": "量子位",
-    "region": "cn",
+    "key": "eetimes:https://www.eetimes.com/long-life-systems-short-life-silicon-closing-the-obsolescence-gap/",
+    "sourceId": "eetimes",
+    "sourceName": "EE Times",
+    "short": "EE Times",
+    "region": "intl",
     "kind": "tech",
-    "weight": 72,
-    "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
-    "url": "https://www.qbitai.com/2026/12/520243.html",
-    "date": "2026-12-30",
-    "summary": "鸡蛋大小，5毫米精度，30米测距不衰减",
+    "weight": 74,
+    "title": "Long-Life Systems, Short-Life Silicon: Closing the Obsolescence Gap",
+    "url": "https://www.eetimes.com/long-life-systems-short-life-silicon-closing-the-obsolescence-gap/",
+    "date": "2027-01-01",
+    "summary": "Connected systems now outlast the chips inside them. Why obsolescence planning starts at design. The post Long-Life Systems, Short-Life Silicon: Closing the Obsolescence Gap appeared first on EE Times .",
     "categories": [
-     "资讯",
-     "首页轮播",
-     "速腾聚创"
+     "Sponsored content",
+     "Supply Chain & Distribution",
+     "Supply Chain and Distribution"
     ],
-    "tag": "产品",
-    "raw": 59.6,
-    "score": 50.66
+    "tag": "科技",
+    "raw": 61.7,
+    "score": 49.36000000000001
    }
   ],
   "counts": {
-   "total": 164,
-   "today": 44,
-   "semiconductor": 16,
-   "ai": 52
+   "total": 166,
+   "today": 64,
+   "semiconductor": 14,
+   "ai": 51
   }
  },
  "coop": {
-  "items": [],
-  "total": 0,
-  "note": "今天没有抓到明确的中外合作类条目。"
+  "items": [
+   {
+    "key": "ithome:https://www.ithome.com/1/050/945.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "合作",
+    "weight": 58,
+    "title": "马斯克、杨立昆罕见达成共识：没有任何 AI 大模型能实时控制机器人",
+    "url": "https://www.ithome.com/1/050/945.htm",
+    "date": "2027-01-02",
+    "summary": "IT之家 1 月 2 日消息，特斯拉 CEO 埃隆 · 马斯克与图灵奖得主杨立昆，常常会打起“嘴仗”。不过，时间来到美国当地时间 1 日（北京时间 1 月 2 日凌晨），两人在 X 平台讨论人形机器人 Optimus 的技术架构时达成共识： 没有任何 AI 大模型能实时控制机器人 。 马斯克写道：“没有哪个大模型能把运行功耗和延迟压得足够低，低到可以实时控制机器人。”随后，他又介绍了一套与大模型截然不同的技术架构。最终负责将视觉信息转…",
+    "categories": [],
+    "where": [
+     "美国"
+    ],
+    "firms": [
+     "特斯拉"
+    ],
+    "score": 47
+   },
+   {
+    "key": "ithome:https://www.ithome.com/1/050/939.htm",
+    "sourceId": "ithome",
+    "sourceName": "IT之家",
+    "short": "IT之家",
+    "region": "cn",
+    "kind": "合作",
+    "weight": 58,
+    "title": "日立、索尼等联手为日本芯片设计“补课”，力争十年培养超 6600 名人才",
+    "url": "https://www.ithome.com/1/050/939.htm",
+    "date": "2027-01-02",
+    "summary": "IT之家 1 月 2 日消息，据日经亚洲今天（1 月 2 日）报道，日立、索尼集团等 11 家日本企业将 携手培养芯片设计工程师 ，加入东京科学大学牵头的产官学合作项目。 芯片设计一直被视为 日本半导体产业的短板 ，此举旨在提升日本在该领域的竞争力。 图源：Pixabay 为振兴本土半导体产业，日本政府此前主要把精力放在扩大芯片制造产能上， 既引进台积电赴日建厂，又推动成立了芯片制造商 Rapidus 。 此次，11 家企业将加入东京…",
+    "categories": [],
+    "where": [
+     "日本"
+    ],
+    "firms": [
+     "台积电"
+    ],
+    "score": 47
+   }
+  ],
+  "total": 2,
+  "note": ""
  },
  "industry": {
   "items": [
    {
-    "key": "ithome:https://www.ithome.com/1/050/883.htm",
+    "key": "ithome:https://www.ithome.com/1/050/964.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "上汽集团 2026 全年销售整车 451.3 万辆，新能源车、海外销量均创历史纪录",
-    "url": "https://www.ithome.com/1/050/883.htm",
+    "title": "通用汽车新专利主打“我的方向盘我做主”：可更换模块让油门、刹车都能用手控制",
+    "url": "https://www.ithome.com/1/050/964.htm",
     "date": "2027-01-02",
-    "summary": "IT之家 1 月 2 日消息，上汽集团今日宣布，2026 年 12 月，上汽集团销售整车 49.6 万辆，同比增长近 25%，单月销量重回榜首。 上汽集团称 2026 全年销售整车 451.3 万辆 ，同比实现正增长（IT之家注： 2025 年为 450.7 万 ，以此计算同比增长 0.13%），自主品牌销量占比超过七成， 新能源车销量、海外销量双双创下历史最高纪录 。 自主品牌 2026 年，上汽自主品牌销售 335.7 万辆，同比…",
+    "summary": "IT之家 1 月 2 日消息，当地时间 1 月 1 日，据外媒 motor1 报道，通用汽车新近公布的一项专利申请显示，方向盘上的控制模块可以像积木一样拆装。这项专利名为《具有可互换功能的车辆方向盘》，为方向盘设计了多个接口，可供用户装入可拆卸的模块外壳、按键、操纵杆、旋钮甚至小型触摸屏。各个模块之间可以自由替换，能控制的也远不止车机。 该专利申请于去年 12 月 24 日公布，现已通过审查，尚待正式授权。根据专利文件，除了调节音量、…",
     "categories": [],
     "score": 59
    },
    {
-    "key": "ithome:https://www.ithome.com/1/050/870.htm",
+    "key": "ithome:https://www.ithome.com/1/050/957.htm",
     "sourceId": "ithome",
     "sourceName": "IT之家",
     "short": "IT之家",
     "region": "cn",
     "kind": "tech",
     "weight": 58,
-    "title": "上汽 MG：因关键零部件涨价，全系车型自 2 月起下定将取消无门槛置换补贴政策",
-    "url": "https://www.ithome.com/1/050/870.htm",
+    "title": "奕境汽车回应办公地将迁至成都：并非脱离东风独立，与华为乾崑合作不变",
+    "url": "https://www.ithome.com/1/050/957.htm",
     "date": "2027-01-02",
-    "summary": "IT之家 1 月 2 日消息，上汽 MG 今日宣布，MG 品牌全系车型自 2027 年 2 月 1 日起下定， 将取消无门槛置换补贴政策，调整为常规置换补贴政策 。 IT之家从官方公告获悉，本次置换补贴政策调整是受到上游原材料及芯片、内存、电池等关键零部件价格上涨影响，2027 年 1 月 31 日前（含当日）完成定金支付的订单仍可享受无门槛置换补贴政策，消费者可通过 MG 当地授权经销商了解具体置换补贴政策。 MG 品牌关于置换补贴…",
+    "summary": "IT之家 1 月 2 日消息，据汽车维基 2026 年 12 月 30 日消息， 奕境汽车实际办公地将从湖北武汉迁至四川成都 。 据每日经济新闻今日（1 月 2 日）报道，奕境汽车相关负责人表示，此次调整的实质是奕境由“事业单元运作”向“品牌化全价值链运营体系”的升级， 而非脱离东风的“独立” 。 这位负责人进一步明确，奕境仍是东风集团旗下品牌，东风集团将继续在研发、制造、供应链、渠道及服务等方面提供全力支持。 东风与华为乾崑的全栈原…",
     "categories": [],
     "score": 59
    },
@@ -614,19 +661,19 @@
     "score": 57
    },
    {
-    "key": "huanqiu:https://china.huanqiu.com/article/4UfxM8PPRtZ",
-    "sourceId": "huanqiu",
-    "sourceName": "环球网",
-    "short": "环球",
-    "region": "cn",
+    "key": "zaobao:https://www.zaobao.com.sg/news/world/story20270102-10237999",
+    "sourceId": "zaobao",
+    "sourceName": "联合早报",
+    "short": "早报",
+    "region": "intl",
     "kind": "media",
-    "weight": 56,
-    "title": "厦门港刷新单航次最大批量新能源汽车海运出口纪录",
-    "url": "https://china.huanqiu.com/article/4UfxM8PPRtZ",
+    "weight": 64,
+    "title": "美以袭击伊朗冲击航空业 多国关闭领空多家航司停飞",
+    "url": "https://www.zaobao.com.sg/news/world/story20270102-10237999",
     "date": "2027-01-02",
     "summary": "",
     "categories": [],
-    "score": 52
+    "score": 56
    }
   ],
   "total": 11,
@@ -641,7 +688,7 @@
     "id": "geopol",
     "label": "地缘冲突",
     "zhCount": 2,
-    "enCount": 4,
+    "enCount": 3,
     "zh": {
      "key": "guancha:https://www.guancha.cn/AntonNeeleman/2026_12_31_914636.shtml",
      "sourceId": "guancha",
@@ -690,7 +737,7 @@
    "kind": "tech",
    "ok": true,
    "count": 15,
-   "ms": 2147
+   "ms": 5702
   },
   {
    "id": "gov-gwy",
@@ -699,7 +746,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 787
+   "ms": 2565
   },
   {
    "id": "gov-yaowen",
@@ -708,7 +755,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 978
+   "ms": 2719
   },
   {
    "id": "gov-zuixin",
@@ -717,7 +764,7 @@
    "kind": "official",
    "ok": true,
    "count": 40,
-   "ms": 1110
+   "ms": 2834
   },
   {
    "id": "guancha",
@@ -726,7 +773,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 1232
+   "ms": 9115
   },
   {
    "id": "huanqiu",
@@ -735,7 +782,7 @@
    "kind": "media",
    "ok": true,
    "count": 30,
-   "ms": 468
+   "ms": 3151
   },
   {
    "id": "ithome",
@@ -744,7 +791,7 @@
    "kind": "tech",
    "ok": true,
    "count": 40,
-   "ms": 1238
+   "ms": 5585
   },
   {
    "id": "qbitai",
@@ -753,7 +800,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 1764
+   "ms": 6192
   },
   {
    "id": "sspai",
@@ -762,7 +809,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 1091
+   "ms": 5663
   },
   {
    "id": "arxiv",
@@ -771,7 +818,7 @@
    "kind": "academic",
    "ok": true,
    "count": 15,
-   "ms": 133
+   "ms": 368
   },
   {
    "id": "bbc",
@@ -780,7 +827,7 @@
    "kind": "media",
    "ok": true,
    "count": 40,
-   "ms": 215
+   "ms": 1294
   },
   {
    "id": "bbc-tech",
@@ -789,7 +836,7 @@
    "kind": "tech",
    "ok": true,
    "count": 21,
-   "ms": 290
+   "ms": 1479
   },
   {
    "id": "eetimes",
@@ -798,7 +845,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 298
+   "ms": 471
   },
   {
    "id": "hn",
@@ -807,7 +854,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 429
+   "ms": 12711
   },
   {
    "id": "reuters",
@@ -816,7 +863,7 @@
    "kind": "media",
    "ok": false,
    "count": 0,
-   "ms": 2792,
+   "ms": 3791,
    "error": "HTTP 404"
   },
   {
@@ -826,7 +873,7 @@
    "kind": "tech",
    "ok": true,
    "count": 20,
-   "ms": 200
+   "ms": 1285
   },
   {
    "id": "theverge",
@@ -835,7 +882,7 @@
    "kind": "tech",
    "ok": true,
    "count": 10,
-   "ms": 66
+   "ms": 773
   },
   {
    "id": "un-news",
@@ -844,7 +891,7 @@
    "kind": "official",
    "ok": true,
    "count": 30,
-   "ms": 244
+   "ms": 317
   },
   {
    "id": "zaobao",
@@ -852,8 +899,8 @@
    "region": "intl",
    "kind": "media",
    "ok": true,
-   "count": 18,
-   "ms": 142
+   "count": 17,
+   "ms": 2264
   }
  ]
 }
